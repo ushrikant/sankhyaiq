@@ -21,17 +21,17 @@ export default function DashboardsIndex() {
         descriptor="Each dashboard has the headline numbers, one main chart, the full table and the source. Every page shows the date it was last checked."
         texture="money-and-economy"
       />
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <main className="wrap pt-16">
         {sections.map((s) => {
           const list = dashboards.filter((d) => d.section === s.slug);
           if (!list.length) return null;
           return (
             <section key={s.slug} className="mb-16">
-              <h2 className="font-playfair text-2xl font-bold text-navy mb-6 flex items-center gap-3">
-                <span className="w-1.5 h-6 rounded-full" style={{ background: s.accentColor }} />
+              <h2 className="font-playfair text-[40px] text-navy mb-8 flex items-center gap-3 border-b border-hair pb-3">
+                <span className="w-2.5 h-2.5 rounded-full" style={{ background: s.accentColor }} />
                 {s.label}
               </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-14">
                 {list.map((d) => (
                   <DashboardCard key={d.slug} d={d} />
                 ))}

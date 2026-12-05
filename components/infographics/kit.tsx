@@ -52,9 +52,12 @@ export function Gallery({
 }) {
   return (
     <section id={id} className="mb-20 scroll-mt-24">
-      <div className="mb-7 border-t-4 pt-6" style={{ borderColor: accent }}>
-        <p className="font-plex text-sm font-semibold mb-2" style={{ color: accent }}>{kicker}</p>
-        <h2 className="font-playfair text-3xl lg:text-[40px] font-bold text-navy leading-tight max-w-3xl">{title}</h2>
+      <div className="mb-8">
+        <p className="eyebrow inline-flex items-center gap-2 mb-3">
+          <span className="w-2 h-2 rounded-full" style={{ background: accent }} aria-hidden />
+          {kicker}
+        </p>
+        <h2 className="font-playfair text-[40px] lg:text-[56px] text-navy leading-[1.02] tracking-[-0.025em] max-w-4xl">{title}</h2>
         <p className="font-plex text-base lg:text-lg text-muted max-w-2xl mt-3 leading-relaxed">{intro}</p>
       </div>
       <nav aria-label={`${title}: jump to an infographic`} className="mb-8">
@@ -63,7 +66,7 @@ export function Gallery({
             <li key={it.n}>
               <a
                 href={`#${id}-${it.n}`}
-                className="inline-flex items-center gap-2 rounded-full border border-[#dbe3ea] bg-white pl-1 pr-3 py-1 font-plex text-[13px] text-navy hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-cobalt transition-colors"
+                className="inline-flex items-center gap-2 rounded-full border border-pill bg-paper pl-1 pr-3 py-1 font-plex text-[13px] text-navy hover:border-navy hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-cobalt transition-colors"
               >
                 <span className="grid place-items-center w-6 h-6 rounded-full text-[11px] font-semibold text-white" style={{ background: accent }}>
                   {it.n}
@@ -94,7 +97,7 @@ export function Plate({
         </span>
         <span className="font-plex text-[13px] font-semibold text-[var(--deep)]">{topic}</span>
       </div>
-      <h3 className="font-playfair text-[22px] sm:text-2xl lg:text-[26px] font-bold text-navy leading-[1.2] text-balance">{title}</h3>
+      <h3 className="font-playfair text-[26px] sm:text-[28px] lg:text-[32px] text-navy leading-[1.08] text-balance">{title}</h3>
       <p className="font-plex text-[15px] text-muted leading-relaxed mt-2.5">{deck}</p>
     </header>
   );
@@ -113,9 +116,9 @@ export function Plate({
     <article
       id={id}
       style={vars}
-      className={`scroll-mt-24 flex flex-col rounded-2xl bg-white border border-[#e1e8ee] shadow-[0_1px_2px_rgba(13,43,82,0.05)] overflow-hidden ${wide ? "lg:col-span-2" : ""}`}
+      className={`scroll-mt-24 flex flex-col rounded-md bg-[#fffef9] border border-hair overflow-hidden ${wide ? "lg:col-span-2" : ""}`}
     >
-      <div className="h-1.5 bg-[var(--strong)]" />
+      <div className="h-1 bg-[var(--strong)]" />
       {wide ? (
         <div className="flex-1 grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-10 gap-y-6 p-5 sm:p-7 lg:p-8">
           <div className="flex flex-col gap-6 lg:justify-between">

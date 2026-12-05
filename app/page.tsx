@@ -2,16 +2,21 @@ import Link from "next/link";
 import dynamic from "next/dynamic";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import StoryCard from "@/components/StoryCard";
+import StoryCard, { StoryThumb } from "@/components/StoryCard";
 import ChartOfTheDay from "@/components/ChartOfTheDay";
 import NewsletterStrip from "@/components/NewsletterStrip";
 import SectionStrip from "@/components/SectionStrip";
-import { getChartOfDay, getFeaturedStories, getLatestStories } from "@/lib/stories";
+import DashboardCard from "@/components/dashboards/DashboardCard";
+import { Plate } from "@/components/infographics/kit";
+import { SETS } from "@/components/infographics";
+import { dashboards } from "@/lib/dashboards";
+import { getSectionBySlug } from "@/lib/sections";
+import { getChartOfDay, getFeaturedStories, storyHref, stories } from "@/lib/stories";
 
 const MortalityMap = dynamic(() => import("@/components/MortalityMap"), {
   ssr: false,
   loading: () => (
-    <div className="w-full h-64 lg:h-80 rounded-2xl bg-surface border border-gray-100 flex items-center justify-center">
+    <div className="w-full h-64 lg:h-80 rounded-md bg-surface flex items-center justify-center">
       <p className="font-plex text-sm text-muted animate-pulse">Loading world data…</p>
     </div>
   ),
@@ -20,127 +25,170 @@ const MortalityMap = dynamic(() => import("@/components/MortalityMap"), {
 const IndiaREChart = dynamic(() => import("@/components/IndiaREChart"), {
   ssr: false,
   loading: () => (
-    <div className="w-full h-48 rounded-2xl bg-surface border border-gray-100 flex items-center justify-center">
+    <div className="w-full h-72 rounded-md bg-surface flex items-center justify-center">
       <p className="font-plex text-sm text-muted animate-pulse">Loading energy data…</p>
     </div>
   ),
 });
 
+// One plate from each of these sections fills the home page gallery.
+const GALLERY_PICKS = ["world-and-india", "animals-and-nature", "money-and-economy", "science-and-space"];
+
+function SectionHead({ title, href, label = "View all" }: { title: string; href?: string; label?: string }) {
+  return (
+    <div className="flex items-baseline justify-between mb-8">
+      <h2 className="!font-plex text-base !tracking-normal text-navy">{title}</h2>
+      {href && <Link href={href} className="view-all">{label}</Link>}
+    </div>
+  );
+}
+
 export default function HomePage() {
   const chartOfDay = getChartOfDay();
-  const featuredStories = getFeaturedStories().slice(0, 3);
-  const latestStories = getLatestStories(6);
+  const featured = getFeaturedStories().filter((s) => s.slug !== chartOfDay?.slug);
+  const [leftLead, rightLead] = featured;
+  const latest = stories.filter((s) => s !== leftLead && s !== rightLead).slice(0, 10);
+
+  const galleryPlates = GALLERY_PICKS.flatMap((slug) => {
+    const plate = SETS[slug]?.plates.find((p) => !p.wide);
+    return plate ? [{ slug, plate }] : [];
+  });
 
   return (
     <>
       <Navbar />
 
-      {/* Hero: text left, RE chart right */}
-      <section className="bg-white border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-10">
+      <main>
+        {/* Masthead */}
+        <section className="wrap pt-12 sm:pt-16 text-center" aria-label="Masthead">
+          <div className="overflow-hidden pb-2">
+            <h1 className="anim-rise font-playfair text-[72px] sm:text-[112px] lg:text-[150px] leading-[0.95] tracking-[-0.04em] text-navy">
+              SankhyaIQ
+            </h1>
+          </div>
+          <div className="relative mt-8 py-3.5">
+            <div className="hairline absolute top-0 inset-x-0" style={{ ["--d" as string]: "350ms" } as React.CSSProperties} />
+            <p className="anim-fade font-plex text-[13px] sm:text-[17px] leading-6 uppercase tracking-[0.05em] text-muted">
+              India&apos;s home for data stories. Numbers made visual. Facts made beautiful.
+            </p>
+            <div className="hairline absolute bottom-0 inset-x-0" style={{ ["--d" as string]: "350ms" } as React.CSSProperties} />
+          </div>
+        </section>
 
-          {/* Split row */}
-          <div className="flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-12 mb-10">
+        {/* Lead band: renewables chart in the centre, two featured stories either side */}
+        <section className="mt-10" aria-label="Featured">
+          <div className="hairline" />
+          <div className="wrap py-10 lg:py-12">
+            <div className="grid grid-cols-1 lg:grid-cols-[240px_minmax(0,1fr)_240px] gap-8 lg:gap-8 items-start">
+              {leftLead && (
+                <Link href={storyHref(leftLead)} className="card group order-2 lg:order-1 anim-wipe-2 block">
+                  <StoryThumb story={leftLead} height={196} />
+                  <h3 className="card-title mt-4 !text-[21px] !leading-[26px]">{leftLead.title}</h3>
+                  <p className="eyebrow mt-3">{getSectionBySlug(leftLead.section)?.label}</p>
+                </Link>
+              )}
 
-            {/* Left: headline + description + CTA */}
-            <div className="lg:w-5/12 shrink-0">
-              <p className="font-plex text-xs font-semibold uppercase tracking-widest text-cobalt mb-3">
-                Data Storytelling from India
-              </p>
-              <h1 className="font-playfair text-4xl sm:text-5xl font-bold text-navy leading-tight mb-4">
-                India&apos;s home for data stories. Numbers made visual. Facts made beautiful.
-              </h1>
-              <p className="font-plex text-base text-muted leading-relaxed mb-6">
-                SankhyaIQ turns datasets into stories worth sharing: charts, maps and visual essays built from public data that anyone can understand.
-              </p>
-              <Link
-                href="#stories"
-                className="inline-flex items-center gap-2 bg-cobalt text-white font-plex font-semibold px-6 py-3 rounded-full hover:bg-navy transition-colors text-sm"
-              >
-                Explore stories
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </Link>
-            </div>
-
-            {/* Right: India RE chart */}
-            <div className="lg:w-7/12 min-w-0">
-              <div className="flex items-center gap-3 mb-3">
-                <div className="w-1 h-5 bg-amber-400 rounded-full" />
-                <h2 className="font-plex text-xs font-semibold text-navy uppercase tracking-widest">
-                  India&apos;s renewable power capacity, 2014 to 2026 (GW)
+              <div className="order-1 lg:order-2 min-w-0">
+                <div className="anim-wipe rounded-md bg-[#fffef9] border border-hair p-4 sm:p-6">
+                  <IndiaREChart />
+                </div>
+                <h2 className="mt-6 font-playfair text-[30px] sm:text-[36px] leading-[1.1] text-navy text-center text-balance">
+                  India&apos;s renewable power capacity, 2014 to 2026
                 </h2>
+                <p className="eyebrow mt-4 text-center">
+                  Gigawatts on 31 March each year, latest 31 August 2026 &bull; Excludes large hydro (52.1 GW) &bull; Data from{" "}
+                  <a href="https://mnre.gov.in/en/year-wise-achievement/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">
+                    MNRE
+                  </a>
+                </p>
               </div>
-              <IndiaREChart />
-              <p className="font-plex text-xs text-muted text-right mt-1">
-                31 March each year, latest 31 August 2026. Excludes large hydro (52.1 GW). Data from{" "}
-                <a
-                  href="https://mnre.gov.in/en/year-wise-achievement/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline underline-offset-2 hover:text-navy"
-                >
-                  MNRE
-                </a>
-              </p>
+
+              {rightLead && (
+                <Link href={storyHref(rightLead)} className="card group order-3 anim-wipe-3 block">
+                  <StoryThumb story={rightLead} height={196} />
+                  <h3 className="card-title mt-4 !text-[21px] !leading-[26px]">{rightLead.title}</h3>
+                  <p className="eyebrow mt-3">{getSectionBySlug(rightLead.section)?.label}</p>
+                </Link>
+              )}
             </div>
           </div>
+          <div className="hairline" />
+        </section>
 
-          {/* Mortality map: full width below */}
-          <div className="mb-4">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-1 h-6 bg-cobalt rounded-full" />
-              <h2 className="font-plex text-sm font-semibold text-navy uppercase tracking-widest">
-                Child mortality across the world, 1950 to 2024
-              </h2>
-            </div>
-            <MortalityMap />
-          </div>
-
-          <p className="font-plex text-xs text-muted text-right">
-            Deaths before age five per 1,000 live births. Data from UN IGME via{" "}
-            <a
-              href="https://childmortality.org/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2 hover:text-navy"
-            >
-              childmortality.org
-            </a>
-          </p>
-        </div>
-      </section>
-
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14" id="stories">
-        {/* Chart of the Day */}
-        {chartOfDay && (
-          <section className="mb-14">
-            <ChartOfTheDay story={chartOfDay} />
-          </section>
-        )}
-
-        {/* Featured stories */}
-        <section className="mb-14">
-          <h2 className="font-playfair text-2xl font-bold text-navy mb-6">Featured stories</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featuredStories.map((story) => (
-              <StoryCard key={story.slug} story={story} />
+        {/* Latest stories */}
+        <section className="wrap pt-20" id="stories" aria-label="Latest stories">
+          <SectionHead title="Latest stories" href="#sections" label="Browse sections" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-x-7 gap-y-14">
+            {latest.map((story) => (
+              <StoryCard key={story.slug} story={story} showExcerpt={false} />
             ))}
           </div>
         </section>
 
-        {/* Section strip */}
-        <SectionStrip />
+        {/* Chart of the day */}
+        {chartOfDay && (
+          <section className="wrap pt-24" aria-label="Chart of the day">
+            <SectionHead title="Chart of the day" />
+            <ChartOfTheDay story={chartOfDay} />
+          </section>
+        )}
 
-        {/* Latest stories */}
-        <section className="mb-14">
-          <h2 className="font-playfair text-2xl font-bold text-navy mb-6">Latest stories</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {latestStories.map((story) => (
-              <StoryCard key={story.slug} story={story} />
+        {/* Section index */}
+        <div id="sections" className="scroll-mt-28">
+          <SectionStrip />
+        </div>
+
+        {/* Dashboards */}
+        <section className="wrap pt-20" aria-label="Dashboards">
+          <SectionHead title="Dashboards" href="/dashboards" />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-14">
+            {dashboards.slice(0, 8).map((d) => (
+              <DashboardCard key={d.slug} d={d} />
             ))}
           </div>
+        </section>
+
+        {/* Infographic gallery: one real plate from four sections */}
+        <section className="wrap pt-24" aria-label="Infographic gallery">
+          <SectionHead title="Infographic gallery" />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-7">
+            {galleryPlates.map(({ slug, plate }, i) => {
+              const section = getSectionBySlug(slug);
+              return (
+                <div key={slug} className="flex flex-col gap-3 [&>article]:flex-1">
+                  <Plate
+                    id={`home-plate-${i + 1}`}
+                    n={i + 1}
+                    topic={plate.topic}
+                    title={plate.title}
+                    deck={plate.deck}
+                    takeaway={plate.takeaway}
+                    source={plate.source}
+                    tone={plate.tone ?? (i % 2 === 0 ? "blue" : "green")}
+                  >
+                    {plate.visual}
+                  </Plate>
+                  <Link href={`/${slug}#infographics`} className="view-all self-start">
+                    Ten infographics on {section?.label}
+                  </Link>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* World map feature */}
+        <section className="wrap pt-24" aria-label="Child mortality map">
+          <SectionHead title="Child mortality across the world, 1950 to 2024" />
+          <div className="rounded-md bg-[#fffef9] border border-hair p-3 sm:p-5">
+            <MortalityMap />
+          </div>
+          <p className="eyebrow mt-4 text-right">
+            Deaths before age five per 1,000 live births &bull; Data from UN IGME via{" "}
+            <a href="https://childmortality.org/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">
+              childmortality.org
+            </a>
+          </p>
         </section>
       </main>
 

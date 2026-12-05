@@ -11,7 +11,7 @@ import * as scienceAndSpace from "./science-and-space";
 
 type SectionSet = { meta: { title: string; intro: string }; plates: PlateSpec[] };
 
-const SETS: Record<string, SectionSet> = {
+export const SETS: Record<string, SectionSet> = {
   "world-and-india": worldAndIndia,
   "people-and-society": peopleAndSociety,
   "maps-and-geography": mapsAndGeography,

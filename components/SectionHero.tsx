@@ -1,3 +1,4 @@
+import type React from "react";
 import type { Section } from "@/lib/sections";
 
 interface SectionHeroProps {
@@ -120,40 +121,46 @@ function SectionTexture({ slug }: { slug: string }) {
   }
 }
 
-const heroColors: Record<string, string> = {
-  "world-and-india": "from-cobalt to-navy",
-  "people-and-society": "from-teal-600 to-teal-900",
-  "maps-and-geography": "from-cyan-700 to-cyan-900",
-  "animals-and-nature": "from-emerald to-forest",
-  "auto-and-ev": "from-[#0277bd] to-[#013a63]",
-  "money-and-economy": "from-navy to-blue-950",
-  "ai-and-technology": "from-indigo-700 to-indigo-950",
-  "science-and-space": "from-teal-800 to-teal-950",
-};
-
-// One hero band for every top level page, so sections, Dashboards, Newsletter and About open the same way.
+// Masthead used by every top level page, taken from the Juice layout: a large display serif title,
+// then the descriptor set as a tagline between two hairlines. The section texture sits faintly behind.
 export function PageHero({
-  eyebrow, title, descriptor, gradient = "from-cobalt to-navy", texture, children,
+  eyebrow, title, descriptor, accent = "#1565c0", texture, children,
 }: {
-  eyebrow: string; title: string; descriptor: string; gradient?: string; texture?: string; children?: React.ReactNode;
+  eyebrow: string; title: string; descriptor: string; gradient?: string; accent?: string; texture?: string; children?: React.ReactNode;
 }) {
   return (
-    <div className={`relative bg-gradient-to-br ${gradient} py-14 lg:py-20 overflow-hidden`}>
-      {texture && <SectionTexture slug={texture} />}
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <p className="font-plex text-sm font-medium text-white/70 mb-3">{eyebrow}</p>
-        <h1 className="font-playfair text-4xl lg:text-6xl font-bold text-white mb-4 text-balance">{title}</h1>
-        <p className="font-plex text-lg text-white/85 max-w-2xl leading-relaxed">{descriptor}</p>
-        {children}
+    <section className="relative overflow-hidden">
+      {texture && (
+        <div className="absolute inset-x-0 top-0 h-[260px] pointer-events-none [&_svg]:!opacity-100 [&_svg_*]:![stroke:var(--hair)] [&_svg_circle]:![fill:var(--hair)]" aria-hidden>
+          <SectionTexture slug={texture} />
+        </div>
+      )}
+      <div className="relative wrap pt-14 sm:pt-16 pb-2 text-center">
+        <p className="eyebrow inline-flex items-center gap-2 mb-5">
+          <span className="w-2 h-2 rounded-full" style={{ background: accent }} aria-hidden />
+          {eyebrow}
+        </p>
+        <div className="overflow-hidden pb-2">
+          <h1 className="anim-rise font-playfair text-[52px] sm:text-[80px] lg:text-[104px] leading-[0.98] tracking-[-0.035em] text-navy text-balance">
+            {title}
+          </h1>
+        </div>
+        <div className="relative mt-8 py-4">
+          <div className="hairline absolute top-0 left-0 right-0" style={{ ["--d" as string]: "300ms" } as React.CSSProperties} />
+          <p className="anim-fade font-plex text-[15px] sm:text-[17px] leading-7 uppercase tracking-[0.04em] text-muted max-w-4xl mx-auto">
+            {descriptor}
+          </p>
+          <div className="hairline absolute bottom-0 left-0 right-0" style={{ ["--d" as string]: "300ms" } as React.CSSProperties} />
+        </div>
+        {children && <div className="anim-fade flex justify-center">{children}</div>}
       </div>
-    </div>
+    </section>
   );
 }
 
 export default function SectionHero({ section, children }: SectionHeroProps & { children?: React.ReactNode }) {
-  const gradient = heroColors[section.slug] || "from-navy to-cobalt";
   return (
-    <PageHero eyebrow="Section" title={section.label} descriptor={section.descriptor} gradient={gradient} texture={section.slug}>
+    <PageHero eyebrow="Section" title={section.label} descriptor={section.descriptor} accent={section.accentColor} texture={section.slug}>
       {children}
     </PageHero>
   );

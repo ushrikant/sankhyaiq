@@ -60,28 +60,22 @@ export default async function StoryPage({ params }: Props) {
     <>
       <Navbar />
 
-      <header className="border-b border-gray-100" style={{ background: `${section.accentColor}0d` }}>
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-12 pb-10">
-          <div className="flex flex-wrap items-center gap-3 mb-6">
-            <Link
-              href={`/${section.slug}`}
-              className="text-xs font-plex font-semibold px-3 py-1 rounded-full"
-              style={{ background: `${section.accentColor}18`, color: section.accentColor }}
-            >
-              {section.label}
-            </Link>
-            <span className="font-plex text-xs text-muted">{story.readTime} min read</span>
-            <span className="font-plex text-xs text-muted">{publishedDate}</span>
-          </div>
-          <h1 className="font-playfair text-3xl lg:text-[42px] font-bold text-navy leading-tight mb-5">{story.title}</h1>
-          <p className="font-plex text-lg text-muted leading-relaxed border-l-4 pl-5" style={{ borderColor: section.accentColor }}>
-            {story.excerpt}
+      <header>
+        <div className="max-w-4xl mx-auto px-5 sm:px-6 pt-14 pb-10 text-center">
+          <Link href={`/${section.slug}`} className="eyebrow inline-flex items-center gap-2 hover:text-navy">
+            <span className="w-2 h-2 rounded-full" style={{ background: section.accentColor }} aria-hidden />
+            {section.label}
+          </Link>
+          <h1 className="anim-rise mt-5 font-playfair text-[42px] sm:text-[56px] lg:text-[68px] text-navy leading-[1.02] tracking-[-0.03em] text-balance">{story.title}</h1>
+          <p className="font-plex text-lg text-muted leading-relaxed mt-6 max-w-2xl mx-auto">{story.excerpt}</p>
+          <p className="eyebrow mt-6">
+            By {site.author || "SankhyaIQ"} &bull; {story.readTime} min read &bull; {publishedDate}
           </p>
-          {site.author && <p className="font-plex text-sm text-muted mt-6">By {site.author}</p>}
         </div>
+        <div className="hairline" />
       </header>
 
-      <main className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
+      <main className="max-w-3xl mx-auto px-5 sm:px-6 py-12">
         <article>
           <Body />
         </article>
@@ -105,10 +99,11 @@ export default async function StoryPage({ params }: Props) {
       </main>
 
       {moreStories.length > 0 && (
-        <section className="bg-surface border-t border-gray-100 py-14">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="font-playfair text-2xl font-bold text-navy mb-6">More stories</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <section className="pt-14">
+          <div className="hairline" />
+          <div className="wrap pt-14">
+            <h2 className="!font-plex text-base !tracking-normal text-navy mb-8">More stories</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-14">
               {moreStories.map((s) => (
                 <StoryCard key={s.slug} story={s} />
               ))}

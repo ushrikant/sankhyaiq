@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { sections } from "@/lib/sections";
 import { site } from "@/lib/site";
 
@@ -26,82 +25,56 @@ export default function Footer() {
   ).filter((s) => s.href);
 
   return (
-    <footer className="bg-navy text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-          {/* Brand */}
-          <div className="flex flex-col gap-4">
-            <Link href="/" className="flex items-center gap-3">
-              <Image
-                src="/logo/sankhyaiq-logo.png"
-                alt="SankhyaIQ"
-                width={44}
-                height={44}
-                className="rounded-full"
-              />
-              <span className="font-playfair text-xl font-bold">SankhyaIQ</span>
+    <footer className="mt-4">
+      <div className="hairline" />
+      <div className="wrap pt-16 pb-10">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10">
+          <div>
+            <Link href="/" className="block font-playfair text-[64px] sm:text-[86px] leading-[0.95] tracking-[-0.035em] text-navy">
+              SankhyaIQ
             </Link>
-            <p className="font-plex text-sm text-white/60 leading-relaxed max-w-xs">
+            <p className="font-plex text-base text-muted mt-4 max-w-sm leading-relaxed">
               India&apos;s home for data storytelling. Numbers made visual. Facts made beautiful.
             </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            {[
+              { href: "/dashboards", label: "Dashboards" },
+              { href: "/universe", label: "Big Bang to today" },
+              { href: "/newsletter", label: "Newsletter" },
+              { href: "/about", label: "About" },
+            ].map((l) => (
+              <Link key={l.href} href={l.href} className="nav-u font-plex text-sm text-muted hover:text-navy transition-colors">
+                {l.label}
+              </Link>
+            ))}
             {/* Social icons: only profiles set in lib/site.ts are shown */}
             {socials.length > 0 && (
-              <div className="flex gap-4 mt-1">
+              <div className="flex items-center gap-3">
                 {socials.map((s) => (
-                  <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noopener noreferrer" className="text-white/50 hover:text-white transition-colors">
+                  <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noopener noreferrer" className="text-navy hover:opacity-65 transition-opacity">
                     {s.icon}
                   </a>
                 ))}
               </div>
             )}
           </div>
-
-          {/* Sections */}
-          <div>
-            <h3 className="font-plex text-xs font-semibold uppercase tracking-widest text-white/40 mb-4">
-              Sections
-            </h3>
-            <ul className="grid grid-cols-2 gap-x-4 gap-y-2">
-              {sections.map((s) => (
-                <li key={s.slug}>
-                  <Link
-                    href={`/${s.slug}`}
-                    className="font-plex text-sm text-white/70 hover:text-white transition-colors"
-                  >
-                    {s.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* More links */}
-          <div>
-            <h3 className="font-plex text-xs font-semibold uppercase tracking-widest text-white/40 mb-4">
-              More
-            </h3>
-            <ul className="flex flex-col gap-2">
-              <li>
-                <Link href="/newsletter" className="font-plex text-sm text-white/70 hover:text-white transition-colors">
-                  Newsletter
-                </Link>
-              </li>
-              <li>
-                <Link href="/about" className="font-plex text-sm text-white/70 hover:text-white transition-colors">
-                  About
-                </Link>
-              </li>
-            </ul>
-          </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-3">
-          <p className="font-plex text-xs text-white/40">
-            &copy; {year} SankhyaIQ. All rights reserved.
-          </p>
-          <p className="font-plex text-xs text-white/40">
-            Data stories for curious Indians.
-          </p>
+        <ul className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-2">
+          {sections.map((s) => (
+            <li key={s.slug}>
+              <Link href={`/${s.slug}`} className="nav-u font-plex text-sm text-muted hover:text-navy transition-colors">
+                {s.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-12 pt-6 border-t border-hair flex flex-col sm:flex-row justify-between gap-3 font-plex text-sm text-muted">
+          <p>&copy; {year} SankhyaIQ. All rights reserved.</p>
+          <p>Data stories for curious Indians.</p>
         </div>
       </div>
     </footer>

@@ -1,18 +1,29 @@
 import type { Metadata } from "next";
-import { Playfair_Display, IBM_Plex_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const playfair = Playfair_Display({
+// Display serif for headings. Instrument Serif carries a serifed capital I.
+// The variable keeps its old name so every font-playfair class picks up the new face.
+const display = localFont({
   variable: "--font-playfair",
-  subsets: ["latin"],
   display: "swap",
+  src: [
+    { path: "./fonts/instrument-serif-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/instrument-serif-latin-400-italic.woff2", weight: "400", style: "italic" },
+  ],
 });
 
-const ibmPlexSans = IBM_Plex_Sans({
+// Body sans. IBM Plex Sans also has a serifed capital I, so I and l never look alike.
+const plex = localFont({
   variable: "--font-ibm-plex-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
   display: "swap",
+  src: [
+    { path: "./fonts/ibm-plex-sans-latin-300-normal.woff2", weight: "300", style: "normal" },
+    { path: "./fonts/ibm-plex-sans-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/ibm-plex-sans-latin-400-italic.woff2", weight: "400", style: "italic" },
+    { path: "./fonts/ibm-plex-sans-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/ibm-plex-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
+  ],
 });
 
 export const metadata: Metadata = {
@@ -34,9 +45,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en-IN">
-      <body
-        className={`${playfair.variable} ${ibmPlexSans.variable} font-plex bg-surface text-navy antialiased`}
-      >
+      <body className={`${display.variable} ${plex.variable} font-plex bg-paper text-navy antialiased`}>
         {children}
       </body>
     </html>

@@ -29,10 +29,10 @@ export default function ChartOfTheDay({ story }: { story: Story }) {
   const chart = CHARTS[story.slug];
 
   return (
-    <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100">
+    <div className="rounded-md bg-[#fffef9] border border-hair overflow-hidden">
       <div className="flex flex-col lg:flex-row">
-        <div className="lg:w-1/2 p-6 lg:p-8 border-b lg:border-b-0 lg:border-r border-gray-100">
-          <span className="inline-block bg-cobalt text-white text-xs font-plex font-semibold px-3 py-1 rounded-full mb-4">Chart of the Day</span>
+        <div className="lg:w-1/2 p-6 lg:p-8 border-b lg:border-b-0 lg:border-r border-hair">
+          <p className="eyebrow mb-4">Chart of the day</p>
           {chart ? (
             <>
               <p className="font-plex text-sm font-semibold text-navy mb-2">{chart.caption}</p>
@@ -40,25 +40,23 @@ export default function ChartOfTheDay({ story }: { story: Story }) {
               <p className="font-plex text-xs text-muted mt-2">Source: {chart.source}</p>
             </>
           ) : (
-            <p className="font-playfair text-4xl font-bold text-navy">{story.kicker}</p>
+            <p className="font-playfair text-5xl text-navy">{story.kicker}</p>
           )}
         </div>
 
         <div className="lg:w-1/2 p-8 flex flex-col justify-center gap-4">
           {section && (
-            <span
-              className="self-start text-xs font-plex font-medium px-3 py-1 rounded-full"
-              style={{ background: `${section.accentColor}18`, color: section.accentColor }}
-            >
+            <p className="eyebrow inline-flex items-center gap-2">
+              <span className="w-2 h-2 rounded-full" style={{ background: section.accentColor }} aria-hidden />
               {section.label}
-            </span>
+            </p>
           )}
-          <h2 className="font-playfair text-2xl lg:text-3xl font-bold text-navy leading-snug">{story.title}</h2>
+          <h2 className="font-playfair text-[34px] lg:text-[44px] text-navy leading-[1.05] text-balance">{story.title}</h2>
           <p className="font-plex text-base text-muted leading-relaxed">{story.excerpt}</p>
           <div className="flex items-center gap-4">
             <Link
               href={storyHref(story)}
-              className="inline-flex items-center gap-2 bg-cobalt text-white font-plex font-medium text-sm px-5 py-2.5 rounded-full hover:bg-navy transition-colors"
+              className="pill-btn"
             >
               Read the story
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
