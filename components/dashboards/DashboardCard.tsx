@@ -1,30 +1,30 @@
 import Link from "next/link";
+import JImage from "@/components/JImage";
 import { formatDate, type Dashboard } from "@/lib/dashboards";
 import { getSectionBySlug } from "@/lib/sections";
+import { dashboardImage } from "@/lib/images";
 
-// Tall paper thumb with the dashboard's headline number, then title and meta, as in the Juice layout.
-export default function DashboardCard({ d }: { d: Dashboard }) {
-  const section = getSectionBySlug(d.section);
-  const accent = section?.accentColor ?? "#1565c0";
+// Juice dashboard card: tall 296px illustration, serif title, uppercase meta.
+export default function DashboardCard({ d, col = 0, showExcerpt = false }: { d: Dashboard; col?: number; showExcerpt?: boolean }) {
+  const accent = getSectionBySlug(d.section)?.accentColor ?? "#4f7a3a";
+  const img = dashboardImage(d.slug);
   return (
-    <Link href={`/dashboards/${d.slug}`} className="card group flex flex-col h-full">
-      <div className="thumb h-[230px]">
-        <div className="thumb-inner absolute inset-0 flex flex-col justify-between p-5" style={{ background: "#f6f3e8" }}>
-          <div className="flex items-center justify-between">
-            <span className="eyebrow">{d.cadence}</span>
-            <span className="w-2.5 h-2.5 rounded-full" style={{ background: accent }} aria-hidden />
+    <Link href={`/dashboards/${d.slug}`} className="j-card flex flex-col h-full" data-reveal data-col={col}>
+      <JImage
+        src={img?.src}
+        alt={img?.alt ?? d.title}
+        height={296}
+        ground="#e1ddcf"
+        sizes="(min-width: 1280px) 300px, (min-width: 640px) 45vw, 100vw"
+        fallback={
+          <div className="absolute inset-0 flex items-end p-5">
+            <p className="font-playfair text-[28px] leading-[1.05]" style={{ color: accent }}>{d.kicker}</p>
           </div>
-          <div className="space-y-3" aria-hidden>
-            {[0, 1, 2].map((i) => (
-              <div key={i} className="h-px" style={{ background: accent, opacity: 0.18 }} />
-            ))}
-          </div>
-          <p className="font-playfair text-[28px] leading-[1.05]" style={{ color: accent }}>{d.kicker}</p>
-        </div>
-      </div>
-      <h3 className="card-title mt-4">{d.title}</h3>
-      <p className="font-plex text-[15px] leading-6 text-muted mt-3 line-clamp-3">{d.excerpt}</p>
-      <p className="eyebrow mt-3">Dashboard &bull; Checked {formatDate(d.updated)}</p>
+        }
+      />
+      <h3 className="j-headline mt-[18px]">{d.title}</h3>
+      {showExcerpt && <p className="j-excerpt mt-[14px] line-clamp-3">{d.excerpt}</p>}
+      <p className="j-meta mt-[14px]">By SankhyaIQ &bull; Dashboard &bull; Checked {formatDate(d.updated)}</p>
     </Link>
   );
 }

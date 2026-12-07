@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import Motion from "@/components/Motion";
 
 // Display serif for headings. Instrument Serif carries a serifed capital I.
 // The variable keeps its old name so every font-playfair class picks up the new face.
@@ -44,9 +45,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-IN">
+    <html lang="en-IN" suppressHydrationWarning>
+      <head>
+        {/* Turn on scroll motion before first paint, unless the reader prefers reduced motion */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('js-motion')}}catch(e){}",
+          }}
+        />
+      </head>
       <body className={`${display.variable} ${plex.variable} font-plex bg-paper text-navy antialiased`}>
         {children}
+        <Motion />
       </body>
     </html>
   );

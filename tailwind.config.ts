@@ -11,7 +11,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: "#0d2b52",
+        navy: "#1b1b16", // Juice ink: all headline and body text
         cobalt: "#1565c0",
         sky: "#90caf9",
         forest: "#1b5e20",
@@ -21,8 +21,14 @@ const config: Config = {
         paper: "#fffdf0",
         hair: "#e6e3d5",
         pill: "#d8d5c7",
+        cream: "#f5f3e7",
+        hover: "#f6f4e8",
+        tan: "#bfae94",
+        dash: "#e1ddcf",
+        info: "#d4c8b0",
+        rule: "#8b897b",
         sage: "#4f7a3a",
-        muted: "#546e7a",
+        muted: "#5c5b50", // Juice secondary ink
         purple: "#6a1b9a",
         orange: "#e65100",
       },

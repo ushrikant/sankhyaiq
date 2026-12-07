@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import JImage from "@/components/JImage";
+import { dashboardImage } from "@/lib/images";
 import Footer from "@/components/Footer";
 import DataSources from "@/components/DataSources";
 import ShareButtons from "@/components/ShareButtons";
@@ -34,25 +36,36 @@ export default function DashboardPage({ params }: Props) {
   const Body = dashboardBodies[params.slug];
   if (!d || !Body) notFound();
   const section = getSectionBySlug(d.section);
-  const accent = section?.accentColor ?? "#1565c0";
+  const illo = dashboardImage(d.slug);
 
   return (
     <>
       <Navbar />
-      <header className="border-b border-gray-100" style={{ background: `${accent}0d` }}>
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-10 pb-8">
-          <div className="flex flex-wrap items-center gap-3 mb-5">
-            <Link href="/dashboards" className="text-xs font-plex font-semibold text-muted hover:text-navy">Dashboards</Link>
+      <header>
+        <div className="max-w-[1000px] mx-auto px-5 sm:px-7 pt-12 sm:pt-[58px] text-center">
+          <p className="j-meta">
+            <Link href="/dashboards" className="hover:text-navy">Dashboards</Link>
             {section && (
-              <Link href={`/${section.slug}`} className="text-xs font-plex font-semibold px-3 py-1 rounded-full" style={{ background: `${accent}18`, color: accent }}>
-                {section.label}
-              </Link>
+              <>
+                {" "}&bull;{" "}
+                <Link href={`/${section.slug}`} className="hover:text-navy">{section.label}</Link>
+              </>
             )}
-            <span className="font-plex text-xs text-muted">Refreshed: {d.cadence}</span>
+            {" "}&bull; Refreshed {d.cadence}
+          </p>
+          <div className="overflow-hidden pb-1.5 mt-5">
+            <h1 className="anim-rise font-playfair text-[44px] leading-[48px] sm:text-[64px] sm:leading-[66px] lg:text-[76px] lg:leading-[78px] tracking-[-1.5px] text-navy text-balance">{d.title}</h1>
           </div>
-          <h1 className="font-playfair text-3xl lg:text-[40px] font-bold text-navy leading-tight mb-3">{d.title}</h1>
-          <p className="font-plex text-lg text-muted leading-relaxed max-w-3xl">{d.excerpt}</p>
+          <p className="anim-fade j-excerpt !text-lg !leading-7 mt-6 max-w-3xl mx-auto">{d.excerpt}</p>
         </div>
+        {illo && (
+          <div className="px-5 sm:px-7 mt-10">
+            <div className="anim-wipe max-w-[780px] mx-auto">
+              <JImage src={illo.src} alt={illo.alt} height={400} ground="#e1ddcf" priority sizes="(min-width: 840px) 780px, 100vw" />
+            </div>
+          </div>
+        )}
+        <div className="hairline hairline-center mt-12" data-draw />
       </header>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 py-10">

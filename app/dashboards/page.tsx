@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { PageHero } from "@/components/SectionHero";
@@ -21,19 +22,19 @@ export default function DashboardsIndex() {
         descriptor="Each dashboard has the headline numbers, one main chart, the full table and the source. Every page shows the date it was last checked."
         texture="money-and-economy"
       />
-      <main className="wrap pt-16">
+      <main className="wrap pt-[76px]">
         {sections.map((s) => {
           const list = dashboards.filter((d) => d.section === s.slug);
           if (!list.length) return null;
           return (
-            <section key={s.slug} className="mb-16">
-              <h2 className="font-playfair text-[40px] text-navy mb-8 flex items-center gap-3 border-b border-hair pb-3">
-                <span className="w-2.5 h-2.5 rounded-full" style={{ background: s.accentColor }} />
-                {s.label}
-              </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-14">
-                {list.map((d) => (
-                  <DashboardCard key={d.slug} d={d} />
+            <section key={s.slug} className="mb-[84px]">
+              <div className="flex items-baseline justify-between gap-6 border-t border-hair pt-2 mb-[34px]">
+                <h2 className="font-playfair text-[40px] leading-[48px] sm:text-[48px] sm:leading-[56px] tracking-[-1px] text-navy">{s.label}</h2>
+                <Link href={`/${s.slug}`} className="j-view-all shrink-0">Section</Link>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-[54px]">
+                {list.map((d, i) => (
+                  <DashboardCard key={d.slug} d={d} col={i % 4} showExcerpt />
                 ))}
               </div>
             </section>

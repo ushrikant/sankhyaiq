@@ -2,33 +2,42 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Design system adapted from the Juice-1 editorial layout:
-   warm paper ground, hairline rules, a large display serif and quiet sans labels.
-   Ink is SankhyaIQ navy and the accents stay blue and green. */
+/* Design language ported from the Juice-1 design for SankhyaIQ:
+   warm paper ground, near black ink, warm grey secondary ink, hairline rules,
+   Instrument Serif display type, flat editorial illustrations in 6px frames.
+   Charts and infographics keep the SankhyaIQ blue and green data palette. */
 :root {
-  --background: #fffdf0;
-  --foreground: #0d2b52;
-  --paper: #fffdf0;
-  --paper-2: #f6f3e8;
+  --bg-page: #fffdf0;
+  --bg-search: #f6f3e8;
+  --bg-pill: #f5f3e7;
+  --bg-cat-hover: #f6f4e8;
+  --ink: #1b1b16;
+  --ink-2: #5c5b50;
   --hair: #e6e3d5;
   --pill: #d8d5c7;
-  --ink: #0d2b52;
-  --ink-2: #546e7a;
-  --green: #2e7d32;
-  --sage: #4f7a3a;
-  --blue: #1565c0;
+  --rule: #8b897b;
+  --img-default: #d8d5c7;
+  --img-lead: #bfae94;
+  --img-dashboard: #e1ddcf;
+  --img-infographic: #d4c8b0;
+  --green: #4f7a3a;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --background: var(--bg-page);
+  --foreground: var(--ink);
 }
 
 html {
   scroll-behavior: smooth;
+  background: var(--bg-page);
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
+  color: var(--ink);
+  background: var(--bg-page);
   font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -39,19 +48,18 @@ h1, h2, h3, h4, h5, h6 {
 h1, h2, h3, h4, h5, h6, .font-playfair {
   font-weight: 400 !important;
   font-synthesis: none;
-  letter-spacing: -0.015em;
   font-feature-settings: "lnum" 1;
 }
 
 ::selection {
-  background: #c1e2c3;
-  color: #0d2b52;
+  background: #dfe8d5;
+  color: var(--ink);
 }
 
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-  outline: 2px solid var(--sage);
+  outline: 2px solid var(--green);
   outline-offset: 2px;
 }
 
@@ -62,33 +70,63 @@ input:focus-visible {
 }
 
 @layer components {
+  /* 1252px column, as in the Juice layout */
   .wrap {
-    @apply max-w-[1252px] mx-auto px-5 sm:px-6 lg:px-8;
+    @apply max-w-[1252px] mx-auto px-5 sm:px-7 xl:px-0;
   }
-  /* Small uppercase label used for bylines, meta lines and section titles */
+  .j-meta {
+    @apply font-plex text-[13px] leading-[18px] uppercase tracking-[0.2px] text-muted;
+  }
+  .j-section-title {
+    @apply font-plex text-base leading-[22px] text-navy;
+  }
+  .j-view-all {
+    @apply font-plex text-sm text-muted underline underline-offset-[3px] hover:text-navy transition-colors;
+  }
+  .j-headline {
+    @apply font-playfair text-[25px] leading-[30px] tracking-[-0.35px] text-navy transition-colors;
+  }
+  .j-excerpt {
+    @apply font-plex text-base leading-6 text-muted;
+  }
+  .j-frame {
+    @apply relative w-full overflow-hidden rounded-[6px];
+  }
+  .j-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-rule bg-cream px-[22px] py-[14px] font-plex text-[15px] leading-[18px] text-navy whitespace-nowrap transition-colors hover:border-sage hover:bg-sage hover:text-paper;
+  }
+  .j-pill-btn {
+    @apply inline-flex items-center justify-center rounded-[10px] bg-cream px-[18px] py-3 font-plex text-[15px] leading-[18px] text-navy whitespace-nowrap transition-colors hover:bg-hover;
+  }
+  /* Older helpers kept for pages that still use them */
   .eyebrow {
-    @apply font-plex text-[12.5px] leading-[18px] uppercase tracking-[0.06em] text-muted;
+    @apply font-plex text-[13px] leading-[18px] uppercase tracking-[0.2px] text-muted;
   }
   .view-all {
     @apply font-plex text-sm text-muted underline underline-offset-[3px] hover:text-navy transition-colors;
   }
-  /* Paper panel that stands in for a thumbnail image */
-  .thumb {
-    @apply relative w-full overflow-hidden rounded-md;
-  }
-  .card-title {
-    @apply font-playfair text-[23px] leading-[28px] text-navy transition-opacity;
-  }
   .pill-btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-[#8b897b] bg-surface px-5 py-3 font-plex text-[15px] text-navy transition-colors hover:border-sage hover:bg-sage hover:text-paper;
+    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-rule bg-cream px-5 py-3 font-plex text-[15px] text-navy transition-colors hover:border-sage hover:bg-sage hover:text-paper;
   }
 }
 
-/* Hairline rule that draws out from the centre (or left) on load */
+/* Images inside Juice frames: cover, with the 3% hover zoom */
+.j-frame img.j-img {
+  transition: transform 250ms ease;
+}
+.j-card:hover .j-frame img.j-img,
+a.j-frame:hover img.j-img {
+  transform: scale(1.03);
+}
+.j-card:hover .j-headline {
+  color: #000;
+}
+
+/* Hairlines. Drawn from the centre (or left) once they are in view. */
 .hairline {
   position: relative;
-  height: 1px;
   width: 100%;
+  height: 1px;
   overflow: hidden;
 }
 .hairline::after {
@@ -96,40 +134,38 @@ input:focus-visible {
   position: absolute;
   inset: 0;
   background: var(--hair);
-  transform-origin: center;
-  animation: hairline-draw 900ms var(--ease) var(--d, 0ms) both;
+  transform-origin: center center;
+  transform: scaleX(1);
 }
-.hairline-left::after {
+.js-motion .hairline-center::after {
+  transform: scaleX(0);
+  transition: transform 700ms var(--ease);
+}
+.js-motion .hairline-left::after {
   transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 500ms var(--ease);
+}
+.js-motion .is-drawn.hairline-center::after,
+.js-motion .is-drawn.hairline-left::after,
+.js-motion .is-drawn .hairline-left::after,
+.js-motion .is-drawn .hairline-center::after {
+  transform: scaleX(1);
 }
 
-@keyframes hairline-draw {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
+/* Header rule draws on load */
+.j-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--hair);
+  animation: draw-x 600ms var(--ease) both;
 }
 
-@keyframes rise-in {
-  from { transform: translateY(36px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
-}
-
-@keyframes fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes wipe-up {
-  from { clip-path: inset(100% 0 0 0 round 6px); }
-  to { clip-path: inset(0 0 0 0 round 6px); }
-}
-
-.anim-rise { animation: rise-in 800ms var(--ease) 120ms both; }
-.anim-fade { animation: fade-in 500ms ease 700ms both; }
-.anim-wipe { animation: wipe-up 900ms var(--ease) 400ms both; }
-.anim-wipe-2 { animation: wipe-up 750ms var(--ease) 600ms both; }
-.anim-wipe-3 { animation: wipe-up 750ms var(--ease) 720ms both; }
-
-/* Nav link underline that slides in from the left */
+/* Nav underline that slides in from the left */
 .nav-u {
   position: relative;
 }
@@ -137,7 +173,7 @@ input:focus-visible {
   content: "";
   position: absolute;
   left: 0;
-  bottom: -2px;
+  bottom: -3px;
   height: 1px;
   width: 100%;
   background: var(--ink);
@@ -151,10 +187,67 @@ input:focus-visible {
   transform: scaleX(1);
 }
 
-/* Card hover: gentle zoom on the thumbnail and a dimmed headline */
-.card:hover .thumb > .thumb-inner { transform: scale(1.03); }
-.thumb-inner { transition: transform 250ms ease; }
-.card:hover .card-title { opacity: 0.78; }
+/* Load motion: masthead rises, tagline rules draw, lead frames wipe up */
+@keyframes draw-x {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes rise-in {
+  from { transform: translateY(42px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes wipe-up {
+  from { clip-path: inset(100% 0 0 0 round 6px); }
+  to { clip-path: inset(0 0 0 0 round 6px); }
+}
+@keyframes settle {
+  from { transform: scale(1.04); }
+  to { transform: scale(1); }
+}
+
+.anim-rise { animation: rise-in 800ms var(--ease) 150ms both; }
+.anim-fade { animation: fade-in 300ms ease 820ms both; }
+.anim-rule { animation: draw-x 700ms var(--ease) 350ms both; }
+.anim-wipe { animation: wipe-up 900ms var(--ease) 500ms both; }
+.anim-wipe-2 { animation: wipe-up 700ms var(--ease) 620ms both; }
+.anim-wipe-3 { animation: wipe-up 700ms var(--ease) 740ms both; }
+
+/* Scroll reveals: thumbnails wipe down, category names fade in */
+.js-motion [data-reveal] .j-frame {
+  clip-path: inset(0 0 100% 0 round 6px);
+  transition: clip-path 600ms var(--ease);
+}
+.js-motion [data-reveal].is-revealed .j-frame {
+  clip-path: inset(0 0 0 0 round 6px);
+}
+.js-motion .j-cat-text {
+  opacity: 0;
+  transition: opacity 400ms ease;
+}
+.js-motion .is-drawn .j-cat-text {
+  opacity: 1;
+}
+
+/* Gentle parallax on the tall infographic thumbnails */
+.j-parallax img.j-img {
+  height: 112% !important;
+  top: -6% !important;
+  transform: translateY(var(--parallax-y, 0px)) scale(1);
+  transition: transform 250ms ease;
+  will-change: transform;
+}
+.j-card:hover .j-parallax img.j-img {
+  transform: translateY(var(--parallax-y, 0px)) scale(1.03);
+}
+
+.j-parallax .j-par-inner {
+  transform: translateY(var(--parallax-y, 0px));
+  transition: transform 250ms ease;
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -167,18 +260,18 @@ input:focus-visible {
 /* Prose styles for MDX story content */
 .prose h1, .prose h2, .prose h3 {
   font-family: var(--font-playfair), Georgia, serif;
-  color: #0d2b52;
+  color: var(--ink);
 }
 
 .prose p, .prose li, .prose blockquote {
   font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
-  color: #1a2e3b;
+  color: #2a2a22;
   line-height: 1.8;
 }
 
 .prose blockquote {
-  border-left: 3px solid var(--sage);
-  background: var(--paper-2);
+  border-left: 3px solid var(--green);
+  background: var(--bg-search);
   padding: 1rem 1.5rem;
   border-radius: 0 0.5rem 0.5rem 0;
   font-style: normal;
@@ -190,7 +283,7 @@ input:focus-visible {
 }
 
 .prose a:hover {
-  color: #0d2b52;
+  color: var(--ink);
 }
 
 /* Chart text uses the body font. CSS beats the SVG presentation attribute. */

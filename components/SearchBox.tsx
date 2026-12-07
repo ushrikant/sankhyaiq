@@ -50,8 +50,8 @@ export default function SearchBox({ onNavigate }: { onNavigate?: () => void }) {
   }, []);
 
   return (
-    <div ref={box} className="relative w-full lg:w-[220px]">
-      <label className="flex items-center gap-2 rounded-lg bg-surface px-3.5 py-2.5 text-muted">
+    <div ref={box} className="relative w-full lg:w-[190px]">
+      <label className="flex items-center gap-2 rounded-[8px] bg-surface px-[14px] py-[10px] text-muted">
         <svg viewBox="0 0 24 24" className="w-[15px] h-[15px] shrink-0" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" aria-hidden>
           <circle cx="11" cy="11" r="7" />
           <line x1="16.5" y1="16.5" x2="21" y2="21" />
@@ -62,7 +62,7 @@ export default function SearchBox({ onNavigate }: { onNavigate?: () => void }) {
           onChange={(e) => { setQ(e.target.value); setOpen(true); }}
           onFocus={() => setOpen(true)}
           onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
-          placeholder="Search stories"
+          placeholder="Search Stories"
           aria-label="Search stories, dashboards and sections"
           className="w-full bg-transparent font-plex text-sm text-navy placeholder:text-muted outline-none"
         />
@@ -78,8 +78,8 @@ export default function SearchBox({ onNavigate }: { onNavigate?: () => void }) {
                     onClick={() => { setOpen(false); setQ(""); onNavigate?.(); }}
                     className="block px-4 py-3 hover:bg-surface transition-colors"
                   >
-                    <span className="eyebrow block mb-0.5">{h.kind}</span>
-                    <span className="font-playfair text-lg leading-snug text-navy">{h.title}</span>
+                    <span className="j-meta block mb-0.5">{h.kind}</span>
+                    <span className="font-playfair text-[20px] leading-[24px] text-navy">{h.title}</span>
                   </Link>
                 </li>
               ))}

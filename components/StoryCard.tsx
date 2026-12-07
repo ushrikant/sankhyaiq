@@ -1,58 +1,63 @@
 import Link from "next/link";
+import JImage from "@/components/JImage";
 import { getSectionBySlug } from "@/lib/sections";
 import { storyHref, type Story } from "@/lib/stories";
+import { storyImage } from "@/lib/images";
 
 interface StoryCardProps {
   story: Story;
-  variant?: "default" | "compact" | "lead";
+  col?: number;
   showExcerpt?: boolean;
+  thumbHeight?: number;
+  variant?: "default" | "compact";
+  reveal?: boolean;
 }
 
-// Paper thumbnail with the story's headline number set in the display serif, then an open
-// headline and uppercase meta line. Follows the Juice card: no box, no shadow, just the thumb.
-export function StoryThumb({ story, height = 196 }: { story: Story; height?: number }) {
-  const section = getSectionBySlug(story.section);
-  const accent = section?.accentColor || "#1565c0";
+export function formatStoryDate(iso: string) {
+  return new Date(iso)
+    .toLocaleDateString("en-IN", { day: "2-digit", month: "long", year: "numeric", timeZone: "Asia/Kolkata" })
+    .toUpperCase();
+}
+
+// Panel shown only when a story has no illustration yet: its headline number on the section tint.
+function NumberPanel({ story }: { story: Story }) {
+  const accent = getSectionBySlug(story.section)?.accentColor || "#4f7a3a";
   return (
-    <div className="thumb" style={{ height }}>
-      <div className="thumb-inner absolute inset-0" style={{ background: `color-mix(in srgb, ${accent} 9%, #fffdf0)` }}>
-        <svg className="absolute inset-0 w-full h-full" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden>
-          {[40, 80, 120, 160].map((y) => (
-            <line key={y} x1="0" x2="400" y1={y} y2={y} stroke={accent} strokeOpacity="0.1" />
-          ))}
-        </svg>
-        <div className="absolute inset-0 flex items-end p-4">
-          <p className="font-playfair text-[26px] leading-[1.05]" style={{ color: accent }}>
-            {story.kicker}
-          </p>
-        </div>
-        {story.href && (
-          <span className="absolute top-3 right-3 eyebrow !text-[10.5px] !text-paper px-2 py-0.5 rounded-full" style={{ background: accent }}>
-            Interactive
-          </span>
-        )}
-      </div>
+    <div className="absolute inset-0 flex items-end p-4" style={{ background: `color-mix(in srgb, ${accent} 10%, #f6f3e8)` }}>
+      <p className="font-playfair text-[26px] leading-[1.05]" style={{ color: accent }}>{story.kicker}</p>
     </div>
   );
 }
 
-export default function StoryCard({ story, variant = "default", showExcerpt = true }: StoryCardProps) {
-  const section = getSectionBySlug(story.section);
-  const date = new Date(story.publishedAt).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
-  const thumbHeight = variant === "compact" ? 160 : 196;
-
+export function StoryFrame({ story, height = 196, priority = false, sizes }: { story: Story; height?: number; priority?: boolean; sizes?: string }) {
+  const img = storyImage(story.slug);
   return (
-    <Link href={storyHref(story)} className="card group flex flex-col h-full">
-      <StoryThumb story={story} height={thumbHeight} />
-      <h3 className="card-title mt-4">{story.title}</h3>
-      <p className="eyebrow mt-3">
+    <JImage
+      src={img?.src}
+      alt={img?.alt ?? story.title}
+      height={height}
+      priority={priority}
+      sizes={sizes}
+      fallback={<NumberPanel story={story} />}
+    />
+  );
+}
+
+// Juice story card: illustration, serif headline, uppercase meta, optional excerpt, byline.
+export default function StoryCard({ story, col = 0, showExcerpt = false, thumbHeight = 196, variant = "default", reveal = true }: StoryCardProps) {
+  const section = getSectionBySlug(story.section);
+  return (
+    <Link href={storyHref(story)} className="j-card flex flex-col h-full" data-reveal={reveal ? "" : undefined} data-col={col}>
+      <StoryFrame story={story} height={thumbHeight} />
+      <h3 className="j-headline mt-[18px]">{story.title}</h3>
+      <p className="j-meta mt-[14px]">
         {section?.label}
-        {variant !== "compact" && <> &bull; {date}</>}
+        {variant !== "compact" && <> &bull; {formatStoryDate(story.publishedAt)}</>}
       </p>
-      {showExcerpt && variant !== "compact" && (
-        <p className="font-plex text-[15px] leading-6 text-muted mt-3 line-clamp-3">{story.excerpt}</p>
-      )}
-      <p className="eyebrow mt-3">By SankhyaIQ &bull; {story.readTime} min read</p>
+      {showExcerpt && <p className="j-excerpt mt-[14px] line-clamp-3">{story.excerpt}</p>}
+      <p className="j-meta mt-3">
+        By SankhyaIQ &bull; {story.readTime} min read{story.href ? <> &bull; Interactive</> : null}
+      </p>
     </Link>
   );
 }

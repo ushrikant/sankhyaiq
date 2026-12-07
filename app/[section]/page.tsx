@@ -48,17 +48,17 @@ export default function SectionPage({ params }: Props) {
     <>
       <Navbar />
       <SectionHero section={section}>
-        <nav aria-label="On this page" className="mt-7 flex flex-wrap justify-center gap-2">
+        <nav aria-label="On this page" className="mt-8 flex flex-wrap justify-center gap-2">
           {[
+            ...(stories.length > 0 ? [{ href: "#stories", label: "Stories" }] : []),
+            ...(sectionDashboards.length > 0 ? [{ href: "#dashboards", label: "Dashboards" }] : []),
             { href: "#infographics", label: "Ten infographics" },
             ...(SectionFeature ? [{ href: "#field-notes", label: "Field notes" }] : []),
-            ...(sectionDashboards.length > 0 ? [{ href: "#dashboards", label: "Dashboards" }] : []),
-            ...(stories.length > 0 ? [{ href: "#stories", label: "Stories" }] : []),
           ].map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="rounded-full border border-pill bg-paper px-4 py-1.5 font-plex text-sm text-navy hover:bg-surface hover:border-navy transition-colors"
+              className="rounded-full border border-pill px-[18px] py-2 font-plex text-sm text-navy hover:bg-hover transition-colors"
             >
               {l.label}
             </a>
@@ -66,49 +66,50 @@ export default function SectionPage({ params }: Props) {
         </nav>
       </SectionHero>
 
-      <main className="wrap pt-16">
-        <SectionInfographics slug={section.slug} />
-
-        {SectionFeature && <SectionFeature />}
-
-        {sectionDashboards.length > 0 && (
-          <section id="dashboards" className="mb-16 scroll-mt-24">
-            <div className="flex items-baseline justify-between mb-8">
-              <h2 className="!font-plex text-base !tracking-normal text-navy">Dashboards</h2>
-              <Link href="/dashboards" className="view-all">All dashboards</Link>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-14">
-              {sectionDashboards.map((d) => (
-                <DashboardCard key={d.slug} d={d} />
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Stories grid */}
+      <main className="wrap pt-[76px]">
+        {/* Stories grid, Juice cards with illustrations */}
         {stories.length > 0 ? (
-          <section id="stories" className="mb-16 scroll-mt-24">
-            <h2 className="!font-plex text-base !tracking-normal text-navy mb-8">
-              Stories in {section.label}
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-14">
-              {stories.map((story) => (
-                <StoryCard key={story.slug} story={story} />
+          <section id="stories" className="mb-[84px] scroll-mt-6" aria-labelledby="stories-heading">
+            <div className="flex items-baseline justify-between mb-[34px]">
+              <h2 id="stories-heading" className="!font-plex j-section-title !tracking-normal">Stories in {section.label}</h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-x-7 gap-y-[54px]">
+              {stories.map((story, i) => (
+                <StoryCard key={story.slug} story={story} col={i % 5} showExcerpt={i % 5 === 0 || i % 5 === 3} />
               ))}
             </div>
           </section>
         ) : (
-          <div className="text-center py-24">
-            <p className="font-playfair text-4xl text-navy mb-3">Stories coming soon</p>
-            <p className="font-plex text-muted text-base">
-              We are working on the first stories for this section. Subscribe to the newsletter to be notified.
+          <div className="text-center py-16 mb-16">
+            <p className="font-playfair text-[40px] leading-[46px] text-navy mb-3">Stories coming soon</p>
+            <p className="j-excerpt">
+              The first stories for this section are in the works. The newsletter will say when they are out.
             </p>
           </div>
         )}
 
+        {sectionDashboards.length > 0 && (
+          <section id="dashboards" className="mb-[84px] scroll-mt-6" aria-labelledby="dash-heading">
+            <div className="flex items-baseline justify-between mb-[34px]">
+              <h2 id="dash-heading" className="!font-plex j-section-title !tracking-normal">Dashboards</h2>
+              <Link href="/dashboards" className="j-view-all">View All</Link>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-7 gap-y-[54px]">
+              {sectionDashboards.map((d, i) => (
+                <DashboardCard key={d.slug} d={d} col={i % 4} />
+              ))}
+            </div>
+          </section>
+        )}
+
+        <SectionInfographics slug={section.slug} />
+
+        {SectionFeature && <SectionFeature />}
       </main>
 
-      <SectionStrip exclude={section.slug} />
+      <div className="mt-24">
+        <SectionStrip exclude={section.slug} />
+      </div>
 
       <NewsletterStrip />
       <Footer />

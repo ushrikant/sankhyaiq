@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { sections } from "@/lib/sections";
 import { site } from "@/lib/site";
 
 const ICONS = {
@@ -25,35 +24,29 @@ export default function Footer() {
   ).filter((s) => s.href);
 
   return (
-    <footer className="mt-4">
-      <div className="hairline" />
-      <div className="wrap pt-16 pb-10">
-        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10">
-          <div>
-            <Link href="/" className="block font-playfair text-[64px] sm:text-[86px] leading-[0.95] tracking-[-0.035em] text-navy">
-              SankhyaIQ
-            </Link>
-            <p className="font-plex text-base text-muted mt-4 max-w-sm leading-relaxed">
-              India&apos;s home for data storytelling. Numbers made visual. Facts made beautiful.
-            </p>
-          </div>
-
+    <footer>
+      <div className="wrap pt-16 pb-[42px]">
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+          <Link href="/" className="font-playfair text-[64px] leading-[64px] sm:text-[86px] sm:leading-[86px] tracking-[-3px] text-navy">
+            SankhyaIQ
+          </Link>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
             {[
+              { href: "/about", label: "About" },
               { href: "/dashboards", label: "Dashboards" },
               { href: "/universe", label: "Big Bang to today" },
               { href: "/newsletter", label: "Newsletter" },
-              { href: "/about", label: "About" },
+              { href: "/#sections", label: "Sections" },
             ].map((l) => (
-              <Link key={l.href} href={l.href} className="nav-u font-plex text-sm text-muted hover:text-navy transition-colors">
+              <Link key={l.href} href={l.href} className="font-plex text-sm leading-5 text-muted hover:text-navy transition-colors">
                 {l.label}
               </Link>
             ))}
             {/* Social icons: only profiles set in lib/site.ts are shown */}
             {socials.length > 0 && (
-              <div className="flex items-center gap-3">
+              <div className="flex items-center gap-2.5">
                 {socials.map((s) => (
-                  <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noopener noreferrer" className="text-navy hover:opacity-65 transition-opacity">
+                  <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noopener noreferrer" className="w-7 h-7 inline-flex items-center justify-center text-muted hover:text-navy transition-colors [&_svg]:w-[18px] [&_svg]:h-[18px]">
                     {s.icon}
                   </a>
                 ))}
@@ -62,21 +55,12 @@ export default function Footer() {
           </div>
         </div>
 
-        <ul className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-2">
-          {sections.map((s) => (
-            <li key={s.slug}>
-              <Link href={`/${s.slug}`} className="nav-u font-plex text-sm text-muted hover:text-navy transition-colors">
-                {s.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-
-        <div className="mt-12 pt-6 border-t border-hair flex flex-col sm:flex-row justify-between gap-3 font-plex text-sm text-muted">
-          <p>&copy; {year} SankhyaIQ. All rights reserved.</p>
-          <p>Data stories for curious Indians.</p>
+        <div className="mt-10 flex flex-col sm:flex-row justify-between gap-3 font-plex text-[13px] leading-[18px] text-muted">
+          <span>&copy; {year} SankhyaIQ. All rights reserved. Made with data, for India.</span>
+          <span>Numbers made visual. Facts made beautiful.</span>
         </div>
       </div>
+      <div className="hairline" />
     </footer>
   );
 }

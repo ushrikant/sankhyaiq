@@ -1,31 +1,26 @@
-import type React from "react";
 import Link from "next/link";
 import { sections } from "@/lib/sections";
 
-// Category index from the Juice layout: one large serif row per section between left drawn hairlines.
+// Juice category index: one 48px serif row per section, full width, a hairline above each
+// that draws from the left as the list scrolls into view.
 export default function SectionStrip({ exclude }: { exclude?: string }) {
   const list = sections.filter((s) => s.slug !== exclude);
   return (
-    <section aria-label="Browse by section" className="mt-24">
-      <div className="wrap mb-6 flex items-baseline justify-between">
-        <h2 className="!font-plex text-base !tracking-normal text-navy">Browse by section</h2>
-        <Link href="/dashboards" className="view-all">All dashboards</Link>
-      </div>
+    <section aria-label="Sections" id="sections" className="w-full scroll-mt-6">
       {list.map((s, i) => (
-        <Link key={s.slug} href={`/${s.slug}`} className="group block hover:bg-surface transition-colors">
-          <div className="hairline hairline-left" style={{ ["--d" as string]: `${i * 60}ms` } as React.CSSProperties} />
-          <div className="wrap flex items-center justify-between gap-6 py-2.5">
-            <span className="font-playfair text-[34px] sm:text-[48px] leading-[1.15] tracking-[-0.02em] text-navy">
+        <Link key={s.slug} href={`/${s.slug}`} className="group block hover:bg-hover transition-colors" data-draw data-i={i}>
+          <div className="hairline hairline-left" />
+          <div className="wrap py-[9px] flex items-center justify-between gap-6">
+            <span className="j-cat-text font-playfair text-[36px] leading-[44px] sm:text-[48px] sm:leading-[56px] tracking-[-1px] text-navy">
               {s.label}
             </span>
-            <span className="hidden md:flex items-center gap-3 font-plex text-sm text-muted max-w-sm text-right">
+            <span className="hidden md:block font-plex text-sm text-muted opacity-0 -translate-x-2 transition-all duration-200 group-hover:opacity-100 group-hover:translate-x-0">
               {s.descriptor}
-              <span className="w-2.5 h-2.5 rounded-full shrink-0 transition-transform group-hover:scale-150" style={{ background: s.accentColor }} aria-hidden />
             </span>
           </div>
         </Link>
       ))}
-      <div className="hairline hairline-left" />
+      <div className="hairline hairline-left" data-draw data-i={list.length} />
     </section>
   );
 }

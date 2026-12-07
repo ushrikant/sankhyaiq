@@ -3,6 +3,8 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import StoryCard from "@/components/StoryCard";
+import JImage from "@/components/JImage";
+import { storyImage } from "@/lib/images";
 import DataSources from "@/components/DataSources";
 import ShareButtons from "@/components/ShareButtons";
 import NewsletterStrip from "@/components/NewsletterStrip";
@@ -48,6 +50,7 @@ export default async function StoryPage({ params }: Props) {
       : [];
   const moreStories = [...relatedStories, ...otherSectionStories].slice(0, 3);
 
+  const illo = storyImage(story.slug);
   const publishedDate = new Date(story.publishedAt).toLocaleDateString("en-IN", {
     day: "numeric",
     month: "long",
@@ -61,18 +64,26 @@ export default async function StoryPage({ params }: Props) {
       <Navbar />
 
       <header>
-        <div className="max-w-4xl mx-auto px-5 sm:px-6 pt-14 pb-10 text-center">
-          <Link href={`/${section.slug}`} className="eyebrow inline-flex items-center gap-2 hover:text-navy">
-            <span className="w-2 h-2 rounded-full" style={{ background: section.accentColor }} aria-hidden />
+        <div className="max-w-[1000px] mx-auto px-5 sm:px-7 pt-12 sm:pt-[58px] text-center">
+          <Link href={`/${section.slug}`} className="j-meta hover:text-navy">
             {section.label}
           </Link>
-          <h1 className="anim-rise mt-5 font-playfair text-[42px] sm:text-[56px] lg:text-[68px] text-navy leading-[1.02] tracking-[-0.03em] text-balance">{story.title}</h1>
-          <p className="font-plex text-lg text-muted leading-relaxed mt-6 max-w-2xl mx-auto">{story.excerpt}</p>
-          <p className="eyebrow mt-6">
+          <div className="overflow-hidden pb-1.5 mt-5">
+            <h1 className="anim-rise font-playfair text-[44px] leading-[48px] sm:text-[64px] sm:leading-[66px] lg:text-[76px] lg:leading-[78px] tracking-[-1.5px] text-navy text-balance">{story.title}</h1>
+          </div>
+          <p className="anim-fade j-excerpt !text-lg !leading-7 mt-6 max-w-2xl mx-auto">{story.excerpt}</p>
+          <p className="j-meta mt-[26px]">
             By {site.author || "SankhyaIQ"} &bull; {story.readTime} min read &bull; {publishedDate}
           </p>
         </div>
-        <div className="hairline" />
+        {illo && (
+          <div className="px-5 sm:px-7 mt-10">
+            <div className="anim-wipe max-w-[780px] mx-auto">
+              <JImage src={illo.src} alt={illo.alt} height={440} ground="#bfae94" priority sizes="(min-width: 840px) 780px, 100vw" />
+            </div>
+          </div>
+        )}
+        <div className="hairline hairline-center mt-12" data-draw />
       </header>
 
       <main className="max-w-3xl mx-auto px-5 sm:px-6 py-12">
@@ -102,10 +113,10 @@ export default async function StoryPage({ params }: Props) {
         <section className="pt-14">
           <div className="hairline" />
           <div className="wrap pt-14">
-            <h2 className="!font-plex text-base !tracking-normal text-navy mb-8">More stories</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-14">
-              {moreStories.map((s) => (
-                <StoryCard key={s.slug} story={s} />
+            <h2 className="!font-plex j-section-title !tracking-normal mb-[34px]">More Stories</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-[54px]">
+              {moreStories.map((s, i) => (
+                <StoryCard key={s.slug} story={s} col={i % 3} showExcerpt />
               ))}
             </div>
           </div>
