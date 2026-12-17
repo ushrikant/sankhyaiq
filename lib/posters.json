@@ -1,0 +1,618 @@
+{
+ "money-and-economy": [
+  {
+   "slug": "rupee-mountain",
+   "title": "One dollar cost Rs 8 in 1973. Now it costs Rs 93",
+   "deck": "Rupees needed to buy one US dollar, monthly average, January 1973 to December 2026. Higher ground means a weaker rupee.",
+   "source": "US Federal Reserve daily exchange rates (H.10), to 4 December 2026."
+  },
+  {
+   "slug": "gold-since-1833",
+   "title": "An ounce of gold cost $18.93 in 1833. It costs $3,821 now",
+   "deck": "Monthly gold price in US dollars per troy ounce, January 1833 to November 2026, on a log scale.",
+   "source": "Historical monthly gold price series (World Gold Council and LBMA based open dataset)."
+  },
+  {
+   "slug": "fear-calendar",
+   "title": "The market fear gauge hit its monthly high in November 2008",
+   "deck": "Average monthly close of the VIX index, 1990 to 2026. The peak month averaged 63. Numbers are shown for months at 32 or more.",
+   "source": "Cboe VIX daily closing values, to 9 December 2026."
+  },
+  {
+   "slug": "us-yield-spiral",
+   "title": "US borrowing costs: 15.3% in 1981, 0.62% in 2020",
+   "deck": "Yield on the 10 year US government bond, one segment per month from April 1953. One full turn is ten years, so each spoke is a year within its decade. Thicker and redder means a higher yield.",
+   "source": "US 10 year Treasury constant maturity yield, monthly, to November 2026."
+  },
+  {
+   "slug": "three-sectors-triangle",
+   "title": "India went from farm economy to services economy",
+   "deck": "Path of each economy inside a triangle of GDP shares. Hollow dot is the first year on record, solid dot is 2025 or the latest year.",
+   "source": "World Bank World Development Indicators: agriculture and services value added, % of GDP. Rest is 100 minus both."
+  },
+  {
+   "slug": "jobs-versus-output",
+   "title": "Farms give India 42% of its jobs but 16% of its output",
+   "deck": "Share of employment against share of GDP by sector, India, 2025.",
+   "source": "World Bank World Development Indicators (modelled ILO employment estimates and national accounts)."
+  },
+  {
+   "slug": "bank-account-jars",
+   "title": "Bank accounts in India: 35% of adults in 2011, 89% in 2024",
+   "deck": "Share of people aged 15 and above with an account at a bank or a mobile money service.",
+   "source": "World Bank Global Findex, via World Development Indicators."
+  },
+  {
+   "slug": "savings-coin-stacks",
+   "title": "India saves 35% of what it produces",
+   "deck": "Gross national savings as a share of GDP in ten economies, latest year available (2022 to 2025).",
+   "source": "World Bank World Development Indicators: gross savings, % of GDP."
+  },
+  {
+   "slug": "sp500-tree-rings",
+   "title": "Half the S&P 500 was founded before 1972",
+   "deck": "Founding decade of the 503 listings in the index, drawn like tree rings. The oldest founding year listed is 1792 (State Street Corporation).",
+   "source": "S&P 500 constituent list with founding years (Wikipedia based open dataset, 2026)."
+  },
+  {
+   "slug": "sp500-honeycomb",
+   "title": "Industrials leads the S&P 500 with 83 of 503 listings",
+   "deck": "Every hexagon is one listing in the index, grouped by its GICS sector. Count of listings, not market value.",
+   "source": "S&P 500 constituent list by GICS sector (Wikipedia based open dataset, 2026)."
+  },
+  {
+   "slug": "five-centuries-income",
+   "title": "An average American earns 7.5 times what an average Indian does",
+   "deck": "GDP per person from 1700 to 2022, in international dollars at 2011 prices, on a log scale.",
+   "source": "Maddison Project Database, via Our World in Data."
+  },
+  {
+   "slug": "inflation-thermometers",
+   "title": "India’s prices rose 2.4% in 2025. Some countries ran far hotter",
+   "deck": "Annual consumer price inflation in 2025. Tube height uses a square root scale so that small values stay visible.",
+   "source": "World Bank World Development Indicators: inflation, consumer prices, annual %."
+  },
+  {
+   "slug": "gold-bar-reserves",
+   "title": "India holds the fifth largest reserve pile on Earth",
+   "deck": "Total reserves including gold in US dollars, latest year available. India: $700 billion.",
+   "source": "World Bank World Development Indicators: total reserves (includes gold), 2024 or 2025."
+  }
+ ],
+ "world-and-india": [
+  {
+   "slug": "world-economy-treemap",
+   "title": "The world economy in one rectangle. India is sixth",
+   "deck": "Each block is sized by GDP in current US dollars, latest year (2024 or 2025). World total: $117 trillion.",
+   "source": "World Bank World Development Indicators: GDP, current US$."
+  },
+  {
+   "slug": "eight-billion-bubbles",
+   "title": "35 of every 100 people on Earth live in India or China",
+   "deck": "One bubble per country, area in proportion to population, 2025. India: 1.46 billion. China: 1.41 billion.",
+   "source": "World Bank World Development Indicators: total population."
+  },
+  {
+   "slug": "india-warming-stripes",
+   "title": "India’s climate in stripes, 1940 to 2025",
+   "deck": "One stripe for each year from 1940 to 2025, coloured by its distance from the long term average. In this reanalysis 2016 is warmest. India’s station record ranks 2024 first.",
+   "source": "Copernicus ERA5 monthly temperature anomalies, via Our World in Data."
+  },
+  {
+   "slug": "sky-in-squares",
+   "title": "Who filled the sky: the US alone released 23% of all fossil CO2",
+   "deck": "1,000 squares for all carbon dioxide from fossil fuels and industry since 1750, up to 2025. India’s share is 3.7%.",
+   "source": "Global Carbon Project, via Our World in Data."
+  },
+  {
+   "slug": "remittance-coins",
+   "title": "Indians abroad sent home $151 billion, 2.3 times the next country",
+   "deck": "Personal remittances received in the latest year available, top ten countries.",
+   "source": "World Bank World Development Indicators: personal remittances received, 2024 or 2025."
+  },
+  {
+   "slug": "economy-rank-bumps",
+   "title": "India climbed from the 12th largest economy to the 6th in 35 years",
+   "deck": "Rank by GDP in current US dollars among all countries. Follow the thick white line.",
+   "source": "World Bank World Development Indicators: GDP, current US$."
+  },
+  {
+   "slug": "life-expectancy-slopes",
+   "title": "Life expectancy in India rose from 46 years to 72",
+   "deck": "Life expectancy at birth in years, 1960 against 2024, in twelve countries.",
+   "source": "World Bank World Development Indicators: life expectancy at birth, 1960 and 2024."
+  },
+  {
+   "slug": "median-age-swarm",
+   "title": "Half of India is younger than 29. The world’s midpoint is 31",
+   "deck": "Each dot is a country, placed by the median age of its people in 2026.",
+   "source": "UN World Population Prospects, via Our World in Data."
+  },
+  {
+   "slug": "wealth-and-health",
+   "title": "Richer countries live longer. India: 72 years at $12k per person",
+   "deck": "Each circle is a country, sized by population. Latest year available, 2022 onwards.",
+   "source": "World Bank World Development Indicators: GDP PPP, population and life expectancy."
+  },
+  {
+   "slug": "export-sunburst",
+   "title": "India sells abroad 22% of what it makes. Some countries sell more than they make",
+   "deck": "Exports of goods and services as a share of GDP, latest year, 24 economies. Trade hubs can top 100% because goods pass through them.",
+   "source": "World Bank World Development Indicators: exports of goods and services, % of GDP."
+  },
+  {
+   "slug": "military-rose",
+   "title": "India is the world’s fifth largest military spender",
+   "deck": "Ten biggest military budgets in 2025, in constant US dollars. Petal area follows spending.",
+   "source": "SIPRI Military Expenditure Database, via Our World in Data."
+  },
+  {
+   "slug": "urban-skylines",
+   "title": "India’s towns held 17% of its people in 1950 and 39% in 2025",
+   "deck": "Share of population living in urban areas. Building height follows the share. National definitions of urban differ.",
+   "source": "UN World Urbanization Prospects and historical estimates, via Our World in Data."
+  },
+  {
+   "slug": "village-bulbs",
+   "title": "India switched on: from 51% with electricity in 1993 to 99.9% in 2024",
+   "deck": "Share of the population with access to electricity. Each bulb fills with light up to that share.",
+   "source": "World Bank World Development Indicators: access to electricity."
+  }
+ ],
+ "people-and-society": [
+  {
+   "slug": "india-age-streams",
+   "title": "India’s population peaks around 2062 at 1.70 billion, then greys",
+   "deck": "People in each age group, 1950 to 2100. After 2023 the figures are the UN medium projection.",
+   "source": "UN World Population Prospects 2024."
+  },
+  {
+   "slug": "fertility-staircase",
+   "title": "Indian women once had 6 children on average. Now it is 1.9",
+   "deck": "Total fertility rate, births per woman, 1950 to 2026. India has been below 2.1 since 2020.",
+   "source": "UN World Population Prospects 2024."
+  },
+  {
+   "slug": "district-literacy-swarm",
+   "title": "Indian districts range from 29% literate to 89%",
+   "deck": "Each of the 640 dots is a district at the 2011 Census. Literates as a share of the whole population, including young children.",
+   "source": "Census of India 2011, district tables."
+  },
+  {
+   "slug": "hundred-homes",
+   "title": "Of 100 Indian homes in 2011, 47 had a TV and 5 had a car",
+   "deck": "Each small house is one household in a hundred. Coloured houses owned or had the item.",
+   "source": "Census of India 2011, houselisting and district tables."
+  },
+  {
+   "slug": "district-sex-ratio",
+   "title": "Only 97 of 640 Indian districts had more women than men",
+   "deck": "Females per 1,000 males by district at the 2011 Census. One dot per district, grouped in steps of 20.",
+   "source": "Census of India 2011, district tables."
+  },
+  {
+   "slug": "birthday-heatmap",
+   "title": "In the US, Dec 25 is the rarest birthday and Sep 12 the commonest",
+   "deck": "Average US births on each calendar date, 2000 to 2014, leap day excluded from the ranking. Friday the 13th saw 5% fewer births than other Fridays.",
+   "source": "US CDC NCHS and Social Security Administration birth records, via FiveThirtyEight."
+  },
+  {
+   "slug": "working-hours-clocks",
+   "title": "Indian workers put in 1,047 more hours a year than Germans",
+   "deck": "Average annual working hours per worker in 2023. Each dial holds 60 hours and shows the yearly total spread over 52 weeks.",
+   "source": "Penn World Table, via Our World in Data."
+  },
+  {
+   "slug": "parliament-hemicycles",
+   "title": "Women hold 14% of seats in India’s lower house",
+   "deck": "Share of seats held by women in the lower or single chamber, 2025. India is drawn with 543 seats, the others out of 100.",
+   "source": "Inter Parliamentary Union and V-Dem, via Our World in Data."
+  },
+  {
+   "slug": "happiness-ladders",
+   "title": "On the ladder of life, Indians place themselves at 4.5 out of 10",
+   "deck": "People rate their own life from 0 (worst possible) to 10 (best possible). Three year average, 2025. India ranks about 115.",
+   "source": "Gallup World Poll, World Happiness Report, via Our World in Data."
+  },
+  {
+   "slug": "poverty-melting",
+   "title": "Extreme poverty in India fell from 47% to 3%",
+   "deck": "Share of people living on less than $3 a day (2021 prices), 1993 to 2023. Survey methods have changed over time.",
+   "source": "World Bank Poverty and Inequality Platform, via Our World in Data."
+  },
+  {
+   "slug": "independence-wheel",
+   "title": "July is the busiest month for independence days",
+   "deck": "One dot per country, placed on the date it marks its independence or national freedom day. Dots stack when dates crowd together.",
+   "source": "Wikipedia list of national independence days, via TidyTuesday."
+  },
+  {
+   "slug": "ipl-over-heatmap",
+   "title": "IPL over number 20 is where runs explode. Over 1 is the quietest",
+   "deck": "Average runs scored in each over of an innings, by season, 2008 to 2026. Includes extras.",
+   "source": "Cricsheet ball by ball data for the Indian Premier League."
+  },
+  {
+   "slug": "olympic-india-medals",
+   "title": "Hockey won 11 of India’s 29 Olympic medals up to 2016",
+   "deck": "Every Olympic medal for India from 1900 to 2016, 10 of them gold. A team medal counts once.",
+   "source": "Olympic athlete and results dataset (sports-reference.com), 1896 to 2016."
+  },
+  {
+   "slug": "football-goal-clock",
+   "title": "Football goals come more often after half time",
+   "deck": "47,659 goals in men’s international matches since 1916, by the minute they were scored. Each spoke is one minute.",
+   "source": "International football results and goalscorers dataset (martj42), via GitHub."
+  }
+ ],
+ "maps-and-geography": [
+  {
+   "slug": "railway-glow",
+   "title": "India drawn only by its trains: 5,208 trains and no borders",
+   "deck": "Every line is the path of one train in the dataset. Where lines pile up, the map glows.",
+   "source": "Indian Railways timetable data, via the datameet railways project."
+  },
+  {
+   "slug": "station-constellation",
+   "title": "4,171 railway stations light up the shape of India",
+   "deck": "One dot per station, coloured by railway zone. Northern Railway has the most with 587. Stations with no zone on record are left out.",
+   "source": "Indian Railways station data, via the datameet railways project."
+  },
+  {
+   "slug": "india-quake-map",
+   "title": "18,199 earthquakes in and around India since 1990",
+   "deck": "Magnitude 4 and above in the wider region. The arc of the Himalaya and the Andaman chain stand out. Largest: M7.8.",
+   "source": "USGS Earthquake Catalog, 1990 to 2026. Boundary: datameet composite map of India."
+  },
+  {
+   "slug": "ring-of-fire",
+   "title": "4,013 strong quakes since 2000 trace the Ring of Fire",
+   "deck": "Every earthquake of magnitude 6 or more, with no coastlines drawn. The map is centred on the Pacific. 28 reached magnitude 8.",
+   "source": "USGS Earthquake Catalog, 2000 to 2026."
+  },
+  {
+   "slug": "volcano-world",
+   "title": "1,571 volcanoes, plotted with nothing else",
+   "deck": "Each triangle is a volcano. Their chains outline the edges of the tectonic plates.",
+   "source": "Volcano database based on the Smithsonian Global Volcanism Program."
+  },
+  {
+   "slug": "meteorite-map",
+   "title": "Where space rocks have been collected: 32,186 landing sites",
+   "deck": "Every meteorite with a recorded location. The map shows where people looked as much as where rocks fell.",
+   "source": "The Meteoritical Society, via NASA open data."
+  },
+  {
+   "slug": "longest-trains",
+   "title": "Kanyakumari to Dibrugarh: India’s longest train ride",
+   "deck": "The 16 longest routes in the timetable data, one of each station pair. A longer arc means more kilometres.",
+   "source": "Indian Railways timetable data, via the datameet railways project."
+  },
+  {
+   "slug": "quake-depths",
+   "title": "72% of the region’s quakes start within 70 km of the surface",
+   "deck": "A slice through the ground from west to east. Each dot is an earthquake of magnitude 4 or more since 1990. Deepest: 401 km. Flat bands at 10 and 33 km are default depths used when the true depth is unclear.",
+   "source": "USGS Earthquake Catalog, India region, 1990 to 2026."
+  },
+  {
+   "slug": "arctic-rings",
+   "title": "The Arctic’s summer ice has shrunk by 32% since 1979",
+   "deck": "September sea ice extent, the yearly low point. Circle area follows the ice area.",
+   "source": "National Snow and Ice Data Center, via Our World in Data."
+  },
+  {
+   "slug": "district-bubbles",
+   "title": "Thane district alone held 11.1 million people in 2011",
+   "deck": "One bubble for each of 640 districts, sized by population. The smallest, Dibang Valley, had 8,004.",
+   "source": "Census of India 2011, district tables."
+  },
+  {
+   "slug": "forest-canopy",
+   "title": "Forest covers 24% of India’s land, up from 22% in 1990",
+   "deck": "Share of land under forest, 1990 and 2025. A bigger crown means more cover. Forest here includes plantations.",
+   "source": "UN FAO Global Forest Resources Assessment, via Our World in Data."
+  },
+  {
+   "slug": "eclipse-path",
+   "title": "On 8 April 2024, 3,330 US towns went dark at midday",
+   "deck": "Each dot is a town inside the path of the total solar eclipse, coloured by how long totality lasted there.",
+   "source": "NASA eclipse path data for US towns, via TidyTuesday."
+  }
+ ],
+ "animals-and-nature": [
+  {
+   "slug": "squirrel-census",
+   "title": "Volunteers counted 3,023 squirrel sightings in Central Park",
+   "deck": "Every dot is one sighting from the October 2018 squirrel census. The park is turned upright.",
+   "source": "The Squirrel Census, via NYC Open Data."
+  },
+  {
+   "slug": "bird-strike-altitude",
+   "title": "70% of bird strikes on aircraft happen at 500 feet or lower",
+   "deck": "38,940 wildlife strikes at US airports, 1990 to 2018, for which a height was recorded.",
+   "source": "US Federal Aviation Administration wildlife strike database, via TidyTuesday."
+  },
+  {
+   "slug": "christmas-bird-count",
+   "title": "Nearly a century of Christmas bird counting in one grid",
+   "deck": "Birds counted per hour of searching around Hamilton, Ontario, 1921 to 2017, for the 12 most counted species. Each row has its own scale. Blank columns are years with no record.",
+   "source": "Audubon Christmas Bird Count, Hamilton, via Bird Studies Canada and TidyTuesday."
+  },
+  {
+   "slug": "dog-breed-race",
+   "title": "French Bulldogs raced from 11th to 2nd among American dogs by 2020",
+   "deck": "American Kennel Club registration rank, 2013 to 2020, for the 14 most popular breeds of 2020.",
+   "source": "American Kennel Club breed rankings, via TidyTuesday."
+  },
+  {
+   "slug": "dog-trait-flowers",
+   "title": "Nine popular dogs, drawn as flowers of their temperament",
+   "deck": "Eight traits scored from 1 to 5 by the American Kennel Club. A longer petal means more of that trait.",
+   "source": "American Kennel Club breed standards, via TidyTuesday."
+  },
+  {
+   "slug": "london-animal-rescues",
+   "title": "Cats make up 49% of the animals London firefighters rescue",
+   "deck": "7,544 animal rescue callouts attended by the London Fire Brigade, January 2009 to May 2021.",
+   "source": "London Fire Brigade, London Datastore, via TidyTuesday."
+  },
+  {
+   "slug": "cat-hunters",
+   "title": "81 of 101 tracked pet cats brought prey home",
+   "deck": "One face per cat, with the prey its owner reported in a typical month. 20 cats brought home seven or more.",
+   "source": "Kays and others (2020), pet cat tracking study in the UK, via Movebank and TidyTuesday."
+  },
+  {
+   "slug": "lost-plants",
+   "title": "500 plants that may be gone for good",
+   "deck": "Each flower is a plant species assessed as extinct, placed by when it was last seen and coloured by continent.",
+   "source": "IUCN Red List of Threatened Species (2020), via TidyTuesday."
+  },
+  {
+   "slug": "whale-stream",
+   "title": "2.9 million whales were caught between 1900 and 2024",
+   "deck": "Reported whales caught worldwide each year, by species. The width of each band is the catch.",
+   "source": "International Whaling Commission and historical catch records, via Our World in Data."
+  },
+  {
+   "slug": "milk-bottles",
+   "title": "India pours 25% of the world’s milk, 2.4 times the next country",
+   "deck": "Milk production in million tonnes, 2024, top eight countries. The fill level follows the output.",
+   "source": "UN Food and Agriculture Organization, via Our World in Data."
+  },
+  {
+   "slug": "temperature-spiral",
+   "title": "The planet’s temperature spiral keeps widening. 2024 was the hottest full year",
+   "deck": "Monthly global temperature against the 1951 to 1980 average, one turn per year. 2024 averaged +1.28 °C.",
+   "source": "NASA GISS Surface Temperature Analysis (GISTEMP v4)."
+  },
+  {
+   "slug": "keeling-curve",
+   "title": "Carbon dioxide in the air has risen 35% since measurements began",
+   "deck": "Monthly average CO2 at Mauna Loa, Hawaii, in parts per million. The vertical scale starts at 305.",
+   "source": "NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography."
+  },
+  {
+   "slug": "rising-sea",
+   "title": "The sea stood about 23 cm higher in 2013 than in 1880",
+   "deck": "Global average sea level from tide gauges, in centimetres above its 1880 level.",
+   "source": "CSIRO reconstruction of global mean sea level (Church and White), via the US EPA."
+  },
+  {
+   "slug": "glacier-icicles",
+   "title": "The world’s reference glaciers have thinned steadily since 1956",
+   "deck": "Cumulative mass balance from 1956 to 2023, in metres of water. Longer icicles mean more ice lost.",
+   "source": "World Glacier Monitoring Service, via the US EPA."
+  }
+ ],
+ "auto-and-ev": [
+  {
+   "slug": "ev-highway",
+   "title": "In Norway nearly every new car is electric. In India it is 4 in 100",
+   "deck": "Share of new cars sold in 2025 that were battery electric or plug-in hybrid. The road runs from 0 to 100%.",
+   "source": "International Energy Agency Global EV Outlook, via Our World in Data."
+  },
+  {
+   "slug": "ev-fleet-battery",
+   "title": "The world now runs 76 million electric cars",
+   "deck": "Electric cars on the road at the end of 2025, battery and plug-in hybrid. Each band of the battery is one year’s net addition.",
+   "source": "International Energy Agency Global EV Outlook, via Our World in Data."
+  },
+  {
+   "slug": "ev-small-multiples",
+   "title": "China went from 6% to 53% electric new cars in five years",
+   "deck": "Electric share of new car sales, 2015 to 2025. Every panel has the same 0 to 100% scale.",
+   "source": "International Energy Agency Global EV Outlook, via Our World in Data."
+  },
+  {
+   "slug": "oil-ridgelines",
+   "title": "Oil has swung from $9 to $144 a barrel since 2000",
+   "deck": "Daily Brent crude price. Each ridge is one year and rises where the price spent the most days. Colour follows the yearly average.",
+   "source": "US Energy Information Administration, Brent spot price."
+  },
+  {
+   "slug": "airline-safety-arcs",
+   "title": "Flying got safer: fatal accidents fell by 70% between two 15 year spans",
+   "deck": "Totals for 56 airlines. Half circle area follows the count. Flights also grew strongly over the same years.",
+   "source": "Aviation Safety Network, compiled by FiveThirtyEight."
+  },
+  {
+   "slug": "departure-board",
+   "title": "Now boarding: India ranks fourth for air passengers",
+   "deck": "Passengers carried by airlines registered in each country in 2023, domestic and international.",
+   "source": "International Civil Aviation Organization, via World Bank and Our World in Data."
+  },
+  {
+   "slug": "india-power-cells",
+   "title": "71 of every 100 units of India’s electricity still come from coal",
+   "deck": "India’s electricity generation by source in 2025. One battery is one unit in a hundred. Total: 2,082 TWh.",
+   "source": "Ember and Energy Institute, via Our World in Data."
+  },
+  {
+   "slug": "solar-price-staircase",
+   "title": "Solar panels cost 99.9% less than they did fifty years ago",
+   "deck": "Price of solar photovoltaic modules per watt, 1975 to 2025, adjusted for inflation.",
+   "source": "IRENA and historical learning curve data, via Our World in Data."
+  },
+  {
+   "slug": "solar-suns",
+   "title": "China has 50% of the world’s solar power. India is third",
+   "deck": "Installed solar capacity in 2025, nine largest countries. Sun area follows capacity.",
+   "source": "IRENA renewable capacity statistics, via Our World in Data."
+  },
+  {
+   "slug": "train-departure-clock",
+   "title": "More trains start their journey around 6 am than at any other hour",
+   "deck": "Scheduled departure time from the first station for 5,193 trains, in half hour slices. The quietest hour starts at 1 am.",
+   "source": "Indian Railways timetable data, via the datameet railways project."
+  },
+  {
+   "slug": "train-type-metro",
+   "title": "A Duronto covers ground about twice as fast as a passenger train",
+   "deck": "Median scheduled speed including halts, by train type, drawn as metro lines. Distance under each name is the median route.",
+   "source": "Indian Railways timetable data, via the datameet railways project."
+  }
+ ],
+ "ai-and-technology": [
+  {
+   "slug": "ai-compute-starfield",
+   "title": "The biggest AI training run used 2 billion times the computing of AlexNet (2012)",
+   "deck": "Estimated calculations used to train 546 notable AI systems. The largest in this data is GPT-6 Astra.",
+   "source": "Epoch AI, via Our World in Data. Estimates carry wide uncertainty."
+  },
+  {
+   "slug": "ai-model-rain",
+   "title": "Language and multi skill models are now 55% of notable AI releases",
+   "deck": "Each drop is one notable AI system, 2012 to 2026, coloured by field. Language alone was 24% in 2012 to 2016. The newest year may still be filling up.",
+   "source": "Epoch AI notable models, via Our World in Data."
+  },
+  {
+   "slug": "ai-money-rings",
+   "title": "American firms draw 83 of every 100 private dollars going into AI",
+   "deck": "Private investment in AI companies by region in 2025, with the world total for each year since 2013 below, in billion US dollars.",
+   "source": "Quid, via Stanford AI Index and Our World in Data."
+  },
+  {
+   "slug": "moores-law-race",
+   "title": "Chips have doubled their transistors about every two years for half a century",
+   "deck": "Transistors on a leading microprocessor, 1971 to 2021. Each step up the grid is 100 times more.",
+   "source": "Karl Rupp microprocessor trend data, via Our World in Data."
+  },
+  {
+   "slug": "memory-price-cliff",
+   "title": "Computer memory fell off a cliff: $3,786 trillion a terabyte to $1,088",
+   "deck": "Price of one terabyte of storage, adjusted for inflation. Each grid step is 1,000 times cheaper than the one above.",
+   "source": "John C. McCallum price records, via Our World in Data."
+  },
+  {
+   "slug": "supercomputer-staircase",
+   "title": "The fastest supercomputer is 18 million times quicker than in 1993",
+   "deck": "Speed of the number one machine each year, 1993 to 2026. Heights use a log scale.",
+   "source": "TOP500 list, via Our World in Data."
+  },
+  {
+   "slug": "india-online-grids",
+   "title": "From under 1 in 100 to 70 in 100: India goes online",
+   "deck": "Share of people in India using the internet. Each grid is 100 people and each lit dot is one user.",
+   "source": "International Telecommunication Union, via World Bank and Our World in Data."
+  },
+  {
+   "slug": "mobile-landline-crossover",
+   "title": "India went from no mobile phones to 79 subscriptions per 100 people",
+   "deck": "Mobile subscriptions per 100 people, 1990 to the latest year. One person can hold several, so the figure can pass 100.",
+   "source": "International Telecommunication Union, via World Bank World Development Indicators."
+  },
+  {
+   "slug": "language-galaxy",
+   "title": "A galaxy of 2,062 programming languages, with JavaScript shining brightest",
+   "deck": "One star per language. Distance from the centre is the year it appeared, size is the estimated number of users. The 2010s produced the most.",
+   "source": "PLDB (Programming Language Database), via TidyTuesday. User counts are PLDB estimates."
+  },
+  {
+   "slug": "big-tech-rockets",
+   "title": "Tesla flew highest among big tech shares: 77 times from 2010 to 2022",
+   "deck": "Growth in split and dividend adjusted share price from January 2010 (or listing) to 2022. Rocket height uses a log scale.",
+   "source": "Daily share price history from Yahoo Finance, public dataset. Past returns are no guide to the future."
+  },
+  {
+   "slug": "patent-bulbs",
+   "title": "India now files 63,217 home grown patents a year, fifth in the world",
+   "deck": "Patent applications filed by residents in the latest year, top ten countries. Bulb area follows the count.",
+   "source": "World Intellectual Property Organization, via World Bank World Development Indicators."
+  }
+ ],
+ "science-and-space": [
+  {
+   "slug": "launch-pillars",
+   "title": "5,726 rocket launches from Sputnik to 2018, stacked year by year",
+   "deck": "Orbital launch attempts by the state behind them. One rocket shaped column for each year.",
+   "source": "Jonathan McDowell’s launch records, via The Economist and TidyTuesday."
+  },
+  {
+   "slug": "orbit-crowding",
+   "title": "4,510 objects went to space in 2025. In 2015 it was 222",
+   "deck": "One dot for every satellite or craft launched since 1957, 24,865 in all. Older launches sit closer to Earth. The rings show time, not altitude.",
+   "source": "UN Office for Outer Space Affairs, via Our World in Data."
+  },
+  {
+   "slug": "astronaut-orbits",
+   "title": "By 2019, one person had spent 2.4 years of life in space",
+   "deck": "Total time in space, top twelve of 564 people in the records up to 2019. A longer arc means more time.",
+   "source": "Astronaut database (Stavnichuk and Corlett), via TidyTuesday."
+  },
+  {
+   "slug": "astronaut-ages",
+   "title": "Up to 2019 the typical astronaut flew at 42. Only 11% were women",
+   "deck": "Age in the year of each mission, 1961 to 2019. Bar length counts missions.",
+   "source": "Astronaut database (Stavnichuk and Corlett), via TidyTuesday."
+  },
+  {
+   "slug": "nobel-age-swarm",
+   "title": "From 1901 to 2016, Nobel winners were aged 17 to 90",
+   "deck": "Each dot is one laureate, placed by age in the prize year, 1901 to 2016. The black line is the median.",
+   "source": "Nobel Foundation data, via TidyTuesday."
+  },
+  {
+   "slug": "nobel-women-dots",
+   "title": "From 1901 to 2016, 47 of 881 Nobel laureates were women",
+   "deck": "Every individual award from 1901 to 2016 in time order, reading left to right. Women are the bright ringed dots. The first was Marie Curie in 1903.",
+   "source": "Nobel Foundation data, via TidyTuesday."
+  },
+  {
+   "slug": "nobel-birthplaces",
+   "title": "By 2016 the US had given birth to 259 Nobel laureates, India to 8",
+   "deck": "Country of birth, using today’s borders, for individual laureates from 1901 to 2016. Countries with four or more are shown.",
+   "source": "Nobel Foundation data, via TidyTuesday."
+  },
+  {
+   "slug": "eruption-pyramid",
+   "title": "Gentle and small eruptions are common. Only 742 reached “large” or above",
+   "deck": "7,630 confirmed eruptions with a Volcanic Explosivity Index, over roughly 12,000 years. Width follows the square root of the count.",
+   "source": "Smithsonian Institution Global Volcanism Program, via TidyTuesday."
+  },
+  {
+   "slug": "eruption-barcode",
+   "title": "Piton de la Fournaise has erupted 138 times since 1800",
+   "deck": "The twelve most often erupting volcanoes. Each stripe marks the start of a confirmed eruption, brighter and wider when more explosive.",
+   "source": "Smithsonian Institution Global Volcanism Program, via TidyTuesday."
+  },
+  {
+   "slug": "meteorite-giants",
+   "title": "The heaviest meteorite on record weighs 60 tonnes: Hoba",
+   "deck": "The ten heaviest meteorites in the catalogue. Rock size follows the cube root of mass, so volumes compare truly.",
+   "source": "The Meteoritical Society, via NASA open data."
+  },
+  {
+   "slug": "warhead-mountain",
+   "title": "Nuclear warheads are down 85% from their 1986 peak",
+   "deck": "Estimated total warheads held by nine states, 1945 to 2026, including retired ones awaiting dismantling where counted.",
+   "source": "Federation of American Scientists, via Our World in Data."
+  },
+  {
+   "slug": "methane-bubbles",
+   "title": "Methane in the air is up 18% since 1984 and still bubbling higher",
+   "deck": "Yearly global average methane concentration. Each bubble is one year, rising with the level. The height scale starts at 1,600.",
+   "source": "NOAA Global Monitoring Laboratory."
+  }
+ ]
+}

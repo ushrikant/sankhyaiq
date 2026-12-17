@@ -8,6 +8,8 @@ import NewsletterStrip from "@/components/NewsletterStrip";
 import SectionStrip from "@/components/SectionStrip";
 import AnimalComparisons from "@/components/AnimalComparisons";
 import SectionInfographics from "@/components/infographics";
+import PosterGallery, { type Poster } from "@/components/PosterGallery";
+import posterData from "@/lib/posters.json";
 import { getSectionBySlug, sections } from "@/lib/sections";
 import { getStoriesBySection } from "@/lib/stories";
 import DashboardCard from "@/components/dashboards/DashboardCard";
@@ -40,7 +42,7 @@ export default function SectionPage({ params }: Props) {
 
   const stories = getStoriesBySection(section.slug);
   const sectionDashboards = getDashboardsBySection(section.slug);
-
+  const posters = (posterData as Record<string, Poster[]>)[section.slug] ?? [];
 
   const SectionFeature = SECTION_FEATURES[section.slug];
 
@@ -52,6 +54,7 @@ export default function SectionPage({ params }: Props) {
           {[
             ...(stories.length > 0 ? [{ href: "#stories", label: "Stories" }] : []),
             ...(sectionDashboards.length > 0 ? [{ href: "#dashboards", label: "Dashboards" }] : []),
+            ...(posters.length > 0 ? [{ href: "#posters", label: `${posters.length} posters` }] : []),
             { href: "#infographics", label: "Ten infographics" },
             ...(SectionFeature ? [{ href: "#field-notes", label: "Field notes" }] : []),
           ].map((l) => (
@@ -100,6 +103,10 @@ export default function SectionPage({ params }: Props) {
               ))}
             </div>
           </section>
+        )}
+
+        {posters.length > 0 && (
+          <PosterGallery section={section.slug} accent={section.accentColor} label={section.label} posters={posters} />
         )}
 
         <SectionInfographics slug={section.slug} />
