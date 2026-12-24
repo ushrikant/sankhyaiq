@@ -92,6 +92,16 @@ export default function AboutPage() {
           <p className="font-plex text-base text-muted leading-relaxed">
             If you spot an error, please reach out{site.contactEmail ? <> at <a href={`mailto:${site.contactEmail}`} className="underline underline-offset-2">{site.contactEmail}</a></> : null}. We will correct it promptly and note the correction at the bottom of the story. Getting it right matters more than getting it first.
           </p>
+
+          <hr className="border-gray-100 my-10" />
+
+          <h2 id="privacy" className="font-playfair text-2xl font-bold text-navy mb-4 scroll-mt-28">Privacy</h2>
+          <p className="font-plex text-base text-muted leading-relaxed mb-5">
+            This site uses Google Analytics to count visits and see which stories people read. It sets cookies and sends Google details such as the page, the type of device and the approximate location. We use this only to improve the site. Advertising features are turned off. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies are off.
+          </p>
+          <p className="font-plex text-base text-muted leading-relaxed">
+            Numbers you enter in the calculators stay on your device. To block Google Analytics on every site, use <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Google&apos;s opt out add-on</a>. To see how Google handles data, read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">how Google uses information from sites that use its services</a>.
+          </p>
         </div>
       </main>
 

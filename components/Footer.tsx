@@ -37,6 +37,7 @@ export default function Footer() {
               { href: "/universe", label: "Big Bang to today" },
               { href: "/newsletter", label: "Newsletter" },
               { href: "/#sections", label: "Sections" },
+              { href: "/about#privacy", label: "Privacy" },
             ].map((l) => (
               <Link key={l.href} href={l.href} className="font-plex text-sm leading-5 text-muted hover:text-navy transition-colors">
                 {l.label}

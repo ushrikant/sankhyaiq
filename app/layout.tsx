@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import Analytics from "@/components/Analytics";
 import Motion from "@/components/Motion";
 
 // Display serif for headings. Instrument Serif carries a serifed capital I.
@@ -63,6 +64,7 @@ export default function RootLayout({
       <body className={`${display.variable} ${plex.variable} font-plex bg-paper text-navy antialiased`}>
         {children}
         <Motion />
+        <Analytics />
       </body>
     </html>
   );
