@@ -1,16 +1,14 @@
 import type { Metadata } from "next";
-import { existsSync } from "fs";
-import { join } from "path";
 import { site } from "./site";
+import shared from "./share-images.json";
 
 // The one public address of the site. Canonical links, the sitemap and share links all use it.
 export const SITE_URL = "https://www.sankhyaiq.in";
 export const abs = (path = "/") => `${SITE_URL}${path === "/" ? "" : path}`;
 
-// Share pictures are made by scripts/share-images.mjs. A page without one uses the site default.
+// Share pictures are made by scripts/covers.py. A page without one uses the site default.
 export function shareImage(key: string) {
-  const file = `/images/share/${key}.jpg`;
-  return existsSync(join(process.cwd(), "public", file)) ? file : "/images/share/default.jpg";
+  return `/images/share/${shared.includes(key) ? key : "default"}.jpg`;
 }
 
 export function pageMeta(o: { title: string; description: string; path: string; image: string; type?: "website" | "article"; published?: string; modified?: string }): Metadata {

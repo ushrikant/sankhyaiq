@@ -78,3 +78,4 @@ with sync_playwright() as p:
     pg.set_viewport_size({'width':512,'height':512})
     pg.set_content('<body style="margin:0;background:#15135c;display:grid;place-items:center;height:100vh"><svg width="330" height="270" viewBox="0 0 22 18">'+''.join(f'<rect x="{i*5.6}" y="{18-h}" width="4" height="{h}" rx="1" fill="{c}"/>' for i,(h,c) in enumerate(zip((7,12,9,16),TH[0][2])))+'</svg>')
     pg.screenshot(path=str(SH/'logo.png')); b.close(); print(n)
+json.dump(sorted(f.stem for f in SH.glob('*.jpg')), open('lib/share-images.json','w'))

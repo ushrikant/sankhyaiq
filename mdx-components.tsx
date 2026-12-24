@@ -10,6 +10,7 @@ import * as people from "@/components/stories/people";
 import * as space from "@/components/stories/space";
 import * as searched from "@/components/stories/searched";
 import { AqiConverter, EmiCalculator, RunningCost, SavingsCalculator, SipCalculator, TaxCalculator, TaxTable } from "@/components/stories/calculators";
+import { GoldNow, RupeeNow, SilverNow } from "@/components/stories/live";
 import * as world from "@/components/stories/world";
 
 function Callout({ children }: { children: ReactNode }) {
@@ -51,6 +52,9 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     ...space,
     ...world,
     ...searched,
+    GoldNow,
+    RupeeNow,
+    SilverNow,
     AqiConverter,
     EmiCalculator,
     RunningCost,
