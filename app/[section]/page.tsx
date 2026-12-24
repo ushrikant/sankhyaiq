@@ -14,6 +14,9 @@ import { getSectionBySlug, sections } from "@/lib/sections";
 import { getStoriesBySection } from "@/lib/stories";
 import DashboardCard from "@/components/dashboards/DashboardCard";
 import { getDashboardsBySection } from "@/lib/dashboards";
+import { storyHref } from "@/lib/stories";
+import { ld, pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 
 const SECTION_FEATURES: Record<string, React.ComponentType> = {
   "animals-and-nature": AnimalComparisons,
@@ -30,10 +33,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const section = getSectionBySlug(params.section);
   if (!section) return {};
-  return {
-    title: `${section.label} | SankhyaIQ`,
-    description: section.descriptor,
-  };
+  return pageMeta({ title: `${section.label}: data stories and charts | SankhyaIQ`, description: `${section.descriptor}. Charts, dashboards and stories with sources, from SankhyaIQ.`, path: `/${section.slug}`, image: `section-${section.slug}` });
 }
 
 export default function SectionPage({ params }: Props) {
@@ -48,6 +48,12 @@ export default function SectionPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          ld.list({ title: section.label, description: section.descriptor, path: `/${section.slug}`, items: [...stories.map((s) => ({ name: s.title, path: storyHref(s) })), ...sectionDashboards.map((d) => ({ name: d.title, path: `/dashboards/${d.slug}` }))] }),
+          ld.crumbs([["Home", "/"], [section.label, `/${section.slug}`]]),
+        ]}
+      />
       <Navbar />
       <SectionHero section={section}>
         <nav aria-label="On this page" className="mt-8 flex flex-wrap justify-center gap-2">

@@ -10,6 +10,8 @@ import NewsletterStrip from "@/components/NewsletterStrip";
 import { dashboardBodies } from "@/components/dashboards";
 import { dashboards, formatDate, getDashboard } from "@/lib/dashboards";
 import { getSectionBySlug } from "@/lib/sections";
+import { ld, pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 
 interface Props {
   params: { slug: string };
@@ -27,11 +29,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: Props) {
   const d = getDashboard(params.slug);
   if (!d) return {};
-  return {
-    title: `${d.title} | SankhyaIQ`,
-    description: d.excerpt,
-    openGraph: { title: d.title, description: d.excerpt },
-  };
+  return pageMeta({ title: `${d.title} | SankhyaIQ`, description: d.excerpt, path: `/dashboards/${d.slug}`, image: `dashboard-${d.slug}` });
 }
 
 export default function DashboardPage({ params }: Props) {
@@ -44,6 +42,12 @@ export default function DashboardPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          ld.dashboard({ title: d.title, description: d.excerpt, path: `/dashboards/${d.slug}`, image: `dashboard-${d.slug}`, updated: d.updated, sources: d.sources }),
+          ld.crumbs([["Home", "/"], ["Dashboards", "/dashboards"], [d.title, `/dashboards/${d.slug}`]]),
+        ]}
+      />
       <Navbar />
       <header>
         <div className="max-w-[1000px] mx-auto px-5 sm:px-7 pt-12 sm:pt-[58px] text-center">

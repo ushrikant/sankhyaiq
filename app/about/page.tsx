@@ -1,14 +1,16 @@
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { PageHero } from "@/components/SectionHero";
 import NewsletterStrip from "@/components/NewsletterStrip";
-import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "About | SankhyaIQ",
   description: "Who is behind SankhyaIQ, why it exists and how we work with data.",
-};
+  path: "/about",
+  image: "default",
+});
 
 export default function AboutPage() {
   return (

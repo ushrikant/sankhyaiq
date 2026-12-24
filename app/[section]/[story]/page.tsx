@@ -11,6 +11,10 @@ import NewsletterStrip from "@/components/NewsletterStrip";
 import { getSectionBySlug } from "@/lib/sections";
 import { getArticleStories, getStoryBySlug, getStoriesBySection, stories } from "@/lib/stories";
 import { site } from "@/lib/site";
+import { storySeo } from "@/lib/story-seo";
+import { ld, pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { ShortAnswer, StoryFaq } from "@/components/StoryAnswer";
 
 interface Props {
   params: { section: string; story: string };
@@ -25,11 +29,15 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Props) {
   const story = getStoryBySlug(params.section, params.story);
   if (!story) return {};
-  return {
-    title: `${story.title} | SankhyaIQ`,
-    description: story.excerpt,
-    openGraph: { title: story.title, description: story.excerpt, type: "article" },
-  };
+  const seo = storySeo[story.slug];
+  return pageMeta({
+    title: `${seo?.title ?? story.title} | SankhyaIQ`,
+    description: seo?.description ?? story.excerpt,
+    path: `/${story.section}/${story.slug}`,
+    image: story.slug,
+    type: "article",
+    published: story.publishedAt,
+  });
 }
 
 export default async function StoryPage({ params }: Props) {
@@ -50,6 +58,8 @@ export default async function StoryPage({ params }: Props) {
       : [];
   const moreStories = [...relatedStories, ...otherSectionStories].slice(0, 3);
 
+  const seo = storySeo[story.slug];
+  const path = `/${story.section}/${story.slug}`;
   const illo = storyImage(story.slug);
   const publishedDate = new Date(story.publishedAt).toLocaleDateString("en-IN", {
     day: "numeric",
@@ -61,6 +71,13 @@ export default async function StoryPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          ld.article({ title: story.title, description: seo?.description ?? story.excerpt, path, image: story.slug, published: story.publishedAt, section: section.label, sources: story.sources }),
+          ld.crumbs([["Home", "/"], [section.label, `/${section.slug}`], [story.title, path]]),
+          ...(seo ? [ld.faq(seo.faqs)] : []),
+        ]}
+      />
       <Navbar />
 
       <header>
@@ -88,7 +105,9 @@ export default async function StoryPage({ params }: Props) {
 
       <main className="max-w-3xl mx-auto px-5 sm:px-6 py-12">
         <article>
+          {seo && <ShortAnswer text={seo.answer} />}
           <Body />
+          {seo && <StoryFaq faqs={seo.faqs} />}
         </article>
 
         <ShareButtons title={story.title} url={storyUrl} />

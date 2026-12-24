@@ -31,12 +31,17 @@ export const metadata: Metadata = {
   title: "SankhyaIQ | Data Stories from India and the World",
   description:
     "Numbers made visual. Facts made beautiful. SankhyaIQ is India's home for data storytelling across science, society, maps, nature, economy and more.",
-  metadataBase: new URL("https://sankhyaiq.in"),
+  metadataBase: new URL("https://www.sankhyaiq.in"),
+  applicationName: "SankhyaIQ",
+  alternates: { types: { "application/rss+xml": "/feed.xml" } },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
   openGraph: {
     siteName: "SankhyaIQ",
     type: "website",
     locale: "en_IN",
+    images: [{ url: "/images/share/default.jpg", width: 1200, height: 630, alt: "SankhyaIQ" }],
   },
+  twitter: { card: "summary_large_image", images: ["/images/share/default.jpg"] },
 };
 
 export default function RootLayout({

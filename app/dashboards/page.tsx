@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,10 +8,12 @@ import DashboardCard from "@/components/dashboards/DashboardCard";
 import { dashboards } from "@/lib/dashboards";
 import { sections } from "@/lib/sections";
 
-export const metadata = {
-  title: "Dashboards | SankhyaIQ",
-  description: "Live trackers and rankings for India and the world. Headline numbers, one chart, the full table and the source.",
-};
+export const metadata = pageMeta({
+  title: "India data dashboards: inflation, jobs, EVs, monsoon | SankhyaIQ",
+  description: "Trackers and rankings for India and the world. Headline numbers, charts, the full table and the source on every dashboard.",
+  path: "/dashboards",
+  image: "dashboards",
+});
 
 export default function DashboardsIndex() {
   return (

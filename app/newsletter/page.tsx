@@ -1,15 +1,17 @@
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { PageHero } from "@/components/SectionHero";
-import type { Metadata } from "next";
 import { site } from "@/lib/site";
 import { getFeaturedStories, storyHref } from "@/lib/stories";
 
-export const metadata: Metadata = {
+export const metadata = pageMeta({
   title: "Newsletter | SankhyaIQ",
   description: "One data story. Every week. Free. The SankhyaIQ newsletter.",
-};
+  path: "/newsletter",
+  image: "default",
+});
 
 export default function NewsletterPage() {
   const firstIssues = getFeaturedStories().slice(0, 4);

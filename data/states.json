@@ -1,0 +1,362 @@
+[
+{
+"name": "Uttar Pradesh",
+"ut": false,
+"capital": "Lucknow",
+"also": "",
+"area": 240928,
+"pop": 242859000,
+"pop11": 199812341,
+"income": 109844
+},
+{
+"name": "Bihar",
+"ut": false,
+"capital": "Patna",
+"also": "",
+"area": 94163,
+"pop": 132265000,
+"pop11": 104099452,
+"income": 69211
+},
+{
+"name": "Maharashtra",
+"ut": false,
+"capital": "Mumbai",
+"also": "Nagpur in winter",
+"area": 307713,
+"pop": 129308000,
+"pop11": 112374333,
+"income": 317801
+},
+{
+"name": "West Bengal",
+"ut": false,
+"capital": "Kolkata",
+"also": "",
+"area": 88752,
+"pop": 100522000,
+"pop11": 91276115,
+"income": 164141
+},
+{
+"name": "Madhya Pradesh",
+"ut": false,
+"capital": "Bhopal",
+"also": "",
+"area": 308252,
+"pop": 89673000,
+"pop11": 72626809,
+"income": 154124
+},
+{
+"name": "Rajasthan",
+"ut": false,
+"capital": "Jaipur",
+"also": "",
+"area": 342239,
+"pop": 83642000,
+"pop11": 68548437,
+"income": 185095
+},
+{
+"name": "Tamil Nadu",
+"ut": false,
+"capital": "Chennai",
+"also": "",
+"area": 130058,
+"pop": 77546000,
+"pop11": 72147030,
+"income": 361619
+},
+{
+"name": "Gujarat",
+"ut": false,
+"capital": "Gandhinagar",
+"also": "",
+"area": 196024,
+"pop": 74086000,
+"pop11": 60439692,
+"income": 327195
+},
+{
+"name": "Karnataka",
+"ut": false,
+"capital": "Bengaluru",
+"also": "Belagavi in winter",
+"area": 191791,
+"pop": 68962000,
+"pop11": 61095297,
+"income": 386156
+},
+{
+"name": "Andhra Pradesh",
+"ut": false,
+"capital": "Amaravati",
+"also": "",
+"area": 162975,
+"pop": 53709000,
+"pop11": 49627190,
+"income": 266699
+},
+{
+"name": "Odisha",
+"ut": false,
+"capital": "Bhubaneswar",
+"also": "",
+"area": 155707,
+"pop": 44677000,
+"pop11": 41974218,
+"income": 171025
+},
+{
+"name": "Jharkhand",
+"ut": false,
+"capital": "Ranchi",
+"also": "",
+"area": 79714,
+"pop": 40958000,
+"pop11": 32988134,
+"income": 116663
+},
+{
+"name": "Telangana",
+"ut": false,
+"capital": "Hyderabad",
+"also": "",
+"area": 112077,
+"pop": 38636000,
+"pop11": 34953587,
+"income": 380031
+},
+{
+"name": "Assam",
+"ut": false,
+"capital": "Dispur",
+"also": "",
+"area": 78438,
+"pop": 36717000,
+"pop11": 31205576,
+"income": 159185
+},
+{
+"name": "Kerala",
+"ut": false,
+"capital": "Thiruvananthapuram",
+"also": "",
+"area": 38863,
+"pop": 36207000,
+"pop11": 33406061,
+"income": 308338
+},
+{
+"name": "Punjab",
+"ut": false,
+"capital": "Chandigarh",
+"also": "",
+"area": 50362,
+"pop": 31318000,
+"pop11": 27743338,
+"income": 216592
+},
+{
+"name": "Haryana",
+"ut": false,
+"capital": "Chandigarh",
+"also": "",
+"area": 44212,
+"pop": 31299000,
+"pop11": 25351462,
+"income": 353182
+},
+{
+"name": "Chhattisgarh",
+"ut": false,
+"capital": "Raipur",
+"also": "",
+"area": 135194,
+"pop": 31211000,
+"pop11": 25545198,
+"income": 162848
+},
+{
+"name": "Delhi",
+"ut": true,
+"capital": "New Delhi",
+"also": "",
+"area": 1484,
+"pop": 22540000,
+"pop11": 16787941,
+"income": 492592
+},
+{
+"name": "Jammu and Kashmir",
+"ut": true,
+"capital": "Srinagar",
+"also": "Jammu in winter",
+"area": 42241,
+"pop": 13896000,
+"pop11": 12267013,
+"income": 155398
+},
+{
+"name": "Uttarakhand",
+"ut": false,
+"capital": "Dehradun",
+"also": "Bhararisain in summer",
+"area": 53483,
+"pop": 11993000,
+"pop11": 10086292,
+"income": 250736
+},
+{
+"name": "Himachal Pradesh",
+"ut": false,
+"capital": "Shimla",
+"also": "Dharamshala in winter",
+"area": 55673,
+"pop": 7579000,
+"pop11": 6864602,
+"income": 258196
+},
+{
+"name": "Tripura",
+"ut": false,
+"capital": "Agartala",
+"also": "",
+"area": 10491,
+"pop": 4260000,
+"pop11": 3673917,
+"income": 187049
+},
+{
+"name": "Meghalaya",
+"ut": false,
+"capital": "Shillong",
+"also": "",
+"area": 22429,
+"pop": 3440000,
+"pop11": 2966889,
+"income": 157141
+},
+{
+"name": "Manipur",
+"ut": false,
+"capital": "Imphal",
+"also": "",
+"area": 22327,
+"pop": 3311000,
+"pop11": 2855794,
+"income": 138535
+},
+{
+"name": "Nagaland",
+"ut": false,
+"capital": "Kohima",
+"also": "",
+"area": 16579,
+"pop": 2294000,
+"pop11": 1978502,
+"income": null
+},
+{
+"name": "Puducherry",
+"ut": true,
+"capital": "Puducherry",
+"also": "",
+"area": 479,
+"pop": 1757000,
+"pop11": 1247953,
+"income": 281478
+},
+{
+"name": "Arunachal Pradesh",
+"ut": false,
+"capital": "Itanagar",
+"also": "",
+"area": 83743,
+"pop": 1604000,
+"pop11": 1383727,
+"income": 249075
+},
+{
+"name": "Goa",
+"ut": false,
+"capital": "Panaji",
+"also": "",
+"area": 3702,
+"pop": 1599000,
+"pop11": 1458545,
+"income": 636703
+},
+{
+"name": "Dadra and Nagar Haveli and Daman and Diu",
+"ut": true,
+"capital": "Daman",
+"also": "",
+"area": 603,
+"pop": 1541000,
+"pop11": 586956,
+"income": null
+},
+{
+"name": "Mizoram",
+"ut": false,
+"capital": "Aizawl",
+"also": "",
+"area": 21081,
+"pop": 1272000,
+"pop11": 1097206,
+"income": 268145
+},
+{
+"name": "Chandigarh",
+"ut": true,
+"capital": "Chandigarh",
+"also": "",
+"area": 114,
+"pop": 1267000,
+"pop11": 1055450,
+"income": 489173
+},
+{
+"name": "Sikkim",
+"ut": false,
+"capital": "Gangtok",
+"also": "",
+"area": 7096,
+"pop": 708000,
+"pop11": 610577,
+"income": 646183
+},
+{
+"name": "Andaman and Nicobar Islands",
+"ut": true,
+"capital": "Sri Vijaya Puram",
+"also": "formerly Port Blair",
+"area": 8249,
+"pop": 406000,
+"pop11": 380581,
+"income": 288584
+},
+{
+"name": "Ladakh",
+"ut": true,
+"capital": "Leh",
+"also": "Kargil in winter",
+"area": 59146,
+"pop": 305000,
+"pop11": 274289,
+"income": null
+},
+{
+"name": "Lakshadweep",
+"ut": true,
+"capital": "Kavaratti",
+"also": "",
+"area": 32,
+"pop": 70000,
+"pop11": 64473,
+"income": null
+}
+]

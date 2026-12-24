@@ -8,6 +8,8 @@ import * as places from "@/components/stories/places";
 import * as money from "@/components/stories/money";
 import * as people from "@/components/stories/people";
 import * as space from "@/components/stories/space";
+import * as searched from "@/components/stories/searched";
+import { AqiConverter, EmiCalculator, RunningCost, SavingsCalculator, SipCalculator, TaxCalculator, TaxTable } from "@/components/stories/calculators";
 import * as world from "@/components/stories/world";
 
 function Callout({ children }: { children: ReactNode }) {
@@ -48,6 +50,14 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     ...people,
     ...space,
     ...world,
+    ...searched,
+    AqiConverter,
+    EmiCalculator,
+    RunningCost,
+    SavingsCalculator,
+    SipCalculator,
+    TaxCalculator,
+    TaxTable,
     Callout,
     ...components,
   };

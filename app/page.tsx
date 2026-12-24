@@ -14,6 +14,11 @@ import { dashboards } from "@/lib/dashboards";
 import { getSectionBySlug } from "@/lib/sections";
 import { getFeaturedStories, storyHref, stories } from "@/lib/stories";
 import { storyImage } from "@/lib/images";
+import { ld } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import MostSearched, { MOST_SEARCHED } from "@/components/MostSearched";
+
+export const metadata = { alternates: { canonical: "/" } };
 
 const MortalityMap = dynamic(() => import("@/components/MortalityMap"), {
   ssr: false,
@@ -47,10 +52,12 @@ function SectionHead({ id, title, href, label = "View All" }: { id?: string; tit
 
 export default function HomePage() {
   const [leftLead, rightLead] = getFeaturedStories();
-  const latest = stories.filter((s) => s !== leftLead && s !== rightLead);
+  const picked = new Set(MOST_SEARCHED.map((m) => m[0]));
+  const latest = stories.filter((s) => s !== leftLead && s !== rightLead && !picked.has(s.slug));
 
   return (
     <>
+      <JsonLd data={ld.site()} />
       <Navbar />
 
       <main>
@@ -109,6 +116,8 @@ export default function HomePage() {
           </div>
           <div className="hairline hairline-center" data-draw />
         </section>
+
+        <MostSearched />
 
         {/* Latest stories */}
         <section className="wrap pt-[76px] pb-[84px]" id="latest" aria-labelledby="latest-heading">

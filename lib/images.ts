@@ -49,6 +49,23 @@ export const ILLOS = {
   evRoad: D("ev-road", "Illustration of an electric bus, an electric car and electric scooters on a tree lined road"),
   neuralNet: D("neural-net", "Illustration of a glowing neural network of connected nodes"),
   dayAtHome: D("day-at-home", "Illustration of a home from sunrise to night: cooking, working, studying and sleeping"),
+  // Drawn for the most searched subjects, 24 December 2026
+  goldBars: D("gold-price-history-india", "Illustration of stacked gold bars and coins"),
+  silver: D("silver-price-history-india", "Illustration of silver bars, coins and an anklet"),
+  taxStairs: D("income-tax-slabs-2026-27", "Illustration of coloured steps with a rupee coin on the top one"),
+  savingsJar: D("ppf-sukanya-small-savings-interest-rates", "Illustration of a plant growing from a jar of coins"),
+  calculator: D("sip-and-emi-calculator", "Illustration of a calculator beside a growing stack of coins"),
+  phonePay: D("upi-transaction-limit", "Illustration of a phone sending a payment through a gate"),
+  economies: D("largest-economies-in-the-world", "Illustration of ten circles of different sizes like planets, with one in saffron"),
+  incomeSteps: D("per-capita-income-by-state", "Illustration of people standing on pillars of very different heights"),
+  crowd: D("population-of-indian-states", "Illustration of a crowd of people in bright clothes"),
+  statesMap: D("states-and-capitals-of-india", "Coloured map of India's states and union territories"),
+  rivers: D("longest-rivers-in-india", "Illustration of a river winding from snow peaks to the sea"),
+  peaks: D("highest-mountain-peaks-in-india", "Illustration of snow capped mountains at sunrise"),
+  haze: D("most-polluted-cities-in-india-aqi", "Illustration of a city skyline fading into brown haze"),
+  chatBubbles: D("chatgpt-gemini-claude-users-in-india", "Illustration of three chat bubbles above a phone"),
+  petrolPlug: D("petrol-price-vs-ev-running-cost", "Illustration of a petrol pump beside an electric charging post"),
+  eclipse: D("solar-eclipse-2-august-2027-india", "Illustration of a partly eclipsed sun above palm trees"),
 } as const;
 
 const STORY: Record<string, Illo> = {
@@ -70,6 +87,22 @@ const STORY: Record<string, Illo> = {
   "india-mobile-data-price-collapse": ILLOS.villageTower,
   "exoplanets-discovered-by-year": ILLOS.exoplanets,
   "history-of-the-universe": ILLOS.universe,
+  "gold-price-history-india": ILLOS.goldBars,
+  "silver-price-history-india": ILLOS.silver,
+  "income-tax-slabs-2026-27": ILLOS.taxStairs,
+  "ppf-sukanya-small-savings-interest-rates": ILLOS.savingsJar,
+  "sip-and-emi-calculator": ILLOS.calculator,
+  "upi-transaction-limit": ILLOS.phonePay,
+  "largest-economies-in-the-world": ILLOS.economies,
+  "per-capita-income-by-state": ILLOS.incomeSteps,
+  "population-of-indian-states": ILLOS.crowd,
+  "states-and-capitals-of-india": ILLOS.statesMap,
+  "longest-rivers-in-india": ILLOS.rivers,
+  "highest-mountain-peaks-in-india": ILLOS.peaks,
+  "most-polluted-cities-in-india-aqi": ILLOS.haze,
+  "chatgpt-gemini-claude-users-in-india": ILLOS.chatBubbles,
+  "petrol-price-vs-ev-running-cost": ILLOS.petrolPlug,
+  "solar-eclipse-2-august-2027-india": ILLOS.eclipse,
 };
 
 const DASHBOARD: Record<string, Illo> = {
