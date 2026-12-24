@@ -1,11 +1,11 @@
 import data from "@/data/monsoon-2026.json";
 import geo from "@/data/imd-subdivisions.json";
-import type { PanelTheme } from "./Panel";
+import { T } from "@/components/stage/themes";
 
-export const STORM: PanelTheme = { ground: "#15135c", ink: "#ffffff", soft: "#cdd0f7", mark: ["#ffb238", "#8adcf0", "#e8263c", "#3da5ff"] };
-export const MARIGOLD: PanelTheme = { ground: "#ffb51f", ink: "#1a1550", soft: "#43300a", mark: ["#15135c", "#e8263c", "#1438c8", "#ffffff"] };
-export const LAGOON: PanelTheme = { ground: "#7fe0d3", ink: "#0d2f45", soft: "#174a55", mark: ["#15135c", "#e8263c", "#1438c8", "#ffffff"] };
-export const PETAL: PanelTheme = { ground: "#ffd3df", ink: "#3a0f3f", soft: "#64345f", mark: ["#1438c8", "#e8263c", "#ff7a2f", "#15135c"] };
+export const STORM = T.storm;
+export const MARIGOLD = T.marigold;
+export const LAGOON = T.lagoon;
+export const PETAL = T.petal;
 
 // Diverging scale. Breaks at 20 match the IMD line between normal, deficient and excess.
 export const STEPS = [

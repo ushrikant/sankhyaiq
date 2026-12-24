@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import TipLayer from "./TipLayer";
 
 // One bold colour field per chart. Every panel carries its source and the SankhyaIQ mark,
 // so a screenshot of any one of them can travel alone.
@@ -57,7 +58,7 @@ export default function Panel({
       <p className={`relative font-plex text-[15px] leading-[23px] sm:text-base sm:leading-6 mt-3 ${deckClass}`} style={{ color: theme.soft }}>
         {deck}
       </p>
-      <div className="relative flex-1 mt-7">{children}</div>
+      <TipLayer className="flex-1 mt-7">{children}</TipLayer>
       <div className="relative mt-8 pt-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-t" style={{ borderColor: `${theme.ink}40` }}>
         <p className="font-plex text-[13px] leading-[19px] max-w-[78ch]" style={{ color: theme.soft }}>
           {note && <>{note} </>}

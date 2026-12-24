@@ -16,7 +16,7 @@ interface Props {
 }
 
 // Dashboards rebuilt in the full width colour panel design. The live graphic takes the place of the header illustration.
-const REVAMPED = new Set(["monsoon-tracker"]);
+const REVAMPED = new Set(dashboards.map((d) => d.slug));
 
 export const dynamicParams = false;
 

@@ -1,161 +1,139 @@
 import raw from "@/data/ev-registrations.json";
-import Figure from "@/components/charts/Figure";
-import BarChart from "@/components/charts/BarChart";
-import { AXIS_TEXT, GRID, INK, SERIES, fmt, niceMax, niceTicks } from "@/components/charts/theme";
-import Kpis from "./Kpis";
-import DataTable from "./DataTable";
-import Tabs from "./Tabs";
+import Panel from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { Field, Grid, Keys, MON, MONTH, Mid, Name, Numbers, Small, fmt } from "@/components/stage/kit";
 
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-// Complete months in 2026. October is only partly counted at the time of checking.
-const FULL_2026 = 9;
-
-const GROUPS: { name: string; match: (c: string) => boolean }[] = [
-  { name: "Two wheelers", match: (c) => c.startsWith("TWO WHEELER") },
-  { name: "Three wheelers", match: (c) => c.startsWith("THREE WHEELER") },
-  { name: "Cars and light vehicles", match: (c) => ["LIGHT MOTOR VEHICLE", "LIGHT PASSENGER VEHICLE", "FOUR WHEELER (INVALID CARRIAGE)"].includes(c) },
-  { name: "Goods vehicles", match: (c) => ["LIGHT GOODS VEHICLE", "MEDIUM GOODS VEHICLE", "HEAVY GOODS VEHICLE"].includes(c) },
-  { name: "Buses", match: (c) => ["HEAVY PASSENGER VEHICLE", "MEDIUM PASSENGER VEHICLE"].includes(c) },
+// Complete months in 2026. October was only partly counted at the time of checking.
+const FULL = 9;
+const GROUPS: { name: string; c: string; match: (c: string) => boolean }[] = [
+  { name: "Two wheelers", c: "#1438c8", match: (c) => c.startsWith("TWO WHEELER") },
+  { name: "Three wheelers", c: "#e8263c", match: (c) => c.startsWith("THREE WHEELER") },
+  { name: "Cars and light vehicles", c: "#15135c", match: (c) => ["LIGHT MOTOR VEHICLE", "LIGHT PASSENGER VEHICLE", "FOUR WHEELER (INVALID CARRIAGE)"].includes(c) },
+  { name: "Goods vehicles", c: "#0c7a5b", match: (c) => ["LIGHT GOODS VEHICLE", "MEDIUM GOODS VEHICLE", "HEAVY GOODS VEHICLE"].includes(c) },
+  { name: "Buses", c: "#6a2be0", match: (c) => ["HEAVY PASSENGER VEHICLE", "MEDIUM PASSENGER VEHICLE"].includes(c) },
 ];
-
-type YearData = Record<string, number[]>;
-const data = raw.data as Record<string, YearData>;
-
+const data = raw.data as Record<string, Record<string, number[]>>;
 function monthly(year: string, group?: string): number[] {
-  const rows = data[year];
-  const n = year === "2025" ? 12 : 10;
-  const out = Array(n).fill(0);
-  for (const [cat, vals] of Object.entries(rows)) {
-    const g = GROUPS.find((x) => x.match(cat));
-    const name = g ? g.name : "Other";
+  const out = Array(year === "2025" ? 12 : 10).fill(0) as number[];
+  for (const [cat, vals] of Object.entries(data[year])) {
+    const name = GROUPS.find((g) => g.match(cat))?.name ?? "Other";
     if (group && name !== group) continue;
     vals.forEach((v, i) => (out[i] += v));
   }
   return out;
 }
 const sum = (a: number[], n = a.length) => a.slice(0, n).reduce((x, y) => x + y, 0);
-const pct = (a: number, b: number) => `${a >= b ? "Up" : "Down"} ${fmt(Math.abs((a / b - 1) * 100), 0)}%`;
+const lakh = (v: number) => `${fmt(v / 100000, 2)} lakh`;
+const SRC = "Vahan dashboard, Ministry of Road Transport and Highways.";
+const WHEEL = "M10 0a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 3.200a6.800 6.800 0 1 1 0 13.600 6.800 6.800 0 0 1 0-13.600Zm0 4.300a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5Z";
 
-// Two years side by side, one pair of columns per month.
-function PairedColumns({ a, b }: { a: number[]; b: number[] }) {
-  const W = 680;
-  const H = 340;
-  const PAD = { l: 62, r: 12, t: 20, b: 34 };
-  const plotW = W - PAD.l - PAD.r;
-  const plotH = H - PAD.t - PAD.b;
-  const vmax = niceMax(Math.max(...a, ...b));
-  const ticks = niceTicks(0, vmax, 5);
-  const slot = plotW / 12;
-  const colW = Math.min(14, slot * 0.38);
-  const ys = (v: number) => PAD.t + plotH - (v / vmax) * plotH;
-  const bar = (x: number, v: number, fill: string, label: string) => {
-    if (v == null) return null;
-    const h = Math.max(1.5, (v / vmax) * plotH);
-    return (
-      <g key={label}>
-        <title>{label}</title>
-        <rect x={x} y={PAD.t + plotH - h} width={colW} height={h} rx={2.5} fill={fill} />
-      </g>
-    );
-  };
+function Battery({ i, a, b, max }: { i: number; a: number; b?: number; max: number }) {
+  const h = (v: number) => (v / max) * 100;
+  const up = b ? (b / a - 1) * 100 : 0;
   return (
-    <div>
-      <div className="flex gap-5 mb-3 font-plex text-xs text-muted">
-        <span className="inline-flex items-center gap-2"><i className="inline-block w-3 h-3 rounded-sm" style={{ background: "#b8c4cc" }} />2025</span>
-        <span className="inline-flex items-center gap-2"><i className="inline-block w-3 h-3 rounded-sm" style={{ background: SERIES[0] }} />2026</span>
+    <div data-tip={b ? `${lakh(b)}|${MONTH[i]} 2026|${lakh(a)} in 2025` : `${lakh(a)}|${MONTH[i]} 2025|2026 is not complete`}>
+      <div className="mx-auto w-[38%] h-[9px] rounded-t-[4px] bg-[#0b2350]" />
+      <div className="relative h-[190px] lg:h-[300px] rounded-[10px] border-[4px] border-[#0b2350] overflow-hidden bg-white/35">
+        <div className="absolute inset-x-0 bottom-0 bg-white" style={{ height: `${h(a)}%` }} />
+        {b && <div className="absolute inset-x-0 bottom-0 bg-[#0c9a6b]" style={{ height: `${h(b)}%` }} />}
+        <div className="absolute inset-x-0 border-t-[3px] border-dashed border-[#0b2350]" style={{ bottom: `${h(a)}%` }} />
+        {b && <svg viewBox="0 0 24 36" className="absolute left-1/2 -translate-x-1/2 bottom-4 w-6" aria-hidden><path d="M14 0 1 21h9L8 36l15-22h-9Z" fill="#ffe14d" /></svg>}
       </div>
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label="Monthly electric vehicle registrations, 2025 and 2026">
-        {ticks.map((t) => (
-          <g key={t}>
-            <line x1={PAD.l} x2={W - PAD.r} y1={ys(t)} y2={ys(t)} stroke={GRID} />
-            <text x={PAD.l - 8} y={ys(t)} textAnchor="end" dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily="var(--font-ibm-plex-sans)">{t === 0 ? "0" : `${fmt(t / 100000, 1)} lakh`}</text>
-          </g>
-        ))}
-        {MONTHS.map((m, i) => {
-          const cx = PAD.l + slot * i + slot / 2;
-          return (
-            <g key={m}>
-              {bar(cx - colW - 1, a[i], "#b8c4cc", `${m} 2025: ${fmt(a[i])}`)}
-              {i < FULL_2026 && bar(cx + 1, b[i], SERIES[0], `${m} 2026: ${fmt(b[i])}`)}
-              <text x={cx} y={H - 12} textAnchor="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily="var(--font-ibm-plex-sans)">{m}</text>
-            </g>
-          );
-        })}
-        <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + plotH} y2={PAD.t + plotH} stroke="#cfd8dc" />
-        <text x={PAD.l + slot * (FULL_2026 - 1) + slot / 2 + colW + 6} y={ys(b[FULL_2026 - 1]) - 6} fontSize={11.5} fontWeight={600} fill={INK} textAnchor="middle" fontFamily="var(--font-ibm-plex-sans)">{fmt(b[FULL_2026 - 1])}</text>
-      </svg>
+      <p className="font-playfair text-center text-[24px] leading-[28px] mt-1.5">{b ? `+${fmt(up, 0)}%` : <span className="text-[18px]">2025</span>}</p>
+      <Name className="text-center">{MON[i]}</Name>
     </div>
   );
 }
 
 export default function EvTracker() {
-  const a = monthly("2025");
-  const b = monthly("2026");
-  const ytd25 = sum(a, FULL_2026);
-  const ytd26 = sum(b, FULL_2026);
-  const sep25 = a[FULL_2026 - 1];
-  const sep26 = b[FULL_2026 - 1];
-  const g = [...GROUPS.map((x) => x.name), "Other"];
-  const byGroup26 = g.map((n) => ({ n, v26: sum(monthly("2026", n), FULL_2026), v25: sum(monthly("2025", n), FULL_2026) }));
-  const twoW = byGroup26.find((x) => x.n === "Two wheelers")!;
-  const threeW = byGroup26.find((x) => x.n === "Three wheelers")!;
-  const cars = byGroup26.find((x) => x.n === "Cars and light vehicles")!;
-  const bars = byGroup26.filter((x) => x.v26 > 0).sort((x, y) => y.v26 - x.v26);
-
+  const a = monthly("2025"), b = monthly("2026");
+  const t25 = sum(a, FULL), t26 = sum(b, FULL);
+  const max = Math.max(...a, ...b.slice(0, FULL)) * 1.06;
+  const G = GROUPS.map((g) => ({ ...g, v26: sum(monthly("2026", g.name), FULL), v25: sum(monthly("2025", g.name), FULL) }));
+  const raw100 = G.map((g) => (g.v26 / t26) * 100);
+  const w = raw100.map(Math.floor);
+  raw100.map((v, i) => ({ i, r: v % 1 })).sort((x, y) => y.r - x.r).slice(0, 100 - w.reduce((x, y) => x + y, 0)).forEach((o) => (w[o.i] += 1));
+  const wheels = G.flatMap((g, i) => Array(w[i]).fill(i) as number[]);
+  const grow = [...G].sort((x, y) => y.v26 / y.v25 - x.v26 / x.v25);
+  const best = b.slice(0, FULL).reduce((m, v, i) => (v / a[i] > b[m] / a[m] ? i : m), 0);
   return (
-    <>
-      <Kpis
-        accent="#2e7d32"
-        items={[
-          { value: fmt(ytd26), label: "Electric vehicles registered, Jan to Sep 2026", delta: `${pct(ytd26, ytd25)} on Jan to Sep 2025`, tone: "good" },
-          { value: fmt(sep26), label: "Registered in September 2026", delta: `${pct(sep26, sep25)} on September 2025`, tone: "good" },
-          { value: `${fmt((twoW.v26 / ytd26) * 100, 0)}%`, label: `Two wheelers, ${fmt(twoW.v26)} in Jan to Sep 2026`, delta: `${pct(twoW.v26, twoW.v25)} on 2025`, tone: "good" },
-          { value: fmt(cars.v26), label: "Electric cars and light vehicles, Jan to Sep 2026", delta: `${pct(cars.v26, cars.v25)} on 2025`, tone: "good" },
-        ]}
-      />
-      <Tabs
-        accent="#2e7d32"
-        tabs={[
-          {
-            label: "Month by month",
-            content: (
-              <Figure
-                title="Electric registrations are running well ahead of last year"
-                subtitle="All electric vehicles registered each month, 2025 against 2026. October 2026 is not shown as the month is not complete."
-                source="Vahan dashboard, Ministry of Road Transport and Highways"
-                note="Fuel types counted: ELECTRIC(BOV) and PURE EV. All vehicle categories, all states shown by the portal."
-              >
-                <PairedColumns a={a} b={b} />
-              </Figure>
-            ),
-          },
-          {
-            label: "By vehicle type",
-            content: (
-              <Figure
-                title="Two wheelers are most of the electric fleet being added"
-                subtitle="Electric registrations by vehicle type, January to September 2026"
-                source="Vahan dashboard, Ministry of Road Transport and Highways"
-                note={`Three wheelers: ${fmt(threeW.v26)} registered, ${pct(threeW.v26, threeW.v25).toLowerCase()} on the same months of 2025. Groups are built from Vahan vehicle categories.`}
-              >
-                <BarChart data={bars.map((x) => ({ label: x.n, value: x.v26, highlight: true }))} />
-              </Figure>
-            ),
-          },
-        ]}
-      />
-      <DataTable
-        columns={["Month", "2025 total", "2026 total", "2026 two wheelers", "2026 three wheelers", "2026 cars and light"]}
-        rows={MONTHS.map((m, i) => [
-          m + (i === 9 ? " (to 5 Oct)" : ""),
-          a[i],
-          i < b.length ? b[i] : "",
-          i < b.length ? monthly("2026", "Two wheelers")[i] : "",
-          i < b.length ? monthly("2026", "Three wheelers")[i] : "",
-          i < b.length ? monthly("2026", "Cars and light vehicles")[i] : "",
-        ])}
-        caption="Registrations in each month. Registration data can be revised as late entries come in."
-      />
-    </>
+    <Grid>
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[34ch]"
+        theme={T.sky}
+        title={`Every month of 2026 charged past 2025. ${MONTH[best]} was up ${fmt((b[best] / a[best] - 1) * 100, 0)}%`}
+        deck="Electric vehicles registered each month. Green is 2026. The dashed line marks the same month of 2025."
+        source={SRC}
+        note="All electric vehicle types in all states shown by the portal. Fuel types counted are ELECTRIC(BOV) and PURE EV. October 2026 is left out because the month was not complete when checked."
+      >
+        <div className="grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-12 gap-x-3 gap-y-7">
+          {a.map((v, i) => <Battery key={i} i={i} a={v} b={i < FULL ? b[i] : undefined} max={max} />)}
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={T.marigold}
+        title={`${w[0] + w[1]} of every 100 new EVs have two or three wheels`}
+        deck="Each wheel is one vehicle in a hundred. Registrations from January to September 2026."
+        source={SRC}
+        note="Groups are built from Vahan vehicle categories. Buses are too few to fill a wheel."
+      >
+        <Field n={100} cols={20} d={WHEEL} gw={20} gh={20} pad={1.2} className="w-full h-auto hidden sm:block" label={G.map((g, i) => `${g.name} ${w[i]}`).join(", ")} fill={(i) => G[wheels[i]].c} tip={(i) => `${w[wheels[i]]} in 100|${G[wheels[i]].name}|${fmt(G[wheels[i]].v26)} registered`} />
+        <Field n={100} cols={10} d={WHEEL} gw={20} gh={20} pad={1.2} className="w-full h-auto sm:hidden" label="100 wheels by vehicle type" fill={(i) => G[wheels[i]].c} />
+        <Keys className="mt-6" items={G.filter((_, i) => w[i] > 0).map((g) => ({ c: g.c, t: <>{g.name} <b className="font-semibold">{w[G.indexOf(g)]}</b></> }))} />
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={T.forest}
+        title={`${fmt(t26 / 100000, 1)} lakh in nine months`}
+        deck={`Up ${fmt((t26 / t25 - 1) * 100, 0)}% on the same months of 2025, when ${lakh(t25)} were registered.`}
+        source={SRC}
+      >
+        <div className="flex items-end gap-6 h-[230px]">
+          {([[t25, "2025", "#2e6c57"], [t26, "2026", "#d6f36a"]] as [number, string, string][]).map(([v, l, c]) => (
+            <div key={l} className="flex-1">
+              <Mid className="!text-[34px]">{fmt(v / 100000, 1)}</Mid>
+              <div className="rounded-t-[10px] mt-2" style={{ height: (v / t26) * 165, background: c }} />
+              <Name className="mt-2">{l}, to September</Name>
+            </div>
+          ))}
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[34ch]"
+        theme={T.lilac}
+        title={`${grow[0].name} are growing fastest, up ${fmt((grow[0].v26 / grow[0].v25 - 1) * 100, 0)}%`}
+        deck="Registrations from January to September. The pale circle is 2025 and the ring around it is what 2026 added. Circle area follows the number within each type."
+        source={SRC}
+        note="Circles are drawn to scale inside each type, not across types. The number under each name gives the size."
+      >
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+          {grow.map((g) => {
+            const k = g.v26 / g.v25;
+            const r25 = k >= 1 ? 48 / Math.sqrt(k) : 48, r26 = k >= 1 ? 48 : 48 * Math.sqrt(k);
+            return (
+              <div key={g.name} data-tip={`${fmt(g.v26)}|${g.name}, 2026|${fmt(g.v25)} in 2025`}>
+                <svg viewBox="0 0 100 100" className="w-full max-w-[180px] h-auto" aria-hidden><circle cx="50" cy="50" r={r26} fill="#6a2be0" />{k >= 1 ? <circle cx="50" cy="50" r={r25} fill="#fff" /> : <circle cx="50" cy="50" r={r25} fill="none" stroke="#fff" strokeWidth={3} />}<text x="50" y={r25 < 36 && k >= 1 ? 56 : 58} textAnchor="middle" fontSize={r25 < 36 && k >= 1 ? 19 : 24} fill={k >= 1 ? "#2a1260" : "#fff"} style={{ fontFamily: "var(--font-playfair)" }}>{k >= 1 ? "+" : "−"}{fmt(Math.abs(k - 1) * 100, 0)}%</text></svg>
+                <Name className="mt-2">{g.name}</Name>
+                <Small>{fmt(g.v26)} in 2026</Small>
+              </div>
+            );
+          })}
+        </div>
+      </Panel>
+
+      <div className="lg:col-span-12 pt-4">
+        <Numbers
+          note="Registrations in each month. Figures can be revised as late entries come in."
+          columns={["Month", "2025", "2026", "Two wheelers, 2026", "Three wheelers, 2026", "Cars and light, 2026"]}
+          rows={MON.map((m, i) => [`${m}${i === 9 ? " (2026 to 5 Oct)" : ""}`, a[i], b[i] ?? "", ...GROUPS.slice(0, 3).map((g) => monthly("2026", g.name)[i] ?? "")])}
+        />
+      </div>
+    </Grid>
   );
 }

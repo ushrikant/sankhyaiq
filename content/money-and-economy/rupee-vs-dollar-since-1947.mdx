@@ -1,25 +1,8 @@
-import fx from "@/data/rupee-dollar.json";
-
 At independence a US dollar cost Rs 3.31. In 2025 it cost Rs 87.15 on average. That is a fall of about 96% in the rupee's dollar value over 78 years.
 
 A popular myth says one rupee equalled one dollar in 1947. It did not. The rupee was then tied to the British pound. The official rate worked out to Rs 3.31 per dollar.
 
-<Figure
-  title="Rupees per US dollar, 1947 to 2025"
-  subtitle="Official fixed rates to 1971, then annual average rates from 1973"
-  source="Official parities from historical records; 1973 to 2025 annual averages from the US Federal Reserve H.10 series"
-  note="Until the early 1970s the rupee was pegged to sterling, so the line moves in steps. From 1975 it was linked to a basket of currencies. From 1993 the market set the rate."
->
-  <LineChart
-    digits={2}
-    yPrefix="Rs "
-    markers={[{ x: 1966, label: "1966" }, { x: 1991, label: "1991" }, { x: 2008, label: "2008" }]}
-    series={[
-      { name: "Fixed rate", points: [[1947, 3.31], [1949, 3.31], [1949, 4.76], [1966, 4.76], [1966, 7.5], [1971, 7.5]], color: "#8e5a9e", hideEndLabel: true },
-      { name: "Market rate", points: fx, color: "#1565c0" },
-    ]}
-  />
-</Figure>
+<RupeeRise />
 
 ## Three big moves
 
@@ -27,13 +10,7 @@ A popular myth says one rupee equalled one dollar in 1947. It did not. The rupee
 2. **1991: the crisis.** India ran short of foreign exchange to pay for imports. The rupee was devalued in July 1991 and later allowed to float. The annual average went from Rs 17.49 in 1990 to Rs 31.29 in 1993.
 3. **2008 onwards: the long slide.** The rupee averaged Rs 41.18 in 2007. It crossed Rs 50 in 2012, Rs 60 in 2014, Rs 70 in 2019 and Rs 80 in 2023. It averaged Rs 87.15 in 2025.
 
-<StatGrid
-  stats={[
-    { value: "Rs 3.31", label: "Per dollar in 1947" },
-    { value: "Rs 17.49", label: "Annual average, 1990" },
-    { value: "Rs 87.15", label: "Annual average, 2025" },
-  ]}
-/>
+<CoinStacks />
 
 ## Is a weaker rupee bad?
 

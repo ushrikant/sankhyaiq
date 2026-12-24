@@ -1,207 +1,158 @@
 import data from "@/data/jobs-pulse.json";
-import Figure from "@/components/charts/Figure";
-import Kpis from "./Kpis";
-import DataTable from "./DataTable";
-import Tabs from "./Tabs";
-import { AXIS_TEXT, GRID, INK, SERIES, fmt, niceTicks } from "@/components/charts/theme";
+import Panel from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { At, Bands, Big, Field, Grid, Keys, Mid, Name, Numbers, PERSON, Plot, Small, Stroke, area, fmt, line, mLong, mShort, scale } from "@/components/stage/kit";
 
-type Month = (typeof data.months)[number];
-type Key = Exclude<keyof Month, "m">;
+const M = data.months;
+const n = M.length;
+const now = M[n - 1];
+const ago = M[n - 13];
+const p1 = (v: number) => `${fmt(v, 1)}%`;
+const SRC = "PIB and MoSPI, Periodic Labour Force Survey monthly bulletins, current weekly status, ages 15 and above.";
+const LATE = `${mLong(now.m)} comes from press reports of the release.`;
+const working = Math.round(now.wpr);
+const inForce = Math.round(now.lfpr);
+const women = Math.round(now.lfpr_female);
+const x = scale(0, n - 1, 3, 97);
+type K = Exclude<keyof (typeof M)[number], "m">;
 
-const MONTHS = data.months as Month[];
-const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const GREEN = SERIES[0];
-const BLUE = SERIES[1];
-const ORANGE = SERIES[2];
-const PURPLE = SERIES[3];
+const Months = ({ every = 4, at = x }: { every?: number; at?: (v: number) => number }) => (
+  <>
+    {M.map((m, i) => (i % every === 0 ? <At key={m.m} x={at(i)} y={100} className={`${i ? "-translate-x-1/2" : ""} ${i === every ? "hidden sm:block" : ""} pt-2 font-plex text-[13px] whitespace-nowrap`}>{mShort(m.m)}</At> : null))}
+  </>
+);
 
-// "2026-08" becomes "Aug 2026" (long) or "Aug 26" (short axis label).
-const long = (m: string) => `${MON[Number(m.slice(5)) - 1]} ${m.slice(0, 4)}`;
-const short = (m: string) => `${MON[Number(m.slice(5)) - 1]} ${m.slice(2, 4)}`;
-const pct = (n: number) => `${fmt(n, 1)}%`;
-
-interface Line {
-  name: string;
-  key: Key;
-  color: string;
-}
-
-// Line chart over months. The last month is secondary data, so its segment is dashed and its marker is hollow.
-function MonthLines({ lines, label }: { lines: Line[]; label: string }) {
-  const W = 680;
-  const H = 340;
-  const PAD = { l: 54, r: 70, t: 16, b: 34 };
-  const plotW = W - PAD.l - PAD.r;
-  const plotH = H - PAD.t - PAD.b;
-  const n = MONTHS.length;
-  const vals = lines.flatMap((l) => MONTHS.map((m) => m[l.key]));
-  const lo = Math.floor(Math.min(...vals) - 0.5);
-  const hi = Math.ceil(Math.max(...vals) + 0.5);
-  const ticks = niceTicks(lo, hi, 5);
-  const bottom = Math.min(lo, ticks[0]);
-  const top = Math.max(hi, ticks[ticks.length - 1]);
-  const xs = (i: number) => PAD.l + (i / (n - 1)) * plotW;
-  const ys = (v: number) => PAD.t + plotH - ((v - bottom) / (top - bottom)) * plotH;
-  const step = ticks.length > 1 ? ticks[1] - ticks[0] : 1;
-
-  // Spread end labels so they do not collide.
-  const ends = lines
-    .map((l) => ({ l, y: ys(MONTHS[n - 1][l.key]) }))
-    .sort((a, b) => a.y - b.y);
-  for (let k = 1; k < ends.length; k++) {
-    if (ends[k].y - ends[k - 1].y < 15) ends[k].y = ends[k - 1].y + 15;
-  }
-
+const gx = scale(0, n - 1, 1, 86);
+function Gap({ a, b, ca, cb, na, nb, lo, hi, ink, label }: { a: K; b: K; ca: string; cb: string; na: string; nb: string; lo: number; hi: number; ink: string; label: string }) {
+  const y = scale(lo, hi, 96, 4);
+  const pa = M.map((m, i) => [gx(i), y(m[a])] as [number, number]);
+  const pb = M.map((m, i) => [gx(i), y(m[b])] as [number, number]);
+  let ea = pa[n - 1][1], eb = pb[n - 1][1];
+  if (eb - ea < 12) { const c = (ea + eb) / 2; ea = c - 6; eb = c + 6; }
   return (
-    <div>
-      <div className="flex flex-wrap gap-x-5 gap-y-1 mb-3">
-        {lines.map((l) => (
-          <span key={l.key} className="inline-flex items-center gap-2 font-plex text-xs text-muted">
-            <svg width="18" height="8" aria-hidden>
-              <line x1="1" x2="17" y1="4" y2="4" stroke={l.color} strokeWidth="2.5" strokeLinecap="round" />
-            </svg>
-            {l.name}
-          </span>
-        ))}
-      </div>
-      <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label={label}>
-        {ticks.map((t) => (
-          <g key={`y${t}`}>
-            <line x1={PAD.l} x2={W - PAD.r} y1={ys(t)} y2={ys(t)} stroke={GRID} strokeWidth={1} />
-            <text x={PAD.l - 8} y={ys(t)} textAnchor="end" dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily="var(--font-ibm-plex-sans)">
-              {fmt(t, step < 1 ? 1 : 0)}%
-            </text>
-          </g>
-        ))}
-        {MONTHS.map((m, i) =>
-          i % 2 === 0 ? (
-            <text key={m.m} x={xs(i)} y={H - 10} textAnchor="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily="var(--font-ibm-plex-sans)">
-              {short(m.m)}
-            </text>
-          ) : null
-        )}
-        {lines.map((l) => {
-          const solid = MONTHS.slice(0, n - 1).map((m, i) => `${i ? "L" : "M"}${xs(i).toFixed(1)},${ys(m[l.key]).toFixed(1)}`).join("");
-          const tail = `M${xs(n - 2).toFixed(1)},${ys(MONTHS[n - 2][l.key]).toFixed(1)}L${xs(n - 1).toFixed(1)},${ys(MONTHS[n - 1][l.key]).toFixed(1)}`;
-          return (
-            <g key={l.key}>
-              <path d={solid} fill="none" stroke={l.color} strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" />
-              <path d={tail} fill="none" stroke={l.color} strokeWidth={2} strokeLinecap="round" strokeDasharray="4 3" />
-              {MONTHS.map((m, i) => (
-                <circle key={m.m} cx={xs(i)} cy={ys(m[l.key])} r={6} fill="transparent">
-                  <title>{`${l.name}, ${long(m.m)}: ${pct(m[l.key])}${i === n - 1 ? " (press reports)" : ""}`}</title>
-                </circle>
-              ))}
-              <circle cx={xs(n - 1)} cy={ys(MONTHS[n - 1][l.key])} r={4.5} fill="#fff" stroke={l.color} strokeWidth={2} />
-            </g>
-          );
-        })}
-        {ends.map(({ l, y }) => (
-          <text key={`e${l.key}`} x={xs(n - 1) + 10} y={y} dominantBaseline="middle" fontSize={12} fill={INK} fontFamily="var(--font-ibm-plex-sans)">
-            {pct(MONTHS[n - 1][l.key])}
-          </text>
-        ))}
-      </svg>
-    </div>
+    <>
+    <Keys className="mb-5" items={[{ c: ca, t: na }, { c: cb, t: nb }]} />
+    <Plot
+      className="h-[260px] sm:h-[360px] mb-8"
+      label={label}
+      svg={
+        <>
+          <path d={`${line(pa)}${line([...pb].reverse()).replace("M", "L")}Z`} fill={ink} fillOpacity={0.14} />
+          {pa.map((p, i) => <path key={i} d={`M${p[0]} ${p[1]}V${pb[i][1]}`} stroke={ink} strokeOpacity={0.35} strokeWidth={1.5} vectorEffect="non-scaling-stroke" />)}
+          <Stroke d={line(pa)} c={ca} w={5} />
+          <Stroke d={line(pb)} c={cb} w={5} />
+        </>
+      }
+    >
+      <At x={88} y={ea} className="-translate-y-1/2 font-playfair text-[24px] sm:text-[32px] leading-[30px]">{p1(now[a])}</At>
+      <At x={88} y={eb} className="-translate-y-1/2 font-playfair text-[24px] sm:text-[32px] leading-[30px]">{p1(now[b])}</At>
+      <Bands colour={ink} items={M.map((m, i) => ({ x: gx(i), tip: `${mLong(m.m)}|${na} ${p1(m[a])}|${nb} ${p1(m[b])}` }))} />
+      <Months at={gx} />
+    </Plot>
+    </>
   );
 }
 
-// Change in percentage points, with a tone. "up" is good for participation and bad for unemployment.
-function change(now: number, then: number, versus: string, higherIsGood: boolean) {
-  const d = Math.round((now - then) * 10) / 10;
-  if (d === 0) return { delta: `Unchanged vs ${versus}`, tone: "flat" as const };
-  const word = d > 0 ? "Up" : "Down";
-  const good = d > 0 === higherIsGood;
-  return { delta: `${word} ${fmt(Math.abs(d), 1)} pts vs ${versus}`, tone: (good ? "good" : "bad") as "good" | "bad" };
-}
-
 export default function JobsPulse() {
-  const last = MONTHS[MONTHS.length - 1];
-  const yearAgo = MONTHS[MONTHS.length - 13];
-  const latest = long(last.m);
-  const prior = long(yearAgo.m);
-  const kpi = (key: Key, label: string, higherIsGood: boolean) => ({
-    value: pct(last[key]),
-    label: `${label}, ${latest}`,
-    ...change(last[key], yearAgo[key], prior, higherIsGood),
-  });
-
-  const first = long(MONTHS[0].m);
-  const subtitle = (what: string) => `${what}, persons aged 15 years and above, ${first} to ${latest}.`;
-  const source = "PIB and MoSPI, Periodic Labour Force Survey monthly bulletins (current weekly status)";
-  const note = `${latest} comes from press reports of the PIB and MoSPI release (secondary source). It is shown dashed with a hollow marker. The male and female unemployment rates for ${latest} appear in one report only. Earlier months may be revised in the ${latest} bulletin.`;
-
-  const views = [
-    {
-      label: "Unemployment rate",
-      content: (
-        <Figure title="Rural unemployment swings more than urban" subtitle={subtitle("Unemployment rate, overall, rural and urban")} source={source} note={note}>
-          <MonthLines
-            label="Monthly unemployment rate, overall, rural and urban"
-            lines={[
-              { name: "Overall", key: "ur", color: BLUE },
-              { name: "Rural", key: "ur_rural", color: GREEN },
-              { name: "Urban", key: "ur_urban", color: ORANGE },
-            ]}
-          />
-        </Figure>
-      ),
-    },
-    {
-      label: "Participation",
-      content: (
-        <Figure title="Participation dipped in mid 2026 and has recovered" subtitle={subtitle("Labour force participation rate, overall, rural, urban and female")} source={source} note={note}>
-          <MonthLines
-            label="Monthly labour force participation rate, overall, rural, urban and female"
-            lines={[
-              { name: "Overall", key: "lfpr", color: BLUE },
-              { name: "Rural", key: "lfpr_rural", color: GREEN },
-              { name: "Urban", key: "lfpr_urban", color: ORANGE },
-              { name: "Female", key: "lfpr_female", color: PURPLE },
-            ]}
-          />
-        </Figure>
-      ),
-    },
-    {
-      label: "Gender",
-      content: (
-        <Figure title="Female unemployment runs above male in most months" subtitle={subtitle("Unemployment rate, male and female")} source={source} note={note}>
-          <MonthLines
-            label="Monthly unemployment rate, male and female"
-            lines={[
-              { name: "Male", key: "ur_male", color: BLUE },
-              { name: "Female", key: "ur_female", color: PURPLE },
-            ]}
-          />
-        </Figure>
-      ),
-    },
-  ];
-
+  const yW = scale(32, 36, 92, 8);
+  const w = M.map((m, i) => [x(i), yW(m.lfpr_female)] as [number, number]);
+  const lowest = M.reduce((a, b) => (b.lfpr < a.lfpr ? b : a));
   return (
-    <>
-      <Kpis
-        accent="#1565c0"
-        items={[
-          kpi("ur", "Unemployment rate", false),
-          kpi("lfpr", "Labour force participation rate", true),
-          kpi("lfpr_female", "Female participation rate", true),
-          kpi("wpr", "Worker population ratio", true),
-        ]}
-      />
-      <Tabs tabs={views} />
-      <DataTable
-        summary="View all months as a table"
-        columns={["Month", "Unemployment", "UR rural", "UR urban", "UR male", "UR female", "Participation", "LFPR rural", "LFPR urban", "LFPR female", "Worker ratio"]}
-        rows={MONTHS.map((m, i) => [
-          i === MONTHS.length - 1 ? `${long(m.m)} (press reports)` : long(m.m),
-          pct(m.ur), pct(m.ur_rural), pct(m.ur_urban), pct(m.ur_male), pct(m.ur_female),
-          pct(m.lfpr), pct(m.lfpr_rural), pct(m.lfpr_urban), pct(m.lfpr_female), pct(m.wpr),
-        ])}
-        caption="UR is unemployment rate. LFPR is labour force participation rate. All figures are percentages of persons aged 15 years and above."
-        open
-      />
-    </>
+    <Grid>
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[34ch]"
+        theme={T.forest}
+        title={`Of every 100 Indians aged 15 and above, ${working} are at work and ${inForce - working} are looking`}
+        deck={`${mLong(now.m)}. One figure stands for one person in a hundred. Everyone else is outside the labour force: studying, running a home, retired or not seeking work.`}
+        source={SRC}
+        note={`${LATE} Shares are rounded to whole people. The rates are ${p1(now.wpr)} at work and ${p1(now.lfpr)} in the labour force.`}
+      >
+        <div className="grid lg:grid-cols-[minmax(0,1fr)_250px] gap-8">
+          <div>
+            <Field n={100} cols={25} d={PERSON} gw={20} gh={34} pad={1.25} className="w-full h-auto hidden sm:block" label={`${working} working, ${inForce - working} looking for work, ${100 - inForce} outside the labour force`} fill={(i) => (i < working ? "#d6f36a" : i < inForce ? "#ff7a5c" : "#2e6c57")} tip={(i) => (i < working ? `${working} in 100|At work` : i < inForce ? `${inForce - working} in 100|Looking for work` : `${100 - inForce} in 100|Outside the labour force`)} />
+            <Field n={100} cols={10} d={PERSON} gw={20} gh={34} pad={1.2} className="w-full h-auto sm:hidden" label={`${working} working, ${inForce - working} looking for work, ${100 - inForce} outside the labour force`} fill={(i) => (i < working ? "#d6f36a" : i < inForce ? "#ff7a5c" : "#2e6c57")} />
+            <Keys className="mt-6" items={[{ c: "#d6f36a", t: `${working} at work` }, { c: "#ff7a5c", t: `${inForce - working} looking for work` }, { c: "#2e6c57", t: `${100 - inForce} outside the labour force` }]} />
+          </div>
+          <div>
+            <Big c="#ff7a5c" className="!text-[96px] !leading-[84px]">{p1(now.ur)}</Big>
+            <p className="font-playfair text-[26px] leading-[29px] mt-3">unemployment rate</p>
+            <p className="font-plex text-[15px] leading-[23px] mt-2 text-[#c2e6d3]">The rate is the share of the labour force without work. It was {p1(ago.ur)} in {mLong(ago.m)}.</p>
+          </div>
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={T.marigold}
+        title="Urban joblessness stays above rural"
+        deck="Unemployment rate by month. The shaded gap is the difference between town and village."
+        source={SRC}
+        note={`${LATE} The scale starts at 3%.`}
+      >
+        <Gap a="ur_urban" b="ur_rural" ca="#e8263c" cb="#1438c8" na="Urban" nb="Rural" lo={3} hi={8} ink="#1a1550" label="Urban and rural unemployment by month" />
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={T.lilac}
+        title={`${women} in 100 women are in the labour force`}
+        deck={`Up from ${p1(ago.lfpr_female)} in ${mLong(ago.m)}. The overall figure for men and women is ${p1(now.lfpr)}.`}
+        source={SRC}
+        note={LATE}
+      >
+        <Field n={100} cols={20} d={PERSON} gw={20} gh={34} pad={1.18} label={`${women} of 100 women in the labour force`} fill={(i) => (i < women ? "#6a2be0" : "#ffffff")} tip={(i) => (i < women ? `${women} in 100|Women in the labour force` : `${100 - women} in 100|Women outside it`)} />
+        <Plot
+          className="h-[130px] mt-7 mb-7"
+          label="Female participation by month"
+          svg={<><path d={area(w)} fill="#6a2be0" fillOpacity={0.22} /><Stroke d={line(w)} c="#6a2be0" w={4} /></>}
+        >
+          <Bands colour="#2a1260" items={M.map((m, i) => ({ x: x(i), tip: `${p1(m.lfpr_female)}|${mLong(m.m)}|Women in the labour force` }))} />
+          <Months />
+        </Plot>
+        <Small c="#4b3683">Monthly rate. The scale runs from 32 to 36%.</Small>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={T.brick}
+        title={`Participation dipped to ${p1(lowest.lfpr)}, then came back`}
+        deck={`Share of people aged 15 and above who work or seek work. The low point was ${mLong(lowest.m)}.`}
+        source={SRC}
+        note={LATE}
+      >
+        <div className="flex items-end gap-[3px] h-[230px]">
+          {M.map((m) => {
+            const h = ((m.lfpr - 52) / 5) * 100;
+            const c = m === lowest ? "#ffd23f" : m === now ? "#ffffff" : "#e8737c";
+            return <div key={m.m} className="flex-1 h-full flex items-end" data-tip={`${p1(m.lfpr)}|${mLong(m.m)}|In the labour force`}><span className="block w-full rounded-t-full" style={{ height: `${h}%`, background: c }} /></div>;
+          })}
+        </div>
+        <div className="flex justify-between font-plex text-[13px] mt-2"><span>{mShort(M[0].m)}</span><span>{mShort(now.m)}</span></div>
+        <div className="grid grid-cols-3 gap-4 mt-6">
+          {([["lfpr", "All"], ["lfpr_rural", "Rural"], ["lfpr_urban", "Urban"]] as [K, string][]).map(([k, l]) => <div key={k}><Mid className="!text-[34px]">{p1(now[k])}</Mid><Name>{l}</Name></div>)}
+        </div>
+        <Small className="mt-4" c="#ffdbd9">Bars start at 52%, not at zero.</Small>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={T.lagoon}
+        title="Women find work harder to get in most months"
+        deck="Unemployment rate among women and men in the labour force."
+        source={SRC}
+        note={`${LATE} The male and female rates for that month appear in one report only. The scale starts at 4%.`}
+      >
+        <Gap a="ur_female" b="ur_male" ca="#6a2be0" cb="#0d2f45" na="Women" nb="Men" lo={4} hi={6.4} ink="#0d2f45" label="Female and male unemployment by month" />
+      </Panel>
+
+      <div className="lg:col-span-12 pt-4">
+        <Numbers
+          note="All figures are percentages of persons aged 15 years and above. Earlier months may be revised in later bulletins."
+          columns={["Month", "Unemployment", "Rural", "Urban", "Men", "Women", "Participation", "Rural part.", "Urban part.", "Female part.", "Worker ratio"]}
+          rows={[...M].reverse().map((m) => [mLong(m.m), ...(["ur", "ur_rural", "ur_urban", "ur_male", "ur_female", "lfpr", "lfpr_rural", "lfpr_urban", "lfpr_female", "wpr"] as K[]).map((k) => p1(m[k]))])}
+        />
+      </div>
+    </Grid>
   );
 }

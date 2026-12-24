@@ -1,5 +1,3 @@
-import ex from "@/data/exoplanets-by-year.json";
-
 An exoplanet is a planet that orbits a star other than the Sun. Until 1992 nobody had confirmed one. As of 3 October 2026, NASA's Exoplanet Archive lists 6,375.
 
 <StatGrid
@@ -12,17 +10,7 @@ An exoplanet is a planet that orbits a star other than the Sun. Until 1992 nobod
 
 ## Discoveries year by year
 
-<Figure
-  title="Exoplanets confirmed each year, by year of discovery"
-  subtitle="All methods. 2026 is a partial year, to 3 October"
-  source="NASA Exoplanet Archive, Planetary Systems Composite table, queried 3 October 2026"
->
-  <ColumnChart
-    color="#1565c0"
-    labelEvery={4}
-    data={ex.filter((r) => r[0] >= 1995).map(([year, n]) => ({ label: String(year), value: n, showValue: year === 2014 || year === 2016 || year === 2021 }))}
-  />
-</Figure>
+<PlanetRise />
 
 The chart has two huge spikes, in 2014 and 2016. Both came from NASA's Kepler space telescope. Kepler watched about 1.5 lakh stars for four years, looking for tiny dips in brightness when a planet passed in front. Its data was then confirmed in large batches. In 2016 alone, more than 1,400 transit planets were confirmed.
 
@@ -30,24 +18,7 @@ The smaller peak in 2021 partly reflects NASA's TESS mission, which scans almost
 
 ## How planets are found
 
-<Figure
-  title="Confirmed exoplanets by discovery method"
-  subtitle="All years to 3 October 2026"
-  source="NASA Exoplanet Archive"
->
-  <BarChart
-    color="#1565c0"
-    labelWidth={150}
-    data={[
-      { label: "Transit", value: 4711 },
-      { label: "Radial velocity", value: 1203 },
-      { label: "Microlensing", value: 292 },
-      { label: "Direct imaging", value: 97 },
-      { label: "Timing methods", value: 56 },
-      { label: "Other", value: 16 },
-    ]}
-  />
-</Figure>
+<PlanetMethods />
 
 1. **Transit.** A planet crosses its star and blocks a little light. Kepler and TESS use this method. It finds about three in four planets.
 2. **Radial velocity.** A planet tugs its star back and forth. The star's light shifts slightly in colour. This method found the first planet around a Sun-like star, in 1995.

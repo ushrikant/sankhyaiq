@@ -1,6 +1,6 @@
 import data from "@/data/monsoon-2026.json";
 import { fmt } from "@/components/charts/theme";
-import Panel from "./stage/Panel";
+import Panel from "@/components/stage/Panel";
 import MonsoonMap from "./stage/MonsoonMap";
 import { LAGOON, MAP_H, MAP_W, MARIGOLD, PETAL, STORM, countOf, signed, stepOf, subs } from "./stage/monsoon";
 

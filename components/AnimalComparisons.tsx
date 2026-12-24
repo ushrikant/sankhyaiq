@@ -1,562 +1,213 @@
-import { Gallery, Plate as Frame } from "@/components/infographics/kit";
+import type { ReactNode } from "react";
+import Panel, { type PanelTheme } from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { DROP, Mid, Name, Small, fmt, r2 } from "@/components/stage/kit";
 
-// Ported from "Ten uncommon comparisons from the animal kingdom" field notes.
-// Geometry (polar/arc/ekg/spiral helpers) mirrors the original data-story build.
-
-// Greens and blues only, to match the rest of the site. Amber marks the outlier.
-const PAL = [
-  "#1565c0", "#2e7d32", "#0d47a1", "#00796b", "#1e88e5",
-  "#388e3c", "#0277bd", "#1b5e20", "#3949ab", "#00897b",
-];
-const HL = "#e8930c";
-
-function polar(cx: number, cy: number, r: number, deg: number) {
-  const rad = ((deg - 90) * Math.PI) / 180;
-  return { x: +(cx + r * Math.cos(rad)).toFixed(2), y: +(cy + r * Math.sin(rad)).toFixed(2) };
-}
-function arcPath(cx: number, cy: number, r: number, a0: number, a1: number) {
-  const s = polar(cx, cy, r, a1);
-  const e = polar(cx, cy, r, a0);
-  const large = a1 - a0 <= 180 ? 0 : 1;
-  return `M ${s.x} ${s.y} A ${r} ${r} 0 ${large} 0 ${e.x} ${e.y}`;
-}
-function sectorAnnulus(cx: number, cy: number, rOuter: number, rInner: number, a0: number, a1: number) {
-  const so = polar(cx, cy, rOuter, a0);
-  const eo = polar(cx, cy, rOuter, a1);
-  const si = polar(cx, cy, rInner, a1);
-  const ei = polar(cx, cy, rInner, a0);
-  const large = a1 - a0 <= 180 ? 0 : 1;
-  return `M ${so.x} ${so.y} A ${rOuter} ${rOuter} 0 ${large} 1 ${eo.x} ${eo.y} L ${si.x} ${si.y} A ${rInner} ${rInner} 0 ${large} 0 ${ei.x} ${ei.y} Z`;
-}
-function ekgPath(n: number, margin: number, w: number, y0: number, amp: number) {
-  const segw = w / n;
-  let x = margin;
-  let d = `M ${x} ${y0}`;
-  for (let i = 0; i < n; i++) {
-    d += ` L ${(x + segw * 0.42).toFixed(1)} ${y0}`;
-    d += ` L ${(x + segw * 0.5).toFixed(1)} ${(y0 - amp).toFixed(1)}`;
-    d += ` L ${(x + segw * 0.58).toFixed(1)} ${(y0 + amp * 0.4).toFixed(1)}`;
-    d += ` L ${(x + segw * 0.66).toFixed(1)} ${y0}`;
-    x += segw;
-  }
-  d += ` L ${(margin + w).toFixed(1)} ${y0}`;
-  return d;
-}
-
-// ─── Plate 01 — Cardiology ─────────────────────────────────────────────
-const beats = [
-  { name: "Etruscan shrew", bpm: 800, life: 2, label: "0.8 B" },
-  { name: "House mouse", bpm: 550, life: 3, label: "0.9 B" },
-  { name: "Domestic cat", bpm: 150, life: 15, label: "1.2 B" },
-  { name: "Asian elephant", bpm: 28, life: 65, label: "0.9 B" },
-  { name: "Blue whale", bpm: 8, life: 85, label: "0.5 B" },
-  { name: "Human", bpm: 70, life: 73, label: "2.7 B", flag: true, tag: "outlier" },
-];
-const p1 = beats.map((b, i) => {
-  const n = Math.min(20, Math.max(2, Math.round(2 + (b.bpm / 800) * 18)));
-  return { ...b, sub: `${b.bpm} bpm, ${b.life} yr`, color: b.flag ? HL : PAL[i % PAL.length], path: ekgPath(n, 14, 472, 24, 13) };
-});
-
-// ─── Plate 02 — Locomotion ──────────────────────────────────────────────
-const speed = [
-  { name: "Californian mite", sub: "absolute 0.8 km/h", val: 322, flag: true },
-  { name: "Peregrine falcon", sub: "dive 389 km/h", val: 216 },
-  { name: "Tiger beetle", sub: "absolute 9 km/h", val: 120 },
-  { name: "Cheetah", sub: "absolute 104 km/h", val: 16 },
-  { name: "Human sprinter", sub: "absolute 43 km/h", val: 6 },
-];
-const vMaxSpeed = Math.max(...speed.map((s) => s.val));
-const p2 = speed.map((s, i) => {
-  const frac = s.val / vMaxSpeed;
-  return { ...s, color: s.flag ? HL : PAL[(i + 1) % PAL.length], bg: arcPath(80, 86, 62, -90, 90), fg: arcPath(80, 86, 62, -90, -90 + 180 * frac) };
-});
-
-// ─── Plate 03 — Somnology ───────────────────────────────────────────────
-const sleep = [
-  { name: "Koala", hours: 22 }, { name: "Little brown bat", hours: 19 }, { name: "Python", hours: 18 },
-  { name: "Tiger", hours: 15 }, { name: "Human", hours: 8 }, { name: "Cow", hours: 4 },
-  { name: "Elephant", hours: 2 }, { name: "Giraffe", hours: 1.9, flag: true },
-];
-const p3 = sleep.map((s, i) => ({ ...s, color: s.flag ? HL : PAL[(i + 2) % PAL.length], wedge: sectorAnnulus(50, 50, 35, 20, 0, (s.hours / 24) * 360) }));
-
-// ─── Plate 04 — Gestation ───────────────────────────────────────────────
-const gestation = [
-  { name: "Virginia opossum", days: 13, label: "13 d" },
-  { name: "House mouse", days: 20, label: "20 d" },
-  { name: "Domestic dog", days: 63, label: "63 d" },
-  { name: "Human", days: 280, label: "280 d" },
-  { name: "Giraffe", days: 455, label: "455 d" },
-  { name: "Black rhino", days: 480, label: "480 d" },
-  { name: "African elephant", days: 660, label: "660 d", flag: true },
-];
-const p4 = gestation.map((g, i) => ({ ...g, color: g.flag ? HL : PAL[(i + 3) % PAL.length], cx: +(20 + (g.days / 660) * 460).toFixed(1) }));
-
-// ─── Plate 05 — Biomechanics ────────────────────────────────────────────
-const jump = [
-  { name: "Flea", mult: 150, label: "150×", flag: true },
-  { name: "Froghopper", mult: 100, label: "100×", sub: "force ~400 g" },
-  { name: "Grasshopper", mult: 20, label: "20×" },
-  { name: "Bush baby", mult: 10, label: "10×" },
-  { name: "Kangaroo", mult: 7, label: "7×" },
-  { name: "Human", mult: 5, label: "5×" },
-  { name: "Elephant", mult: 0, label: "0×", tag: "grounded" },
-];
-const p5 = jump.map((j, i) => {
-  const color = j.flag ? HL : PAL[(i + 4) % PAL.length];
-  if (j.mult === 0) return { ...j, path: "M8 92 L112 92", color };
-  const h = 6 + 74 * Math.sqrt(j.mult / 150);
-  const cy = +(92 - 2 * h).toFixed(1);
-  return { ...j, path: `M8 92 Q60 ${cy} 112 92`, color };
-});
-
-// ─── Plate 06 — Longevity spiral ────────────────────────────────────────
-const longevity = [
-  { name: "Mayfly", label: "1 day", years: 1 / 365 },
-  { name: "Housefly", label: "28 days", years: 28 / 365 },
-  { name: "Mouse", label: "2.5 yr", years: 2.5 },
-  { name: "Dog", label: "13 yr", years: 13 },
-  { name: "Human", label: "73 yr", years: 73 },
-  { name: "Galapagos tortoise", label: "150 yr", years: 150 },
-  { name: "Bowhead whale", label: "200 yr", years: 200 },
-  { name: "Greenland shark", label: "400 yr", years: 400 },
-  { name: "Ocean quahog", label: "507 yr", years: 507 },
-];
-const SA = 30, SB = 7.5, THETA_MAX = 2.5 * 2 * Math.PI, MAX_YEARS = 507, STEP = 0.01;
-let Ltotal = 0;
-{
-  let th = 0, r = SA;
-  while (th < THETA_MAX) {
-    Ltotal += Math.sqrt(r * r + SB * SB) * STEP;
-    th += STEP;
-    r = SA + SB * th;
-  }
-}
-const PXY = Ltotal / MAX_YEARS;
-function pointAtYears(y: number) {
-  const target = Math.min(y, MAX_YEARS) * PXY;
-  let th = 0, L = 0, r = SA;
-  while (th < THETA_MAX + 3) {
-    const ds = Math.sqrt(r * r + SB * SB) * STEP;
-    if (L + ds >= target) {
-      const frac = ds > 0 ? (target - L) / ds : 0;
-      th += STEP * frac;
-      r = SA + SB * th;
-      return { theta: th, r };
-    }
-    L += ds;
-    th += STEP;
-    r = SA + SB * th;
-  }
-  return { theta: th, r };
-}
-const longevityMarkers = longevity.map((l, i) => {
-  const pt = pointAtYears(l.years);
-  const p = polar(200, 200, pt.r, (pt.theta * 180) / Math.PI);
-  return { ...l, x: p.x, y: p.y, color: PAL[(i + 5) % PAL.length] };
-});
-const spiralPts: string[] = [];
-for (let th = 0; th <= THETA_MAX; th += 0.03) {
-  const r = SA + SB * th;
-  const p = polar(200, 200, r, (th * 180) / Math.PI);
-  spiralPts.push(`${p.x} ${p.y}`);
-}
-const spiralPath = "M " + spiralPts.join(" L ");
-const tickYears = [1, 10, 50, 100, 200, 300, 400, 500].filter((y) => y <= MAX_YEARS);
-const longevityTicks = tickYears.map((y) => {
-  const pt = pointAtYears(y);
-  const deg = (pt.theta * 180) / Math.PI;
-  const a = polar(200, 200, pt.r - 9, deg);
-  const b = polar(200, 200, pt.r + 9, deg);
-  const lp = polar(200, 200, pt.r + 20, deg);
-  return { x1: a.x, y1: a.y, x2: b.x, y2: b.y, label: String(y), px: +((lp.x / 400) * 100).toFixed(2), py: +((lp.y / 400) * 100).toFixed(2) };
-});
-const jTheta = THETA_MAX + 1.15;
-const jR = SA + SB * jTheta;
-const jP = polar(200, 200, jR, (jTheta * 180) / Math.PI);
-const lastMarker = longevityMarkers[longevityMarkers.length - 1];
-const jellyPath = `M ${lastMarker.x} ${lastMarker.y} L ${jP.x} ${jP.y}`;
-
-// ─── Plate 07 — Bioacoustics ─────────────────────────────────────────────
-const loudness = [
-  { name: "Sperm whale", sub: "clicks", db: 230 },
-  { name: "Snapping shrimp", sub: "thumb-sized", db: 218, flag: true },
-  { name: "Blue whale", sub: "call", db: 188 },
-  { name: "Howler monkey", sub: "loudest on land", db: 140 },
-  { name: "Kakapo", sub: "booming call", db: 132 },
-  { name: "Human shout", db: 90 },
-];
-const dbMax = Math.max(...loudness.map((l) => l.db));
-const p7 = loudness.map((l, i) => {
-  const r = 14 + (l.db / dbMax) * 50;
-  return { ...l, color: l.flag ? HL : PAL[(i + 6) % PAL.length], r1: +(r * 0.5).toFixed(1), r2: +(r * 0.75).toFixed(1), r3: +r.toFixed(1) };
-});
-
-// ─── Plate 08 — Optics (static, true-scale eyeballs) ─────────────────────
-const eyes = [
-  { name: "Colossal squid", size: "27 cm", cx: 90, cy: 95, r: 75, fill: "rgba(21,101,192,.14)", stroke: "#1565c0" },
-  { name: "Blue whale", size: "15 cm", cx: 236.5, cy: 128.5, r: 41.5, fill: "rgba(46,125,50,.14)", stroke: "#2e7d32" },
-  { name: "Ostrich", size: "5 cm", cx: 322, cy: 156.5, r: 14, fill: "rgba(13,71,161,.16)", stroke: "#0d47a1" },
-  { name: "Human", size: "2.4 cm", cx: 372.5, cy: 164, r: 6.5, fill: "rgba(232,147,12,.3)", stroke: "#e8930c" },
-  { name: "Tarsier", size: "1.6 cm", cx: 413.5, cy: 166, r: 4.5, fill: "rgba(0,121,107,.26)", stroke: "#00796b" },
-];
-
-// ─── Plate 09 — Navigation ───────────────────────────────────────────────
-const migration = [
-  { name: "Arctic tern", sub: "~100 g", km: 90000, label: "90,000 km", flag: true },
-  { name: "Sooty shearwater", km: 64000, label: "64,000 km" },
-  { name: "Leatherback turtle", km: 16000, label: "16,000 km" },
-  { name: "Humpback whale", sub: "~30,000 kg", km: 16000, label: "16,000 km" },
-  { name: "Caribou", sub: "longest on land", km: 5000, label: "5,000 km" },
-  { name: "Monarch butterfly", sub: "over generations", km: 4000, label: "4,000 km" },
-];
-const kmMax = 90000;
-const p9 = migration.map((m, i) => {
-  const cx = +(20 + (m.km / kmMax) * 460).toFixed(1);
-  const h = 8 + 22 * Math.sqrt(m.km / kmMax);
-  const midx = +((20 + cx) / 2).toFixed(1);
-  const cy = +(32 - 2 * h).toFixed(1);
-  return { ...m, cx, color: m.flag ? HL : PAL[(i + 8) % PAL.length], path: `M20 32 Q${midx} ${cy} ${cx} 32` };
-});
-
-// ─── Plate 10 — Hematology (static) ──────────────────────────────────────
-const bloodColors = [
-  { label: "Red", pigment: "Iron", who: "Most vertebrates", fill: "#B7202B" },
-  { label: "Blue", pigment: "Copper", who: "Crab and octopus", fill: "#2C6FB0" },
-  { label: "Green", pigment: "Biliverdin", who: "Skinks", fill: "#4E7A2E" },
-  { label: "Violet", pigment: "Hemerythrin", who: "Peanut worms", fill: "#6B4A8E" },
-  { label: "Clear", pigment: "No pigment", who: "Icefish", fill: "#F0EFE7", outline: true },
-];
-
-// ─── Shared plate chrome: the same frame every infographic on the site uses ───
-const GALLERY_ID = "field-notes";
-const WIDE = new Set(["05", "06"]);
+// Ten animal facts. Each one is drawn from its own measurement: pulses, eyes, arcs, moons.
+const TYPICAL = "Typical published values gathered by SankhyaIQ in July 2026. Figures vary between studies.";
 const TOPICS = ["Heartbeats", "Speed", "Sleep", "Pregnancy", "Jumping", "Lifespan", "Loudness", "Eyes", "Migration", "Blood"];
 
-function Plate({
-  n, kicker, title, intro, note, children,
-}: {
-  n: string; kicker: string; title: string; intro: string; accent?: string; bg?: string;
-  note: string; noteLabel?: string; children: React.ReactNode;
-}) {
-  const num = Number(n);
+function Fact({ n, theme, title, deck, note, wide, children }: { n: number; theme: PanelTheme; title: string; deck: string; note: string; wide?: boolean; children: ReactNode }) {
   return (
-    <Frame
-      id={`${GALLERY_ID}-${num}`}
-      n={num}
-      topic={kicker}
-      title={title}
-      deck={intro}
-      takeaway={note}
-      tone={num % 2 === 1 ? "green" : "blue"}
-      wide={WIDE.has(n)}
-    >
-      {children}
-    </Frame>
+    <div id={`field-notes-${n}`} className={`scroll-mt-6 grid ${wide ? "lg:col-span-2" : ""}`}>
+      <Panel theme={theme} title={title} deck={deck} source={TYPICAL} headClass={wide ? "max-w-[34ch]" : undefined}>
+        {children}
+        <p className="font-plex text-[15px] leading-[23px] mt-7 max-w-[70ch]">{note}</p>
+      </Panel>
+    </div>
   );
 }
 
+// 1. A pulse line for four seconds of each heart.
+const BEATS: [string, number, number, string, string][] = [["Etruscan shrew", 800, 2, "0.8 bn", "#ffd23f"], ["House mouse", 550, 3, "0.9 bn", "#ffffff"], ["Domestic cat", 150, 15, "1.2 bn", "#ffb09c"], ["Human", 70, 73, "2.7 bn", "#8adcf0"], ["Asian elephant", 28, 65, "0.9 bn", "#ffd23f"], ["Blue whale", 8, 85, "0.5 bn", "#ffffff"]];
+function pulse(bpm: number) {
+  const n = (bpm / 60) * 8, seg = 500 / n;
+  let d = "M0 24";
+  for (let i = 0; i < Math.ceil(n); i++) {
+    const w = Math.min(seg, 34), x = i * seg + (n < 2 ? 60 : seg * 0.3);
+    if (x + w > 500) break;
+    d += `L${r2(x)} 24L${r2(x + w * 0.12)} 4L${r2(x + w * 0.28)} 42L${r2(x + w * 0.4)} 24`;
+  }
+  return `${d}L500 24`;
+}
+const Heartbeats = () => (
+  <ul className="space-y-4">
+    {BEATS.map(([n, bpm, life, total, c]) => (
+      <li key={n} className="grid grid-cols-[104px_minmax(0,1fr)_64px] sm:grid-cols-[128px_minmax(0,1fr)_84px] items-center gap-3" data-tip={`${bpm} beats a minute|${n}|Lives about ${life} years`}>
+        <span><Name>{n}</Name><Small>{bpm} a minute</Small></span>
+        <svg viewBox="0 0 500 46" preserveAspectRatio="none" className="w-full h-11" aria-hidden><path d={pulse(bpm)} fill="none" stroke={c} strokeWidth="2.200" strokeLinejoin="round" vectorEffect="non-scaling-stroke" /></svg>
+        <span className="font-playfair text-[25px] sm:text-[32px] leading-none text-right" style={{ color: c }}>{total}</span>
+      </li>
+    ))}
+  </ul>
+);
+
+// 2. One tick is one body length covered in a second.
+const SPEED: [string, number, string, string][] = [["Californian mite", 322, "0.8 km/h", "#e8263c"], ["Peregrine falcon", 216, "389 km/h in a dive", "#1438c8"], ["Tiger beetle", 120, "9 km/h", "#0c7a5b"], ["Cheetah", 16, "104 km/h", "#6a2be0"], ["Human sprinter", 6, "43 km/h", "#15135c"]];
+const Speed = () => (
+  <ul className="space-y-5">
+    {SPEED.map(([n, v, abs, c]) => (
+      <li key={n} data-tip={`${v} body lengths a second|${n}|${abs}`}>
+        <div className="flex items-baseline gap-3 mb-1.5"><span className="font-playfair text-[34px] leading-none">{v}</span><Name>{n}</Name><Small>{abs}</Small></div>
+        <svg viewBox={`0 0 324 ${Math.ceil(v / 108) * 11}`} className="w-full h-auto" aria-hidden>{Array.from({ length: v }, (_, i) => <rect key={i} x={(i % 108) * 3} y={Math.floor(i / 108) * 11} width="1.900" height="9" rx="0.900" fill={c} />)}</svg>
+      </li>
+    ))}
+  </ul>
+);
+
+// 3. The dark slice of the moon is the part of the day spent asleep.
+const SLEEP: [string, number][] = [["Koala", 22], ["Little brown bat", 19], ["Python", 18], ["Tiger", 15], ["Human", 8], ["Cow", 4], ["Elephant", 2], ["Giraffe", 1.9]];
+const Sleep = () => (
+  <div className="grid grid-cols-4 gap-x-4 gap-y-7">
+    {SLEEP.map(([n, h]) => {
+      const a = (h / 24) * Math.PI * 2 - Math.PI / 2;
+      return (
+        <div key={n} className="text-center" data-tip={`${h} hours|${n} asleep in a day`}>
+          <svg viewBox="-50 -50 100 100" className="w-full max-w-[120px] h-auto mx-auto" aria-hidden>
+            <circle r="48" fill="#2d2a86" /><path d={`M0 0V-48A48 48 0 ${h > 12 ? 1 : 0} 1 ${r2(Math.cos(a) * 48)} ${r2(Math.sin(a) * 48)}Z`} fill="#ffe9a8" />
+            {[[-16, -20, 6], [18, 10, 9], [-8, 24, 5], [22, -22, 4]].map(([x, y, r]) => <circle key={x} cx={x} cy={y} r={r} fill="#15135c" opacity="0.13" />)}
+          </svg>
+          <p className="font-playfair text-[26px] sm:text-[34px] leading-none mt-2">{h} h</p><Name className="mt-1 !text-[13px] sm:!text-[15px]">{n}</Name>
+        </div>
+      );
+    })}
+  </div>
+);
+
+// 4. One bead is ten days.
+const WAIT: [string, number, string][] = [["Virginia opossum", 13, "#e8263c"], ["House mouse", 20, "#ff7a2f"], ["Domestic dog", 63, "#1438c8"], ["Human", 280, "#6a2be0"], ["Giraffe", 455, "#0c7a5b"], ["Black rhino", 480, "#3a0f3f"], ["African elephant", 660, "#a51c30"]];
+const Waiting = () => (
+  <ul className="space-y-3.5">
+    {WAIT.map(([n, d, c]) => (
+      <li key={n} className="grid grid-cols-[104px_minmax(0,1fr)] sm:grid-cols-[140px_minmax(0,1fr)] gap-3 items-center" data-tip={`${d} days|${n}`}>
+        <span><Name>{n}</Name><Small>{d} days</Small></span>
+        <span className="flex flex-wrap gap-[3px]">
+          {Array.from({ length: Math.ceil(d / 10) }, (_, i) => { const part = Math.min(1, d / 10 - i); return <span key={i} className="w-[11px] h-[11px] rounded-full overflow-hidden bg-white"><span className="block h-full" style={{ width: `${part * 100}%`, background: c }} /></span>; })}
+        </span>
+      </li>
+    ))}
+  </ul>
+);
+
+// 5. All the leaps start from one spot. Height and reach follow body lengths.
+const JUMP: [string, number, string][] = [["Flea", 150, "#e8263c"], ["Froghopper", 100, "#6a2be0"], ["Grasshopper", 20, "#0c7a5b"], ["Bush baby", 10, "#1438c8"], ["Kangaroo", 7, "#d9480f"], ["Human", 5, "#0b2350"]];
+const Jumping = () => (
+  <>
+    <svg viewBox="0 0 600 300" className="w-full h-auto" role="img" aria-label={JUMP.map((j) => `${j[0]} ${j[1]} body lengths`).join(", ")}>
+      {JUMP.map(([n, v, c]) => { const w = (v / 150) * 580; return <path key={n} d={`M8 290Q${r2(8 + w / 2)} ${r2(290 - w * 0.96)} ${r2(8 + w)} 290`} fill={c} fillOpacity="0.16" stroke={c} strokeWidth="4" data-tip={`${v} body lengths|${n}`} />; })}
+      <path d="M0 292H600" stroke="#0b2350" strokeWidth="3" />
+    </svg>
+    <div className="grid grid-cols-3 gap-x-4 gap-y-4 mt-5">{[...JUMP, ["Elephant", 0, "#4b5d7a"] as [string, number, string]].map(([n, v, c]) => <div key={n}><Mid c={c} className="!text-[32px] !leading-[32px]">{v ? `${v}×` : "None"}</Mid><Name>{n}</Name></div>)}</div>
+  </>
+);
+
+// 6. A coil wound to scale: length along it is years lived.
+const LIFE: [string, string, number, string][] = [["Mayfly", "1 day", 1 / 365, "#ffffff"], ["Housefly", "28 days", 28 / 365, "#ffe39a"], ["Mouse", "2.5 years", 2.5, "#ff9eb1"], ["Dog", "13 years", 13, "#8adcf0"], ["Human", "73 years", 73, "#ffb238"], ["Galapagos tortoise", "150 years", 150, "#d6f36a"], ["Bowhead whale", "200 years", 200, "#3da5ff"], ["Greenland shark", "400 years", 400, "#ff7a5c"], ["Ocean quahog", "507 years", 507, "#ffd23f"]];
+function Lifespan() {
+  const pts: [number, number, number][] = [];
+  let len = 0;
+  for (let i = 0; i <= 1080; i++) { const a = (i / 180) * Math.PI - Math.PI / 2, r = 26 + i * 0.152, p = [Math.cos(a) * r, Math.sin(a) * r]; if (i) len += Math.hypot(p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]); pts.push([p[0], p[1], len]); }
+  const upTo = (y: number) => pts.filter((p) => p[2] <= (y / 507) * len + 0.01);
+  const path = (q: typeof pts) => q.map((p, i) => `${i ? "L" : "M"}${r2(p[0])} ${r2(p[1])}`).join("");
+  return (
+    <div className="grid sm:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] gap-10 items-center">
+      <svg viewBox="-200 -200 400 400" className="w-full h-auto" role="img" aria-label={LIFE.map((l) => `${l[0]} ${l[1]}`).join(", ")}>
+        {[...LIFE].reverse().map(([n, l, y, c]) => <path key={n} d={path(upTo(y).length > 1 ? upTo(y) : pts.slice(0, 2))} fill="none" stroke={c} strokeWidth="19" strokeLinecap="butt" data-tip={`${l}|${n}`} />)}
+      </svg>
+      <ul className="space-y-2">{[...LIFE].reverse().map(([n, l, , c]) => <li key={n} className="flex items-baseline gap-3 border-b border-white/20 pb-2"><span className="w-4 h-4 rounded-full self-center" style={{ background: c }} /><Name className="flex-1">{n}</Name><span className="font-playfair text-[25px] leading-none">{l}</span></li>)}</ul>
+    </div>
+  );
+}
+
+// 7. Rings spread with the decibel level. Water and air are kept apart because their scales differ.
+const LOUD: [string, string, [string, number, string][]][] = [["In water", "#8adcf0", [["Sperm whale", 230, "clicks"], ["Snapping shrimp", 218, "a thumb long"], ["Blue whale", 188, "call"]]], ["In air", "#ff8fc0", [["Howler monkey", 140, "call"], ["Kakapo", 132, "boom"], ["Human", 90, "shout"]]]];
+const Loudness = () => (
+  <div className="space-y-7">
+    {LOUD.map(([where, c, list]) => (
+      <div key={where}>
+        <Name>{where}</Name>
+        <div className="grid grid-cols-3 gap-4 mt-2">
+          {list.map(([n, db, s]) => { const k = Math.round((db - 60) / 18); return (
+            <div key={n} className="text-center" data-tip={`${db} decibels|${n}, ${s}`}>
+              <svg viewBox="-60 -60 120 120" className="w-full max-w-[170px] mx-auto h-auto" aria-hidden>{Array.from({ length: k }, (_, i) => <circle key={i} r={6 + (i + 1) * 5.500} fill="none" stroke={c} strokeWidth="2.600" opacity={r2(1 - i / (k + 2))} />)}<circle r="6" fill="#ffb238" /></svg>
+              <p className="font-playfair text-[30px] leading-none">{db}</p><Name>{n}</Name><Small>{s}</Small>
+            </div>
+          ); })}
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+// 8. Eyeballs at one true scale.
+const EYES: [string, number, string, string][] = [["Colossal squid", 27, "#e8263c", "27 cm"], ["Blue whale", 15, "#1438c8", "15 cm"], ["Ostrich", 5, "#7a3208", "5 cm"], ["Human", 2.4, "#0c7a5b", "2.4 cm"], ["Tarsier", 1.6, "#ff7a2f", "1.6 cm"]];
+function Eyes() {
+  const X = [140, 360, 478, 552, 606];
+  return (
+    <svg viewBox="0 0 640 340" className="w-full h-auto" role="img" aria-label={EYES.map((e) => `${e[0]} ${e[3]}`).join(", ")}>
+      {EYES.map(([n, d, c, s], i) => { const r = d * 5, cx = X[i], cy = 278 - r; return (
+        <g key={n} data-tip={`${s}|Eye of a ${n.toLowerCase()}`}>
+          <circle cx={cx} cy={cy} r={r} fill="#fff" stroke="#0d2f45" strokeWidth={Math.max(1, r * 0.025)} /><circle cx={cx} cy={cy} r={r * 0.62} fill={c} />
+          {r > 20 && Array.from({ length: 36 }, (_, k) => <path key={k} d={`M0 ${-r * 0.34}V${-r * 0.6}`} transform={`translate(${cx} ${cy}) rotate(${k * 10})`} stroke="#fff" strokeOpacity="0.35" strokeWidth={r * 0.02} />)}
+          <circle cx={cx} cy={cy} r={r * 0.32} fill="#0b0d2e" /><circle cx={cx - r * 0.16} cy={cy - r * 0.2} r={r * 0.11} fill="#fff" />
+          <text x={cx} y={302} textAnchor="middle" fontSize={i < 2 ? 17 : 13} fontWeight={600} fill="#0d2f45" className="hidden sm:block">{n}</text><text x={cx} y={324} textAnchor="middle" fontSize="16" fill="#0d2f45" className="hidden sm:block">{s}</text>
+        </g>
+      ); })}
+    </svg>
+  );
+}
+
+// 9. Each full ring is one trip around the Earth.
+const TRIPS: [string, number, string][] = [["Arctic tern", 90000, "#ffd23f"], ["Sooty shearwater", 64000, "#5ee0a0"], ["Leatherback turtle", 16000, "#8adcf0"], ["Humpback whale", 16000, "#ff9eb1"], ["Caribou", 5000, "#ffffff"], ["Monarch butterfly", 4000, "#ff7a5c"]];
+const Migration = () => (
+  <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-8">
+    {TRIPS.map(([n, km, c]) => {
+      const laps = km / 40075;
+      return (
+        <div key={n} className="text-center" data-tip={`${fmt(km)} km|${n}, in a year|${fmt(laps, 1)} times around the Earth`}>
+          <svg viewBox="-70 -70 140 140" className="w-full max-w-[190px] mx-auto h-auto" aria-hidden>
+            <circle r="27" fill="#1f6bff" /><path d="M-17-13q9-9 19-6t12 6-9 10-3 10-13-3-6-17Z" fill="#5ee0a0" />
+            {Array.from({ length: Math.ceil(laps) }, (_, k) => { const p = Math.min(1, laps - k), r = 38 + k * 12, L = 2 * Math.PI * r; return <circle key={k} r={r} fill="none" stroke={c} strokeWidth="6" strokeLinecap="round" strokeDasharray={p === 1 ? undefined : `${r2(L * p)} ${r2(L)}`} transform="rotate(-90)" />; })}
+          </svg>
+          <p className="font-playfair text-[28px] sm:text-[34px] leading-none mt-1">{fmt(km)}</p><Name>{n}</Name>
+        </div>
+      );
+    })}
+  </div>
+);
+
+const BLOOD: [string, string, string, string][] = [["Red", "Iron", "Most animals with a backbone", "#c01a31"], ["Blue", "Copper", "Horseshoe crab and octopus", "#1f6bff"], ["Green", "Biliverdin", "Some New Guinea skinks", "#3f9b3a"], ["Violet", "Hemerythrin", "Peanut worms", "#8a4fd0"], ["Clear", "No pigment", "Antarctic icefish", "#fffdf4"]];
+const Blood = () => (
+  <div className="grid grid-cols-2 sm:grid-cols-5 gap-x-5 gap-y-8">
+    {BLOOD.map(([n, p, who, c]) => (
+      <div key={n} className="text-center" data-tip={`${n}|${p}|${who}`}>
+        <svg viewBox="0 0 20 24" className="w-full max-w-[120px] mx-auto h-auto" aria-hidden><path d={DROP} fill={c} stroke={n === "Clear" ? "#3a2406" : "none"} strokeWidth="0.300" /><path d="M5.200 15.500a5 5 0 0 0 3 4.600" fill="none" stroke="#fff" strokeOpacity={n === "Clear" ? 0 : 0.6} strokeWidth="1.100" strokeLinecap="round" /></svg>
+        <Mid className="mt-3">{n}</Mid><Name>{p}</Name><Small>{who}</Small>
+      </div>
+    ))}
+  </div>
+);
+
 export default function AnimalComparisons() {
   return (
-    <Gallery
-      id={GALLERY_ID}
-      accent="#2e7d32"
-      kicker="Field notes"
-      title="Ten uncommon comparisons from the animal kingdom"
-      intro="Ten measurements that overturn what size, speed and time seem to promise. Each is plotted against the animal's own scale."
-      index={TOPICS.map((label, i) => ({ n: i + 1, label }))}
-    >
-      {/* PLATE 01: Cardiology */}
-      <Plate
-        n="01" kicker="Heartbeats"
-        title="One heart, one billion beats"
-        intro="Small hearts race and large hearts idle, yet across mammals the lifetime total keeps landing in the same place. Each trace is a pulse line. Denser spikes mean a faster heart. The number at the end is the lifetime total."
-        noteLabel="Field note"
-        note="A shrew's heart hammers near 800 beats a minute and it lives about two years. A blue whale idles at a resting pulse you could count on one hand and lives past eighty. Multiply rate by lifespan and most mammals settle close to a billion beats. Humans are the odd ones out, pushed by modern medicine to roughly two and a half billion, well past the natural allowance."
-      >
-        <div>
-          {p1.map((b) => (
-            <div key={b.name} className="grid grid-cols-[minmax(120px,26%)_1fr_minmax(56px,auto)] items-center gap-4 py-2.5">
-              <div>
-                <div className="text-sm text-navy" style={{ fontWeight: b.flag ? 700 : 500 }}>
-                  {b.name}
-                  {b.tag && (
-                    <span className="inline-block font-plex text-[9px] tracking-wide uppercase text-white rounded-sm px-1.5 py-0.5 ml-1.5 align-middle" style={{ background: HL }}>
-                      {b.tag}
-                    </span>
-                  )}
-                </div>
-                <div className="font-plex text-[10.5px] text-muted mt-0.5">{b.sub}</div>
-              </div>
-              <svg viewBox="0 0 500 44" className="w-full h-[30px] block">
-                <path d={b.path} fill="none" stroke={b.color} strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-              <div className="font-plex text-sm font-semibold text-navy text-right">{b.label}</div>
-            </div>
-          ))}
-        </div>
-        <p className="mt-1 font-plex text-[10.5px] text-muted">Approximate lifetime beats: rate × lifespan. Line frequency mirrors resting pulse.</p>
-      </Plate>
-
-      {/* PLATE 02: Locomotion */}
-      <Plate
-        n="02" kicker="Speed"
-        title="Speed is relative"
-        intro="The fastest animal on Earth becomes a crawler the moment you measure it against its own body. Each dial reads body lengths travelled every second, not kilometres."
-        noteLabel="Field note"
-        note="A cheetah covers about sixteen of its own body lengths every second. A dust-sized Californian mite manages more than three hundred, the fastest relative pace ever recorded on land. In plain kilometres the mite barely creeps, yet scaled to a human it would be sprinting faster than sound."
-      >
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-6">
-          {p2.map((g) => (
-            <div key={g.name} className="mx-auto w-full max-w-[170px] text-center">
-              <div className="relative">
-                <svg viewBox="0 0 160 100" className="w-full h-auto block">
-                  <path d={g.bg} fill="none" stroke="rgba(28,43,38,.09)" strokeWidth={12} strokeLinecap="round" />
-                  <path d={g.fg} fill="none" stroke={g.color} strokeWidth={12} strokeLinecap="round" />
-                </svg>
-                <div className="absolute left-1/2 top-[66%] -translate-x-1/2 -translate-y-1/2 text-center">
-                  <div className="font-plex font-semibold text-xl text-navy leading-none">{g.val}</div>
-                  <div className="font-plex text-[9px] tracking-wide text-muted mt-1">BL / SEC</div>
-                </div>
-              </div>
-              <div className="text-sm mt-1.5 text-navy" style={{ fontWeight: g.flag ? 700 : 500 }}>{g.name}</div>
-              <div className="font-plex text-[10px] text-muted mt-0.5">{g.sub}</div>
-            </div>
-          ))}
-        </div>
-      </Plate>
-
-      {/* PLATE 03: Somnology */}
-      <Plate
-        n="03" kicker="Sleep"
-        title="A life spent sleeping"
-        intro="Rest has little to do with body mass. Each ring is a full 24 hour day; the filled band is time spent asleep."
-        noteLabel="Field note"
-        note="A koala can sleep twenty two hours a day while a giraffe of far greater bulk gets under two. Stranger still, dolphins and some seabirds rest one brain hemisphere at a time, and the great frigatebird sleeps while still in flight during weeks over open ocean."
-      >
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
-          {p3.map((s) => (
-            <div key={s.name} className="text-center">
-              <div className="relative max-w-[96px] mx-auto">
-                <svg viewBox="0 0 100 100" className="w-full h-auto block">
-                  <circle cx={50} cy={50} r={35} fill="none" stroke="rgba(28,43,38,.1)" strokeWidth={1} />
-                  <circle cx={50} cy={50} r={20} fill="none" stroke="rgba(28,43,38,.1)" strokeWidth={1} />
-                  <path d={s.wedge} fill={s.color} opacity={0.88} />
-                </svg>
-                <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-plex font-semibold text-[15px] text-navy">
-                  {s.hours}
-                </div>
-              </div>
-              <div className="text-xs mt-1.5 text-navy" style={{ fontWeight: s.flag ? 700 : 500 }}>{s.name}</div>
-            </div>
-          ))}
-        </div>
-      </Plate>
-
-      {/* PLATE 04: Gestation */}
-      <Plate
-        n="04" kicker="Pregnancy"
-        title="The long wait"
-        intro="Carrying time runs from under two weeks to almost two years. Each dot sits on a shared scale from 0 to 660 days."
-        noteLabel="Field note"
-        note="A Virginia opossum is pregnant for barely thirteen days, then finishes raising its young inside a pouch. An African elephant carries for close to twenty two months. The suspected record belongs to the deep-sea frilled shark, rumoured to gestate for over three years in the cold and the dark."
-      >
-        <div>
-          {p4.map((g) => (
-            <div key={g.name} className="grid grid-cols-[minmax(110px,27%)_1fr_minmax(56px,auto)] items-center gap-3 py-2">
-              <div className="text-sm text-navy" style={{ fontWeight: g.flag ? 700 : 500 }}>{g.name}</div>
-              <svg viewBox="0 0 500 24" className="w-full h-4 block overflow-visible">
-                <line x1={0} y1={12} x2={500} y2={12} stroke="#dbe3ea" strokeWidth={1} />
-                <line x1={0} y1={12} x2={g.cx} y2={12} stroke={g.color} strokeWidth={2} opacity={0.55} />
-                <circle cx={g.cx} cy={12} r={6} fill={g.color} />
-              </svg>
-              <div className="font-plex text-xs font-semibold text-navy text-right">{g.label}</div>
-            </div>
-          ))}
-        </div>
-      </Plate>
-
-      {/* PLATE 05: Biomechanics */}
-      <Plate
-        n="05" kicker="Jumping"
-        title="Small bodies, giant leaps"
-        intro="Measured against their own length, insects humble every athlete, and one heavyweight cannot leave the ground at all. Each arc traces a leap, height scaled to body lengths cleared."
-        noteLabel="Field note"
-        note="A froghopper launches at accelerations near four hundred times gravity, and a flea clears roughly one hundred and fifty times its own length. A human manages about five. The elephant sits at the far end as the only land mammal that can never get all four feet off the ground at once."
-      >
-        <div className="grid grid-cols-4 sm:grid-cols-7 gap-x-3 gap-y-5">
-          {p5.map((j) => (
-            <div key={j.name} className="mx-auto w-full max-w-[120px] text-center">
-              <svg viewBox="0 0 120 100" className="w-full h-auto block">
-                <line x1={4} y1={92} x2={116} y2={92} stroke="rgba(28,43,38,.12)" strokeWidth={1} />
-                <path d={j.path} fill="none" stroke={j.color} strokeWidth={2.5} strokeLinecap="round" />
-              </svg>
-              <div className="font-plex text-sm font-semibold text-navy mt-0.5">{j.label}</div>
-              <div className="text-xs text-navy" style={{ fontWeight: j.flag ? 700 : 500 }}>{j.name}</div>
-              {j.tag && (
-                <span className="inline-block font-plex text-[9px] tracking-wide uppercase text-white rounded-sm px-1.5 py-0.5 mt-1" style={{ background: HL }}>
-                  {j.tag}
-                </span>
-              )}
-              {j.sub && <div className="font-plex text-[9.5px] text-muted mt-1">{j.sub}</div>}
-            </div>
-          ))}
-        </div>
-      </Plate>
-
-      {/* PLATE 06: Longevity spiral */}
-      <Plate
-        n="06" kicker="Lifespan"
-        title="A day, or five centuries"
-        intro="Lifespans span five orders of magnitude, so this spiral is wound to true linear scale: arc length from the centre is directly proportional to years lived, coiled so five centuries still fit on the page."
-        noteLabel="Field note"
-        note="An adult mayfly may live a single day. A Greenland shark can pass four hundred years, and an ocean quahog clam named Ming reached about five hundred and seven. The immortal jellyfish outlasts them all by reverting to an early life stage and beginning again, in principle without any end."
-      >
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(240px,400px)_1fr] gap-8 items-center">
-          <div className="relative">
-            <svg viewBox="0 0 400 400" className="w-full h-auto block">
-              <path d={spiralPath} fill="none" stroke="#2e7d32" strokeWidth={1.8} opacity={0.85} />
-              <path d={jellyPath} fill="none" stroke={HL} strokeWidth={1.4} strokeDasharray="3 4" opacity={0.8} />
-              {longevityTicks.map((t) => (
-                <line key={t.label} x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} stroke="#90a4ae" strokeWidth={1} />
-              ))}
-              {longevityMarkers.map((m) => (
-                <circle key={m.name} cx={m.x} cy={m.y} r={5} fill={m.color} />
-              ))}
-              <circle cx={jP.x} cy={jP.y} r={7} fill="none" stroke={HL} strokeWidth={2} strokeDasharray="2 3" />
-              <text x={jP.x} y={jP.y} dy={4} textAnchor="middle" className="font-plex" fontWeight={600} fontSize={11} fill="#0d2b52">
-                &#8734;
-              </text>
-              <circle cx={200} cy={200} r={2.5} fill="#0d2b52" />
-            </svg>
-            {longevityTicks.map((t) => (
-              <div
-                key={t.label}
-                className="absolute font-plex text-[9px] text-muted whitespace-nowrap -translate-x-1/2 -translate-y-1/2"
-                style={{ left: `${t.px}%`, top: `${t.py}%` }}
-              >
-                {t.label}
-              </div>
-            ))}
-          </div>
-          <div>
-            <p className="font-plex text-[10.5px] text-muted mb-4">Ticks mark 1, 10, 50, 100, 200, 300, 400, 500 years along the coil.</p>
-            <div className="flex flex-col gap-2">
-              {longevityMarkers.map((m) => (
-                <div key={m.name} className="flex items-baseline gap-2.5">
-                  <span className="w-2 h-2 rounded-full flex-none" style={{ background: m.color }} />
-                  <span className="text-sm font-medium flex-1 text-navy">{m.name}</span>
-                  <span className="font-plex text-xs text-muted">{m.label}</span>
-                </div>
-              ))}
-              <div className="flex items-baseline gap-2.5">
-                <span className="w-2 h-2 rounded-full flex-none border-[1.5px] border-dashed" style={{ borderColor: HL }} />
-                <span className="text-sm font-semibold flex-1" style={{ color: "#0d2b52" }}>Immortal jellyfish</span>
-                <span className="font-plex text-xs" style={{ color: "#0d2b52" }}>&#8734;</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </Plate>
-
-      {/* PLATE 07: Bioacoustics */}
-      <Plate
-        n="07" kicker="Loudness"
-        title="Louder than a whale"
-        intro="The loudest sounds in nature do not always come from the largest animals. Each burst of rings shows peak loudness in decibels. The wider the ripple, the louder the source."
-        noteLabel="Field note"
-        note="A snapping shrimp no bigger than a thumb fires a collapsing bubble at more than two hundred decibels, briefly heating the water near the temperature of the sun's surface. That single click rivals a sperm whale and outguns every animal on land, including the howler monkey heard five kilometres away."
-      >
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-5">
-          {p7.map((l) => (
-            <div key={l.name} className="mx-auto w-full max-w-[130px] text-center">
-              <svg viewBox="0 0 130 130" className="w-full h-auto block">
-                <circle cx={65} cy={65} r={l.r3} fill="none" stroke={l.color} strokeWidth={1.4} opacity={0.28} />
-                <circle cx={65} cy={65} r={l.r2} fill="none" stroke={l.color} strokeWidth={1.4} opacity={0.5} />
-                <circle cx={65} cy={65} r={l.r1} fill="none" stroke={l.color} strokeWidth={1.6} opacity={0.8} />
-                <circle cx={65} cy={65} r={4} fill={l.color} />
-              </svg>
-              <div className="font-plex text-sm font-semibold text-navy">{l.db} dB</div>
-              <div className="text-xs text-navy mt-0.5" style={{ fontWeight: l.flag ? 700 : 500 }}>{l.name}</div>
-              {l.sub && <div className="font-plex text-[9.5px] text-muted mt-0.5">{l.sub}</div>}
-            </div>
-          ))}
-        </div>
-      </Plate>
-
-      {/* PLATE 08: Optics */}
-      <Plate
-        n="08" kicker="Eyes"
-        title="Eyes the size of dinner plates"
-        intro="Drawn to true scale, some eyes dwarf a human head. Each circle below is one eyeball, sized by its real diameter, resting on a shared baseline."
-        noteLabel="Field note"
-        note="The colossal squid carries eyes about twenty seven centimetres across, the largest of any animal. On land the ostrich wins, with an eyeball larger than its own brain. The tiny tarsier takes the relative crown, each eye as big as its brain and locked in place, so it swivels its whole head to look around."
-      >
-        <svg viewBox="0 0 470 215" role="img" aria-label="Eyeball diameters drawn to scale" className="w-full h-auto block my-1">
-          <line x1={0} y1={170.5} x2={470} y2={170.5} stroke="#dbe3ea" strokeWidth={1} />
-          {eyes.map((e) => (
-            <circle key={e.name} cx={e.cx} cy={e.cy} r={e.r} fill={e.fill} stroke={e.stroke} strokeWidth={1.5} />
-          ))}
-          {eyes.map((e) => (
-            <g key={`${e.name}-label`}>
-              <text x={e.cx} y={190} textAnchor="middle" fontSize={10.5} fill="#0d2b52">{e.name}</text>
-              <text x={e.cx} y={203} textAnchor="middle" fontSize={10.5} fill="#546e7a">{e.size}</text>
-            </g>
-          ))}
-        </svg>
-      </Plate>
-
-      {/* PLATE 09: Navigation */}
-      <Plate
-        n="09" kicker="Migration"
-        title="The longest commutes"
-        intro="Distance travelled has nothing to do with body mass. Each flight path arcs higher the farther that animal migrates in a single year."
-        noteLabel="Field note"
-        note="The Arctic tern chases endless summer from pole to pole and back, up to ninety thousand kilometres a year. Over a thirty year life that is close to three round trips to the Moon. A humpback whale thousands of times heavier covers only a fraction of the same distance."
-      >
-        <div>
-          {p9.map((m) => (
-            <div key={m.name} className="grid grid-cols-[minmax(120px,28%)_1fr_minmax(68px,auto)] items-center gap-3 py-2.5">
-              <div className="text-sm text-navy" style={{ fontWeight: m.flag ? 700 : 500 }}>
-                {m.name}
-                {m.sub && <span className="block font-plex text-[10px] text-muted mt-0.5 font-normal">{m.sub}</span>}
-              </div>
-              <svg viewBox="0 0 500 40" className="w-full h-[26px] block overflow-visible">
-                <line x1={20} y1={32} x2={480} y2={32} stroke="rgba(28,43,38,.1)" strokeWidth={1} />
-                <path d={m.path} fill="none" stroke={m.color} strokeWidth={2} strokeLinecap="round" />
-                <circle cx={m.cx} cy={32} r={4} fill={m.color} />
-              </svg>
-              <div className="font-plex text-xs font-semibold text-navy text-right">{m.label}</div>
-            </div>
-          ))}
-        </div>
-      </Plate>
-
-      {/* PLATE 10: Hematology */}
-      <Plate
-        n="10" kicker="Blood"
-        title="When blood runs blue"
-        intro="Red is common, not universal. The pigment that carries oxygen changes the colour, and the chemistry, of blood across the animal kingdom."
-        noteLabel="Field note"
-        note="Horseshoe crabs and octopuses run on copper, which turns their blood blue and works better in cold, low-oxygen water. Some New Guinea skinks carry green blood loaded with a pigment that would poison a human. Antarctic icefish went furthest of all and dropped colour entirely, the only vertebrates alive with no red blood cells."
-      >
-        <div className="grid grid-cols-3 sm:grid-cols-5 gap-4">
-          {bloodColors.map((b) => (
-            <div key={b.label} className="text-center">
-              <svg viewBox="0 0 60 80" aria-hidden="true" className="w-11 h-auto block mx-auto mb-3">
-                <path
-                  d="M30 5 C30 5 9 36 9 52 a21 21 0 0 0 42 0 C51 36 30 5 30 5 Z"
-                  fill={b.fill}
-                  stroke={b.outline ? "#B9B4A6" : undefined}
-                  strokeWidth={b.outline ? 1.4 : undefined}
-                  strokeDasharray={b.outline ? "3 3" : undefined}
-                />
-              </svg>
-              <div className="font-plex text-[11px] tracking-wide uppercase text-navy font-semibold mb-1">{b.label}</div>
-              <div className="text-xs text-muted leading-tight">{b.pigment}<br />{b.who}</div>
-            </div>
-          ))}
-        </div>
-      </Plate>
-    </Gallery>
+    <section id="field-notes" className="mb-20 scroll-mt-6">
+      <h2 className="font-playfair text-[40px] leading-[42px] lg:text-[60px] lg:leading-[60px] tracking-[-1px] text-navy max-w-[20ch]">Ten uncommon facts from the animal kingdom</h2>
+      <p className="font-plex text-base lg:text-lg text-muted max-w-2xl mt-3 leading-relaxed">Measurements that overturn what size, speed and time seem to promise. Hover or tap any picture for the number.</p>
+      <nav aria-label="Jump to an animal fact" className="my-8 flex flex-wrap gap-2">
+        {TOPICS.map((t, i) => <a key={t} href={`#field-notes-${i + 1}`} className="rounded-full border border-pill px-[18px] py-2.5 font-plex text-[15px] text-navy hover:bg-hover transition-colors">{t}</a>)}
+      </nav>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <Fact n={1} theme={T.brick} title="Many hearts get about a billion beats" deck="Eight seconds of heartbeat for each animal. The number on the right is the total over a lifetime." note="A shrew's heart hammers at about 800 beats a minute and it lives around two years. A blue whale's beats about 8 times and it lives past eighty. Multiply rate by lifespan and many mammals land near a billion. Humans get about 2.7 billion."><Heartbeats /></Fact>
+        <Fact n={2} theme={T.marigold} title="A mite outruns a cheetah, body for body" deck="Each mark is one body length covered in a second." note="A cheetah covers about 16 of its own body lengths each second. A dust sized Californian mite covers more than 300. In plain kilometres the mite barely creeps."><Speed /></Fact>
+        <Fact n={3} theme={T.storm} title="Koalas sleep 22 hours. Giraffes sleep two" deck="Each moon is one day. The bright part is time asleep." note="Dolphins and some seabirds rest one half of the brain at a time. The great frigatebird sleeps in flight during weeks over open ocean."><Sleep /></Fact>
+        <Fact n={4} theme={T.petal} title="An elephant is pregnant for 22 months" deck="Each bead is ten days of pregnancy." note="A Virginia opossum is pregnant for about 13 days, then raises its young in a pouch. The deep sea frilled shark is thought to carry its young for more than three years."><Waiting /></Fact>
+        <Fact n={5} theme={T.sky} title="A flea clears 150 times its own length" deck="Every leap starts from the same spot. The bigger the arc, the more body lengths cleared." note="A froghopper takes off at close to 400 times the force of gravity. A human manages about five body lengths. An elephant cannot jump at all."><Jumping /></Fact>
+        <Fact n={7} theme={T.plum} title="A shrimp the size of a thumb rivals a whale" deck="Peak loudness in decibels. More rings mean a louder sound." note="Decibels in water and in air use different scales, so compare animals within a row and not across rows. Taking about 62 off a water figure gives a rough match in air. The shrimp's snap is a collapsing bubble that briefly gets as hot as the surface of the Sun."><Loudness /></Fact>
+        <Fact n={6} wide theme={T.forest} title="One day or five centuries" deck="The coil is wound to scale. Length along it, from the centre out, is years lived." note="An adult mayfly may live a single day. An ocean quahog clam named Ming reached about 507 years. The immortal jellyfish can return to an early stage of life and begin again, so it has no fixed limit."><Lifespan /></Fact>
+        <Fact n={8} theme={T.lagoon} title="The largest eye is wider than a football" deck="Five eyeballs drawn to the same scale: colossal squid, blue whale, ostrich, human and tarsier." note="The colossal squid's eye is about 27 cm across, the largest known. An ostrich's eye is bigger than its brain. Each eye of the tiny tarsier is about as big as its brain and cannot turn, so it swivels its head instead."><Eyes /></Fact>
+        <Fact n={9} theme={T.ocean} title="An Arctic tern flies far enough to circle the Earth twice" deck="Distance covered in a year, in kilometres. One full ring is one trip around the Equator." note="Over a life of thirty years a tern can cover the distance to the Moon and back more than three times. Monarch butterflies make their trip over several generations."><Migration /></Fact>
+        <Fact n={10} wide theme={T.sand} title="Blood comes in at least five colours" deck="The chemical that carries oxygen, or the lack of one, sets the colour." note="Copper turns the blood of octopuses blue and works well in cold water with little oxygen. Green blooded skinks carry a level of bile pigment that would poison a human. Icefish have no haemoglobin at all."><Blood /></Fact>
+      </div>
+    </section>
   );
 }

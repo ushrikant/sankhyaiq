@@ -2,33 +2,9 @@ In March 2014 one gigabyte of mobile data cost Rs 269 in India. By June 2024 it 
 
 Over the same period the number of internet users rose from 25.15 crore to 96.9 crore. Cheap data brought about 72 crore more Indians online.
 
-<Figure
-  title="Price of mobile data and internet users, 2014 and 2024"
-  subtitle="Average cost per GB in rupees; internet users in crore"
-  source="Minister of State for Communications, statement to Parliament as reported by All India Radio, December 2024; based on TRAI data"
->
-  <BarChart
-    color="#c56a1a"
-    unit=""
-    digits={2}
-    labelWidth={190}
-    data={[
-      { label: "Rs per GB, March 2014", value: 269 },
-      { label: "Rs per GB, June 2024", value: 8.31, highlight: true },
-    ]}
-  />
-  <div className="h-4" />
-  <BarChart
-    color="#1565c0"
-    unit=" cr"
-    digits={2}
-    labelWidth={190}
-    data={[
-      { label: "Internet users, March 2014", value: 25.15 },
-      { label: "Internet users, June 2024", value: 96.9, highlight: true },
-    ]}
-  />
-</Figure>
+<DataPrice />
+
+<NewUsers />
 
 ## What happened in between
 

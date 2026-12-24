@@ -1,26 +1,8 @@
-import share from "@/data/gdp-share.json";
-
 In 1850 India produced about one seventh of everything made in the world. A century later it produced one twenty fourth. The share bottomed out around 1980. It has more than doubled since.
 
 The numbers come from the Maddison Project, the standard long run record of world output. All values are in 2011 international dollars, which adjust for price differences between countries.
 
-<Figure
-  title="Share of world GDP, 1850 to 2022"
-  subtitle="Per cent of world output, in 2011 international dollars"
-  source="Maddison Project Database 2023, via Our World in Data"
-  note="Values before 1950 are spaced decades apart. Pre-1947 figures are historical estimates and carry wide margins."
->
-  <LineChart
-    yUnit="%"
-    digits={1}
-    markers={[{ x: 1947, label: "1947" }, { x: 1991, label: "1991" }]}
-    series={[
-      { name: "India", points: share["India"], color: "#1565c0" },
-      { name: "China", points: share["China"], color: "#c56a1a" },
-      { name: "United States", points: share["United States"], color: "#2e7d32" },
-    ]}
-  />
-</Figure>
+<ShareTides />
 
 ## The long fall
 

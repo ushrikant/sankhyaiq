@@ -1,25 +1,8 @@
-import gdp from "@/data/gdp-per-person.json";
-
 Average income in India in 1947 was about $948 a year, in 2011 international dollars. In 1850 it had been about $947. For a hundred years, the average Indian got no richer.
 
 Since independence, average income has grown nearly eight times, to $7,350 in 2022. More than four fifths of that rise came after 1991.
 
-<Figure
-  title="GDP per person, India, China and the world, 1850 to 2022"
-  subtitle="2011 international dollars, adjusted for prices across countries and over time"
-  source="Maddison Project Database 2023, via Our World in Data"
-  note="Values before 1950 are available only for some years and are historical estimates."
->
-  <LineChart
-    yPrefix="$"
-    markers={[{ x: 1947, label: "1947" }, { x: 1991, label: "1991" }]}
-    series={[
-      { name: "India", points: gdp["India"], color: "#1565c0" },
-      { name: "World", points: gdp["World"], color: "#8e5a9e" },
-      { name: "China", points: gdp["China"], color: "#c56a1a" },
-    ]}
-  />
-</Figure>
+<IncomeHill />
 
 ## Four phases
 

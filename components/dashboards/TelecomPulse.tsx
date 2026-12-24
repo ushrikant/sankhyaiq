@@ -1,181 +1,136 @@
 import data from "@/data/telecom.json";
-import Figure from "@/components/charts/Figure";
-import BarChart from "@/components/charts/BarChart";
-import Kpis from "./Kpis";
-import Tabs from "./Tabs";
-import DataTable from "./DataTable";
-import { AXIS_TEXT, GRID, INK, SERIES, fmt, niceMax, niceTicks } from "@/components/charts/theme";
+import Panel from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { At, Bands, Field, Grid, Mid, Name, Numbers, Plot, Small, Stroke, area, fmt, line, mLong, mShort, scale } from "@/components/stage/kit";
 
-type Row = (typeof data.months)[number];
-
-const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const short = (m: string) => `${MON[Number(m.slice(5)) - 1]} ${m.slice(2, 4)}`;
-const long = (m: string) => `${MON[Number(m.slice(5)) - 1]} ${m.slice(0, 4)}`;
-const BREAK = "2025-12";
-
-interface Col {
-  m: string;
-  value: number;
-}
-
-// Monthly columns. Months before the break are drawn in one colour and months after in another.
-function MonthlyColumns({ cols, digits, label, breakAt }: { cols: Col[]; digits: number; label: string; breakAt?: string }) {
-  const W = 680;
-  const H = 320;
-  const PAD = { l: 56, r: 12, t: 30, b: 34 };
-  const plotW = W - PAD.l - PAD.r;
-  const plotH = H - PAD.t - PAD.b;
-  const vmax = niceMax(Math.max(...cols.map((c) => c.value)));
-  const ticks = niceTicks(0, vmax, 5);
-  const slot = plotW / cols.length;
-  const colW = Math.min(24, slot * 0.7);
-  const ys = (v: number) => PAD.t + plotH - (v / vmax) * plotH;
-  const bi = breakAt ? cols.findIndex((c) => c.m === breakAt) : -1;
-  const font = "var(--font-ibm-plex-sans)";
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label={label}>
-      {ticks.map((t) => (
-        <g key={t}>
-          <line x1={PAD.l} x2={W - PAD.r} y1={ys(t)} y2={ys(t)} stroke={GRID} strokeWidth={1} />
-          <text x={PAD.l - 8} y={ys(t)} textAnchor="end" dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={font}>
-            {fmt(t)}
-          </text>
-        </g>
-      ))}
-      {cols.map((c, i) => {
-        const cx = PAD.l + slot * i + slot / 2;
-        const h = Math.max(1.5, (c.value / vmax) * plotH);
-        const y = PAD.t + plotH - h;
-        const after = bi >= 0 && i >= bi;
-        const last = i === cols.length - 1;
-        const showLabel = (cols.length - 1 - i) % 2 === 0;
-        const tip =
-          `${long(c.m)}: ${fmt(c.value, digits)}` +
-          (bi >= 0 ? (after ? ". Includes M2M connections." : ". Excludes M2M connections.") : "");
-        return (
-          <g key={c.m}>
-            <title>{tip}</title>
-            <rect x={cx - slot / 2} y={PAD.t} width={slot} height={plotH} fill="transparent" />
-            <rect x={cx - colW / 2} y={y} width={colW} height={h} rx={3} fill={after ? SERIES[2] : SERIES[1]} />
-            {last && (
-              <text x={cx} y={y - 6} textAnchor="middle" fontSize={11.5} fontWeight={600} fill={INK} fontFamily={font}>
-                {fmt(c.value, digits)}
-              </text>
-            )}
-            {showLabel && (
-              <text x={cx} y={H - 12} textAnchor="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={font}>
-                {short(c.m)}
-              </text>
-            )}
-          </g>
-        );
-      })}
-      <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + plotH} y2={PAD.t + plotH} stroke="#cfd8dc" strokeWidth={1} />
-      {bi >= 0 && (
-        <g>
-          <line x1={PAD.l + slot * bi} x2={PAD.l + slot * bi} y1={PAD.t - 8} y2={PAD.t + plotH} stroke={INK} strokeWidth={1} strokeDasharray="4 3" />
-          <text x={PAD.l + slot * bi - 6} y={PAD.t - 12} textAnchor="end" fontSize={11.5} fill={AXIS_TEXT} fontFamily={font}>
-            Before: M2M not counted
-          </text>
-          <text x={PAD.l + slot * bi + 6} y={PAD.t - 12} textAnchor="start" fontSize={11.5} fill={AXIS_TEXT} fontFamily={font}>
-            From Dec 2025: M2M counted
-          </text>
-        </g>
-      )}
-    </svg>
-  );
-}
+const M = data.months;
+const n = M.length;
+const now = M[n - 1];
+const BI = M.findIndex((m) => m.m === "2025-12");
+const SRC = "TRAI monthly subscription reports and press releases.";
+const JUMP = "From December 2025 the total also counts machine to machine connections. The jump that month is a change in what is counted, not growth.";
+const x = scale(0, n - 1, 2, 98);
+const COL: Record<string, string> = { "Reliance Jio": "#1f6bff", "Bharti Airtel": "#ff4d5e", "Vodafone Idea": "#ffd23f", BSNL: "#5ee0a0" };
+const SIM = "M2 0h11l7 7v19a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Z";
 
 export default function TelecomPulse() {
-  const months = data.months as Row[];
-  const latest = months[months.length - 1];
-  const prev = months[months.length - 2];
-  const prevLabel = long(prev.m);
-  const up = (a: number, b: number, d = 2) => {
-    const diff = a - b;
-    return `${diff >= 0 ? "Up" : "Down"} ${fmt(Math.abs(diff), d)} from ${prevLabel}`;
-  };
-  const tone = (a: number, b: number) => (a > b ? ("good" as const) : a < b ? ("bad" as const) : ("flat" as const));
-
-  const breakNote =
-    "Series break: from Dec 2025 the total counts M2M connections. The jump from Nov 2025 to Dec 2025 comes from that change in definition. It is not growth.";
-  const source = "TRAI monthly telecom subscription reports and press releases";
-
-  const ops = data.operators.items.filter((o) => o.name !== "MTNL");
-  const complete = months.every((m) => typeof m.wireless_net_add === "number");
-
-  const tabs = [
-    {
-      label: "Subscribers",
-      content: (
-        <Figure
-          title="Total telecom subscribers by month"
-          subtitle="Wireless and wireline together, in millions. Orange columns count M2M connections."
-          source={source}
-          note={breakNote}
-        >
-          <MonthlyColumns cols={months.map((m) => ({ m: m.m, value: m.total }))} digits={2} label="Total subscribers by month" breakAt={BREAK} />
-        </Figure>
-      ),
-    },
-    ...(complete
-      ? [
-          {
-            label: "Wireless net additions",
-            content: (
-              <Figure
-                title="Wireless net additions by month"
-                subtitle="Subscribers added in the month, in millions."
-                source={source}
-                note="Net additions are as reported by TRAI or worked out from monthly differences. The series break in the total (M2M counted from Dec 2025) does not drive these figures."
-              >
-                <MonthlyColumns cols={months.map((m) => ({ m: m.m, value: m.wireless_net_add }))} digits={2} label="Wireless net additions by month" />
-              </Figure>
-            ),
-          },
-        ]
-      : []),
-    {
-      label: "Operators",
-      content: (
-        <Figure
-          title={`Wireless subscribers by operator, ${long(data.operators.month)}`}
-          subtitle="In millions. Four largest operators."
-          source={`${source}. Operator figures are from news coverage of the TRAI release (TelecomTalk and Tele.net).`}
-          note={`${breakNote} Operator broadband series are not shown because the extracted figures are unreliable.`}
-        >
-          <BarChart data={ops.map((o, i) => ({ label: o.name, value: o.subs, highlight: i === 0 }))} digits={2} color={SERIES[1]} />
-        </Figure>
-      ),
-    },
-  ];
-
+  const all = data.operators.items;
+  const sum = all.reduce((a, b) => a + b.subs, 0);
+  const ops = all.filter((o) => o.name !== "MTNL").map((o) => ({ ...o, share: (o.subs / sum) * 100 }));
+  // Whole cards that add up to 100, largest remainder first.
+  const base = ops.map((o) => Math.floor(o.share));
+  const rest = 100 - base.reduce((a, b) => a + b, 0);
+  ops.map((o, i) => ({ i, r: o.share % 1 })).sort((a, b) => b.r - a.r).slice(0, rest).forEach((o) => (base[o.i] += 1));
+  const cards = ops.flatMap((o, i) => Array(base[i]).fill(o.name) as string[]);
+  const y = scale(1150, 1400, 100, 0);
+  const pts = M.map((m, i) => [x(i), y(m.total)] as [number, number]);
+  const amax = Math.max(...M.map((m) => m.wireless_net_add));
+  const best = M.reduce((a, b) => (b.wireless_net_add > a.wireless_net_add ? b : a));
+  const lines = Math.round(now.wireless / now.wireline);
   return (
-    <>
-      <Kpis
-        accent="#1565c0"
-        items={[
-          { value: fmt(latest.total, 1), label: `Total subscribers in millions, ${long(latest.m)}`, delta: up(latest.total, prev.total), tone: tone(latest.total, prev.total) },
-          { value: fmt(latest.wireless, 1), label: `Wireless subscribers in millions, ${long(latest.m)}`, delta: up(latest.wireless, prev.wireless), tone: tone(latest.wireless, prev.wireless) },
-          { value: fmt(latest.broadband, 1), label: `Broadband subscribers in millions, ${long(latest.m)}`, delta: up(latest.broadband, prev.broadband), tone: tone(latest.broadband, prev.broadband) },
-          { value: `${fmt(latest.teledensity, 2)}%`, label: `Tele-density, ${long(latest.m)}`, delta: `${latest.teledensity >= prev.teledensity ? "Up" : "Down"} ${fmt(Math.abs(latest.teledensity - prev.teledensity), 2)} points from ${prevLabel}`, tone: tone(latest.teledensity, prev.teledensity) },
-        ]}
-      />
-      <Tabs tabs={tabs} accent="#1565c0" />
-      <DataTable
-        columns={["Month", "Total", "Wireless", "Wireline", "Broadband", "Tele-density %", "Wireless net add", "M2M counted"]}
-        rows={[...months].reverse().map((m) => [
-          long(m.m),
-          fmt(m.total, 2),
-          fmt(m.wireless, 2),
-          fmt(m.wireline, 2),
-          fmt(m.broadband, 2),
-          fmt(m.teledensity, 2),
-          fmt(m.wireless_net_add, 2),
-          m.m >= BREAK ? "Yes" : "No",
-        ])}
-        caption="Figures in millions except tele-density. M2M connections are counted in the total from Dec 2025. The Dec 2025 broadband figure is as first released and does not compare with Jan 2026 onward. Wireline rose in Jun 2025 as reported by TRAI."
-      />
-    </>
+    <Grid>
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[32ch]"
+        theme={T.space}
+        title={`Two operators hold ${base[0] + base[1]} of every 100 mobile connections`}
+        deck={`If India had only 100 SIM cards, this is who would have issued them. Wireless subscribers, ${mLong(data.operators.month)}.`}
+        source={`${SRC} Operator figures are from TelecomTalk and Tele.net coverage of the release.`}
+        note="MTNL has 0.15 million subscribers, too few for a card. The operator figures add up to slightly less than the TRAI wireless total."
+      >
+        <div className="grid lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] gap-10 items-center">
+          <div>
+            <Field n={100} cols={20} d={SIM} gw={20} gh={28} pad={1.22} className="w-full h-auto hidden sm:block" label={ops.map((o, i) => `${o.name} ${base[i]}`).join(", ")} fill={(i) => COL[cards[i]]} tip={(i) => { const o = ops.find((k) => k.name === cards[i])!; return `${fmt(o.share, 1)}%|${o.name}|${fmt(o.subs, 1)} million subscribers`; }} />
+            <Field n={100} cols={10} d={SIM} gw={20} gh={28} pad={1.22} className="w-full h-auto sm:hidden" label="100 SIM cards by operator" fill={(i) => COL[cards[i]]} />
+          </div>
+          <ul className="grid grid-cols-2 lg:grid-cols-1 gap-5">
+            {ops.map((o, i) => (
+              <li key={o.name} className="flex items-center gap-4">
+                <span className="w-[52px] h-[72px] rounded-[6px] grid place-items-center font-playfair text-[30px] text-[#0b0d2e]" style={{ background: COL[o.name], clipPath: "polygon(0 0,68% 0,100% 22%,100% 100%,0 100%)" }}>{base[i]}</span>
+                <span><Name>{o.name}</Name><Small c="#c3c8ec">{fmt(o.subs, 1)} million</Small></span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={T.petal}
+        title={`${fmt(now.total / 1000, 2)} billion connections`}
+        deck="All telephone connections by month, in millions. The two colours are two ways of counting."
+        source={SRC}
+        note={`${JUMP} The scale starts at 1,150 million.`}
+      >
+        <Plot
+          className="h-[280px] sm:h-[340px] mb-8"
+          label="Total connections by month"
+          svg={
+            <>
+              <path d={area(pts.slice(0, BI))} fill="#1438c8" />
+              <path d={area(pts.slice(BI))} fill="#e8263c" />
+              <Stroke d={line([pts[BI - 1], pts[BI]])} c="#3a0f3f" w={2} dash="3 5" />
+            </>
+          }
+        >
+          <At x={3} y={100} className="-translate-y-[58px] text-white whitespace-nowrap"><Name>Without machines</Name><Small>{fmt(M[BI - 1].total, 0)} million, {mShort(M[BI - 1].m)}</Small></At>
+          <At x={98} y={100} className="-translate-x-full -translate-y-[58px] text-white text-right whitespace-nowrap"><Name>Machines counted</Name><Small>{fmt(now.total, 0)} million, {mShort(now.m)}</Small></At>
+          <Bands colour="#ffffff" items={M.map((m, i) => ({ x: x(i), tip: `${fmt(m.total, 1)} million|${mLong(m.m)}|Mobile ${fmt(m.wireless, 1)}, fixed ${fmt(m.wireline, 1)}` }))} />
+          {[0, 6, 12, 18].map((i) => <At key={i} x={x(i)} y={100} className={`${i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px] whitespace-nowrap`}>{mShort(M[i].m)}</At>)}
+        </Plot>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={T.marigold}
+        title={`One landline for every ${lines} mobiles`}
+        deck={`${fmt(now.wireless, 0)} million mobile connections against ${fmt(now.wireline, 1)} million fixed lines, ${mLong(now.m)}.`}
+        source={SRC}
+      >
+        <svg viewBox="0 0 280 170" className="w-full h-auto" role="img" aria-label={`${lines} mobile phones and one landline`}>
+          {Array.from({ length: lines }, (_, i) => {
+            const cols = 9;
+            return <g key={i} transform={`translate(${(i % cols) * 21} ${Math.floor(i / cols) * 58})`}><rect x="2" y="2" width="16" height="50" rx="3.5" fill="#15135c" /><rect x="4" y="7" width="12" height="36" rx="1" fill="#8adcf0" /><circle cx="10" cy="47.5" r="1.8" fill="#8adcf0" /></g>;
+          })}
+          <g transform="translate(204 44)" fill="#e8263c"><path d="M4 26C4 8 20 2 36 2s32 6 32 24v6a4 4 0 0 1-4 4H52a4 4 0 0 1-4-4v-6H24v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" /><path d="M16 42h40l12 34a5 5 0 0 1-5 6H9a5 5 0 0 1-5-6Z" /><circle cx="36" cy="60" r="11" fill="#ffb51f" /><circle cx="36" cy="60" r="4" /></g>
+        </svg>
+        <div className="grid grid-cols-2 gap-6 mt-7">
+          <div><Mid>{fmt(now.teledensity, 1)}</Mid><Name>connections per 100 people</Name></div>
+          <div><Mid>{fmt(now.broadband / 1000, 2)} bn</Mid><Name>broadband subscribers</Name></div>
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[34ch]"
+        theme={T.mint}
+        title={`${fmt(best.wireless_net_add, 1)} million new mobile connections in ${mLong(best.m)}, the best month here`}
+        deck="Mobile connections added each month, in millions. Each signal is as tall as the month was strong."
+        source={SRC}
+        note="As reported by TRAI or worked out from monthly differences. The change in counting does not drive these figures."
+      >
+        <div className="flex items-end gap-1 sm:gap-2 h-[250px]">
+          {M.map((m) => {
+            const h = (m.wireless_net_add / amax) * 100;
+            return (
+              <div key={m.m} className="flex-1 h-full flex flex-col justify-end items-center" data-tip={`${fmt(m.wireless_net_add, 2)} million|Added in ${mLong(m.m)}`}>
+                <div className="w-full flex flex-col-reverse gap-[3px]" style={{ height: `${h}%` }}>
+                  {Array.from({ length: Math.max(1, Math.round((m.wireless_net_add / amax) * 9)) }, (_, k) => <span key={k} className="flex-1 rounded-[3px]" style={{ background: m === best ? "#ff5d3a" : k % 2 ? "#0f7a58" : "#0c3b2e" }} />)}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        <div className="flex gap-1 sm:gap-2 mt-2">{M.map((m, i) => <span key={m.m} className="flex-1 text-center font-plex text-[13px] leading-4 whitespace-nowrap overflow-visible"><span className={i % 5 ? "hidden" : ""}>{mShort(m.m)}</span></span>)}</div>
+      </Panel>
+
+      <div className="lg:col-span-12 pt-4">
+        <Numbers
+          note={`Millions, except connections per 100 people. ${JUMP} The December 2025 broadband figure is as first released and does not compare with January 2026 onward.`}
+          columns={["Month", "Total", "Mobile", "Fixed", "Broadband", "Per 100 people", "Mobile added", "Machines counted"]}
+          rows={[...M].reverse().map((m) => [mLong(m.m), fmt(m.total, 2), fmt(m.wireless, 2), fmt(m.wireline, 2), fmt(m.broadband, 2), fmt(m.teledensity, 2), fmt(m.wireless_net_add, 2), m.m >= "2025-12" ? "Yes" : "No"])}
+        />
+      </div>
+    </Grid>
   );
 }

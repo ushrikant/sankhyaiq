@@ -1,167 +1,99 @@
 import data from "@/data/repo-rate.json";
 import inflation from "@/data/inflation.json";
-import Figure from "@/components/charts/Figure";
-import Kpis from "./Kpis";
-import Tabs from "./Tabs";
-import DataTable from "./DataTable";
-import { ACCENT, AXIS_TEXT, GRID, INK, SERIES, fmt, niceTicks } from "@/components/charts/theme";
+import Panel from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { At, Big, Grid, Keys, MON, MONTH, Mid, Name, Numbers, Plot, Small, fmt, scale } from "@/components/stage/kit";
 
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const day = (d: string) => `${+d.slice(8)} ${MONTHS[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`;
-const mon = (d: string) => `${MONTHS[+d.slice(5, 7) - 1]} ${d.slice(2, 4)}`;
+const C = data.changes, K = data.meetings;
+const day = (d: string) => `${+d.slice(8)} ${MONTH[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`;
+const mon = (d: string) => `${MON[+d.slice(5, 7) - 1]} ${d.slice(2, 4)}`;
 const t = (d: string) => new Date(`${d}T00:00:00Z`).getTime();
-const bpsText = (b: number) => (b === 0 ? "Held" : b < 0 ? `Cut ${-b} bps` : `Hike ${b} bps`);
-const FONT = "var(--font-ibm-plex-sans)";
-const CUT = SERIES[0];
-const HIKE = "#b3261e";
-
-const changes = data.changes;
-const meetings = data.meetings;
-const cuts = changes.filter((c) => c.bps < 0).length;
-const hikes = changes.filter((c) => c.bps > 0).length;
-const last = changes[changes.length - 1];
-const startDate = "2015-01-01";
-const endDate = data.updated;
-
-function StepLine() {
-  const W = 680, H = 340;
-  const L = 46, R = 18, T = 18, B = 34;
-  const x0 = t(startDate), x1 = t(endDate);
-  const X = (d: string) => L + ((t(d) - x0) / (x1 - x0)) * (W - L - R);
-  const yMin = 4, yMax = 8;
-  const Y = (v: number) => T + (1 - (v - yMin) / (yMax - yMin)) * (H - T - B);
-  const pts: [number, number][] = [[X(startDate), Y(data.startRate.rate)]];
-  let prev = data.startRate.rate;
-  for (const c of changes) {
-    pts.push([X(c.date), Y(prev)], [X(c.date), Y(c.rate)]);
-    prev = c.rate;
-  }
-  pts.push([X(endDate), Y(prev)]);
-  const path = pts.map((p, i) => `${i ? "L" : "M"}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
-  const yTicks = niceTicks(yMin, yMax, 4);
-  const years = [2015, 2017, 2019, 2021, 2023, 2025];
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label="RBI repo rate since January 2015, a step line with a marker at each change">
-      {yTicks.map((v) => (
-        <g key={v}>
-          <line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} stroke={GRID} />
-          <text x={L - 8} y={Y(v)} textAnchor="end" dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>{fmt(v, 1)}%</text>
-        </g>
-      ))}
-      {years.map((y) => (
-        <text key={y} x={X(`${y}-01-01`)} y={H - 10} textAnchor="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>{y}</text>
-      ))}
-      <path d={path} fill="none" stroke={ACCENT} strokeWidth={2.5} strokeLinejoin="round" />
-      {changes.map((c) => (
-        <g key={c.date}>
-          <title>{`${day(c.date)}: ${bpsText(c.bps)} to ${fmt(c.rate, 2)}%`}</title>
-          <circle cx={X(c.date)} cy={Y(c.rate)} r={4.5} fill={c.bps < 0 ? CUT : HIKE} stroke="#fff" strokeWidth={1.5} />
-        </g>
-      ))}
-      <text x={X(endDate)} y={Y(last.rate) - 12} textAnchor="end" fontSize={12.5} fontWeight={600} fill={INK} fontFamily={FONT}>{fmt(last.rate, 2)}%</text>
-      <circle cx={L + 8} cy={8} r={4.5} fill={CUT} />
-      <text x={L + 18} y={8} dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>Cut</text>
-      <circle cx={L + 58} cy={8} r={4.5} fill={HIKE} />
-      <text x={L + 68} y={8} dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>Hike</text>
-    </svg>
-  );
-}
-
-function MeetingBars() {
-  const W = 680, H = 300;
-  const L = 52, R = 16, T = 26, B = 40;
-  const n = meetings.length;
-  const slot = (W - L - R) / n;
-  const bw = Math.min(40, slot * 0.6);
-  const yMin = -60, yMax = 20;
-  const Y = (v: number) => T + (1 - (v - yMin) / (yMax - yMin)) * (H - T - B);
-  const ticks = [-50, -25, 0];
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label="Change in the repo rate at each MPC meeting in 2025 and 2026">
-      {ticks.map((v) => (
-        <g key={v}>
-          <line x1={L} x2={W - R} y1={Y(v)} y2={Y(v)} stroke={v === 0 ? AXIS_TEXT : GRID} />
-          <text x={L - 8} y={Y(v)} textAnchor="end" dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>{v} bps</text>
-        </g>
-      ))}
-      {meetings.map((m, i) => {
-        const cx = L + slot * i + slot / 2;
-        const top = Math.min(Y(0), Y(m.bps));
-        const h = Math.abs(Y(m.bps) - Y(0));
-        return (
-          <g key={m.date}>
-            <title>{`${day(m.date)}: ${bpsText(m.bps)}. Rate ${fmt(m.rate, 2)}%.`}</title>
-            {m.bps === 0 ? (
-              <line x1={cx - bw / 2} x2={cx + bw / 2} y1={Y(0)} y2={Y(0)} stroke={INK} strokeWidth={3} />
-            ) : (
-              <rect x={cx - bw / 2} y={top} width={bw} height={h} fill={CUT} rx={2} />
-            )}
-            <text x={cx} y={m.bps === 0 ? Y(0) - 8 : top + h + 14} textAnchor="middle" fontSize={11.5} fontWeight={600} fill={INK} fontFamily={FONT}>{m.bps === 0 ? "Held" : m.bps}</text>
-            <text x={cx} y={H - 20} textAnchor="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>{mon(m.date)}</text>
-            <text x={cx} y={H - 6} textAnchor="middle" fontSize={11} fill={AXIS_TEXT} fontFamily={FONT}>{fmt(m.rate, 2)}%</text>
-          </g>
-        );
-      })}
-    </svg>
-  );
-}
+const pct = (v: number) => `${fmt(v, 2)}%`;
+const move = (b: number) => (b === 0 ? "Held" : `${b < 0 ? "Cut" : "Raised"} by ${fmt(Math.abs(b) / 100, 2)} points`);
+const CUT = "#0c7a5b", HIKE = "#e8263c";
+const SRC = "BankBazaar, Finnovate, Bricksnwall, indiainflation.com and Global Rates. Dates were checked across these sites, not on an RBI page.";
+const ASOF = `Figures are as checked on ${day(data.updated)}. Decisions after that date are not included.`;
 
 export default function RepoRate() {
+  const last = C[C.length - 1];
+  const start = "2015-01-01";
+  const x = scale(t(start), t(data.updated), 0, 100), y = scale(3, 8.4, 100, 0);
+  const steps = [{ date: start, rate: data.startRate.rate, bps: 0 }, ...C].map((c, i, a) => ({ ...c, x0: x(t(c.date)), x1: i < a.length - 1 ? x(t(a[i + 1].date)) : 100 }));
+  const cuts = C.filter((c) => c.bps < 0), hikes = C.filter((c) => c.bps > 0);
+  const low = C.reduce((a, b) => (b.rate < a.rate ? b : a));
   const cpi = inflation.latest;
-  const real = data.current.rate - cpi.headline;
-  const sinceLast = meetings.filter((m) => m.date > last.date).length;
-  const over = (
-    <Figure
-      title="Repo rate since 2015"
-      subtitle={`Each marker is a change. The rate was ${fmt(data.startRate.rate, 2)}% before January 2015.`}
-      source="BankBazaar, Finnovate, Bricksnwall, indiainflation.com, Global Rates. Dates cross checked across sites."
-      note="The line runs to 6 October 2026. The 7 October decision is not part of it."
-    >
-      <StepLine />
-    </Figure>
-  );
-  const meet = (
-    <Figure
-      title="Change at each meeting, 2025 and 2026"
-      subtitle="Basis points. The rate after the meeting is shown under each month."
-      source="indiainflation.com and Bricksnwall"
-      note="Four cuts in 2025 took the rate from 6.50% to 5.25%. The last four meetings held it."
-    >
-      <MeetingBars />
-    </Figure>
-  );
+  const gap = data.current.rate - cpi.headline;
   return (
-    <>
-      <Kpis
-        accent={ACCENT}
-        items={[
-          { value: `${fmt(data.current.rate, 2)}%`, label: "Repo rate now", delta: `${data.current.stance} stance, August 2026`, tone: "flat" },
-          { value: day(last.date), label: `Last change, a cut of ${-last.bps} bps`, delta: `Held at ${sinceLast} meetings since`, tone: "flat" },
-          { value: `${cuts} cuts, ${hikes} hikes`, label: "Rate changes since January 2015", delta: `${changes.length} changes in all`, tone: "flat" },
-          { value: `${fmt(cpi.headline, 2)}%`, label: `CPI inflation, ${cpi.month}`, delta: `Repo rate is ${fmt(real, 2)} points above it`, tone: "flat" },
-        ]}
-      />
-      <p className="font-plex text-sm text-muted mb-6">
-        The next decision is due on {day(data.nextDecision.date)}. As of {day(data.updated)} it has not been announced. Economists polled expect a hike, but that is a forecast.
-      </p>
-      <Tabs
-        accent={ACCENT}
-        tabs={[
-          { label: "Repo rate over time", content: over },
-          { label: "Meetings", content: meet },
-        ]}
-      />
-      <DataTable
-        columns={["Date", "Change", "New rate"]}
-        rows={[...changes].reverse().map((c) => [day(c.date), bpsText(c.bps), `${fmt(c.rate, 2)}%`])}
-        caption="Every change since January 2015. Meetings that held the rate are not listed."
-      />
-      <DataTable
-        columns={["Meeting", "Decision", "Rate", "Stance"]}
-        rows={[...meetings].reverse().map((m) => [day(m.date), bpsText(m.bps), `${fmt(m.rate, 2)}%`, m.stance ?? "Not verified"])}
-        caption="Stance is shown only where a fetched page confirmed it."
-        summary="View meetings as table"
-      />
-    </>
+    <Grid>
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[32ch]"
+        theme={T.sand}
+        title={`Down to ${pct(low.rate)}, up to 6.50% and back to ${pct(last.rate)}`}
+        deck={`The repo rate since 2015, drawn as a staircase. Each step is a change. The rate stood at ${pct(data.startRate.rate)} before January 2015.`}
+        source={SRC}
+        note={`${ASOF} The scale starts at 3%.`}
+      >
+        <Keys className="mb-5" items={[{ c: CUT, t: `${cuts.length} cuts` }, { c: HIKE, t: `${hikes.length} hikes` }]} />
+        <Plot className="h-[320px] sm:h-[460px] mb-8" label={`Repo rate from ${pct(data.startRate.rate)} in 2015 to ${pct(last.rate)}`}>
+          {steps.map((s) => (
+            <At key={s.date} x={s.x0} y={y(s.rate)} className="bottom-0" style={{ width: `${Math.min(100 - s.x0, s.x1 - s.x0 + 0.12)}%` }} tip={`${pct(s.rate)}|${s.bps ? day(s.date) : "Before January 2015"}|${s.bps ? move(s.bps) : "Starting rate"}`}>
+              <span className="absolute inset-0 bg-[#3a2406]" />
+              <span className="absolute inset-x-0 top-0 h-[12px]" style={{ background: s.bps < 0 ? CUT : s.bps > 0 ? HIKE : "#604316" }} />
+            </At>
+          ))}
+          {([[steps[0], "left-1"], [steps.find((s) => s.date === low.date)!, ""], [steps.find((s) => s.date === "2023-02-08")!, ""]] as [typeof steps[number], string][]).map(([s]) => (
+            <At key={`l${s.date}`} x={s.x0} y={y(s.rate)} className={`-translate-y-[44px] ${s.bps ? "pl-1 sm:pl-3" : ""} font-playfair text-[21px] sm:text-[36px] leading-[36px] pointer-events-none`}>{pct(s.rate)}</At>
+          ))}
+          <At x={100} y={y(last.rate)} className="-translate-x-full translate-y-[18px] pr-1 sm:pr-3 text-[#ffe6a8] font-playfair text-[24px] sm:text-[36px] leading-[36px] pointer-events-none">{pct(last.rate)}</At>
+          {[2015, 2017, 2019, 2021, 2023, 2025].map((yr, i) => <At key={yr} x={x(t(`${yr}-01-01`))} y={100} className={`${i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px]`}>{yr}</At>)}
+        </Plot>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={T.cobalt}
+        title={`Held at ${K.filter((m) => m.date > last.date).length} meetings in a row since the ${MONTH[+last.date.slice(5, 7) - 1]} 2025 cut`}
+        headClass="max-w-[28ch]"
+        deck="One lever for each rate meeting. A lever pushed down means a cut. A level one means no change."
+        source="indiainflation.com and Bricksnwall."
+        note={ASOF}
+      >
+        <div className="grid grid-cols-5 gap-x-3 gap-y-7">
+          {K.map((m) => (
+            <div key={m.date} className="text-center" data-tip={`${pct(m.rate)}|${day(m.date)}|${move(m.bps)}`}>
+              <svg viewBox="0 0 80 74" className="w-full h-auto" aria-hidden>
+                <rect x="6" y="10" width="68" height="54" rx="27" fill="#0d2690" />
+                <g transform={`rotate(${m.bps === 0 ? 0 : m.bps === -50 ? 44 : 26} 40 37)`}><rect x="16" y="33" width="48" height="8" rx="4" fill={m.bps ? "#ffd23f" : "#fff"} /><circle cx="60" cy="37" r="10" fill={m.bps ? "#ffd23f" : "#fff"} /></g>
+              </svg>
+              <p className="font-playfair text-[22px] leading-[24px]">{pct(m.rate)}</p>
+              <Small>{mon(m.date)}</Small>
+            </div>
+          ))}
+        </div>
+        <Keys className="mt-6" items={[{ c: "#ffd23f", t: "Cut" }, { c: "#ffffff", t: "Held" }]} />
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={T.petal}
+        title={`Only ${fmt(gap, 2)} points above inflation`}
+        deck={`The repo rate against headline inflation in ${MONTH[+cpi.month.slice(5) - 1]} ${cpi.month.slice(0, 4)}.`}
+        source={`${SRC} Inflation from MoSPI.`}
+        note={ASOF}
+      >
+        <div className="relative flex items-end gap-4 h-[270px]">
+          {([[data.current.rate, "Repo rate", "#1438c8"], [cpi.headline, "Inflation", "#e8263c"]] as [number, string, string][]).map(([v, l, c]) => (
+            <div key={l} className="flex-1 rounded-t-[8px] text-white p-4" style={{ height: `${(v / 5.6) * 100}%`, background: c }} data-tip={`${pct(v)}|${l}`}><Mid>{pct(v)}</Mid><Name className="mt-1">{l}</Name></div>
+          ))}
+        </div>
+        <div className="mt-6"><Big className="!text-[72px] !leading-[64px]">{fmt(gap, 2)}</Big><Name className="mt-2">points left after inflation</Name></div>
+      </Panel>
+
+      <div className="lg:col-span-12 pt-4">
+        <Numbers title="Every change since 2015" note="Meetings that held the rate are not listed." columns={["Date", "Change", "New rate"]} rows={[...C].reverse().map((c) => [day(c.date), move(c.bps), pct(c.rate)])} />
+        <Numbers title="Meetings in 2025 and 2026" note="The stance is shown only where a page confirmed it." columns={["Meeting", "Decision", "Rate", "Stance"]} rows={[...K].reverse().map((m) => [day(m.date), move(m.bps), pct(m.rate), m.stance ?? "Not verified"])} />
+      </div>
+    </Grid>
   );
 }

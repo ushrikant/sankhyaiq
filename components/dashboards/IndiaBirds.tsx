@@ -1,149 +1,117 @@
 import data from "@/data/birds.json";
-import Figure from "@/components/charts/Figure";
-import { AXIS_TEXT, INK, fmt } from "@/components/charts/theme";
-import Kpis from "./Kpis";
-import Tabs from "./Tabs";
-import DataTable from "./DataTable";
+import Panel from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { Grid, Keys, Mid, Name, Numbers, fmt, r2, rnd } from "@/components/stage/kit";
 
-const ACCENT = "#2e7d32";
-const FONT = "var(--font-ibm-plex-sans)";
-const TREND_COLOURS: Record<string, string> = { Declined: "#c56a1a", Stable: "#b8c4cc", Increased: "#2e7d32" };
-const PRIORITY_COLOURS: Record<string, string> = { High: "#b3261e", Moderate: "#c56a1a", Low: "#2e7d32" };
+const lt = data.longTerm.categories, cur = data.current.categories, pr = data.priority.categories;
+const nOf = (g: typeof lt, l: string) => g.find((c) => c.label === l)!.count;
+const SRC = "State of India's Birds partnership, SoIB 2023 counts as reported by Factly and IAS Score.";
+const BIRD = "M0 4C-3-1-8-3-13-2-8 0-5 3-3 7L0 10 3 7C5 3 8 0 13-2 8-3 3-1 0 4Z";
+const FALL = "#ff5d3a", STEADY = "#ffffff", RISE = "#0c7a5b";
 
-interface Group {
-  assessed: number;
-  categories: { label: string; count: number }[];
-}
-
-const pct = (n: number, total: number) => `${fmt((n / total) * 100, 0)}%`;
-
-// One stacked bar split into categories, with a labelled key row under it.
-function Stacked({ group, colours, label }: { group: Group; colours: Record<string, string>; label: string }) {
-  const W = 680;
-  const x0 = 10;
-  const w = W - 20;
-  const barY = 14;
-  const barH = 44;
-  const H = 150;
-  let acc = 0;
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label={label}>
-      {group.categories.map((c) => {
-        const sw = (c.count / group.assessed) * w;
-        const x = x0 + (acc / group.assessed) * w;
-        acc += c.count;
-        const mid = x + sw / 2;
-        const dark = colours[c.label] !== "#b8c4cc";
-        return (
-          <g key={c.label}>
-            <title>{`${c.label}: ${c.count} of ${group.assessed} species`}</title>
-            <rect x={x} y={barY} width={sw} height={barH} fill={colours[c.label]} stroke="#fff" strokeWidth={2} />
-            {sw > 40 && (
-              <text x={mid} y={barY + barH / 2} textAnchor="middle" dominantBaseline="middle" fontSize={14} fontWeight={600} fill={dark ? "#fff" : INK} fontFamily={FONT}>
-                {pct(c.count, group.assessed)}
-              </text>
-            )}
-          </g>
-        );
-      })}
-      {group.categories.map((c, i) => {
-        const colW = w / group.categories.length;
-        const x = x0 + i * colW;
-        return (
-          <g key={c.label}>
-            <rect x={x} y={86} width={12} height={12} rx={2} fill={colours[c.label]} />
-            <text x={x + 20} y={92} dominantBaseline="middle" fontSize={13} fill={AXIS_TEXT} fontFamily={FONT}>{c.label}</text>
-            <text x={x} y={124} fontSize={22} fontWeight={700} fill={INK} fontFamily={FONT}>{fmt(c.count)}</text>
-            <text x={x + 52} y={124} fontSize={12} fill={AXIS_TEXT} fontFamily={FONT}>species</text>
-          </g>
-        );
-      })}
-    </svg>
-  );
+// Every bird is one species. A flock is spread evenly over its own band of sky with a little scatter.
+function flock(n: number, x0: number, x1: number, y0: number, y1: number, seed: number) {
+  const ratio = (x1 - x0) / (y1 - y0);
+  const cols = Math.ceil(Math.sqrt(n * ratio * 0.72)), rows = Math.ceil(n / cols);
+  return Array.from({ length: n }, (_, i) => {
+    const c = i % cols, r = Math.floor(i / cols);
+    return [r2(x0 + ((c + 0.5 + (r % 2 ? 0.25 : -0.25) + (rnd(i + seed) - 0.5) * 0.35) / cols) * (x1 - x0)), r2(y0 + ((r + 0.5 + (rnd(i * 3 + seed) - 0.5) * 0.4) / rows) * (y1 - y0))];
+  });
 }
 
 export default function IndiaBirds() {
-  const lt = data.longTerm;
-  const cur = data.current;
-  const pr = data.priority;
-  const n = (g: Group, l: string) => g.categories.find((c) => c.label === l)!.count;
-  const source = "State of India's Birds partnership, SoIB 2023 counts as reported by Factly and IAS Score";
-
-  const tableRows = (g: Group) => g.categories.map((c) => [c.label, c.count, pct(c.count, g.assessed)]);
-
-  const views = [
-    {
-      label: "Long term trend",
-      content: (
-        <>
-          <Figure
-            title="Six in ten assessed species have declined over the long term"
-            subtitle={`${lt.assessed} species with enough data for a long term trend, covering more than 25 years.`}
-            source={source}
-            note="Long term trend could be assessed for only a part of the 942 species."
-          >
-            <Stacked group={lt} colours={TREND_COLOURS} label="Species by long term trend category" />
-          </Figure>
-          <DataTable columns={["Category", "Species", "Share"]} rows={tableRows(lt)} caption={`Out of ${lt.assessed} species assessed.`} />
-        </>
-      ),
-    },
-    {
-      label: "Current trend",
-      content: (
-        <>
-          <Figure
-            title="Four in ten assessed species are declining now"
-            subtitle={`${cur.assessed} species with enough data for a current annual trend, covering the period since 2015.`}
-            source={source}
-            note="The current trend covers a shorter period than the long term trend."
-          >
-            <Stacked group={cur} colours={TREND_COLOURS} label="Species by current annual trend category" />
-          </Figure>
-          <DataTable columns={["Category", "Species", "Share"]} rows={tableRows(cur)} caption={`Out of ${cur.assessed} species assessed.`} />
-        </>
-      ),
-    },
-    {
-      label: "Conservation priority",
-      content: (
-        <>
-          <Figure
-            title="178 species are of high conservation priority"
-            subtitle={`All ${pr.assessed} assessed species, placed in three priority classes for India.`}
-            source={source}
-            note="The report finds that many common and widespread species are of high conservation priority."
-          >
-            <Stacked group={pr} colours={PRIORITY_COLOURS} label="Species by conservation priority" />
-          </Figure>
-          <DataTable columns={["Priority", "Species", "Share"]} rows={tableRows(pr)} caption={`Out of ${pr.assessed} species assessed.`} />
-        </>
-      ),
-    },
-  ];
-
+  const down = nOf(lt, "Declined"), flat = nOf(lt, "Stable"), up = nOf(lt, "Increased");
+  const total = data.longTerm.assessed;
+  const D = flock(down, 20, 640, 250, 545, 1), S = flock(flat, 420, 985, 120, 250, 50), U = flock(up, 660, 985, 12, 100, 90);
+  const now = data.current.assessed;
+  const PC: Record<string, string> = { High: "#ff5d73", Moderate: "#ffb238", Low: "#5b56b8" };
+  const pd = pr.flatMap((c) => Array(c.count).fill(c.label) as string[]);
   return (
-    <>
-      <Kpis
-        accent={ACCENT}
-        items={[
-          { value: fmt(data.speciesAssessed), label: "Species assessed in India", tone: "flat" },
-          { value: pct(n(lt, "Declined"), lt.assessed), label: `Declined over the long term, ${n(lt, "Declined")} of ${lt.assessed}`, tone: "bad" },
-          { value: pct(n(cur, "Declined"), cur.assessed), label: `Declining now, ${n(cur, "Declined")} of ${cur.assessed}`, tone: "bad" },
-          { value: fmt(n(pr, "High")), label: "Species of high conservation priority", tone: "bad" },
-        ]}
-      />
-      <Tabs accent={ACCENT} tabs={views} />
-      <DataTable
-        open
-        summary="Reported declines by group"
-        columns={["Group", "Decline"]}
-        rows={data.groupDeclines.map((g) => [g.group, g.decline])}
-        caption="Stated loosely in the source, so shown as text. Read from one secondary report."
-      />
-      <p className="font-plex text-xs text-muted mt-4 leading-relaxed">
-        These are SoIB 2023 counts. {data.newerEditionNote}
-      </p>
-    </>
+    <Grid>
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[30ch]"
+        theme={T.sky}
+        title={`${down} of ${total} bird species have been falling for a generation`}
+        deck="Every bird here is one species with enough data for a long term trend. Those that declined are flying down, those that held are level and those that grew are climbing."
+        source={SRC}
+        note={`The long term covers more than 25 years. It could be judged for only ${total} of the ${data.speciesAssessed} species assessed.`}
+      >
+        <Keys className="mb-2" items={[{ c: FALL, t: <>Declined <b className="font-semibold">{down}</b></> }, { c: STEADY, t: <>Stable <b className="font-semibold">{flat}</b></> }, { c: RISE, t: <>Increased <b className="font-semibold">{up}</b></> }]} />
+        <div>
+          <svg viewBox="0 0 1000 560" className="w-full h-auto" role="img" aria-label={`${down} declined, ${flat} stable, ${up} increased`}>
+            <g fill={FALL} data-tip={`${fmt((down / total) * 100, 0)}%|Declined over the long term|${down} of ${total} species`}>{D.map(([x, y], i) => <path key={i} d={BIRD} transform={`translate(${x} ${y}) rotate(${r2(28 + rnd(i) * 22)}) scale(.98)`} />)}</g>
+            <g fill={STEADY} data-tip={`${fmt((flat / total) * 100, 0)}%|Stable|${flat} of ${total} species`}>{S.map(([x, y], i) => <path key={i} d={BIRD} transform={`translate(${x} ${y}) rotate(${r2(rnd(i) * 8 - 4)}) scale(.98)`} />)}</g>
+            <g fill={RISE} data-tip={`${fmt((up / total) * 100, 0)}%|Increased|${up} of ${total} species`}>{U.map(([x, y], i) => <path key={i} d={BIRD} transform={`translate(${x} ${y}) rotate(${r2(-18 - rnd(i) * 18)}) scale(.98)`} />)}</g>
+            <text x="985" y="520" textAnchor="end" fontSize="150" fill="#0b2350" style={{ fontFamily: "var(--font-playfair)" }}>{fmt((down / total) * 100, 0)}%</text>
+            <text x="985" y="550" textAnchor="end" fontSize="19" fill="#0b2350" className="hidden sm:block">declined over the long term</text>
+          </svg>
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={T.lime}
+        title={`${nOf(cur, "Declined")} species are still losing ground`}
+        deck={`Trend each year since 2015 for the ${now} species that could be judged.`}
+        source={SRC}
+        note="This period is shorter than the long term one, so the two do not compare directly."
+      >
+        <div className="flex flex-col gap-1.5 h-[330px]">
+          {cur.slice().reverse().map((c) => {
+            const k = { Declined: ["#a51c30", "#fff"], Stable: ["#ffffff", "#15361d"], Increased: ["#0c3b2e", "#fff"] }[c.label] as string[];
+            return (
+              <div key={c.label} className="rounded-[6px] px-4 flex items-center justify-between gap-3 min-h-[44px]" style={{ flexGrow: c.count, flexBasis: 0, background: k[0], color: k[1] }} data-tip={`${fmt((c.count / now) * 100, 0)}%|${c.label}|${c.count} of ${now} species`}>
+                <Name>{c.label}</Name><span className="font-playfair text-[34px] leading-none">{c.count}</span>
+              </div>
+            );
+          })}
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={T.storm}
+        title={`${nOf(pr, "High")} of ${data.speciesAssessed} species need help first`}
+        deck="Each dot is one of the species assessed, sorted by conservation priority for India."
+        source={SRC}
+        note="The report finds that many common and widespread species are of high priority."
+      >
+        <svg viewBox="0 0 492 212" className="w-full h-auto" role="img" aria-label={pr.map((c) => `${c.label} ${c.count}`).join(", ")}>
+          {pd.map((l, i) => <circle key={i} cx={r2(5 + Math.floor(i / 21) * 10.7)} cy={5 + (i % 21) * 10} r={4.2} fill={PC[l]} data-tip={`${pr.find((c) => c.label === l)!.count}|${l} priority species`} />)}
+        </svg>
+        <div className="flex gap-9 mt-6">{pr.map((c) => <div key={c.label}><Mid c={c.label === "Low" ? "#b9b5f5" : PC[c.label]}>{c.count}</Mid><Name>{c.label}</Name></div>)}</div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-12"
+        headClass="max-w-[34ch]"
+        theme={T.coral}
+        title="Grassland, migratory and Arctic birds have lost the most"
+        deck="Reported fall in numbers by group. The pale area is what has gone."
+        source="Factly review of SoIB 2023. The report states these shares loosely, so they are shown as written."
+      >
+        <div className="grid sm:grid-cols-3 gap-8">
+          {data.groupDeclines.map((g) => {
+            const v = +g.decline.replace(/\D/g, "");
+            return (
+              <div key={g.group} data-tip={`${g.decline}|${g.group}`}>
+                <div className="relative h-[130px] rounded-[8px] overflow-hidden bg-[#3b0a18]"><span className="absolute inset-y-0 right-0 bg-[#ffd8ce]" style={{ width: `${v}%` }} /><svg viewBox="-14 -4 28 16" className="absolute left-5 top-1/2 -translate-y-1/2 w-12" aria-hidden><path d={BIRD} fill={v > 70 ? "#ff8b73" : "#ffffff"} /></svg></div>
+                <p className="font-playfair text-[32px] leading-[36px] mt-3">{g.decline}</p>
+                <Name>{g.group}</Name>
+              </div>
+            );
+          })}
+        </div>
+      </Panel>
+
+      <div className="lg:col-span-12 pt-4">
+        <Numbers
+          note={`These are SoIB 2023 counts. ${data.newerEditionNote}`}
+          columns={["Measure", "Category", "Species", "Share"]}
+          rows={([["Long term trend", data.longTerm], ["Current trend", data.current], ["Priority", data.priority]] as const).flatMap(([l, g]) => g.categories.map((c) => [l, c.label, c.count, `${fmt((c.count / g.assessed) * 100, 0)}% of ${g.assessed}`]))}
+        />
+      </div>
+    </Grid>
   );
 }

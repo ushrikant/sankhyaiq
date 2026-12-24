@@ -158,7 +158,7 @@ export const dashboards: Dashboard[] = [
     slug: "repo-rate",
     section: "money-and-economy",
     title: "Repo rate and the RBI",
-    excerpt: "The repo rate is 5.25%, unchanged since the December 2025 cut. The 7 October 2026 decision is not out yet.",
+    excerpt: "The repo rate is 5.25%, unchanged since the December 2025 cut. Figures are as checked on 6 October 2026.",
     kicker: "5.25% repo rate",
     updated: "2026-10-06",
     cadence: "After each MPC meeting",

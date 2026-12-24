@@ -4,26 +4,7 @@ Most of these were not cars. They were scooters, motorcycles and three wheelers.
 
 ## Seven states, nearly two thirds of sales
 
-<Figure
-  title="Electric vehicle registrations by state, FY2025"
-  subtitle="All vehicle types. The seven states with more than one lakh EVs"
-  source="Vahan dashboard, MoRTH, data as of 6 April 2025, compiled by Autocar Professional"
-  note="Telangana data was not available on Vahan for this period, so it is not ranked here."
->
-  <BarChart
-    color="#1565c0"
-    labelWidth={140}
-    data={[
-      { label: "Uttar Pradesh", value: 377526, note: "+23% on FY2024" },
-      { label: "Maharashtra", value: 246221, note: "+16%" },
-      { label: "Karnataka", value: 173559, note: "+2%" },
-      { label: "Tamil Nadu", value: 137699, note: "+36%" },
-      { label: "Bihar", value: 113645, note: "+18%" },
-      { label: "Madhya Pradesh", value: 107230, note: "+39%" },
-      { label: "Rajasthan", value: 106963, note: "+7%" },
-    ]}
-  />
-</Figure>
+<EvCables />
 
 These seven states registered 12,62,843 EVs between them, 64% of the national total. Uttar Pradesh alone accounted for one in five.
 
@@ -35,23 +16,7 @@ The fastest growth came from Madhya Pradesh (up 39%) and Tamil Nadu (up 36%). Ka
 
 By FY2026 annual EV sales crossed 25 lakh. The mix shows where the transition is really happening.
 
-<Figure
-  title="Share of EV sales by segment, FY2026"
-  subtitle="Per cent of all electric vehicles sold"
-  source="JMK Research, Annual India EV Report Card FY2026"
-  note="Electric cars, buses and goods vehicles make up the remaining share. JMK reports electric car sales grew 86% in FY2026."
->
-  <BarChart
-    unit="%"
-    digits={1}
-    max={100}
-    labelWidth={170}
-    data={[
-      { label: "Two wheelers", value: 57.8, highlight: true },
-      { label: "Passenger three wheelers", value: 29.0, highlight: true },
-    ]}
-  />
-</Figure>
+<EvHundred />
 
 Two wheelers and passenger three wheelers made up close to 87% of EV sales. Electric cars are growing fast, but from a small base.
 

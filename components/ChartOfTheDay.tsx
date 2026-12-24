@@ -1,26 +1,18 @@
 import Link from "next/link";
 import { getSectionBySlug } from "@/lib/sections";
 import { storyHref, type Story } from "@/lib/stories";
-import ColumnChart from "@/components/charts/ColumnChart";
+import TipLayer from "@/components/stage/TipLayer";
+import { BrandMark } from "@/components/stage/Panel";
+import { T } from "@/components/stage/themes";
+import { TigerStripeChart } from "@/components/stories/animals";
 
 // The chart shown on the home page for the current Chart of the Day story.
 // Add an entry here when a new story is marked chartOfDay in lib/stories.ts.
 const CHARTS: Record<string, { caption: string; source: string; node: React.ReactNode }> = {
   "every-big-cat-in-india-mapped": {
-    caption: "India's wild tigers, all India estimate",
+    caption: "India's wild tigers. Every stripe is about 100",
     source: "NTCA and Wildlife Institute of India, All India Tiger Estimation",
-    node: (
-      <ColumnChart
-        color="#2e7d32"
-        data={[
-          { label: "2006", value: 1411, showValue: true },
-          { label: "2010", value: 1706, showValue: true },
-          { label: "2014", value: 2226, showValue: true },
-          { label: "2018", value: 2967, showValue: true },
-          { label: "2022", value: 3682, showValue: true },
-        ]}
-      />
-    ),
+    node: <TigerStripeChart className="h-[230px] sm:h-[300px]" />,
   },
 };
 
@@ -31,13 +23,13 @@ export default function ChartOfTheDay({ story }: { story: Story }) {
   return (
     <div className="rounded-md bg-[#fffef9] border border-hair overflow-hidden">
       <div className="flex flex-col lg:flex-row">
-        <div className="lg:w-1/2 p-6 lg:p-8 border-b lg:border-b-0 lg:border-r border-hair">
-          <p className="eyebrow mb-4">Chart of the day</p>
+        <div className="lg:w-1/2 p-6 lg:p-8" style={{ background: T.sand.ground, color: T.sand.ink }}>
+          <p className="font-plex text-[15px] mb-2">Chart of the day</p>
           {chart ? (
             <>
-              <p className="font-plex text-sm font-semibold text-navy mb-2">{chart.caption}</p>
-              {chart.node}
-              <p className="font-plex text-xs text-muted mt-2">Source: {chart.source}</p>
+              <p className="font-playfair text-[28px] leading-[31px] mb-5">{chart.caption}</p>
+              <TipLayer>{chart.node}</TipLayer>
+              <div className="flex items-end justify-between gap-4 mt-5"><p className="font-plex text-[13px] leading-[18px]">Source: {chart.source}</p><BrandMark theme={T.sand} /></div>
             </>
           ) : (
             <p className="font-playfair text-5xl text-navy">{story.kicker}</p>
