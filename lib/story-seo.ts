@@ -199,4 +199,40 @@ export const storySeo: Record<string, StorySeo> = {
       { q: "Is it safe to look at a partial solar eclipse?", a: "Not without protection. Use certified eclipse glasses that meet ISO 12312-2 or project the Sun through a pinhole. Sunglasses, smoked glass and X-ray film are not safe." },
     ],
   },
+  "salary-rank-in-india": {
+    title: "Salary Rank in India: Percentile Calculator and Top 10% Salary",
+    description: "Find where your salary ranks in India with a free calculator. Median salary, top 25% and top 10% pay for men, women, cities and villages from PLFS 2025.",
+    answer: "A salary of Rs 48,000 a month puts you in the top 10% of salaried workers in India. Rs 25,800 puts you in the top 25%. The middle salary is Rs 15,000 a month. These figures come from the government's Periodic Labour Force Survey for 2025 and cover people with a regular wage or salary.",
+    faqs: [
+      { q: "What salary is in the top 10% in India?", a: "Rs 48,000 a month or more among people with a regular wage or salary, on 2025 survey data. In towns and cities the mark is Rs 55,000. In villages it is Rs 36,000." },
+      { q: "What is the average salary in India?", a: "The average for regular salaried workers was Rs 22,699 a month in 2025. The middle worker earned Rs 15,000. The average is higher because a small group earns a great deal more." },
+      { q: "Is Rs 50,000 a month a good salary in India?", a: "It is higher than what about 90% of salaried workers in India earn. How far it goes depends on your city, rent and family size." },
+      { q: "Is Rs 1 lakh a month in the top 1%?", a: "The survey table does not go that high, so this page does not claim it. Rs 1 lakh a month is well inside the top 10% of salaried workers." },
+      { q: "Why do other sites show a different top 10% figure?", a: "They often count different people. Some count all earners, some count tax filers and some count job postings. This page counts regular wage and salaried workers only." },
+    ],
+  },
+  "electricity-bill-by-state": {
+    title: "Electricity Bill by State in India: 300 Unit Cost and AC Calculator",
+    description: "Compare the electricity bill for 300 units in all 36 states and union territories. Calculate what an AC adds to your monthly bill in 12 states.",
+    answer: "A home that uses 300 units a month pays about Rs 3,839 in Maharashtra and Rs 1,169 in Delhi, before any subsidy. Dadra and Nagar Haveli and Daman and Diu has the lowest bill at Rs 740. These are Central Electricity Authority rates as on 31 March 2026, with fixed charges and electricity duty included.",
+    faqs: [
+      { q: "Which state has the most expensive electricity for homes?", a: "Maharashtra, at about Rs 3,839 for 300 units on the state company's rates as on 31 March 2026. Bihar is second at Rs 2,918 and Madhya Pradesh is third at Rs 2,880. All three are before subsidy." },
+      { q: "Which state has the cheapest electricity?", a: "Among full states, Sikkim at about Rs 950 for 300 units. Goa follows at Rs 1,022. Among union territories, Dadra and Nagar Haveli and Daman and Diu is lowest at Rs 740." },
+      { q: "How much does an AC add to the bill?", a: "It depends on the state, the hours and the AC. An AC that uses 0.8 units an hour for 8 hours a day uses 192 units a month. Use the calculator on this page for the cost in your state." },
+      { q: "Why is my bill different from this page?", a: "The figures here leave out subsidies, free units, fuel surcharges, arrears and any tariff order issued after 31 March 2026. Your sanctioned load and your power company can also change the fixed charge." },
+      { q: "Which states give free electricity to homes?", a: "Punjab, Delhi, Tamil Nadu, Bihar and Karnataka run schemes that give some free units or a full subsidy up to a limit. The rules differ, so check with your power company." },
+    ],
+  },
+  "census-2027-india-dates-questions": {
+    title: "Census 2027 India: Dates, Self Enumeration, Questions and Changes",
+    description: "Census 2027 dates for India: online self enumeration from 10 to 24 January, home visits from 25 January to 28 February. What is asked and what changed since 2011.",
+    answer: "Most homes in India can fill the Census 2027 form online from 10 to 24 January 2027 at se.census.gov.in. Enumerators then visit homes from 25 January to 28 February. The count is taken as of midnight at the start of 1 March 2027. Uttar Pradesh, Punjab, Goa and Uttarakhand had earlier dates. Manipur's dates are not announced yet.",
+    faqs: [
+      { q: "When is Census 2027 in India?", a: "For most states the online form is open from 10 to 24 January 2027. Home visits run from 25 January to 28 February. A final check follows from 1 to 5 March." },
+      { q: "How do I fill the census form online?", a: "Go to se.census.gov.in when the window is open for your state. Fill the form for your home and keep the reference number. Show it to the enumerator who visits." },
+      { q: "Is it compulsory to fill the form online?", a: "No. If you do not fill it online, an enumerator will visit and record your answers." },
+      { q: "How many questions are in Census 2027?", a: "The population count has 40 questions, against 29 in 2011." },
+      { q: "When will Census 2027 results come out?", a: "The first population totals are expected in late 2027. No firm date has been announced." },
+    ],
+  },
 };

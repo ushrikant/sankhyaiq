@@ -66,6 +66,9 @@ export const ILLOS = {
   chatBubbles: D("chatgpt-gemini-claude-users-in-india", "Illustration of three chat bubbles above a phone"),
   petrolPlug: D("petrol-price-vs-ev-running-cost", "Illustration of a petrol pump beside an electric charging post"),
   eclipse: D("solar-eclipse-2-august-2027-india", "Illustration of a partly eclipsed sun above palm trees"),
+  payLine: D("salary-rank-in-india", "Illustration of ten workers standing on steps from low to high pay"),
+  bulbs: D("electricity-bill-by-state", "Illustration of light bulbs of different sizes hanging in a row"),
+  censusDoor: D("census-2027-india-dates-questions", "Illustration of a census worker with a tablet at the door of a family home"),
 } as const;
 
 const STORY: Record<string, Illo> = {
@@ -103,6 +106,9 @@ const STORY: Record<string, Illo> = {
   "chatgpt-gemini-claude-users-in-india": ILLOS.chatBubbles,
   "petrol-price-vs-ev-running-cost": ILLOS.petrolPlug,
   "solar-eclipse-2-august-2027-india": ILLOS.eclipse,
+  "salary-rank-in-india": ILLOS.payLine,
+  "electricity-bill-by-state": ILLOS.bulbs,
+  "census-2027-india-dates-questions": ILLOS.censusDoor,
 };
 
 const DASHBOARD: Record<string, Illo> = {

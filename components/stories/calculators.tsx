@@ -8,7 +8,7 @@ import StoryPanel from "./StoryPanel";
 export const inr = (n: number) => (n >= 1e7 ? `Rs ${fmt(n / 1e7, 2)} crore` : n >= 1e5 ? `Rs ${fmt(n / 1e5, 2)} lakh` : `Rs ${fmt(Math.round(n))}`);
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 
-function Slide({ label, v, set, min, max, step, show, c }: { label: string; v: number; set: (n: number) => void; min: number; max: number; step: number; show: string; c: string }) {
+export function Slide({ label, v, set, min, max, step, show, c }: { label: string; v: number; set: (n: number) => void; min: number; max: number; step: number; show: string; c: string }) {
   const id = useId();
   return (
     <div>
@@ -17,14 +17,14 @@ function Slide({ label, v, set, min, max, step, show, c }: { label: string; v: n
     </div>
   );
 }
-function Pick<K extends string>({ label, items, v, set, th }: { label: string; items: [K, string][]; v: K; set: (k: K) => void; th: PanelTheme }) {
+export function Pick<K extends string>({ label, items, v, set, th }: { label: string; items: [K, string][]; v: K; set: (k: K) => void; th: PanelTheme }) {
   return (
     <div role="group" aria-label={label} className="flex flex-wrap gap-2">
       {items.map(([k, t]) => <button key={k} type="button" aria-pressed={v === k} onClick={() => set(k)} className="font-plex text-[15px] rounded-full px-4 py-2 border" style={v === k ? { background: th.ink, color: th.ground, borderColor: th.ink } : { borderColor: `${th.ink}66`, color: th.ink }}>{t}</button>)}
     </div>
   );
 }
-const Row = ({ controls, children }: { controls: ReactNode; children: ReactNode }) => <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-10"><div className="space-y-5">{controls}</div><div aria-live="polite">{children}</div></div>;
+export const Row = ({ controls, children }: { controls: ReactNode; children: ReactNode }) => <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-10"><div className="space-y-5">{controls}</div><div aria-live="polite">{children}</div></div>;
 
 /* Income tax, 2026-27. Kept to taxable income of Rs 50 lakh, below which no surcharge applies. */
 const slab = (x: number, s: [number, number][]) => s.reduce((t, [from, rate], i) => t + Math.max(0, Math.min(x, s[i + 1]?.[0] ?? Infinity) - from) * rate, 0);

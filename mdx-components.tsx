@@ -11,6 +11,8 @@ import * as space from "@/components/stories/space";
 import * as searched from "@/components/stories/searched";
 import { AqiConverter, EmiCalculator, RunningCost, SavingsCalculator, SipCalculator, TaxCalculator, TaxTable } from "@/components/stories/calculators";
 import { GoldNow, RupeeNow, SilverNow } from "@/components/stories/live";
+import * as gaps from "@/components/stories/gaps";
+import { PowerBill, SalaryRank } from "@/components/stories/gapcalcs";
 import * as world from "@/components/stories/world";
 
 function Callout({ children }: { children: ReactNode }) {
@@ -52,6 +54,9 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     ...space,
     ...world,
     ...searched,
+    ...gaps,
+    PowerBill,
+    SalaryRank,
     GoldNow,
     RupeeNow,
     SilverNow,

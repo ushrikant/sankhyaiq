@@ -11,6 +11,10 @@ export const MOST_SEARCHED: [string, string, string, string, string][] = [
   ["population-of-indian-states", "Population of India", "142.3 crore", "#ffd3df", "#3a0f3f"],
   ["petrol-price-vs-ev-running-cost", "Petrol price, 24 December", "Rs 102 to Rs 116", "#a51c30", "#ffffff"],
   ["solar-eclipse-2-august-2027-india", "Next solar eclipse", "2 August 2027", "#aeddff", "#0b2350"],
+  ["census-2027-india-dates-questions", "Census 2027, online from", "10 January", "#e8263c", "#ffffff"],
+  ["salary-rank-in-india", "Top 10% salary, a month", "Rs 48,000", "#cdd0f7", "#2a1260"],
+  ["electricity-bill-by-state", "Power bill for 300 units", "Rs 740 to Rs 3,839", "#0d4a57", "#ffffff"],
+  ["per-capita-income-by-state", "Income by state", "All ranked", "#b9f0cd", "#0b3a2b"],
 ];
 
 export default function MostSearched() {

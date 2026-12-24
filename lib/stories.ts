@@ -261,6 +261,49 @@ export const stories: Story[] = [
       { name: "PyEphem", url: "https://github.com/brandon-rhodes/pyephem", description: "Astronomy library used for the calculation" },
     ],
   },
+  {
+    slug: "salary-rank-in-india",
+    section: "money-and-economy",
+    title: "Where does your salary rank in India?",
+    excerpt: "Half of India's salaried workers earn Rs 15,000 a month or less. Rs 48,000 puts you in the top tenth. Check where you stand.",
+    readTime: 5,
+    publishedAt: SEARCHED,
+    kicker: "Middle salary Rs 15,000 a month",
+    sources: [
+      { name: "India Labour Observatory, PLFS 2025 earnings tables", url: "https://indialabourobservatory.com/data/plfs-2025/earnings/", description: "Pay at five points of the scale, computed from MoSPI unit records" },
+      { name: "Press Information Bureau, PLFS 2025", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009", description: "Share of workers who are salaried, self-employed and casual" },
+      { name: "ITR Stats", url: "https://itrstats.in/", description: "Individual returns filed in 2025-26 by income, from the e-Filing Portal" },
+    ],
+  },
+  {
+    slug: "electricity-bill-by-state",
+    section: "money-and-economy",
+    title: "Electricity bill by state: what 300 units cost",
+    excerpt: "The same 300 units cost over three times as much in Maharashtra as in Delhi. All 36 states and territories, with an AC calculator.",
+    readTime: 5,
+    publishedAt: SEARCHED,
+    kicker: "Rs 1,169 in Delhi, Rs 3,839 in Maharashtra",
+    sources: [
+      { name: "WealthMetric, electricity bill by state", url: "https://wealthmetric.in/calculators/electricity-bill/", description: "Compiled from the Central Electricity Authority, average rates as on 31 March 2026" },
+      { name: "Benchmark Sutra, unit rates in India", url: "https://benchmarksutra.in/tools/electricity-unit-rates-india", description: "Tariff orders in force from April 2026" },
+    ],
+  },
+  {
+    slug: "census-2027-india-dates-questions",
+    section: "people-and-society",
+    title: "Census 2027: dates, how to fill it and what has changed since 2011",
+    excerpt: "India's first census in 16 years starts on 10 January for most homes. The dates, the form and how the country has changed since the last one.",
+    readTime: 5,
+    publishedAt: SEARCHED,
+    kicker: "Online from 10 to 24 January",
+    sources: [
+      { name: "The Federal and PTI, notification of 30 October 2026", url: "https://thefederal.com/category/news/census-2027-population-enumeration-self-261333", description: "Online window, home visits and reference date" },
+      { name: "Daily Pioneer, census schedule", url: "https://dailypioneer.com/india/population-census-from-jan-25-to-feb-28-2027-reference-date-march-1", description: "States with different dates" },
+      { name: "Vikaspedia, Government of India", url: "https://vikaspedia.in/", description: "Phases, languages and reference date" },
+      { name: "Census of India 2011, houses and household amenities", url: "https://censusindia.gov.in/nada/index.php/catalog/9391", description: "Electricity, cooking fuel and internet in 2011" },
+      { name: "Press Information Bureau, telecom survey 2025", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330", description: "Homes with internet and smartphones" },
+    ],
+  },
 /*E*/
 
   // World & India
