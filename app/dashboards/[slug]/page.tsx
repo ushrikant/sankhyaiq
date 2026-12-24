@@ -15,6 +15,9 @@ interface Props {
   params: { slug: string };
 }
 
+// Dashboards rebuilt in the full width colour panel design. The live graphic takes the place of the header illustration.
+const REVAMPED = new Set(["monsoon-tracker"]);
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -36,7 +39,8 @@ export default function DashboardPage({ params }: Props) {
   const Body = dashboardBodies[params.slug];
   if (!d || !Body) notFound();
   const section = getSectionBySlug(d.section);
-  const illo = dashboardImage(d.slug);
+  const revamped = REVAMPED.has(d.slug);
+  const illo = revamped ? undefined : dashboardImage(d.slug);
 
   return (
     <>
@@ -65,10 +69,10 @@ export default function DashboardPage({ params }: Props) {
             </div>
           </div>
         )}
-        <div className="hairline hairline-center mt-12" data-draw />
+        {!revamped && <div className="hairline hairline-center mt-12" data-draw />}
       </header>
 
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 py-10">
+      <main className={revamped ? "wrap py-10" : "max-w-5xl mx-auto px-4 sm:px-6 py-10"}>
         <Body />
         <ShareButtons title={d.title} url={`https://www.sankhyaiq.in/dashboards/${d.slug}`} />
         <DataSources sources={d.sources} />

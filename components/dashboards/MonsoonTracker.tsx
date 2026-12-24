@@ -1,269 +1,205 @@
 import data from "@/data/monsoon-2026.json";
-import Figure from "@/components/charts/Figure";
-import Kpis from "./Kpis";
-import DataTable from "./DataTable";
-import Tabs from "./Tabs";
-import { ACCENT, AXIS_TEXT, GRID, INK, MUTED_MARK, fmt } from "@/components/charts/theme";
-
-const FONT = "var(--font-ibm-plex-sans)";
-const COLOURS = { Deficient: "#c56a1a", Normal: "#2e7d32", Excess: "#1565c0" } as const;
-type Category = keyof typeof COLOURS;
-
-const MINUS = "−";
-const signed = (n: number) => (n > 0 ? `+${fmt(n)}` : n < 0 ? `${MINUS}${fmt(Math.abs(n))}` : "0");
-
-const KEEP_UPPER = new Set(["NMMT", "SHWB"]);
-const tidy = (s: string) =>
-  s
-    .split(" ")
-    .map((w) => (KEEP_UPPER.has(w) ? w : w === "&" ? w : w === "AND" ? "and" : w.charAt(0) + w.slice(1).toLowerCase()))
-    .join(" ");
+import { fmt } from "@/components/charts/theme";
+import Panel from "./stage/Panel";
+import MonsoonMap from "./stage/MonsoonMap";
+import { LAGOON, MAP_H, MAP_W, MARIGOLD, PETAL, STORM, countOf, signed, stepOf, subs } from "./stage/monsoon";
 
 const SEASON_YEAR = 2026;
-const years = [...data.history.map((h) => ({ label: String(h.year), value: h.pct })), { label: String(SEASON_YEAR), value: data.season.pct }];
-const months = data.months.map((m) => ({ label: m.m, value: m.pct }));
-const regions = data.regions.map((r) => ({ label: r.name, value: r.pct, mm: r.mm }));
-const subs = [...data.subdivisions].sort((a, b) => a.departure_pct - b.departure_pct);
-const countOf = (c: string) => data.subdivisions.filter((s) => s.category === c).length;
-const deficient = countOf("Deficient");
-const normal = countOf("Normal");
-const excess = countOf("Excess");
-const total = data.subdivisions.length;
-const driest = regions.reduce((a, b) => (b.value < a.value ? b : a));
-const wettest = regions.reduce((a, b) => (b.value > a.value ? b : a));
-const gapMm = data.season.lpa_mm - data.season.mm;
-const arunachal = data.subdivisions.find((s) => s.name === "ARUNACHAL PRADESH");
+const years = [...data.history, { year: SEASON_YEAR, pct: data.season.pct }];
+const regions = [...data.regions].sort((a, b) => a.pct - b.pct);
+const MONTH_NAMES: Record<string, string> = { Jun: "June", Jul: "July", Aug: "August", Sep: "September" };
+const DROP = "M10 0C10 0 2 9.6 2 15a8 8 0 0 0 16 0C18 9.6 10 0 10 0Z";
 
-function niceTop(v: number) {
-  return Math.ceil((v + 5) / 20) * 20;
-}
-
-// Columns of % of long period average with a dashed line at 100.
-function RefColumns({ items, highlight }: { items: { label: string; value: number }[]; highlight?: string }) {
-  const W = 680;
-  const H = 320;
-  const PAD = { l: 56, r: 12, t: 22, b: 34 };
-  const plotW = W - PAD.l - PAD.r;
-  const plotH = H - PAD.t - PAD.b;
-  const vmax = niceTop(Math.max(...items.map((d) => d.value), 100));
-  const ticks: number[] = [];
-  for (let t = 0; t <= vmax; t += 20) ticks.push(t);
-  const slot = plotW / items.length;
-  const colW = Math.min(36, slot * 0.7);
-  const ys = (v: number) => PAD.t + plotH - (v / vmax) * plotH;
+// A glass rain gauge. The water stands at the month's share of its own average.
+function Gauge({ m, pct, mm, lpa }: { m: string; pct: number; mm: number | null; lpa: number | null }) {
+  const top = 34;
+  const base = 252;
+  const y = (v: number) => base - (v / 112) * (base - top);
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label="Rainfall as a percentage of the long period average">
-      {ticks.map((t) => (
-        <g key={t}>
-          <line x1={PAD.l} x2={W - PAD.r} y1={ys(t)} y2={ys(t)} stroke={GRID} strokeWidth={1} />
-          <text x={PAD.l - 8} y={ys(t)} textAnchor="end" dominantBaseline="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>{`${t}%`}</text>
+    <div>
+      <svg viewBox="0 0 100 262" className="w-full h-auto" role="img" aria-label={`${MONTH_NAMES[m]}: ${pct}% of the average`}>
+        <path d="M6 6 H94 L76 34 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 V34 Z" fill="#fff" fillOpacity={0.55} />
+        <g className="rain-fill">
+          <path d={`M24 ${y(pct)} H76 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 Z`} fill="#1438c8" />
+          <ellipse cx="50" cy={y(pct)} rx="26" ry="3.5" fill="#5d82ff" />
         </g>
-      ))}
-      {items.map((d, i) => {
-        const cx = PAD.l + slot * i + slot / 2;
-        const x = cx - colW / 2;
-        const h = Math.max(1.5, (d.value / vmax) * plotH);
-        const y = PAD.t + plotH - h;
-        const r = Math.min(4, colW / 2, h / 2);
-        const path = `M${x},${y + h} v${-(h - r)} a${r},${r} 0 0 1 ${r},${-r} h${colW - 2 * r} a${r},${r} 0 0 1 ${r},${r} v${h - r} Z`;
-        const on = !highlight || d.label === highlight;
-        return (
-          <g key={d.label}>
-            <title>{`${d.label}: ${fmt(d.value)}% of the long period average`}</title>
-            <rect x={cx - slot / 2} y={PAD.t} width={slot} height={plotH} fill="transparent" />
-            <path d={path} fill={on ? ACCENT : MUTED_MARK} />
-            <text x={cx} y={y - 6} textAnchor="middle" fontSize={11.5} fill={INK} fontFamily={FONT} fontWeight={on ? 600 : 400}>{`${fmt(d.value)}%`}</text>
-            <text x={cx} y={H - 12} textAnchor="middle" fontSize={11.5} fill={on ? INK : AXIS_TEXT} fontWeight={on ? 600 : 400} fontFamily={FONT}>{d.label}</text>
-          </g>
-        );
-      })}
-      <line x1={PAD.l} x2={W - PAD.r} y1={PAD.t + plotH} y2={PAD.t + plotH} stroke="#cfd8dc" strokeWidth={1} />
-      <line x1={PAD.l} x2={W - PAD.r} y1={ys(100)} y2={ys(100)} stroke={INK} strokeWidth={1.25} strokeDasharray="5 4" />
-    </svg>
+        {[25, 50, 75].map((t) => (
+          <line key={t} x1="24" x2="34" y1={y(t)} y2={y(t)} stroke={t < pct ? "#fff" : "#1a1550"} strokeWidth="1.4" />
+        ))}
+        <path d="M6 6 H94 L76 34 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 V34 Z" fill="none" stroke="#1a1550" strokeWidth="2.2" strokeLinejoin="round" />
+        <line x1="0" x2="100" y1={y(100)} y2={y(100)} stroke="#e8263c" strokeWidth="2.4" strokeDasharray="5 3" />
+      </svg>
+      <p className="font-playfair text-[38px] leading-[38px] sm:text-[48px] sm:leading-[46px] mt-3 text-center">{pct}%</p>
+      <p className="font-plex text-[15px] leading-5 font-semibold text-center mt-1">
+        <span className="sm:hidden">{m}</span>
+        <span className="hidden sm:inline">{MONTH_NAMES[m]}</span>
+      </p>
+      {mm !== null && (
+        <p className="font-plex text-[13px] leading-[17px] text-center mt-1" style={{ color: MARIGOLD.soft }}>
+          {fmt(mm, 1)} mm{lpa !== null && <> of {fmt(lpa, 1)}</>}
+        </p>
+      )}
+    </div>
   );
 }
 
-// Horizontal bars of % of average for the four regions, with a line at 100.
-function RefBars({ items }: { items: { label: string; value: number; mm: number }[] }) {
-  const rowH = 38;
-  const barH = 22;
-  const W = 640;
-  const labelW = Math.max(...items.map((d) => d.label.length)) * 9.6 + 14;
-  const valueRoom = 60;
-  const plotW = W - labelW - valueRoom;
-  const top = 22;
-  const H = top + items.length * rowH + 4;
-  const vmax = 120;
-  const xs = (v: number) => labelW + (v / vmax) * plotW;
+// 100 drops due, the ones that fell are filled.
+function Hundred({ name, pct, mm }: { name: string; pct: number; mm: number }) {
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label="Rainfall by region as a percentage of the long period average">
-      <line x1={labelW} x2={labelW} y1={top - 4} y2={H} stroke={GRID} strokeWidth={1} />
-      {items.map((d, i) => {
-        const y = top + i * rowH + (rowH - barH) / 2;
-        const w = (d.value / vmax) * plotW;
-        const r = 4;
-        const path = `M${labelW},${y} h${w - r} a${r},${r} 0 0 1 ${r},${r} v${barH - 2 * r} a${r},${r} 0 0 1 -${r},${r} h-${w - r} Z`;
-        const hl = d.label === driest.label || d.label === wettest.label;
-        return (
-          <g key={d.label}>
-            <title>{`${d.label}: ${fmt(d.value)}% of the long period average, ${fmt(d.mm, 1)} mm`}</title>
-            <text x={labelW - 10} y={y + barH / 2} dominantBaseline="middle" textAnchor="end" fontSize={13} fill={hl ? INK : AXIS_TEXT} fontWeight={hl ? 600 : 400} fontFamily={FONT}>{d.label}</text>
-            <path d={path} fill={ACCENT} />
-            <text x={labelW + w + 8} y={y + barH / 2} dominantBaseline="middle" fontSize={12.5} fill={INK} fontFamily={FONT} fontWeight={hl ? 600 : 400}>{`${fmt(d.value)}%`}</text>
-          </g>
-        );
-      })}
-      <line x1={xs(100)} x2={xs(100)} y1={top - 4} y2={H} stroke={INK} strokeWidth={1.25} strokeDasharray="5 4" />
-      <text x={xs(100)} y={12} textAnchor="middle" fontSize={11} fill={INK} fontFamily={FONT}>Average = 100%</text>
-    </svg>
+    <div>
+      <div className="flex items-end justify-between gap-2">
+        <p className="font-playfair text-[56px] leading-[48px] tracking-[-1px]">{pct}</p>
+        <svg viewBox={`0 0 ${MAP_W} ${MAP_H}`} className="h-[58px] w-auto" aria-hidden>
+          {subs.map((s) => (
+            <use key={s.id} href={`#${s.id}`} style={{ fill: s.region === name ? "#15135c" : "#ffffff" }} />
+          ))}
+        </svg>
+      </div>
+      <p className="font-plex text-[15px] leading-5 font-semibold mt-2 min-h-[40px]">{name}</p>
+      <p className="font-plex text-[13px] leading-[18px]" style={{ color: LAGOON.soft }}>{fmt(mm, 1)} mm fell</p>
+      <svg viewBox="0 0 200 236" className="w-full h-auto mt-3" role="img" aria-label={`${name}: ${pct} of every 100 drops due`}>
+        {Array.from({ length: 100 }, (_, i) => (
+          <path key={i} d={DROP} transform={`translate(${(i % 10) * 20} ${Math.floor(i / 10) * 23.6})`} fill={i < pct ? "#1438c8" : "#ffffff"} fillOpacity={i < pct ? 1 : 0.75} />
+        ))}
+      </svg>
+    </div>
   );
 }
 
-// Diverging bars around zero, one row per subdivision, sorted from driest to wettest.
-function Diverging() {
-  const W = 680;
-  const labels = subs.map((s) => tidy(s.name));
-  const labelW = Math.max(...labels.map((l) => l.length)) * 9.6 + 14;
-  const rowH = 26;
-  const barH = 16;
-  const top = 24;
-  const rightPad = 16;
-  const vals = subs.map((s) => s.departure_pct);
-  const lo = Math.floor((Math.min(...vals) - 10) / 10) * 10;
-  const hi = Math.ceil((Math.max(...vals) + 10) / 10) * 10;
-  const plotW = W - labelW - rightPad;
-  const xs = (v: number) => labelW + ((v - lo) / (hi - lo)) * plotW;
-  const H = top + subs.length * rowH + 6;
-  const ticks: number[] = [];
-  for (let t = Math.ceil(lo / 20) * 20; t <= hi; t += 20) ticks.push(t);
-  const x0 = xs(0);
+// Seasons hang from or stand on the 100% line. The pale band is the range IMD calls normal.
+function Seasons() {
+  const LO = 80;
+  const HI = 114;
+  const top = (v: number) => ((HI - v) / (HI - LO)) * 100;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto chart-scale" role="img" aria-label="Departure from normal rainfall for 36 subdivisions">
-      {ticks.map((t) => (
-        <g key={t}>
-          <line x1={xs(t)} x2={xs(t)} y1={top - 4} y2={H} stroke={GRID} strokeWidth={1} />
-          <text x={xs(t)} y={12} textAnchor="middle" fontSize={11.5} fill={AXIS_TEXT} fontFamily={FONT}>{`${signed(t)}%`}</text>
-        </g>
-      ))}
-      {subs.map((s, i) => {
-        const y = top + i * rowH + (rowH - barH) / 2;
-        const v = s.departure_pct;
-        const x1 = xs(Math.min(0, v));
-        const w = Math.max(2, Math.abs(xs(v) - x0));
-        const colour = COLOURS[s.category as Category];
-        const label = `${signed(v)}%`;
-        return (
-          <g key={s.name}>
-            <title>{`${labels[i]}: ${label} from normal (${s.category})`}</title>
-            <text x={labelW - 10} y={y + barH / 2} dominantBaseline="middle" textAnchor="end" fontSize={13} fill={INK} fontFamily={FONT}>{labels[i]}</text>
-            <rect x={v < 0 ? x0 - w : x0} y={y} width={w} height={barH} rx={3} fill={colour} />
-            <text
-              x={v < 0 ? x1 - 6 : x0 + w + 6}
-              y={y + barH / 2}
-              dominantBaseline="middle"
-              textAnchor={v < 0 ? "end" : "start"}
-              fontSize={12}
-              fill={INK}
-              fontFamily={FONT}
-            >{label}</text>
-          </g>
-        );
-      })}
-      <line x1={x0} x2={x0} y1={top - 4} y2={H} stroke={INK} strokeWidth={1.25} />
-    </svg>
-  );
-}
-
-function Legend() {
-  return (
-    <div className="flex flex-wrap gap-x-5 gap-y-1 mb-3 font-plex text-xs text-muted">
-      {(Object.keys(COLOURS) as Category[]).map((c) => (
-        <span key={c} className="inline-flex items-center gap-1.5">
-          <span aria-hidden className="inline-block w-3 h-3 rounded-sm" style={{ background: COLOURS[c] }} />
-          {c} ({countOf(c)})
-        </span>
-      ))}
+    <div className="relative h-[360px] sm:h-[440px]" role="img" aria-label={`Season rainfall as a share of average: ${years.map((d) => `${d.year} ${d.pct}%`).join(", ")}`}>
+      <div className="absolute inset-x-0 bg-white/60 rounded-[4px]" style={{ top: `${top(110)}%`, height: `${top(90) - top(110)}%` }} />
+      <p className="absolute left-2 sm:left-3 w-[76px] sm:w-auto font-plex text-[13px] leading-[17px]" style={{ top: `calc(${top(110)}% + 8px)`, color: PETAL.soft }}>Normal band, 90 to 110%</p>
+      <div className="absolute inset-x-0 h-[2px]" style={{ top: `${top(100)}%`, background: PETAL.ink }} />
+      <div className="absolute inset-0 flex">
+        {years.map((d) => {
+          const up = d.pct >= 100;
+          const now = d.year === SEASON_YEAR;
+          const colour = now ? "#e8263c" : up ? "#1438c8" : "#ff7a2f";
+          const a = Math.min(top(100), top(d.pct));
+          return (
+            <div key={d.year} className="relative flex-1">
+              <span className="absolute left-1/2 -translate-x-1/2 w-[3px] sm:w-1" style={{ top: `${a}%`, height: `${Math.abs(top(d.pct) - top(100))}%`, background: colour }} />
+              <svg viewBox="0 0 20 24" className={`absolute left-1/2 -translate-x-1/2 -translate-y-1/2 ${now ? "w-[34px] sm:w-[62px]" : "w-[22px] sm:w-[34px]"}`} style={{ top: `${top(d.pct)}%` }} aria-hidden>
+                <path d={DROP} fill={colour} />
+              </svg>
+              <p
+                className={`absolute inset-x-0 text-center font-playfair ${now ? "text-[26px] sm:text-[44px] [--g:22px] sm:[--g:42px]" : "text-[17px] sm:text-[26px] [--g:16px] sm:[--g:24px]"} leading-none`}
+                style={{ top: up ? undefined : `calc(${top(d.pct)}% + var(--g))`, bottom: up ? `calc(${100 - top(d.pct)}% + var(--g))` : undefined }}
+              >
+                {d.pct}
+                <span className="hidden sm:inline">%</span>
+              </p>
+              <p
+                className={`absolute inset-x-0 text-center font-plex text-[13px] sm:text-[15px] leading-5 ${now ? "font-semibold" : ""}`}
+                style={up ? { top: `calc(${top(100)}% + 6px)` } : { top: `calc(${top(100)}% - 26px)` }}
+              >
+                <span className="sm:hidden">{String(d.year).slice(2)}</span>
+                <span className="hidden sm:inline">{d.year}</span>
+              </p>
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }
 
 export default function MonsoonTracker() {
-  const histSource = "IMD end of season reports for 2016 to 2020 and 2025, IndianAgri table for 2021 to 2024";
+  const season = {
+    mm: fmt(data.season.mm, 1),
+    lpa: fmt(data.season.lpa_mm, 1),
+    gap: fmt(data.season.lpa_mm - data.season.mm, 1),
+    pct: data.season.pct,
+    regions: Object.fromEntries(data.regions.map((r) => [r.name, r.pct])),
+  };
   return (
-    <>
-      <Kpis
-        accent="#c56a1a"
-        items={[
-          { value: `${fmt(data.season.pct)}%`, label: `Season rainfall as a share of the long period average, ${fmt(data.season.mm, 1)} mm against ${fmt(data.season.lpa_mm, 1)} mm`, delta: `${fmt(gapMm, 1)} mm short`, tone: "bad" },
-          { value: driest.label, label: `Driest region, ${fmt(driest.value)}% of average`, delta: `${fmt(driest.mm, 1)} mm`, tone: "bad" },
-          { value: wettest.label, label: `Wettest region, ${fmt(wettest.value)}% of average`, delta: `${fmt(wettest.mm, 1)} mm`, tone: "flat" },
-          { value: `${deficient} of ${total}`, label: "Subdivisions with deficient rainfall", delta: `${normal} normal and ${excess} excess`, tone: "bad" },
-        ]}
-      />
-      <Tabs
-        accent="#c56a1a"
-        tabs={[
-          {
-            label: "Season by year",
-            content: (
-              <Figure
-                title={`The ${SEASON_YEAR} season fell below the ten years before it`}
-                subtitle="June to September rainfall as a share of the long period average, 2016 to 2026. The dashed line marks the average, 100%."
-                source={histSource}
-                note="IMD calls 90 to 110% of the average normal. The 2021 to 2024 values come from a secondary table and were not checked against IMD documents."
-              >
-                <RefColumns items={years} highlight={String(SEASON_YEAR)} />
-              </Figure>
-            ),
-          },
-          {
-            label: "By region",
-            content: (
-              <Figure
-                title="Every region ended below its average"
-                subtitle="Season rainfall by IMD region as a share of the long period average."
-                source="News reports citing IMD (ETV Bharat, Business Standard)"
-                note="Regional figures come from news reports and not from an IMD primary release."
-              >
-                <RefBars items={regions} />
-              </Figure>
-            ),
-          },
-          {
-            label: "By month",
-            content: (
-              <Figure
-                title="June was the weakest month"
-                subtitle="Monthly rainfall for the country as a share of the long period average."
-                source="IMD figures as reported in the press"
-                note="Only June has both rainfall and average in millimetres in the sources. They are in the table below."
-              >
-                <RefColumns items={months} />
-              </Figure>
-            ),
-          },
-          {
-            label: "36 subdivisions",
-            content: (
-              <Figure
-                title={`${deficient} of ${total} subdivisions were deficient`}
-                subtitle="Departure from normal rainfall, season to date, sorted from driest to wettest."
-                source="IMD subdivision cumulative departure table, 1 June to 30 September 2026"
-                note={`${arunachal ? `Arunachal Pradesh at ${signed(arunachal.departure_pct)}% is labelled Large Deficient in the IMD table. That label does not match the IMD legend, so it is shown here as Deficient. ` : ""}Odisha is the only subdivision with excess rainfall.`}
-              >
-                <Legend />
-                <Diverging />
-              </Figure>
-            ),
-          },
-        ]}
-      />
-      <DataTable
-        columns={["Subdivision", "Departure from normal", "Category"]}
-        rows={subs.map((s) => [tidy(s.name), `${signed(s.departure_pct)}%`, s.category])}
-        caption={`${total} IMD meteorological subdivisions, season to date. June rainfall was ${fmt(data.months[0].mm ?? 0, 1)} mm against an average of ${fmt(data.months[0].lpa_mm ?? 0, 1)} mm. August rainfall was ${fmt(data.months[2].mm ?? 0, 1)} mm.`}
-        summary="View subdivisions as a table"
-      />
-    </>
+    <div className="grid lg:grid-cols-12 gap-5">
+      <Panel
+        className="lg:col-span-12 rain-stage"
+        headClass="max-w-[22ch] lg:max-w-[380px] xl:max-w-[22ch]"
+        deckClass="max-w-[62ch] lg:max-w-[340px] xl:max-w-[46ch]"
+        theme={STORM}
+        title={`${countOf("Deficient")} of ${subs.length} subdivisions went short of rain. Only Odisha had excess`}
+        deck="How far the 2026 monsoon ended from normal in each IMD subdivision, in per cent. Hover or tap the map or the bars for the details."
+        source="IMD subdivision cumulative departure table, 1 June to 30 September 2026. Season totals as reported by Business Standard, citing IMD. Map drawn from Census 2011 districts by DataMeet (CC BY 4.0)."
+        note="Arunachal Pradesh is labelled Large Deficient in the IMD table. That does not match the IMD legend, so it is shown as deficient. Map edges are simplified."
+      >
+        <MonsoonMap season={season} />
+      </Panel>
+
+      <Panel
+        className="lg:col-span-5"
+        theme={MARIGOLD}
+        title="June gave 65% of its usual rain. Only July kept up"
+        deck="Rain in each month as a share of that month's own average. The red dashes mark 100%."
+        source="IMD figures as reported by Business Standard and ETV Bharat."
+        note="Millimetres are shown where the sources give them."
+      >
+        <div className="grid grid-cols-4 gap-3 sm:gap-6 lg:gap-4">
+          {data.months.map((m) => (
+            <Gauge key={m.m} m={m.m} pct={m.pct} mm={m.mm} lpa={m.lpa_mm} />
+          ))}
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-7"
+        theme={LAGOON}
+        title="Of every 100 drops due, the east and north east got 74"
+        deck="Each block is 100 drops, the normal season for that region. Blue drops fell. White drops never came."
+        source="IMD regional figures as reported by ETV Bharat and Business Standard. Not read from an IMD release."
+      >
+        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-x-6 gap-y-9">
+          {regions.map((r) => (
+            <Hundred key={r.name} {...r} />
+          ))}
+        </div>
+      </Panel>
+
+      <Panel
+        className="lg:col-span-12"
+        headClass="lg:max-w-none"
+        theme={PETAL}
+        title="2026 is the only season in eleven outside the normal band"
+        deck="June to September rain as a share of the long period average, 2016 to 2026. Seasons above the line were wetter than average."
+        source="IMD end of season reports for 2016 to 2020 and 2025. IndianAgri table for 2021 to 2024."
+        note="The scale runs from 80 to 114%, not from zero. The 2021 to 2024 values come from a secondary table and were not checked against IMD documents."
+      >
+        <Seasons />
+      </Panel>
+
+      <section className="lg:col-span-12 pt-8">
+        <h2 className="font-playfair text-[34px] leading-[36px] sm:text-[46px] sm:leading-[48px] tracking-[-0.7px]">All 36 subdivisions</h2>
+        <p className="font-plex text-base leading-6 text-muted mt-2">Departure from normal rainfall, driest first in each region.</p>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 mt-7">
+          {regions.map((r) => (
+            <table key={r.name} className="w-full font-plex text-[15px] leading-5 self-start">
+              <caption className="text-left font-semibold pb-2">{r.name}</caption>
+              <thead className="sr-only">
+                <tr><th>Subdivision</th><th>Departure from normal, per cent</th></tr>
+              </thead>
+              <tbody>
+                {subs.filter((s) => s.region === r.name).map((s) => (
+                  <tr key={s.id} className="border-t border-hair">
+                    <td className="py-2 pr-3">{s.name}</td>
+                    <td className="py-2 w-[64px] align-top">
+                      <span className="block text-center rounded-[4px] font-semibold tabular-nums py-0.5" style={{ background: stepOf(s.v).fill, color: s.v > -40 ? "#15135c" : "#fff", boxShadow: "inset 0 0 0 1px #15135c1f" }}>
+                        {signed(s.v)}%
+                      </span>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ))}
+        </div>
+      </section>
+    </div>
   );
 }

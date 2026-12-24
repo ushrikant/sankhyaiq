@@ -298,3 +298,28 @@ svg[role="img"] text {
     font-size: 18px;
   }
 }
+
+/* Monsoon dashboard: rain drifts behind the map, gauges fill once on load */
+.rain-stage::before {
+  content: "";
+  position: absolute;
+  inset: -240px 0 0;
+  opacity: 0.15;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' stroke='%238adcf0' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M30 10l-7 26M92 64l-9 34M150 18l-6 22M206 88l-8 30M58 138l-8 30M128 122l-6 22M178 176l-9 34M20 204l-6 22M104 200l-7 26M224 20l-5 18'/%3E%3C/svg%3E");
+  animation: rain-drift 3.6s linear infinite;
+  pointer-events: none;
+}
+@keyframes rain-drift {
+  to { transform: translateY(240px); }
+}
+.rain-fill {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: rain-rise 1.4s var(--ease) 0.2s both;
+}
+@keyframes rain-rise {
+  from { transform: scaleY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rain-stage::before, .rain-fill { animation: none !important; }
+}
