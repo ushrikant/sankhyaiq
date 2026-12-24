@@ -14,7 +14,7 @@ export const MOST_SEARCHED: [string, string, string, string, string][] = [
   ["census-2027-india-dates-questions", "Census 2027, online from", "10 January", "#e8263c", "#ffffff"],
   ["salary-rank-in-india", "Top 10% salary, a month", "Rs 48,000", "#cdd0f7", "#2a1260"],
   ["electricity-bill-by-state", "Power bill for 300 units", "Rs 740 to Rs 3,839", "#0d4a57", "#ffffff"],
-  ["per-capita-income-by-state", "Income by state", "All ranked", "#b9f0cd", "#0b3a2b"],
+  ["rent-vs-buy-calculator-india", "Rent or buy, a Mumbai flat", "29 years of rent", "#ffe6a8", "#3a2406"],
 ];
 
 export default function MostSearched() {

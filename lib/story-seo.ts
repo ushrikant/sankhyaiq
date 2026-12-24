@@ -235,4 +235,16 @@ export const storySeo: Record<string, StorySeo> = {
       { q: "When will Census 2027 results come out?", a: "The first population totals are expected in late 2027. No firm date has been announced." },
     ],
   },
+  "rent-vs-buy-calculator-india": {
+    title: "Rent vs Buy Calculator India: Mumbai, Bengaluru, Chennai and More",
+    description: "Free rent vs buy calculator for India with 2026 rents and home loan rates. See who ends up richer and how fast home prices must rise for buying to win.",
+    answer: "On typical 2026 numbers renting comes out ahead over 10 years in all six big cities compared here. For buying to match it, home prices must rise about 6.7% a year in Mumbai and 5.8% in Chennai or Ahmedabad. RBI's home price index rose 5.5% in the year to September 2026. The result flips with small changes, so use your own numbers.",
+    faqs: [
+      { q: "Is it better to rent or buy a house in India in 2026?", a: "It depends on your rent, how long you stay and how fast home prices rise. With a loan at 8.5%, prices rising 5.5% a year and 8% earned on investments, renting is ahead after 10 years in all six cities on this page." },
+      { q: "What is the price to rent ratio?", a: "It is the price of a home divided by one year of rent for a similar home. A ratio of 29 means the price equals 29 years of rent. A higher number favours renting." },
+      { q: "What is the price to rent ratio in Mumbai?", a: "About 29 on the Magicbricks index for July to September 2026, which puts yearly rent at 3.5% of the price. Other estimates put rent at 2% to 2.5% of the price, which gives a ratio of 40 to 50." },
+      { q: "How long should I stay for buying to make sense?", a: "Buying has large one time costs, so short stays favour renting. The calculator shows the year from which buying stays ahead at your numbers. At some settings it never does within 30 years." },
+      { q: "Does the calculator include tax benefits?", a: "No. Tax relief on a home loan depends on your tax regime, income and property. Check it with a tax professional and add the saving to your own comparison." },
+    ],
+  },
 };

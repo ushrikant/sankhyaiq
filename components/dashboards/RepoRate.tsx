@@ -11,7 +11,7 @@ const t = (d: string) => new Date(`${d}T00:00:00Z`).getTime();
 const pct = (v: number) => `${fmt(v, 2)}%`;
 const move = (b: number) => (b === 0 ? "Held" : `${b < 0 ? "Cut" : "Raised"} by ${fmt(Math.abs(b) / 100, 2)} points`);
 const CUT = "#0c7a5b", HIKE = "#e8263c";
-const SRC = "BankBazaar, Finnovate, Bricksnwall, indiainflation.com and Global Rates. Dates were checked across these sites, not on an RBI page.";
+const SRC = "BankBazaar, Finnovate, Bricksnwall, indiainflation.com and Global Rates. Dates up to 2025 were checked across these sites. The December 2026 change is from the RBI resolution.";
 const ASOF = `Figures are as checked on ${day(data.updated)}. Decisions after that date are not included.`;
 
 export default function RepoRate() {
@@ -23,13 +23,16 @@ export default function RepoRate() {
   const low = C.reduce((a, b) => (b.rate < a.rate ? b : a));
   const cpi = inflation.latest;
   const gap = data.current.rate - cpi.headline;
+  const run = K.slice(K.map((m) => m.bps > 0).lastIndexOf(false) + 1).length, held = K.slice(K.map((m) => m.bps !== 0).lastIndexOf(true) + 1).length;
+  const streak = run ? `Raised at ${run === 1 ? "the last meeting" : `the last ${run} meetings`}` : held ? `Held at the last ${held} meetings` : "Cut at the last meeting";
+  const knob = (b: number) => (b < 0 ? "#ffd23f" : b > 0 ? "#ff9eb1" : "#ffffff");
   return (
     <Grid>
       <Panel
         className="lg:col-span-12"
         headClass="max-w-[32ch]"
         theme={T.sand}
-        title={`Down to ${pct(low.rate)}, up to 6.50% and back to ${pct(last.rate)}`}
+        title={`Down to ${pct(low.rate)}, up to 6.50% and now at ${pct(last.rate)}`}
         deck={`The repo rate since 2015, drawn as a staircase. Each step is a change. The rate stood at ${pct(data.startRate.rate)} before January 2015.`}
         source={SRC}
         note={`${ASOF} The scale starts at 3%.`}
@@ -45,7 +48,7 @@ export default function RepoRate() {
           {([[steps[0], "left-1"], [steps.find((s) => s.date === low.date)!, ""], [steps.find((s) => s.date === "2023-02-08")!, ""]] as [typeof steps[number], string][]).map(([s]) => (
             <At key={`l${s.date}`} x={s.x0} y={y(s.rate)} className={`-translate-y-[44px] ${s.bps ? "pl-1 sm:pl-3" : ""} font-playfair text-[21px] sm:text-[36px] leading-[36px] pointer-events-none`}>{pct(s.rate)}</At>
           ))}
-          <At x={100} y={y(last.rate)} className="-translate-x-full translate-y-[18px] pr-1 sm:pr-3 text-[#ffe6a8] font-playfair text-[24px] sm:text-[36px] leading-[36px] pointer-events-none">{pct(last.rate)}</At>
+          <At x={100} y={y(last.rate)} className="-translate-x-full -translate-y-[36px] sm:-translate-y-[44px] font-playfair text-[17px] sm:text-[36px] leading-[36px] pointer-events-none">{pct(last.rate)}</At>
           {[2015, 2017, 2019, 2021, 2023, 2025].map((yr, i) => <At key={yr} x={x(t(`${yr}-01-01`))} y={100} className={`${i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px]`}>{yr}</At>)}
         </Plot>
       </Panel>
@@ -53,10 +56,10 @@ export default function RepoRate() {
       <Panel
         className="lg:col-span-7"
         theme={T.cobalt}
-        title={`Held at ${K.filter((m) => m.date > last.date).length} meetings in a row since the ${MONTH[+last.date.slice(5, 7) - 1]} 2025 cut`}
+        title={streak}
         headClass="max-w-[28ch]"
-        deck="One lever for each rate meeting. A lever pushed down means a cut. A level one means no change."
-        source="indiainflation.com and Bricksnwall."
+        deck="One lever for each rate meeting. A lever pushed down means a cut. A level one means no change. One pushed up means a rise."
+        source="indiainflation.com, Bricksnwall and RBI."
         note={ASOF}
       >
         <div className="grid grid-cols-5 gap-x-3 gap-y-7">
@@ -64,30 +67,30 @@ export default function RepoRate() {
             <div key={m.date} className="text-center" data-tip={`${pct(m.rate)}|${day(m.date)}|${move(m.bps)}`}>
               <svg viewBox="0 0 80 74" className="w-full h-auto" aria-hidden>
                 <rect x="6" y="10" width="68" height="54" rx="27" fill="#0d2690" />
-                <g transform={`rotate(${m.bps === 0 ? 0 : m.bps === -50 ? 44 : 26} 40 37)`}><rect x="16" y="33" width="48" height="8" rx="4" fill={m.bps ? "#ffd23f" : "#fff"} /><circle cx="60" cy="37" r="10" fill={m.bps ? "#ffd23f" : "#fff"} /></g>
+                <g transform={`rotate(${(-m.bps / 25) * (Math.abs(m.bps) > 25 ? 20 : 26)} 40 37)`}><rect x="16" y="33" width="48" height="8" rx="4" fill={knob(m.bps)} /><circle cx="60" cy="37" r="10" fill={knob(m.bps)} /></g>
               </svg>
               <p className="font-playfair text-[22px] leading-[24px]">{pct(m.rate)}</p>
               <Small>{mon(m.date)}</Small>
             </div>
           ))}
         </div>
-        <Keys className="mt-6" items={[{ c: "#ffd23f", t: "Cut" }, { c: "#ffffff", t: "Held" }]} />
+        <Keys className="mt-6" items={[{ c: "#ffd23f", t: "Cut" }, { c: "#ffffff", t: "Held" }, { c: "#ff9eb1", t: "Raised" }]} />
       </Panel>
 
       <Panel
         className="lg:col-span-5"
         theme={T.petal}
-        title={`Only ${fmt(gap, 2)} points above inflation`}
+        title={gap >= 0 ? `Only ${fmt(gap, 2)} points above inflation` : `The rate is ${fmt(-gap, 2)} points below inflation`}
         deck={`The repo rate against headline inflation in ${MONTH[+cpi.month.slice(5) - 1]} ${cpi.month.slice(0, 4)}.`}
         source={`${SRC} Inflation from MoSPI.`}
         note={ASOF}
       >
         <div className="relative flex items-end gap-4 h-[270px]">
           {([[data.current.rate, "Repo rate", "#1438c8"], [cpi.headline, "Inflation", "#e8263c"]] as [number, string, string][]).map(([v, l, c]) => (
-            <div key={l} className="flex-1 rounded-t-[8px] text-white p-4" style={{ height: `${(v / 5.6) * 100}%`, background: c }} data-tip={`${pct(v)}|${l}`}><Mid>{pct(v)}</Mid><Name className="mt-1">{l}</Name></div>
+            <div key={l} className="flex-1 rounded-t-[8px] text-white p-4" style={{ height: `${(v / Math.max(data.current.rate, cpi.headline)) * 96}%`, background: c }} data-tip={`${pct(v)}|${l}`}><Mid>{pct(v)}</Mid><Name className="mt-1">{l}</Name></div>
           ))}
         </div>
-        <div className="mt-6"><Big className="!text-[72px] !leading-[64px]">{fmt(gap, 2)}</Big><Name className="mt-2">points left after inflation</Name></div>
+        <div className="mt-6"><Big className="!text-[72px] !leading-[64px]">{fmt(Math.abs(gap), 2)}</Big><Name className="mt-2">{gap >= 0 ? "points left after inflation" : "points short of inflation"}</Name></div>
       </Panel>
 
       <div className="lg:col-span-12 pt-4">

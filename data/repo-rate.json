@@ -1,23 +1,22 @@
 {
- "updated": "2026-10-06",
+ "updated": "2026-12-24",
  "startRate": {
   "date": "2014-01-28",
   "rate": 8.0,
   "note": "Rate in force before the first change in this series."
  },
  "current": {
-  "rate": 5.25,
-  "since": "2025-12-05",
-  "stance": "Neutral",
-  "stanceAsOf": "2026-08-05"
+  "rate": 6.0,
+  "since": "2026-12-04",
+  "stance": "Calibrated tightening",
+  "stanceAsOf": "2026-12-04"
  },
  "nextDecision": {
-  "date": "2026-10-07",
+  "date": "2027-02-05",
   "announced": false,
-  "note": "As of 6 October 2026 the 7 October decision has not been announced. Meeting runs 5 to 7 October, announcement due 10:00 am IST. No outcome is recorded here.",
-  "expectations": "Reuters poll of 61 economists: 35 expected a 25 bps hike to 5.50% (Outlook Money). Eight of ten economists surveyed expected a 25 bps hike (Business Standard). These are forecasts, not decisions."
+  "note": "The MPC meets from 3 to 5 February 2027."
  },
- "crossCheck": "5.25% held in August 2026: confirmed by Outlook Money, indiainflation.com and bricksnwall.com.",
+ "crossCheck": "6.00% read from the RBI resolution of 4 December 2026 and TaxGuru. 5.50% on 7 October 2026 from TaxGuru (Governor statement), India TV and others.",
  "changes": [
   {
    "date": "2015-01-15",
@@ -148,6 +147,16 @@
    "date": "2025-12-05",
    "rate": 5.25,
    "bps": -25
+  },
+  {
+   "date": "2026-10-07",
+   "rate": 5.5,
+   "bps": 25
+  },
+  {
+   "date": "2026-12-04",
+   "rate": 6.0,
+   "bps": 50
   }
  ],
  "meetings": [
@@ -210,9 +219,31 @@
    "rate": 5.25,
    "bps": 0,
    "stance": "Neutral"
+  },
+  {
+   "date": "2026-10-07",
+   "rate": 5.5,
+   "bps": 25,
+   "stance": "Calibrated tightening"
+  },
+  {
+   "date": "2026-12-04",
+   "rate": 6.0,
+   "bps": 50,
+   "stance": "Calibrated tightening"
   }
  ],
  "sources": [
+  {
+   "name": "RBI, MPC resolution of 4 December 2026",
+   "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR163843FDA98975D54FE597ED30D1060FD5BF.PDF",
+   "used": "Current rate, stance and next meeting"
+  },
+  {
+   "name": "TaxGuru, Governor statement of 7 October 2026",
+   "url": "https://taxguru.in/rbi/rbi-raises-repo-rate-25-bps-5-50-percent-shifts-stance-calibrated-tightening.html",
+   "used": "October change and stance"
+  },
   {
    "name": "BankBazaar repo rate page",
    "url": "https://www.bankbazaar.com/home-loan/repo-rate.html",
@@ -251,7 +282,7 @@
  ],
  "caveats": [
   "Dates for 2015 to 2020 come from secondary sites, not the RBI. Each date appears on at least one site; most appear on two.",
-  "Stance is verified only for August 2026. Other meetings show no stance.",
+  "Stance is verified for August, October and December 2026. Other meetings show no stance.",
   "Dates before 28 January 2014 are not in this series."
  ]
 }

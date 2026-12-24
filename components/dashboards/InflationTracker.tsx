@@ -42,9 +42,9 @@ export default function InflationTracker() {
         className="lg:col-span-12"
         headClass="max-w-[34ch]"
         theme={T.brick}
-        title={`Prices rose ${p2(now.headline)} in a year. Personal care rose three times as fast`}
+        title={`Prices rose ${p2(now.headline)} in a year. ${SHORT[groups[0].name] ?? groups[0].name} rose ${p2(gmax)}`}
         deck={`Each tag hangs lower the faster prices rose. Rise in prices by group, ${mLong(now.m)} against a year earlier.`}
-        source={`${SRC} Group figures for ${mLong(now.m)} come from news reports of the release.`}
+        source={`${SRC}`}
         note="The month is provisional. The new series has no separate fuel and light group."
       >
         <div className="hidden lg:block absolute inset-x-0 top-0 h-[5px] rounded-full bg-[#3b0a18]" aria-hidden />
@@ -74,9 +74,9 @@ export default function InflationTracker() {
         className="lg:col-span-12"
         headClass="max-w-[36ch]"
         theme={T.ocean}
-        title={`From ${p2(M[lowI].headline)} to ${p2(now.headline)} in ten months`}
+        title={`From ${p2(M[lowI].headline)} to ${p2(now.headline)} in ${n - 1 - lowI} months`}
         deck={`Headline inflation by month. The pale band is the RBI range of ${lo} to ${hi}%. The bright line inside it is the ${data.rbi.cpi_target}% target.`}
-        source={`${SRC} The repo rate is from Business Standard.`}
+        source={`${SRC} The repo rate is from the RBI.`}
         note={`${BASE} The target and range are the standard RBI framework and were not read from an RBI page.`}
       >
         <div className="grid lg:grid-cols-[minmax(0,1fr)_230px] gap-10">
@@ -104,7 +104,7 @@ export default function InflationTracker() {
           </Plot>
           <div className="grid grid-cols-2 lg:grid-cols-1 gap-6 content-start">
             <div><Big className="!text-[72px] !leading-[66px]" c="#ffd23f">{p2(now.headline)}</Big><Name className="mt-2">Headline, {mLong(now.m)}</Name><Small c="#bfe6f0">{signed(now.headline - prev.headline, 2)} points on {mLong(prev.m)}</Small></div>
-            <div><Mid>{p2(data.rbi.repo_rate)}</Mid><Name className="mt-1">RBI repo rate</Name><Small c="#bfe6f0">As of 5 October 2026</Small></div>
+            <div><Mid>{p2(data.rbi.repo_rate)}</Mid><Name className="mt-1">RBI repo rate</Name><Small c="#bfe6f0">Since 4 December 2026</Small></div>
           </div>
         </div>
       </Panel>
@@ -166,7 +166,7 @@ export default function InflationTracker() {
 
       <div className="lg:col-span-12 pt-4">
         <Numbers
-          note="Per cent change on a year earlier. Food is the combined consumer food price index. July and August 2026 are provisional."
+          note={`Per cent change on a year earlier. Food is the combined consumer food price index. ${mLong(now.m)} is provisional.`}
           columns={["Month", "Headline", "Rural", "Urban", "Food", "Base year"]}
           rows={[...M].reverse().map((m) => [mLong(m.m), fmt(m.headline, 2), m.rural === null ? "Not read" : fmt(m.rural, 2), m.urban === null ? "Not read" : fmt(m.urban, 2), signed(m.food, 2), m.m >= "2026-01" ? "2024" : "2012"])}
         />

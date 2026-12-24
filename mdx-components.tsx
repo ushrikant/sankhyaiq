@@ -11,6 +11,8 @@ import * as space from "@/components/stories/space";
 import * as searched from "@/components/stories/searched";
 import { AqiConverter, EmiCalculator, RunningCost, SavingsCalculator, SipCalculator, TaxCalculator, TaxTable } from "@/components/stories/calculators";
 import { GoldNow, RupeeNow, SilverNow } from "@/components/stories/live";
+import * as rentbuy from "@/components/stories/rentbuy";
+import { RentOrBuy } from "@/components/stories/rentbuycalc";
 import * as gaps from "@/components/stories/gaps";
 import { PowerBill, SalaryRank } from "@/components/stories/gapcalcs";
 import * as world from "@/components/stories/world";
@@ -55,6 +57,8 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     ...world,
     ...searched,
     ...gaps,
+    ...rentbuy,
+    RentOrBuy,
     PowerBill,
     SalaryRank,
     GoldNow,

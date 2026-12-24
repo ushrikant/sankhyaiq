@@ -304,6 +304,22 @@ export const stories: Story[] = [
       { name: "Press Information Bureau, telecom survey 2025", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2132330", description: "Homes with internet and smartphones" },
     ],
   },
+  {
+    slug: "rent-vs-buy-calculator-india",
+    section: "money-and-economy",
+    title: "Rent or buy a home in India: work out your own answer",
+    excerpt: "A Mumbai flat costs 29 years of its own rent. Buying wins or loses on your rent and on how fast home prices rise. Try your own numbers.",
+    readTime: 6,
+    publishedAt: SEARCHED,
+    kicker: "Mumbai: 29 years of rent",
+    sources: [
+      { name: "Magicbricks Rental Index, July to September 2026", url: "https://indiaeducationdiary.in/indias-rental-market-sees-premium-segment-expand-as-rents-rise-8-4-yoy-magicbricks-rental-index-jas26/", description: "Gross rental yield in six cities and rent growth" },
+      { name: "Reserve Bank of India, All-India House Price Index", url: "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64079", description: "Home prices in 18 cities, up 5.5% in the year to September 2026" },
+      { name: "Daily Financial, home loan rates in December 2026", url: "https://dailyfinancial.in/home-loan-rates-december-2026-why-from-7-40-is-already-out-of-date-and-what-24-banks-and-hfcs-charge-after-the-repo-hike/", description: "Starting rates by bank after the December repo rate rise" },
+      { name: "The Wealth Blog, real estate guide", url: "https://thewealthblog.in/real-estate-investment-india-guide/", description: "Range of stamp duty, registration and maintenance costs" },
+      { name: "GHAR.tv, rental yield by city", url: "https://www.ghar.tv/intelligence/top-25-indian-cities-residential-rental-yield-2026/artgi3790", description: "A lower estimate for Mumbai" },
+    ],
+  },
 /*E*/
 
   // World & India
