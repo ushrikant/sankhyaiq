@@ -35,8 +35,8 @@ export default function TelecomPulse() {
         theme={T.space}
         title={`Two operators hold ${base[0] + base[1]} of every 100 mobile connections`}
         deck={`If India had only 100 SIM cards, this is who would have issued them. Wireless subscribers, ${mLong(data.operators.month)}.`}
-        source={`${SRC} Operator figures are from TelecomTalk and Tele.net coverage of the release.`}
-        note="MTNL has 0.15 million subscribers, too few for a card. The operator figures add up to slightly less than the TRAI wireless total."
+        source={`${SRC} Operator figures are from TelecomLead and TelecomTalk coverage of the release.`}
+        note="MTNL has 0.14 million subscribers, too few for a card. The operator figures add up to slightly less than the TRAI wireless total."
       >
         <div className="grid lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] gap-10 items-center">
           <div>
@@ -107,7 +107,7 @@ export default function TelecomPulse() {
         title={`${fmt(best.wireless_net_add, 1)} million new mobile connections in ${mLong(best.m)}, the best month here`}
         deck="Mobile connections added each month, in millions. Each signal is as tall as the month was strong."
         source={SRC}
-        note="As reported by TRAI or worked out from monthly differences. The change in counting does not drive these figures."
+        note="As reported by TRAI or worked out from monthly differences. From December 2025 the figures also count machine to machine connections, so earlier months do not compare. Machines made up 2.89 million of the 6.54 million added in November 2026."
       >
         <div className="flex items-end gap-1 sm:gap-2 h-[250px]">
           {M.map((m) => {

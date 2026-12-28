@@ -713,9 +713,24 @@
    "mission": "GSLV-F17 / EOS-05 (GISAT-1A)",
    "outcome": "success",
    "note": "Launched 2026-09-04 02:55 IST = 2026-09-03 UTC; sub-GTO"
+  },
+  {
+   "date": "2026-10-30",
+   "vehicle": "GSLV",
+   "mission": "GSLV-F18 / NVS-03",
+   "outcome": "success",
+   "note": "Launched 2026-10-30 23:51 IST = 18:21 UTC"
   }
  ],
  "sources": [
+  {
+   "name": "ISRO: GSLV-F18/NVS-03 mission",
+   "url": "https://www.isro.gov.in/Mission_GSLVF18.html"
+  },
+  {
+   "name": "ISRO: launch missions",
+   "url": "https://www.isro.gov.in/ISRO_EN/LaunchMissions.html"
+  },
   {
    "name": "Wikipedia: List of PSLV launches",
    "url": "https://en.wikipedia.org/wiki/List_of_PSLV_launches"
@@ -773,20 +788,20 @@
    "url": "https://www.thespacereview.com/article/5140/1"
   }
  ],
- "notes": "Dates are UTC as given by Wikipedia; IST date can differ by one day (LVM3-M2, GSLV-F17); PSLV-C44 date is uncertain by one day. Excluded: LVM3 CARE 2014-12-18 (suborbital test). Gaganyaan G1 not flown as of 2026-10-05 (planned Q4 2026 per Wikipedia, HLVM3; Tribune headline suggests slip to Q1 2027, unverified). No other 2026 launches found: PSLV-C62 (Jan, failure) and GSLV-F17 (Sep, success). PSLV return to flight was targeted late June 2026 but no launch confirmed. Rows from most sources rely on Wikipedia list pages via WebFetch summaries; isro.gov.in only cross-checked LVM3 page (it lists M5/M6 as Scheduled, stale). Cross-check: LVM3-M6 Wikipedia says it was ISRO's 100th orbital launch; this list gives it position 100. One 2026 source (2026 in spaceflight summary) labelled EOS-05 as PSLV; GSLV-F17 per GSLV list, Vajiram and Ravi and Wikipedia EOS-05 is used. GSLV D1 to F04 etc outcome labels follow Wikipedia (partial failure mapped to partial). Gaps: no per-launch cross-check against isro.gov.in for PSLV/GSLV/SLV/ASLV; secondary payloads not listed.",
+ "notes": "Dates are UTC as given by Wikipedia; IST date can differ by one day (LVM3-M2, GSLV-F17); PSLV-C44 date is uncertain by one day. Excluded: LVM3 CARE 2014-12-18 (suborbital test). GSLV-F18 added on 2026-12-28 from the ISRO launch list and mission page. Vikram-I (Skyroot, July 2026) is a private rocket and is left out. Gaganyaan G1 not flown as of 2026-12-28 (planned Q4 2026 per Wikipedia, HLVM3; Tribune headline suggests slip to Q1 2027, unverified). No other 2026 launches found: PSLV-C62 (Jan, failure), GSLV-F17 (Sep, success) and GSLV-F18 (Oct, success). PSLV return to flight was targeted late June 2026 but no launch confirmed. Rows from most sources rely on Wikipedia list pages via WebFetch summaries; isro.gov.in only cross-checked LVM3 page (it lists M5/M6 as Scheduled, stale). Cross-check: LVM3-M6 Wikipedia says it was ISRO's 100th orbital launch; this list gives it position 100. One 2026 source (2026 in spaceflight summary) labelled EOS-05 as PSLV; GSLV-F17 per GSLV list, Vajiram and Ravi and Wikipedia EOS-05 is used. GSLV D1 to F04 etc outcome labels follow Wikipedia (partial failure mapped to partial). Gaps: no per-launch cross-check against isro.gov.in for PSLV/GSLV/SLV/ASLV; secondary payloads not listed.",
  "counts": {
-  "total": 102,
+  "total": 103,
   "by_vehicle": {
    "SLV": 4,
    "ASLV": 4,
    "PSLV": 64,
-   "GSLV": 19,
+   "GSLV": 20,
    "GSLV Mk III/LVM3": 8,
    "SSLV": 3
   },
   "by_outcome": {
    "failure": 12,
-   "success": 85,
+   "success": 86,
    "partial": 5
   },
   "by_vehicle_and_outcome": {
@@ -807,7 +822,7 @@
    },
    "GSLV": {
     "partial": 2,
-    "success": 13,
+    "success": 14,
     "failure": 4
    },
    "GSLV Mk III/LVM3": {

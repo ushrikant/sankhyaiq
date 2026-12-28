@@ -10,8 +10,8 @@ const days = new Date(+now[0].slice(0, 4), +now[0].slice(5), 0).getDate();
 const perSec = (now[1] * 1e9) / (days * 86400);
 // 1 lakh crore is 1e12.
 const ticket = vol.map(([m, v], i) => [m, (val[i][1] * 1e12) / (v * 1e9)] as [string, number]);
-const NPCI = "NPCI figures via MediaNama, Business Standard and Dataful.";
-const NETC = "NETC data via Dataful and Business Standard.";
+const NPCI = "NPCI figures via The Hawk, MediaNama, Business Standard and Dataful.";
+const NETC = "NETC data via Dataful, Business Standard and Elets BFSI.";
 const PER = 20;
 
 // A block that looks like a payment code. The number of lit squares is the data.
@@ -120,7 +120,7 @@ export default function DigitalPublicInfrastructure() {
         title={`${fmt(fl[1], 0)} million toll payments a month, at about ₹${fmt(toll, 0)} each`}
         deck={`FASTag payments by month. Each lane is one month and each car is 25 million payments. ${mLong(fl[0])} is the latest.`}
         source={NETC}
-        note="The average toll is worked out by SankhyaIQ from value and volume. September 2026 was not available when checked."
+        note="The average toll is worked out by SankhyaIQ from value and volume. November 2026 could not be confirmed when checked."
       >
         <ul>
           {fv.map(([m, v], i) => (

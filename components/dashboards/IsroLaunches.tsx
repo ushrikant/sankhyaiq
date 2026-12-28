@@ -113,7 +113,7 @@ export default function IsroLaunches() {
         <div className="flex gap-8 mt-6"><div><Mid>{fmt((ok / total) * 100, 0)}%</Mid><Name>full success rate</Name></div></div>
       </Panel>
 
-      <Panel className="lg:col-span-12" headClass="max-w-[40ch]" theme={T.marigold} title={`Latest launch in this list: ${latest.mission}`} deck={`${latest.vehicle} flew on ${day(latest.date)}. ${WORD[latest.outcome]}.`} source={SRC} note="The list was last checked on 5 October 2026.">
+      <Panel className="lg:col-span-12" headClass="max-w-[40ch]" theme={T.marigold} title={`Latest launch in this list: ${latest.mission}`} deck={`${latest.vehicle} flew on ${day(latest.date)}. ${WORD[latest.outcome]}.`} source={SRC} note="The list was last checked on 28 December 2026.">
         <div className="flex flex-wrap items-end gap-x-12 gap-y-5">
           <div><Big c="#a51c30">{L.filter((l) => l.year === latest.year).length}</Big><Name className="mt-2">launches in {latest.year} so far</Name></div>
           <div className="flex-1 min-w-[260px]">

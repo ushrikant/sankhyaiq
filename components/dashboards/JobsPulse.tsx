@@ -9,7 +9,6 @@ const now = M[n - 1];
 const ago = M[n - 13];
 const p1 = (v: number) => `${fmt(v, 1)}%`;
 const SRC = "PIB and MoSPI, Periodic Labour Force Survey monthly bulletins, current weekly status, ages 15 and above.";
-const LATE = `${mLong(now.m)} comes from press reports of the release.`;
 const working = Math.round(now.wpr);
 const inForce = Math.round(now.lfpr);
 const women = Math.round(now.lfpr_female);
@@ -54,7 +53,7 @@ function Gap({ a, b, ca, cb, na, nb, lo, hi, ink, label }: { a: K; b: K; ca: str
 }
 
 export default function JobsPulse() {
-  const yW = scale(32, 36, 92, 8);
+  const yW = scale(32, 37, 92, 8);
   const w = M.map((m, i) => [x(i), yW(m.lfpr_female)] as [number, number]);
   const lowest = M.reduce((a, b) => (b.lfpr < a.lfpr ? b : a));
   return (
@@ -66,7 +65,7 @@ export default function JobsPulse() {
         title={`Of every 100 Indians aged 15 and above, ${working} are at work and ${inForce - working} are looking`}
         deck={`${mLong(now.m)}. One figure stands for one person in a hundred. Everyone else is outside the labour force: studying, running a home, retired or not seeking work.`}
         source={SRC}
-        note={`${LATE} Shares are rounded to whole people. The rates are ${p1(now.wpr)} at work and ${p1(now.lfpr)} in the labour force.`}
+        note={`Shares are rounded to whole people. The rates are ${p1(now.wpr)} at work and ${p1(now.lfpr)} in the labour force.`}
       >
         <div className="grid lg:grid-cols-[minmax(0,1fr)_250px] gap-8">
           <div>
@@ -88,7 +87,7 @@ export default function JobsPulse() {
         title="Urban joblessness stays above rural"
         deck="Unemployment rate by month. The shaded gap is the difference between town and village."
         source={SRC}
-        note={`${LATE} The scale starts at 3%.`}
+        note="The scale starts at 3%."
       >
         <Gap a="ur_urban" b="ur_rural" ca="#e8263c" cb="#1438c8" na="Urban" nb="Rural" lo={3} hi={8} ink="#1a1550" label="Urban and rural unemployment by month" />
       </Panel>
@@ -99,7 +98,6 @@ export default function JobsPulse() {
         title={`${women} in 100 women are in the labour force`}
         deck={`Up from ${p1(ago.lfpr_female)} in ${mLong(ago.m)}. The overall figure for men and women is ${p1(now.lfpr)}.`}
         source={SRC}
-        note={LATE}
       >
         <Field n={100} cols={20} d={PERSON} gw={20} gh={34} pad={1.18} label={`${women} of 100 women in the labour force`} fill={(i) => (i < women ? "#6a2be0" : "#ffffff")} tip={(i) => (i < women ? `${women} in 100|Women in the labour force` : `${100 - women} in 100|Women outside it`)} />
         <Plot
@@ -110,7 +108,7 @@ export default function JobsPulse() {
           <Bands colour="#2a1260" items={M.map((m, i) => ({ x: x(i), tip: `${p1(m.lfpr_female)}|${mLong(m.m)}|Women in the labour force` }))} />
           <Months />
         </Plot>
-        <Small c="#4b3683">Monthly rate. The scale runs from 32 to 36%.</Small>
+        <Small c="#4b3683">Monthly rate. The scale runs from 32 to 37%.</Small>
       </Panel>
 
       <Panel
@@ -119,7 +117,6 @@ export default function JobsPulse() {
         title={`Participation dipped to ${p1(lowest.lfpr)}, then came back`}
         deck={`Share of people aged 15 and above who work or seek work. The low point was ${mLong(lowest.m)}.`}
         source={SRC}
-        note={LATE}
       >
         <div className="flex items-end gap-[3px] h-[230px]">
           {M.map((m) => {
@@ -141,7 +138,7 @@ export default function JobsPulse() {
         title="Women find work harder to get in most months"
         deck="Unemployment rate among women and men in the labour force."
         source={SRC}
-        note={`${LATE} The male and female rates for that month appear in one report only. The scale starts at 4%.`}
+        note="The scale starts at 4%."
       >
         <Gap a="ur_female" b="ur_male" ca="#6a2be0" cb="#0d2f45" na="Women" nb="Men" lo={4} hi={6.4} ink="#0d2f45" label="Female and male unemployment by month" />
       </Panel>

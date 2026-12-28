@@ -19,14 +19,17 @@
 {"m":"2026-05","total":1343.10,"wireless":1294.46,"wireline":48.64,"broadband":1080.15,"teledensity":94.02,"wireless_net_add":5.50},
 {"m":"2026-06","total":1348.08,"wireless":1300.25,"wireline":47.82,"broadband":1087.50,"teledensity":94.31,"wireless_net_add":5.79},
 {"m":"2026-07","total":1354.28,"wireless":1306.27,"wireline":48.01,"broadband":1094.48,"teledensity":94.68,"wireless_net_add":6.02},
-{"m":"2026-08","total":1360.70,"wireless":1312.25,"wireline":48.45,"broadband":1101.21,"teledensity":95.07,"wireless_net_add":5.98}
+{"m":"2026-08","total":1360.70,"wireless":1312.25,"wireline":48.45,"broadband":1101.21,"teledensity":95.07,"wireless_net_add":5.98},
+{"m":"2026-09","total":1367.93,"wireless":1319.19,"wireline":48.74,"broadband":1107.68,"teledensity":95.52,"wireless_net_add":6.94},
+{"m":"2026-10","total":1374.69,"wireless":1325.52,"wireline":49.18,"broadband":1114.01,"teledensity":95.93,"wireless_net_add":6.33},
+{"m":"2026-11","total":1381.19,"wireless":1332.06,"wireline":49.13,"broadband":1120.55,"teledensity":96.33,"wireless_net_add":6.54}
 ],
-"operators":{"month":"2026-08","kind":"wireless","items":[
-{"name":"Reliance Jio","subs":508.43},
-{"name":"Bharti Airtel","subs":491.60},
-{"name":"Vodafone Idea","subs":199.57},
-{"name":"BSNL","subs":93.67},
-{"name":"MTNL","subs":0.154854}
+"operators":{"month":"2026-11","kind":"wireless","items":[
+{"name":"Reliance Jio","subs":516.23},
+{"name":"Bharti Airtel","subs":499.65},
+{"name":"Vodafone Idea","subs":200.99},
+{"name":"BSNL","subs":95.22},
+{"name":"MTNL","subs":0.142192}
 ]},
 "broadband_operators_by_month":{
 "note":"Top-provider broadband (wired+wireless) subscribers in millions from each TRAI press release table. MTNL is not listed separately. null = not reliably extracted.",
@@ -49,9 +52,16 @@
 "2026-05":{"Reliance Jio":529.61,"Bharti Airtel":376.11,"Vodafone Idea":129.21,"BSNL":27.52},
 "2026-06":{"Reliance Jio":532.21,"Bharti Airtel":379.97,"Vodafone Idea":130.13,"BSNL":27.44},
 "2026-07":{"Reliance Jio":535.12,"Bharti Airtel":384.23,"Vodafone Idea":129.96,"BSNL":27.28},
-"2026-08":{"Reliance Jio":538.03,"Bharti Airtel":386.39,"Vodafone Idea":130.88,"BSNL":27.82}
+"2026-08":{"Reliance Jio":538.03,"Bharti Airtel":386.39,"Vodafone Idea":130.88,"BSNL":27.82},
+"2026-09":{"Reliance Jio":541.17,"Bharti Airtel":388.86,"Vodafone Idea":131.00,"BSNL":28.55},
+"2026-11":{"Reliance Jio":547.05,"Bharti Airtel":394.02,"Vodafone Idea":133.01,"BSNL":28.32}
 },
 "sources":[
+{"name": "TRAI PR 140/2026, Sep 2026", "url": "https://www.trai.gov.in/sites/default/files/2026-10/PR_No140of2026_0.pdf"},
+{"name": "PIB, TRAI Oct 2026", "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344704"},
+{"name": "PIB, TRAI Nov 2026", "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354961"},
+{"name": "TelecomLead Nov 2026 (operator totals with M2M)", "url": "https://telecomlead.com/telecom-services/india-telecom-subscribers-november-2026-jio-airtel-vi-bsnl-129218"},
+{"name": "TelecomTalk Nov 2026 (mobile and M2M by operator, cross-check)", "url": "https://telecomtalk.info/jio-airtel-vi-bsnl-mobile-subscribers-november2026/1015489/"},
 {"name":"TRAI Telecom Subscription Reports index","url":"https://www.trai.gov.in/release-publication/reports/telecom-subscriptions-reports"},
 {"name":"TRAI PR Aug 2026 (PR 125/2026)","url":"https://www.trai.gov.in/sites/default/files/2026-09/PR_No125of2026_0.pdf"},
 {"name":"TRAI PR Jul 2026 (PR 116/2026)","url":"https://www.trai.gov.in/sites/default/files/2026-08/PR_No116of2026_0.pdf"},
@@ -76,5 +86,5 @@
 {"name":"TelecomTalk Aug 2026 (operator wireless subscribers)","url":"https://telecomtalk.info/india-wireless-telecom-subscriber-base-130billion-august2026/1012285/"},
 {"name":"Tele.net Aug 2026 (operator wireless, overall tele-density 95.07%)","url":"https://tele.net.in/national-news/trai-releases-telecom-subscription-report-for-august-2026-12589028"}
 ],
-"notes":"Units: millions; teledensity in percent (overall tele-density as published; from Dec 2025 it includes M2M connections). wireless includes 5G FWA. wireless_net_add is TRAI's reported or arithmetically derived (Jan 2026 to Aug 2026 diffs match press-release figures where checked). SERIES BREAK: the Dec 2025 release (PIB) restated Nov 2025 total to 1,297.61m (M2M cellular connections now counted); Jan-Nov 2025 values here are as originally published (ex-M2M), Dec 2025 onward include M2M, so Nov to Dec jump (+71.6m total, 86.77% to 91.74% teledensity) is a definitional change, not growth. Broadband basis also looks restated: Dec 2025 broadband 1,007.35m per PIB, but the Jan 2026 release says prior month was 1,050.60m; Dec value kept as originally released and is not comparable with Jan 2026 onward. Wireline jumps from 38.66m (May 2025) to 47.49m (Jun 2025) as reported by TRAI (apparent reclassification; PR text not checked for reason). Operator data: the TRAI press-release text mainly carries a top-five broadband provider table; operator-wise wireless subscribers (Aug 2026) are from news coverage of TRAI data (TelecomTalk, Tele.net), not directly read from the PDF. Jan-Apr 2025 broadband Jio and Airtel values are Nov 2024 figures carried forward by TRAI because operators did not file in format. Oct 2025 Jio broadband null: extraction returned 908.34 which is clearly erroneous. Jan 2026 Airtel broadband jump (314.26 to 359.29) and BSNL drop (33.03 to 29.64) look like restatement or reclassification and are unverified. Dec 2025 Airtel 314.26 equals Nov 2025 Airtel, possibly an extraction or reporting carry-over; unverified. Wireless tele-density (separate from overall) and MTNL broadband not recorded. Figures were extracted by the WebFetch summarizer, which returned conflicting results on first pass; only values from verbatim-quote passes or cross-checked via arithmetic (wireless + wireline = total) are included. Dec 2025 TRAI PDF has no machine-readable text; Dec figures come from PIB."
+"notes":"Units: millions; teledensity in percent (overall tele-density as published; from Dec 2025 it includes M2M connections). wireless includes 5G FWA. wireless_net_add is TRAI's reported or arithmetically derived (Jan 2026 to Aug 2026 diffs match press-release figures where checked). SERIES BREAK: the Dec 2025 release (PIB) restated Nov 2025 total to 1,297.61m (M2M cellular connections now counted); Jan-Nov 2025 values here are as originally published (ex-M2M), Dec 2025 onward include M2M, so Nov to Dec jump (+71.6m total, 86.77% to 91.74% teledensity) is a definitional change, not growth. Broadband basis also looks restated: Dec 2025 broadband 1,007.35m per PIB, but the Jan 2026 release says prior month was 1,050.60m; Dec value kept as originally released and is not comparable with Jan 2026 onward. Wireline jumps from 38.66m (May 2025) to 47.49m (Jun 2025) as reported by TRAI (apparent reclassification; PR text not checked for reason). Operator data: the TRAI press-release text mainly carries a top-five broadband provider table; operator-wise wireless subscribers (Nov 2026, mobile plus M2M, without 5G FWA) are from news coverage of TRAI data (TelecomLead, matched with TelecomTalk), not directly read from the PDF. Jan-Apr 2025 broadband Jio and Airtel values are Nov 2024 figures carried forward by TRAI because operators did not file in format. Oct 2025 Jio broadband null: extraction returned 908.34 which is clearly erroneous. Jan 2026 Airtel broadband jump (314.26 to 359.29) and BSNL drop (33.03 to 29.64) look like restatement or reclassification and are unverified. Dec 2025 Airtel 314.26 equals Nov 2025 Airtel, possibly an extraction or reporting carry-over; unverified. Wireless tele-density (separate from overall) and MTNL broadband not recorded. Figures were extracted by the WebFetch summarizer, which returned conflicting results on first pass; only values from verbatim-quote passes or cross-checked via arithmetic (wireless + wireline = total) are included. Dec 2025 TRAI PDF has no machine-readable text; Dec figures come from PIB."
 }
