@@ -70,6 +70,10 @@ export const ILLOS = {
   bulbs: D("electricity-bill-by-state", "Illustration of light bulbs of different sizes hanging in a row"),
   scales: D("rent-vs-buy-calculator-india", "Illustration of a balance with a house on one side and a stack of coins on the other"),
   censusDoor: D("census-2027-india-dates-questions", "Illustration of a census worker with a tablet at the door of a family home"),
+  // Drawn for the dashboards that readers can play with, 29 December 2026
+  tileBoard: D("my-india-dashboard", "Illustration of colourful tiles with gold bars, a petrol drop, charts and a light bulb being arranged"),
+  statesToCircles: D("compare-indian-states", "Map of India's states in shades of pink among circles of different sizes"),
+  moneyClock: D("gold-silver-dollar-time-machine", "Illustration of a clock turning back beside gold bars, silver coins and a banknote"),
 } as const;
 
 const STORY: Record<string, Illo> = {
@@ -114,6 +118,9 @@ const STORY: Record<string, Illo> = {
 };
 
 const DASHBOARD: Record<string, Illo> = {
+  "my-india-dashboard": ILLOS.tileBoard,
+  "compare-indian-states": ILLOS.statesToCircles,
+  "gold-silver-dollar-time-machine": ILLOS.moneyClock,
   "world-rankings": ILLOS.worldRankedBars,
   "jobs-pulse": ILLOS.morningWorkers,
   "monsoon-tracker": ILLOS.monsoon,

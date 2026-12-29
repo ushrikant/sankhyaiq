@@ -216,6 +216,13 @@ a.j-frame:hover img.j-img {
 .anim-wipe-2 { animation: wipe-up 700ms var(--ease) 620ms both; }
 .anim-wipe-3 { animation: wipe-up 700ms var(--ease) 740ms both; }
 
+/* Dashboards readers can play with: a shape lands when it changes */
+@keyframes pop-in {
+  from { transform: translateY(-14px) scale(0.86); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.anim-pop { animation: pop-in 420ms var(--ease) both; transform-box: fill-box; transform-origin: bottom; }
+
 /* Scroll reveals: thumbnails wipe down, category names fade in */
 .js-motion [data-reveal] .j-frame {
   clip-path: inset(0 0 100% 0 round 6px);

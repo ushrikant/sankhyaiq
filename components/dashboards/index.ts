@@ -10,6 +10,8 @@ import InflationTracker from "./InflationTracker";
 import TelecomPulse from "./TelecomPulse";
 import IsroLaunches from "./IsroLaunches";
 import WildlifeCounts from "./WildlifeCounts";
+import MyIndia from "./MyIndia";
+import { CompareStates, TimeMachine } from "@/components/play/lazy";
 
 // slug -> dashboard body. Each body renders KPIs, the main chart and the table.
 export const dashboardBodies: Record<string, ComponentType> = {
@@ -24,4 +26,7 @@ export const dashboardBodies: Record<string, ComponentType> = {
   "telecom-pulse": TelecomPulse,
   "isro-launches": IsroLaunches,
   "wildlife-counts": WildlifeCounts,
+  "my-india-dashboard": MyIndia,
+  "compare-indian-states": CompareStates,
+  "gold-silver-dollar-time-machine": TimeMachine,
 };

@@ -11,11 +11,64 @@ export type Dashboard = {
   updated: string;
   cadence: string;
   sources: Source[];
+  // Dashboards that readers can change. They are listed first.
+  play?: boolean;
 };
 
 // Only dashboards that are built appear here. Add a component in components/dashboards
 // and register it in components/dashboards/index.ts.
 export const dashboards: Dashboard[] = [
+  {
+    slug: "my-india-dashboard",
+    section: "world-and-india",
+    title: "Make your own India dashboard",
+    excerpt: "Pick your tiles: gold today, petrol in your city, the power bill in your state, UPI, countdowns and more. Drag, resize, repaint and share.",
+    kicker: "22 tiles to choose from",
+    updated: "2026-12-29",
+    cadence: "Daily for gold, silver and the rupee",
+    play: true,
+    sources: [
+      { name: "xaus.com and the European Central Bank through Frankfurter", url: "https://xaus.com", description: "World gold and silver prices and the rupee rate, refreshed several times a day" },
+      { name: "SankhyaIQ dashboards", url: "https://www.sankhyaiq.in/dashboards", description: "Inflation, jobs, UPI, telecom, EVs, repo rate, monsoon, ISRO and wildlife, each with its own sources" },
+      { name: "SankhyaIQ, petrol price by city", url: "https://www.sankhyaiq.in/auto-and-ev/petrol-price-vs-ev-running-cost", description: "Prices in seven cities, with sources" },
+      { name: "SankhyaIQ, electricity bill by state", url: "https://www.sankhyaiq.in/money-and-economy/electricity-bill-by-state", description: "Bill for 300 units, with sources" },
+      { name: "UN World Population Prospects", url: "https://population.un.org/wpp/", description: "Population clock" },
+    ],
+  },
+  {
+    slug: "compare-indian-states",
+    section: "maps-and-geography",
+    title: "Compare Indian states, your way",
+    excerpt: "Map, rank and pair seven measures for all 36 states and territories. Put any two side by side. Then set your own rules and see which state wins.",
+    kicker: "36 places, 7 measures",
+    updated: "2026-12-29",
+    cadence: "When new state figures are released",
+    play: true,
+    sources: [
+      { name: "FindEasy, per capita NSDP by state", url: "https://www.findeasy.in/top-indian-states-by-gdp/", description: "Copy of the RBI and NSO table for 2024-25" },
+      { name: "GlobeMetrics, copy of the Technical Group on Population Projections tables", url: "https://globemetrics.org/rankings/states-by-population/", description: "Projected population on 1 March 2026 and the 2011 census" },
+      { name: "WealthMetric, electricity bill by state", url: "https://wealthmetric.in/calculators/electricity-bill/", description: "Compiled from the Central Electricity Authority, average rates as on 31 March 2026" },
+      { name: "States and union territories of India, Wikipedia", url: "https://en.wikipedia.org/wiki/States_and_union_territories_of_India", description: "Capitals and areas" },
+      { name: "DataMeet, India district boundaries", url: "https://github.com/datameet/maps", description: "Base map, CC BY" },
+    ],
+  },
+  {
+    slug: "gold-silver-dollar-time-machine",
+    section: "money-and-economy",
+    title: "Gold, silver and dollar time machine",
+    excerpt: "Pick a year and an amount. See what gold, silver or dollars made of it since 1985 and whether it beat rising prices.",
+    kicker: "40 years of what if",
+    updated: "2026-12-29",
+    cadence: "Yearly",
+    play: true,
+    sources: [
+      { name: "RBI Bulletin, monthly average price of gold and silver in Mumbai", url: "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24402", description: "Yearly average for 2025-26" },
+      { name: "Tenx Investment, copy of the RBI Handbook series", url: "https://tenxinvestment.com/gold-rate-history-india/", description: "Gold and silver, financial year averages from 1985-86" },
+      { name: "US Federal Reserve H.10 annual rates, via datasets/exchange-rates", url: "https://github.com/datasets/exchange-rates", description: "Annual average rupees per US dollar" },
+      { name: "TaxGamma, copy of the World Bank inflation series", url: "https://www.taxgamma.com/inflation-calculator/", description: "Yearly rise in consumer prices, 1986 to 2025" },
+      { name: "in2013dollars, India inflation", url: "https://www.in2013dollars.com/india/inflation", description: "Cross check of the price series" },
+    ],
+  },
   {
     slug: "world-rankings",
     section: "world-and-india",

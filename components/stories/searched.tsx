@@ -4,6 +4,7 @@ import shapes from "@/data/india-states.json";
 import eclipse from "@/data/eclipse-2027.json";
 import { T } from "@/components/stage/themes";
 import { At, Bands, DROP, Field, Keys, Mid, Name, PERSON, Plot, Small, Stroke, area, fmt, line, r2, rnd, scale, signed } from "@/components/stage/kit";
+import { FUEL, FUEL_DATE, SCHEMES, SCHEMES_FOR } from "@/lib/prices";
 import StoryPanel from "./StoryPanel";
 
 // Graphics for the most searched subjects, added 24 December 2026.
@@ -126,11 +127,11 @@ export function TaxStairs() {
 }
 
 /* Savings */
-const SCHEMES: [string, number, string][] = [["Sukanya Samriddhi", 8.2, "For a girl under 10"], ["Senior Citizens Savings", 8.2, "Age 60 and above"], ["National Savings Certificate", 7.7, "Five years"], ["Kisan Vikas Patra", 7.5, "Doubles in 115 months"], ["Post Office Monthly Income", 7.4, "Paid every month"], ["Public Provident Fund", 7.1, "15 years"]];
+// SCHEMES and its quarter live in lib/prices.ts.
 export function SavingsJars() {
   const C = ["#e8263c", "#1438c8", "#ff7a2f", "#0c3b2e", "#a51c30", "#6a2be0"];
   return (
-    <StoryPanel theme={T.sand} title="What Rs 100 earns in one year" deck="Yearly interest rates on government small savings for October to December 2026. Each coin is Re 1 of interest and the last coin is cut to size." source="Ministry of Finance rates for October to December 2026, as reported by Upstox, Paisa Reality and Money n Wealth.">
+    <StoryPanel theme={T.sand} title="What Rs 100 earns in one year" deck={`Yearly interest rates on government small savings for ${SCHEMES_FOR}. Each coin is Re 1 of interest and the last coin is cut to size.`} source={`Ministry of Finance rates for ${SCHEMES_FOR}, as reported by Upstox, Paisa Reality and Money n Wealth.`}>
       <ul className="grid sm:grid-cols-2 gap-x-12 gap-y-7">
         {SCHEMES.map(([n, r, w], i) => (
           <li key={n} data-tip={`${fmt(r, 1)}%|${n}|${w}`}>
@@ -386,10 +387,10 @@ export function AiUsers() {
 }
 
 /* Petrol */
-const FUEL: [string, number, number][] = [["Hyderabad", 116.15, 104.23], ["Kolkata", 113.51, 99.82], ["Jaipur", 113.19, 98.25], ["Bengaluru", 111.68, 99.56], ["Mumbai", 111.21, 97.83], ["Chennai", 107.76, 99.55], ["Delhi", 102.12, 95.2]];
+// FUEL and its date live in lib/prices.ts.
 export function FuelDrops() {
   return (
-    <StoryPanel theme={T.brick} title="The same litre costs Rs 14 more in Hyderabad than in Delhi" deck="Petrol and diesel prices on 24 December 2026, in rupees a litre. Each drop is filled to the price, with the top of the drop at Rs 120." source="Newstrack city list for 24 December 2026, matched with HDFC Sky." note="Prices at Indian Oil, Bharat Petroleum and Hindustan Petroleum pumps. State taxes explain most of the gap between cities.">
+    <StoryPanel theme={T.brick} title="The same litre costs Rs 14 more in Hyderabad than in Delhi" deck={`Petrol and diesel prices on ${FUEL_DATE}, in rupees a litre. Each drop is filled to the price, with the top of the drop at Rs 120.`} source={`Newstrack city list for ${FUEL_DATE}, matched with HDFC Sky.`} note="Prices at Indian Oil, Bharat Petroleum and Hindustan Petroleum pumps. State taxes explain most of the gap between cities.">
       <Keys className="mb-6" items={[{ c: "#ffd23f", t: "Petrol" }, { c: "#8adcf0", t: "Diesel" }]} />
       <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-x-5 gap-y-8">
         {FUEL.map(([n, p, d], i) => (
