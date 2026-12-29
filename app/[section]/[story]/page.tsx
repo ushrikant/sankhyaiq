@@ -80,7 +80,7 @@ export default async function StoryPage({ params }: Props) {
         <Link href={`/${section.slug}`} className="t-link">{section.label}</Link>
         <h1 className="h-page mt-3">{story.title}</h1>
         <p className="t-lead mt-4">{story.excerpt}</p>
-        <p className="font-plex text-base leading-6 text-muted mt-4 pb-6 border-b border-hair">By {site.author || "SankhyaIQ"}, {publishedDate}. {story.readTime} min read</p>
+        <p className="font-plex text-base leading-6 text-muted mt-4 pb-6 border-b border-hair">By <Link href="/about" className="text-navy underline decoration-pill underline-offset-4 hover:text-cobalt">{site.author || "SankhyaIQ"}</Link>, {publishedDate}. {story.readTime} min read</p>
       </header>
 
       <main className="max-w-3xl mx-auto px-5 sm:px-6 py-8">

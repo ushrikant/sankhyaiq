@@ -1,4 +1,5 @@
-import { pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
+import { ld, pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageHead from "@/components/PageHead";
@@ -14,27 +15,31 @@ export const metadata = pageMeta({
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={ld.about()} />
       <Navbar />
 
-      <PageHead title="Why I built SankhyaIQ" text="Why it exists and how we work with data." />
+      <PageHead title="Why SankhyaIQ exists" text="Public data belongs to everyone. SankhyaIQ makes it easy to understand." />
 
       <main className="wrap"><div className="max-w-2xl">
 
         {/* Story */}
         <div className="prose max-w-none">
           <p className="font-plex text-lg text-navy leading-relaxed mb-6">
-            I have been fascinated by numbers since school. Not the kind you memorise for exams, the kind that describe the world around you. How many tigers are left in Madhya Pradesh. What percentage of India uses the internet. How much the rupee has moved against the dollar since liberalisation.
+            How many tigers live in Madhya Pradesh. What share of India uses the internet. How far the rupee has moved against the dollar. These numbers are public, but most of them sit in PDFs, government portals and academic papers that few people read.
           </p>
           <p className="font-plex text-base text-muted leading-relaxed mb-6">
-            The trouble is that most of this data sits in PDFs, government portals and academic papers that no one reads. It deserves better. A good chart can communicate in seconds what a paragraph struggles to say in 200 words. That is the idea behind SankhyaIQ.
+            SankhyaIQ turns them into charts, maps and dashboards. A good chart says in seconds what a paragraph struggles to say in 200 words. Every one names its source, so you can check the number yourself.
           </p>
           <p className="font-plex text-base text-muted leading-relaxed mb-10">
-            Sankhya (संख्या) is the Sanskrit word for number. IQ is self-explanatory. Together, they capture what I want this site to be: a place where numbers are given the respect and clarity they deserve.
+            Sankhya (संख्या) is the Sanskrit word for number. Add IQ and you have the aim of this site: numbers that help you think.
           </p>
 
           <hr className="border-hair my-10" />
 
-          {site.author && <><h2 className="h-part mb-5">Who runs it</h2><p className="font-plex text-base text-muted leading-relaxed mb-10"><b className="font-semibold text-navy">{site.author}</b>{site.authorBio && `. ${site.authorBio}`}</p><hr className="border-hair my-10" /></>}
+          <h2 className="h-part mb-5">Who runs it</h2>
+          <p className="font-plex text-base text-muted leading-relaxed mb-10"><strong className="font-semibold text-navy">{site.owner.name}</strong> {site.owner.bio}</p>
+
+          <hr className="border-hair my-10" />
 
           <h2 className="h-part mb-5">How we work with data</h2>
 

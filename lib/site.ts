@@ -1,9 +1,12 @@
 // Site-wide settings. Empty values hide the matching UI, so nothing broken or fake shows.
 export const site = {
-  // Byline on stories. Leave empty to hide.
+  // Stories carry the SankhyaIQ name. Fill this only to put a person's name on every story.
   author: "",
-  // One or two lines about the author, shown on the About page.
-  authorBio: "",
+  // Who runs the site. Shown once, on the About page.
+  owner: {
+    name: "Shrikant Umrikar",
+    bio: "runs SankhyaIQ from Mumbai. He is fascinated by the democratisation of data and turns India's public numbers into visuals that anyone can easily understand.",
+  },
   // Address for corrections and contact. Leave empty to hide.
   contactEmail: "",
   // Beehiiv subscribe form URL, e.g. "https://embeds.beehiiv.com/xxxxxxxx". Empty = "launching soon".
