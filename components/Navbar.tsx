@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { sections } from "@/lib/sections";
 import SearchBox from "@/components/SearchBox";
-import { Bars } from "@/components/Logo";
+import Logo from "@/components/Logo";
 
 const LINKS = [["/dashboards", "Dashboards"], ["/gallery", "Gallery"], ["/about", "About"]] as const;
 
@@ -29,7 +29,7 @@ export default function Navbar() {
   return (
     <header className="border-b border-hair bg-white relative z-40">
       <div className="wrap h-16 flex items-center justify-between gap-8">
-        <Link href="/" className="flex items-end gap-2 shrink-0 font-playfair text-[28px] leading-[22px] text-navy"><Bars />SankhyaIQ</Link>
+        <Link href="/" className="shrink-0"><Logo height={46} className="-translate-y-0.5" /></Link>
         <nav aria-label="Main" className="hidden lg:flex items-center gap-8">
           <ul className="flex items-center gap-8">
             <li ref={box} className="relative">

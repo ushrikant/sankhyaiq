@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import Logo from "@/components/Logo";
 import TipLayer from "./TipLayer";
 
 // One frame for every chart: a pale ground, a blue rule on top, the finding as the headline and the source below.
@@ -8,22 +9,12 @@ export interface PanelTheme {
   ink: string;
   // Second ink for decks and notes. Must stay readable on the ground.
   soft: string;
-  // Four bar colours for the brand mark.
-  mark: [string, string, string, string];
+  // Feather colours for the logo, from the inside out.
+  mark: readonly [string, string, string];
 }
 
 export function BrandMark({ theme }: { theme: PanelTheme }) {
-  const heights = [7, 12, 9, 16];
-  return (
-    <span className="inline-flex items-end gap-2 shrink-0" style={{ color: theme.ink }}>
-      <svg width="22" height="18" viewBox="0 0 22 18" aria-hidden>
-        {heights.map((h, i) => (
-          <rect key={i} x={i * 5.6} y={18 - h} width="4" height={h} fill={theme.mark[i]} />
-        ))}
-      </svg>
-      <span className="font-playfair text-[22px] leading-[17px]">SankhyaIQ</span>
-    </span>
-  );
+  return <Logo height={36} ink={theme.ink} feathers={theme.mark} />;
 }
 
 export default function Panel({

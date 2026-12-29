@@ -1,3 +1,4 @@
+import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { ld, pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
@@ -33,6 +34,22 @@ export default function AboutPage() {
           <p className="font-plex text-base text-muted leading-relaxed mb-10">
             Sankhya (संख्या) is the Sanskrit word for number. Add IQ and you have the aim of this site: numbers that help you think.
           </p>
+
+          <hr className="border-hair my-10" />
+
+          <h2 id="logo" className="h-part mb-6 scroll-mt-28">The logo</h2>
+          <div className="mb-10 grid gap-6 sm:grid-cols-[176px_1fr] sm:gap-9 sm:items-center">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/logo/peacock.svg" width={176} height={221} loading="lazy" alt="The SankhyaIQ peacock, shaped like the letter S" className="w-[176px] h-auto" />
+            <div>
+              <p className="font-plex text-base text-muted leading-relaxed mb-4">
+                The S in SankhyaIQ is a peacock, India&apos;s national bird. When it opens its tail, a pattern appears. A good chart does the same with numbers.
+              </p>
+              <p className="font-plex text-base text-muted leading-relaxed">
+                The bird is drawn only with circles and it is a small chart too. Its 142 scales stand for <Link href="/people-and-society/population-of-indian-states" className="underline underline-offset-2">India&apos;s 142 crore people</Link>, the government&apos;s projection for 2026. Its 8 feathers stand for the 8 topics on this site. At small sizes it keeps 4 feathers, one in each of the four colours of our charts.
+              </p>
+            </div>
+          </div>
 
           <hr className="border-hair my-10" />
 
