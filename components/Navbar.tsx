@@ -29,7 +29,7 @@ export default function Navbar() {
   return (
     <header className="border-b border-hair bg-white relative z-40">
       <div className="wrap h-16 flex items-center justify-between gap-8">
-        <Link href="/" className="shrink-0"><Logo height={46} className="-translate-y-0.5" /></Link>
+        <Link href="/" className="relative shrink-0"><Logo silent height={46} className="-translate-y-0.5" /><span className="sr-only">SankhyaIQ</span></Link>
         <nav aria-label="Main" className="hidden lg:flex items-center gap-8">
           <ul className="flex items-center gap-8">
             <li ref={box} className="relative">

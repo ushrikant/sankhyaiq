@@ -14,9 +14,10 @@ const W = 573.23, H = 137.93;
 export const FEATHERS = ["#2360d8", "#0b8f63", "#ea580c"] as const;
 export const FEATHERS_ON_NAVY = ["#7ea4f0", "#5cc3a0", "#f2703a"] as const;
 
-export default function Logo({ height, ink = "#12263f", feathers = FEATHERS, className = "" }: { height: number; ink?: string; feathers?: readonly [string, string, string]; className?: string }) {
+// Set silent where the name is also there as text, so that screen readers say it once.
+export default function Logo({ height, ink = "#12263f", feathers = FEATHERS, className = "", silent = false }: { height: number; ink?: string; feathers?: readonly [string, string, string]; className?: string; silent?: boolean }) {
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} width={Math.round((height * W) / H)} height={height} className={`block shrink-0 ${className}`} role="img" aria-label="SankhyaIQ">
+    <svg viewBox={`0 0 ${W} ${H}`} width={Math.round((height * W) / H)} height={height} className={`block shrink-0 ${className}`} {...(silent ? { "aria-hidden": true } : { role: "img", "aria-label": "SankhyaIQ" })}>
       <path fill={ink} fillRule="evenodd" d={D.ink} />
       <path fill={ink} d={D.text} />
       <path fill={feathers[0]} fillRule="evenodd" d={D.blue} />

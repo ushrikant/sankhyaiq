@@ -23,7 +23,7 @@ export default function Footer() {
     <footer className="mt-20 bg-navy text-white">
       <div className="wrap py-12 grid gap-10 lg:grid-cols-[1.4fr_1.4fr_1fr]">
         <div>
-          <Link href="/" className="inline-block"><Logo height={56} ink="#ffffff" feathers={FEATHERS_ON_NAVY} /></Link>
+          <Link href="/" className="relative inline-block"><Logo silent height={56} ink="#ffffff" feathers={FEATHERS_ON_NAVY} /><span className="sr-only">SankhyaIQ</span></Link>
           <p className="font-plex text-base leading-6 text-white/80 mt-4 max-w-[34ch]">India in charts, with the source under every number.</p>
           {site.contactEmail && <a href={`mailto:${site.contactEmail}`} className={`${link} block mt-4 underline underline-offset-4`}>{site.contactEmail}</a>}
           {socials.length > 0 && <div className="flex gap-4 mt-5">{socials.map(([label, href, icon]) => <a key={label} href={href} aria-label={label} target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white">{icon}</a>)}</div>}
