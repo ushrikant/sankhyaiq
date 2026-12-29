@@ -6,3 +6,5 @@ import dynamic from "next/dynamic";
 export const CompareStates = dynamic(() => import("@/components/dashboards/compare"));
 export const TimeMachine = dynamic(() => import("@/components/dashboards/TimeMachine"));
 export const Board = dynamic(() => import("@/components/dashboards/board/Board"));
+export const Returns = dynamic(() => import("@/components/dashboards/Returns"));
+export const ReturnsLead = dynamic(() => import("@/components/dashboards/Returns").then((m) => m.ReturnsChart));

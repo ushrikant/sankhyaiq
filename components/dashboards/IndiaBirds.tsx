@@ -7,7 +7,7 @@ const lt = data.longTerm.categories, cur = data.current.categories, pr = data.pr
 const nOf = (g: typeof lt, l: string) => g.find((c) => c.label === l)!.count;
 const SRC = "State of India's Birds partnership, SoIB 2023 counts as reported by Factly and IAS Score.";
 const BIRD = "M0 4C-3-1-8-3-13-2-8 0-5 3-3 7L0 10 3 7C5 3 8 0 13-2 8-3 3-1 0 4Z";
-const FALL = "#ff5d3a", STEADY = "#ffffff", RISE = "#0c7a5b";
+const FALL = "#ea580c", STEADY = "#ffffff", RISE = "#0b8f63";
 
 // Every bird is one species. A flock is spread evenly over its own band of sky with a little scatter.
 function flock(n: number, x0: number, x1: number, y0: number, y1: number, seed: number) {
@@ -24,7 +24,7 @@ export default function IndiaBirds() {
   const total = data.longTerm.assessed;
   const D = flock(down, 20, 640, 250, 545, 1), S = flock(flat, 420, 985, 120, 250, 50), U = flock(up, 660, 985, 12, 100, 90);
   const now = data.current.assessed;
-  const PC: Record<string, string> = { High: "#ff5d73", Moderate: "#ffb238", Low: "#5b56b8" };
+  const PC: Record<string, string> = { High: "#ea580c", Moderate: "#f8b48a", Low: "#2360d8" };
   const pd = pr.flatMap((c) => Array(c.count).fill(c.label) as string[]);
   return (
     <Grid>
@@ -43,8 +43,8 @@ export default function IndiaBirds() {
             <g fill={FALL} data-tip={`${fmt((down / total) * 100, 0)}%|Declined over the long term|${down} of ${total} species`}>{D.map(([x, y], i) => <path key={i} d={BIRD} transform={`translate(${x} ${y}) rotate(${r2(28 + rnd(i) * 22)}) scale(.98)`} />)}</g>
             <g fill={STEADY} data-tip={`${fmt((flat / total) * 100, 0)}%|Stable|${flat} of ${total} species`}>{S.map(([x, y], i) => <path key={i} d={BIRD} transform={`translate(${x} ${y}) rotate(${r2(rnd(i) * 8 - 4)}) scale(.98)`} />)}</g>
             <g fill={RISE} data-tip={`${fmt((up / total) * 100, 0)}%|Increased|${up} of ${total} species`}>{U.map(([x, y], i) => <path key={i} d={BIRD} transform={`translate(${x} ${y}) rotate(${r2(-18 - rnd(i) * 18)}) scale(.98)`} />)}</g>
-            <text x="985" y="520" textAnchor="end" fontSize="150" fill="#0b2350" style={{ fontFamily: "var(--font-playfair)" }}>{fmt((down / total) * 100, 0)}%</text>
-            <text x="985" y="550" textAnchor="end" fontSize="19" fill="#0b2350" className="hidden sm:block">declined over the long term</text>
+            <text x="985" y="520" textAnchor="end" fontSize="150" fill="#12263f" style={{ fontFamily: "var(--font-playfair)" }}>{fmt((down / total) * 100, 0)}%</text>
+            <text x="985" y="550" textAnchor="end" fontSize="19" fill="#12263f" className="hidden sm:block">declined over the long term</text>
           </svg>
         </div>
       </Panel>
@@ -59,7 +59,7 @@ export default function IndiaBirds() {
       >
         <div className="flex flex-col gap-1.5 h-[330px]">
           {cur.slice().reverse().map((c) => {
-            const k = { Declined: ["#a51c30", "#fff"], Stable: ["#ffffff", "#15361d"], Increased: ["#0c3b2e", "#fff"] }[c.label] as string[];
+            const k = { Declined: ["#a63c05", "#ffffff"], Stable: ["#ffffff", "#12263f"], Increased: ["#12263f", "#ffffff"] }[c.label] as string[];
             return (
               <div key={c.label} className="rounded-[6px] px-4 flex items-center justify-between gap-3 min-h-[44px]" style={{ flexGrow: c.count, flexBasis: 0, background: k[0], color: k[1] }} data-tip={`${fmt((c.count / now) * 100, 0)}%|${c.label}|${c.count} of ${now} species`}>
                 <Name>{c.label}</Name><span className="font-playfair text-[34px] leading-none">{c.count}</span>
@@ -80,7 +80,7 @@ export default function IndiaBirds() {
         <svg viewBox="0 0 492 212" className="w-full h-auto" role="img" aria-label={pr.map((c) => `${c.label} ${c.count}`).join(", ")}>
           {pd.map((l, i) => <circle key={i} cx={r2(5 + Math.floor(i / 21) * 10.7)} cy={5 + (i % 21) * 10} r={4.2} fill={PC[l]} data-tip={`${pr.find((c) => c.label === l)!.count}|${l} priority species`} />)}
         </svg>
-        <div className="flex gap-9 mt-6">{pr.map((c) => <div key={c.label}><Mid c={c.label === "Low" ? "#b9b5f5" : PC[c.label]}>{c.count}</Mid><Name>{c.label}</Name></div>)}</div>
+        <div className="flex gap-9 mt-6">{pr.map((c) => <div key={c.label}><Mid c={c.label === "Low" ? "#9dbbf2" : PC[c.label]}>{c.count}</Mid><Name>{c.label}</Name></div>)}</div>
       </Panel>
 
       <Panel
@@ -96,7 +96,7 @@ export default function IndiaBirds() {
             const v = +g.decline.replace(/\D/g, "");
             return (
               <div key={g.group} data-tip={`${g.decline}|${g.group}`}>
-                <div className="relative h-[130px] rounded-[8px] overflow-hidden bg-[#3b0a18]"><span className="absolute inset-y-0 right-0 bg-[#ffd8ce]" style={{ width: `${v}%` }} /><svg viewBox="-14 -4 28 16" className="absolute left-5 top-1/2 -translate-y-1/2 w-12" aria-hidden><path d={BIRD} fill={v > 70 ? "#ff8b73" : "#ffffff"} /></svg></div>
+                <div className="relative h-[130px] rounded-[8px] overflow-hidden bg-[#12263f]"><span className="absolute inset-y-0 right-0 bg-[#153f96]" style={{ width: `${v}%` }} /><svg viewBox="-14 -4 28 16" className="absolute left-5 top-1/2 -translate-y-1/2 w-12" aria-hidden><path d={BIRD} fill={v > 70 ? "#0b8f63" : "#ffffff"} /></svg></div>
                 <p className="font-playfair text-[32px] leading-[36px] mt-3">{g.decline}</p>
                 <Name>{g.group}</Name>
               </div>

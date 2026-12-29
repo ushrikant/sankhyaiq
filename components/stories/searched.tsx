@@ -38,12 +38,12 @@ export function GoldTower() {
   return (
     <StoryPanel theme={T.plum} title="Gold cost Rs 2,125 in 1985-86. It averaged Rs 1,18,421 in 2025-26" deck="Average price of 10 grams of standard gold in each financial year. Touch any bar for its number." source={RBI}>
       <Plot className="h-[340px] sm:h-[480px] mb-8" label="Gold price per 10 grams by financial year, 1985-86 to 2025-26" svg={<>
-        {[25000, 50000, 75000, 100000].map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#ffffff2e" w={1} />)}
-        {ROWS.map(([f, g], i) => <rect key={f} x={r2(i * w + w * 0.1)} width={r2(w * 0.8)} y={y(g)} height={r2(100 - y(g))} fill={i === n - 1 ? "#ffd23f" : "#ffb238"} opacity={0.55 + (0.45 * i) / n} />)}
+        {[25000, 50000, 75000, 100000].map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#12263f2e" w={1} />)}
+        {ROWS.map(([f, g], i) => <rect key={f} x={r2(i * w + w * 0.1)} width={r2(w * 0.8)} y={y(g)} height={r2(100 - y(g))} fill={i === n - 1 ? "#ea580c" : "#f8b48a"} opacity={0.55 + (0.45 * i) / n} />)}
       </>}>
         {[25000, 50000, 75000, 100000].map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[20px] font-plex text-[13px]">Rs {fmt(v)}</At>)}
         {["1985-86", "1995-96", "2005-06", "2015-16", "2025-26"].map((f, k) => <At key={f} x={(ROWS.findIndex((r) => r[0] === f) + 0.5) * w} y={100} className={`pt-2 font-plex text-[13px] whitespace-nowrap ${k % 2 ? "hidden sm:block" : ""} ${k === 0 ? "-ml-1" : k === 4 ? "-translate-x-[88%]" : "-translate-x-1/2"}`}>{f}</At>)}
-        <Bands colour="#fff" items={ROWS.map(([f, g], i) => ({ x: (i + 0.5) * w, tip: `Rs ${fmt(g)}|Average for 10 grams, ${f}${i ? `|${signed((g / ROWS[i - 1][1] - 1) * 100, 1)}% on the year before` : ""}` }))} />
+        <Bands colour="#12263f" items={ROWS.map(([f, g], i) => ({ x: (i + 0.5) * w, tip: `Rs ${fmt(g)}|Average for 10 grams, ${f}${i ? `|${signed((g / ROWS[i - 1][1] - 1) * 100, 1)}% on the year before` : ""}` }))} />
       </Plot>
     </StoryPanel>
   );
@@ -56,7 +56,7 @@ export function GoldForALakh() {
       <div className="flex flex-wrap items-end gap-x-8 gap-y-8">
         {Y.map(({ f, g }) => { const s = Math.sqrt(g / max); return (
           <div key={f} data-tip={`${fmt(g, 1)} grams|For Rs 1 lakh in ${f}`}>
-            <svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(280 * s, 10))}px`, maxWidth: "80vw" }} className="h-auto block" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#a8590a" /><path d="M46 10H234L262 118H18Z" fill="#fff0b8" /><path d="M46 10H234L240 34H40Z" fill="#ffffff" /></svg>
+            <svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(280 * s, 10))}px`, maxWidth: "80vw" }} className="h-auto block" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#ea580c" /><path d="M46 10H234L262 118H18Z" fill="#f8b48a" /><path d="M46 10H234L240 34H40Z" fill="#ffffff" /></svg>
             <p className="font-playfair text-[34px] sm:text-[44px] leading-none mt-3">{fmt(g, g < 100 ? 1 : 0)} g</p><Name>{f}</Name>
           </div>
         ); })}
@@ -73,14 +73,14 @@ export function SilverPeak() {
   return (
     <StoryPanel theme={T.storm} title="Silver spent 20 years under Rs 13,000 a kilo, then took off" deck="Average price of one kilogram of silver in each financial year, in rupees." source={RBI}>
       <Plot className="h-[340px] sm:h-[480px] mb-8" label="Silver price per kilogram by financial year, 1985-86 to 2025-26" svg={<>
-        {[50000, 100000, 150000].map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#ffffff2e" w={1} />)}
-        <path d={area(p)} fill="#aeb8ff" /><Stroke d={line(p)} c="#ffffff" w={4} />
+        {[50000, 100000, 150000].map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#12263f2e" w={1} />)}
+        <path d={area(p)} fill="#2360d8" /><Stroke d={line(p)} c="#12263f" w={4} />
       </>}>
         {[50000, 100000, 150000].map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[20px] font-plex text-[13px]">Rs {fmt(v)}</At>)}
         <At x={x(26)} y={y(57316)} className="-translate-x-1/2 -translate-y-[58px] text-center whitespace-nowrap"><Name>Rs 57,316</Name><Small>2011-12</Small></At>
         <At x={100} y={y(162672)} className="-translate-x-full -translate-y-1 pr-5 sm:pr-8 text-right whitespace-nowrap"><Mid className="!text-[27px] !leading-[28px] sm:!text-[50px] sm:!leading-[48px]">Rs 1,62,672</Mid><Name>2025-26</Name></At>
         {[0, 10, 20, 30, 40].map((i, k) => <At key={i} x={x(i)} y={100} className={`pt-2 font-plex text-[13px] whitespace-nowrap ${k % 2 ? "hidden sm:block" : ""} ${k === 0 ? "" : k === 4 ? "-translate-x-full" : "-translate-x-1/2"}`}>{ROWS[i][0]}</At>)}
-        <Bands colour="#15135c" items={ROWS.map((r, i) => ({ x: x(i), tip: `Rs ${fmt(r[2])}|Average for 1 kg, ${r[0]}` }))} />
+        <Bands colour="#e8edf3" items={ROWS.map((r, i) => ({ x: x(i), tip: `Rs ${fmt(r[2])}|Average for 1 kg, ${r[0]}` }))} />
       </Plot>
     </StoryPanel>
   );
@@ -90,16 +90,16 @@ export function MetalSwings() {
   const x = scale(0, d.length - 1, 2, 98), y = scale(-25, 90, 100, 0);
   return (
     <StoryPanel theme={T.sky} title="Silver swings harder than gold, both ways" deck="Change in the yearly average price from one financial year to the next. Above the line is a gain." source={RBI} note="Changes are worked out by SankhyaIQ from the yearly averages.">
-      <Keys className="mb-5" items={[{ c: "#a8590a", t: "Gold" }, { c: "#1438c8", t: "Silver" }]} />
+      <Keys className="mb-5" items={[{ c: "#ea580c", t: "Gold" }, { c: "#2360d8", t: "Silver" }]} />
       <Plot className="h-[340px] sm:h-[440px] mb-8" label="Yearly change in gold and silver prices" svg={<>
-        <Stroke d={`M0 ${y(0)}H100`} c="#0b2350" w={2} />
-        {[25, 50, 75].map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#0b235033" w={1} />)}
-        {d.map((r, i) => <Stroke key={r.f} d={`M${x(i)} ${y(r.g)}V${y(r.s)}`} c="#0b235066" w={3} />)}
+        <Stroke d={`M0 ${y(0)}H100`} c="#12263f" w={2} />
+        {[25, 50, 75].map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#12263f33" w={1} />)}
+        {d.map((r, i) => <Stroke key={r.f} d={`M${x(i)} ${y(r.g)}V${y(r.s)}`} c="#12263f66" w={3} />)}
       </>}>
         {[25, 50, 75].map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[20px] font-plex text-[13px]">+{v}%</At>)}
-        {d.map((r, i) => [["#1438c8", r.s], ["#a8590a", r.g]].map(([c, v]) => <At key={r.f + c} x={x(i)} y={y(v as number)} className="w-2.5 h-2.5 sm:w-4 sm:h-4 -translate-x-1/2 -translate-y-1/2 rounded-full" style={{ background: c as string }} />))}
+        {d.map((r, i) => [["#2360d8", r.s], ["#ea580c", r.g]].map(([c, v]) => <At key={r.f + c} x={x(i)} y={y(v as number)} className="w-2.5 h-2.5 sm:w-4 sm:h-4 -translate-x-1/2 -translate-y-1/2 rounded-full" style={{ background: c as string }} />))}
         {[0, 13, 26, 39].map((i, k) => <At key={i} x={x(i)} y={100} className={`pt-2 font-plex text-[13px] whitespace-nowrap ${k === 0 ? "" : k === 3 ? "-translate-x-full" : "-translate-x-1/2"}`}>{d[i].f}</At>)}
-        <Bands colour="#0b2350" items={d.map((r, i) => ({ x: x(i), tip: `${r.f}|Gold ${signed(r.g, 1)}%|Silver ${signed(r.s, 1)}%` }))} />
+        <Bands colour="#12263f" items={d.map((r, i) => ({ x: x(i), tip: `${r.f}|Gold ${signed(r.g, 1)}%|Silver ${signed(r.s, 1)}%` }))} />
       </Plot>
     </StoryPanel>
   );
@@ -109,14 +109,14 @@ export const SilverTable = () => <OpenTable tall caption="Silver price in India 
 /* Income tax */
 const SLABS: [string, number, number][] = [["Up to 4 lakh", 0, 4], ["4 to 8 lakh", 5, 4], ["8 to 12 lakh", 10, 4], ["12 to 16 lakh", 15, 4], ["16 to 20 lakh", 20, 4], ["20 to 24 lakh", 25, 4], ["Above 24 lakh", 30, 4]];
 export function TaxStairs() {
-  const C = ["#b9f0cd", "#7fe0d3", "#8adcf0", "#ffd23f", "#ffb238", "#ff8b73", "#ff5d73"];
+  const C = ["#0b8f63", "#8fd0b7", "#2360d8", "#ea580c", "#f8b48a", "#a63c05", "#9dbbf2"];
   return (
     <StoryPanel theme={T.cobalt} title="Each step taxes only the income that stands on it" deck="Slabs in the new regime for 2026-27. Crossing into a higher slab does not raise the tax on the income below it." source="Income Tax Department. Income-tax Act 2025, section 202." note="Before the rebate, standard deduction and 4% cess.">
       <div className="hidden sm:flex items-end h-[380px]">
         {SLABS.map(([n, r], i) => (
           <div key={n} className="flex-1 flex flex-col justify-end h-full" data-tip={`${r ? `${r}%` : "No tax"}|On income ${n.toLowerCase()}`}>
             <p className="font-playfair text-[44px] leading-none pb-2 pl-2">{r ? `${r}%` : "Nil"}</p>
-            <div className="px-2 pt-2" style={{ background: C[i], height: `${8 + (r / 30) * 72}%`, color: "#0b2350" }} />
+            <div className="px-2 pt-2" style={{ background: C[i], height: `${8 + (r / 30) * 72}%`, color: "#e8edf3" }} />
             <Name className="pt-3 pl-2">{n}</Name>
           </div>
         ))}
@@ -129,7 +129,7 @@ export function TaxStairs() {
 /* Savings */
 // SCHEMES and its quarter live in lib/prices.ts.
 export function SavingsJars() {
-  const C = ["#e8263c", "#1438c8", "#ff7a2f", "#0c3b2e", "#a51c30", "#6a2be0"];
+  const C = ["#ea580c", "#2360d8", "#f8b48a", "#12263f", "#a63c05", "#9dbbf2"];
   return (
     <StoryPanel theme={T.sand} title="What Rs 100 earns in one year" deck={`Yearly interest rates on government small savings for ${SCHEMES_FOR}. Each coin is Re 1 of interest and the last coin is cut to size.`} source={`Ministry of Finance rates for ${SCHEMES_FOR}, as reported by Upstox, Paisa Reality and Money n Wealth.`}>
       <ul className="grid sm:grid-cols-2 gap-x-12 gap-y-7">
@@ -153,7 +153,7 @@ export function UpiCaps() {
       <div className="grid sm:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-10 items-end">
         {L.map(([n, v, w], i) => (
           <div key={n} data-tip={`Rs ${v} lakh|${n}`}>
-            <div className="rounded-full aspect-square flex items-center justify-center" style={{ width: i ? `${r2(100 * Math.sqrt(1 / 5) * 1.33)}%` : "min(100%,400px)", maxWidth: i ? r2(400 * Math.sqrt(1 / 5)) : 400, background: i ? "#e8263c" : "#15135c", color: "#fff" }}>
+            <div className="rounded-full aspect-square flex items-center justify-center" style={{ width: i ? `${r2(100 * Math.sqrt(1 / 5) * 1.33)}%` : "min(100%,400px)", maxWidth: i ? r2(400 * Math.sqrt(1 / 5)) : 400, background: i ? "#ea580c" : "#12263f", color: "#ffffff" }}>
               <span className={`font-playfair leading-none text-center ${i ? "text-[26px] sm:text-[34px]" : "text-[64px] sm:text-[92px]"}`}>{i ? "1 lakh" : "Rs 5 lakh"}</span>
             </div>
             <Name className="mt-4 !text-[18px]">{n}</Name><Small>{w}</Small>
@@ -168,13 +168,13 @@ export function UpiCaps() {
 const GDP: [string, number][] = [["United States", 32.64], ["China", 21.55], ["Germany", 5.47], ["Japan", 4.34], ["United Kingdom", 4.27], ["India", 4.06], ["France", 3.55], ["Russia", 2.86], ["Italy", 2.7], ["Brazil", 2.65]];
 const IMF = "IMF World Economic Outlook, October 2026, as reported by Admirals, Axi and Careerindia.";
 export function EconomyBlocks() {
-  const C: Record<string, string> = { "United States": "#8adcf0", China: "#ff5d73", India: "#ffb238" };
+  const C: Record<string, string> = { "United States": "#2360d8", China: "#ea580c", India: "#f8b48a" };
   const total = GDP.reduce((a, g) => a + g[1], 0);
   // Three bands of a treemap: the two giants, then two rows of four.
   const [a, b, ...rest] = GDP, r1 = rest.slice(0, 4), r3 = rest.slice(4);
   const s = (l: [string, number][]) => l.reduce((p, q) => p + q[1], 0);
   const Block = ([n, v]: [string, number], base: number) => (
-    <div key={n} className="relative p-2 sm:p-4 min-w-0 overflow-hidden" style={{ flex: `${v} 1 0`, background: C[n] ?? "#5b6bd6", color: C[n] ? "#0b0d2e" : "#ffffff" }} data-tip={`$${fmt(v, 2)} trillion|${n}, 2026|${fmt((v / total) * 100, 1)}% of the top ten`}>
+    <div key={n} className="relative p-2 sm:p-4 min-w-0 overflow-hidden" style={{ flex: `${v} 1 0`, background: C[n] ?? "#9dbbf2", color: C[n] ? "#e8edf3" : "#12263f" }} data-tip={`$${fmt(v, 2)} trillion|${n}, 2026|${fmt((v / total) * 100, 1)}% of the top ten`}>
       <p className={`font-playfair leading-none ${base > 9 ? "text-[34px] sm:text-[64px]" : "text-[21px] sm:text-[36px]"}`}>{fmt(v, 2)}</p>
       <p className="font-plex text-[13px] sm:text-[15px] font-semibold leading-tight mt-1.5">{n}</p>
     </div>
@@ -190,7 +190,7 @@ export function EconomyBlocks() {
   );
 }
 export function PppThree() {
-  const P: [string, number, number, string][] = [["China", 44.55, 21.55, "#e8263c"], ["United States", 32.64, 32.64, "#1438c8"], ["India", 19.19, 4.06, "#0c3b2e"]];
+  const P: [string, number, number, string][] = [["China", 44.55, 21.55, "#ea580c"], ["United States", 32.64, 32.64, "#2360d8"], ["India", 19.19, 4.06, "#12263f"]];
   return (
     <StoryPanel theme={T.mint} title="Count what money buys and India is third" deck="Outer ring: GDP adjusted for local prices, in trillion international dollars. Solid centre: GDP at market exchange rates, in trillion US dollars." source={IMF} note="Areas follow the numbers. For the United States the two measures are the same by definition.">
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 items-end">
@@ -219,7 +219,7 @@ export function IndiaMap({ fill, tip, stroke, label, dot, text }: { fill: (s: S)
   );
 }
 const MAPNOTE = "Map merged from Census 2011 district boundaries by DataMeet (CC BY). Edges are simplified.";
-const PASTEL = ["#ffd23f", "#ff8fa3", "#7fe0d3", "#8fb4ff", "#d3ee5e", "#ffb09c", "#cdb8ff"];
+const PASTEL = ["#ea580c", "#f8b48a", "#0b8f63", "#2360d8", "#8fd0b7", "#a63c05", "#9dbbf2"];
 // Colours picked so that no two neighbours match.
 const HUE: Record<string, number> = { "Jammu and Kashmir": 1, Ladakh: 0, "Himachal Pradesh": 2, Punjab: 3, Chandigarh: 0, Haryana: 0, Delhi: 1, Uttarakhand: 5, "Uttar Pradesh": 6, Rajasthan: 1, Gujarat: 4, "Madhya Pradesh": 2, Bihar: 0, Jharkhand: 4, "West Bengal": 1, Sikkim: 2, Assam: 3, "Arunachal Pradesh": 5, Nagaland: 0, Manipur: 1, Mizoram: 4, Tripura: 5, Meghalaya: 0, Chhattisgarh: 5, Odisha: 3, Maharashtra: 3, Telangana: 0, "Andhra Pradesh": 1, Karnataka: 6, Goa: 1, Kerala: 0, "Tamil Nadu": 4, Puducherry: 1, Lakshadweep: 0, "Andaman and Nicobar Islands": 1, "Dadra and Nagar Haveli and Daman and Diu": 1 };
 const SHORT: Record<string, string> = { Rajasthan: "Jaipur", Gujarat: "Gandhinagar", "Madhya Pradesh": "Bhopal", Maharashtra: "Mumbai", Karnataka: "Bengaluru", "Uttar Pradesh": "Lucknow", Bihar: "Patna", Odisha: "Bhubaneswar", Telangana: "Hyderabad", "Andhra Pradesh": "Amaravati", "Tamil Nadu": "Chennai", Chhattisgarh: "Raipur", Jharkhand: "Ranchi", Ladakh: "Leh", "Arunachal Pradesh": "Itanagar", Punjab: "Chandigarh", Uttarakhand: "Dehradun" };
@@ -227,7 +227,7 @@ export function CapitalsMap() {
   return (
     <StoryPanel theme={T.ocean} title="28 states, 8 union territories" deck="Touch any state for its capital, area and population." source={`Capitals and areas from Wikipedia's list, which follows Census and state records. Population projections for 1 March 2026 from the Technical Group on Population Projections. ${MAPNOTE}`} note="City names are state capitals, placed in the middle of the state and not at the city itself. Small territories are marked with a circle. India's official boundary is shown.">
       <div className="max-w-[760px] mx-auto">
-        <IndiaMap stroke="#063f55" label="Map of India's states and union territories with their capitals" fill={(s) => PASTEL[HUE[s.name]]} tip={(s) => `${s.name}|Capital: ${s.capital}${s.also ? ` (${s.also})` : ""}|${fmt(s.area)} sq km, ${s.pop >= 1e7 ? `${fmt(s.pop / 1e7, 1)} crore` : `${fmt(s.pop / 1e5, 1)} lakh`} people`} text={(s) => (SHORT[s.name] ? { t: SHORT[s.name], c: "#0d2f45" } : null)} />
+        <IndiaMap stroke="#e8edf3" label="Map of India's states and union territories with their capitals" fill={(s) => PASTEL[HUE[s.name]]} tip={(s) => `${s.name}|Capital: ${s.capital}${s.also ? ` (${s.also})` : ""}|${fmt(s.area)} sq km, ${s.pop >= 1e7 ? `${fmt(s.pop / 1e7, 1)} crore` : `${fmt(s.pop / 1e5, 1)} lakh`} people`} text={(s) => (SHORT[s.name] ? { t: SHORT[s.name], c: "#e8edf3" } : null)} />
       </div>
     </StoryPanel>
   );
@@ -240,7 +240,7 @@ export function AreaTiles() {
       <div className="flex flex-wrap items-end gap-2 sm:gap-3">
         {top.map((s, i) => { const w = Math.sqrt(s.area / top[0].area) * 25; return (
           <div key={s.name} data-tip={`${fmt(s.area)} sq km|${s.name}|${fmt((s.area / TOTAL) * 100, 1)}% of the listed area`} className="relative" style={{ width: `${r2(w)}%` }}>
-            <div className="aspect-square p-1 sm:p-2.5 overflow-hidden" style={{ background: s.name === "Goa" ? "#e8263c" : ["#0c3b2e", "#1438c8", "#15361d", "#2f6b2a"][i % 4], color: "#fff" }}>
+            <div className="aspect-square p-1 sm:p-2.5 overflow-hidden" style={{ background: s.name === "Goa" ? "#ea580c" : ["#12263f", "#2360d8", "#12263f", "#0b8f63"][i % 4], color: "#ffffff" }}>
               {w > 11 && <p className="font-plex text-[11px] sm:text-[15px] font-semibold leading-tight">{s.name}</p>}
               {w > 15 && <p className="hidden sm:block font-playfair text-[24px] leading-none mt-1">{fmt(s.area)}</p>}
             </div>
@@ -260,7 +260,7 @@ const TG = "Technical Group on Population Projections, Government of India (July
 export function PeopleCrowd() {
   const s = [...states].sort((a, b) => b.pop - a.pop), top = s.slice(0, 8), rest = s.slice(8).reduce((a, b) => a + b.pop, 0);
   const g = [...top.map((x) => ({ n: x.name, p: x.pop })), { n: "The other 28", p: rest }];
-  const C = ["#e8263c", "#ffb238", "#1438c8", "#ff8fc0", "#0c3b2e", "#ff7a2f", "#6a2be0", "#7fa9ff", "#ffffff"];
+  const C = ["#ea580c", "#f8b48a", "#2360d8", "#a63c05", "#12263f", "#9dbbf2", "#153f96", "#0b8f63", "#ffffff"];
   const units = g.map((x) => Math.round(x.p / 5e6)); const who: number[] = []; units.forEach((u, i) => { for (let k = 0; k < u; k++) who.push(i); });
   return (
     <StoryPanel theme={T.coral} title="Every sixth Indian lives in Uttar Pradesh" deck="India's 142.3 crore people in 2026. Each figure is 50 lakh people." source={TG}>
@@ -271,12 +271,12 @@ export function PeopleCrowd() {
   );
 }
 export function DensityMap() {
-  const D = (s: S) => s.pop / s.area, st = [100, 250, 500, 1000], C = ["#4b3a86", "#7d4fd0", "#ff5d73", "#ffb238", "#fff0b0"];
+  const D = (s: S) => s.pop / s.area, st = [100, 250, 500, 1000], C = ["#2360d8", "#9dbbf2", "#ea580c", "#f8b48a", "#fde5d6"];
   const c = (v: number) => C[st.filter((t) => v >= t).length];
   return (
     <StoryPanel theme={T.storm} title="Bihar packs 1,405 people into each square kilometre" deck="People per square kilometre in 2026. Arunachal Pradesh has 19." source={`${TG} ${MAPNOTE}`} note="Density is worked out by SankhyaIQ from projected population and state area.">
       <Keys className="mb-6" items={["Under 100", "100 to 250", "250 to 500", "500 to 1,000", "Over 1,000"].map((t, i) => ({ c: C[i], t }))} />
-      <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#15135c" dot="#ffffff" label="Population density by state" fill={(s) => c(D(s))} tip={(s) => `${fmt(D(s))} people per sq km|${s.name}`} /></div>
+      <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#e8edf3" dot="#12263f" label="Population density by state" fill={(s) => c(D(s))} tip={(s) => `${fmt(D(s))} people per sq km|${s.name}`} /></div>
     </StoryPanel>
   );
 }
@@ -285,12 +285,12 @@ export const PopulationTable = () => <OpenTable caption="Population of Indian st
 /* Income by state */
 const NSDP = "Reserve Bank of India and National Statistics Office, per capita net state domestic product at current prices, 2024-25, as compiled by FindEasy.";
 export function IncomeMap() {
-  const st = [120000, 180000, 260000, 340000], C = ["#ffe39a", "#ffb238", "#ff5d73", "#b3127a", "#2a0f6e"];
+  const st = [120000, 180000, 260000, 340000], C = ["#ea580c", "#f8b48a", "#a63c05", "#2360d8", "#12263f"];
   const c = (s: S) => (s.income ? C[st.filter((t) => s.income! >= t).length] : "#ffffff");
   return (
     <StoryPanel theme={T.sky} title="The south and west earn more. The Gangetic plain earns less" deck="Income per person in 2024-25, in rupees a year at current prices." source={`${NSDP} ${MAPNOTE}`} note="White means no figure in the source.">
       <Keys className="mb-6" items={["Under 1.2 lakh", "1.2 to 1.8 lakh", "1.8 to 2.6 lakh", "2.6 to 3.4 lakh", "Over 3.4 lakh"].map((t, i) => ({ c: C[i], t }))} />
-      <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#aeddff" dot="#0b2350" label="Per capita income by state" fill={c} tip={(s) => (s.income ? `Rs ${fmt(s.income)}|${s.name}, 2024-25` : `No figure|${s.name}`)} /></div>
+      <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#9dbbf2" dot="#12263f" label="Per capita income by state" fill={c} tip={(s) => (s.income ? `Rs ${fmt(s.income)}|${s.name}, 2024-25` : `No figure|${s.name}`)} /></div>
     </StoryPanel>
   );
 }
@@ -302,7 +302,7 @@ export function IncomeLadder() {
         {s.map((x, i) => (
           <li key={x.name} className="grid grid-cols-[116px_minmax(0,1fr)] sm:grid-cols-[170px_minmax(0,1fr)] gap-3 items-center" data-tip={`Rs ${fmt(x.income!)}|${x.name}|${fmt(x.income! / s[s.length - 1].income!, 1)} times Bihar`}>
             <span className="font-plex text-[13px] sm:text-[15px] leading-tight text-right">{x.name}</span>
-            <span className="flex items-center gap-2"><span className="h-5 sm:h-6 rounded-r-full" style={{ width: `${(x.income! / s[0].income!) * 72}%`, background: x.name === "Bihar" ? "#ff7a5c" : i < 5 ? "#ffb238" : "#5ee0a0" }} /><span className="font-playfair text-[17px] sm:text-[20px] leading-none">{fmt(x.income!)}</span></span>
+            <span className="flex items-center gap-2"><span className="h-5 sm:h-6 rounded-r-full" style={{ width: `${(x.income! / s[0].income!) * 72}%`, background: x.name === "Bihar" ? "#ea580c" : i < 5 ? "#f8b48a" : "#0b8f63" }} /><span className="font-playfair text-[17px] sm:text-[20px] leading-none">{fmt(x.income!)}</span></span>
           </li>
         ))}
       </ul>
@@ -314,20 +314,20 @@ export const IncomeTable = () => <OpenTable caption="Per capita income by state 
 /* Rivers */
 const RIVERS: [string, number, number | null, string][] = [["Ganga", 2525, null, "Uttarakhand to the Bay of Bengal"], ["Godavari", 1465, null, "Maharashtra to the Bay of Bengal"], ["Krishna", 1400, null, "Maharashtra to the Bay of Bengal"], ["Yamuna", 1376, null, "Uttarakhand to the Ganga at Prayagraj"], ["Narmada", 1312, null, "Madhya Pradesh to the Arabian Sea"], ["Indus", 1114, 3180, "Tibet to the Arabian Sea"], ["Brahmaputra", 916, 2900, "Tibet to the Bay of Bengal"], ["Mahanadi", 851, null, "Chhattisgarh to the Bay of Bengal"], ["Kaveri", 800, null, "Karnataka to the Bay of Bengal"], ["Tapi", 724, null, "Madhya Pradesh to the Arabian Sea"]];
 export function RiverLines() {
-  const k = 860 / 3180, C = ["#8adcf0", "#5ee0a0", "#ffb238", "#8adcf0", "#ff5d73", "#5ee0a0", "#ffb238", "#8adcf0", "#ff5d73", "#5ee0a0"];
+  const k = 860 / 3180, C = ["#2360d8", "#0b8f63", "#ea580c", "#2360d8", "#f8b48a", "#0b8f63", "#ea580c", "#2360d8", "#f8b48a", "#0b8f63"];
   const wave = (a: number, b: number, y: number) => { let d = `M${r2(a)} ${r2(y + Math.sin(a / 26) * 6)}`; for (let x = a + 6; x < b; x += 6) d += `L${r2(x)} ${r2(y + Math.sin(x / 26) * 6)}`; return `${d}L${r2(b)} ${r2(y + Math.sin(b / 26) * 6)}`; };
   return (
     <StoryPanel theme={T.ocean} title="The Ganga is the longest river in India at 2,525 km" deck="Ten long rivers drawn to one scale. The bright part flows in India. The faint part flows outside it." source="Central Water Commission lengths, as listed by Vajiram and Ravi and SSC Adda.">
       <svg viewBox="0 0 880 780" className="hidden sm:block w-full h-auto" role="img" aria-label={RIVERS.map((r) => `${r[0]} ${r[1]} km`).join(", ")}>
         {RIVERS.map(([n, l, t, w], i) => { const y = 52 + i * 76; return (
           <g key={n} data-tip={`${fmt(l)} km in India|${n}${t ? `|${fmt(t)} km in all` : ""}|${w}`}>
-            {t && <path d={wave(l * k, t * k, y)} fill="none" stroke="#ffffff" strokeOpacity=".25" strokeWidth="11" />}
+            {t && <path d={wave(l * k, t * k, y)} fill="none" stroke="#12263f" strokeOpacity=".25" strokeWidth="11" />}
             <path d={wave(4, l * k, y)} fill="none" stroke={C[i]} strokeWidth="13" strokeLinecap="round" />
-            <text x="0" y={y - 18} fontSize="19" fontWeight="600" fill="#fff">{n}</text><text x={r2(l * k + 12)} y={y - 16} fontSize="26" fill="#fff" style={serif}>{fmt(l)} km{t ? ` in India, ${fmt(t)} km in all` : ""}</text>
+            <text x="0" y={y - 18} fontSize="19" fontWeight="600" fill="#ffffff">{n}</text><text x={r2(l * k + 12)} y={y - 16} fontSize="26" fill="#ffffff" style={serif}>{fmt(l)} km{t ? ` in India, ${fmt(t)} km in all` : ""}</text>
           </g>
         ); })}
       </svg>
-      <ul className="sm:hidden space-y-4">{RIVERS.map(([n, l, t], i) => <li key={n}><div className="flex justify-between items-baseline gap-2"><Name>{n}</Name><span className="font-playfair text-[22px] leading-none">{fmt(l)} km</span></div><svg viewBox="0 0 880 34" className="w-full h-auto mt-1" aria-hidden>{t && <path d={wave(l * k, t * k, 17)} fill="none" stroke="#fff" strokeOpacity=".28" strokeWidth="16" />}<path d={wave(8, l * k, 17)} fill="none" stroke={C[i]} strokeWidth="18" strokeLinecap="round" /></svg>{t && <Small>{fmt(t)} km in all</Small>}</li>)}</ul>
+      <ul className="sm:hidden space-y-4">{RIVERS.map(([n, l, t], i) => <li key={n}><div className="flex justify-between items-baseline gap-2"><Name>{n}</Name><span className="font-playfair text-[22px] leading-none">{fmt(l)} km</span></div><svg viewBox="0 0 880 34" className="w-full h-auto mt-1" aria-hidden>{t && <path d={wave(l * k, t * k, 17)} fill="none" stroke="#12263f" strokeOpacity=".28" strokeWidth="16" />}<path d={wave(8, l * k, 17)} fill="none" stroke={C[i]} strokeWidth="18" strokeLinecap="round" /></svg>{t && <Small>{fmt(t)} km in all</Small>}</li>)}</ul>
     </StoryPanel>
   );
 }
@@ -340,13 +340,13 @@ export function PeakRange() {
   return (
     <StoryPanel theme={T.petal} title="Kanchenjunga stands 770 metres above Nanda Devi, the next on the list" deck="Ten of India's highest mountains, with heights above sea level drawn to scale from zero." source="WorldAtlas, Wikipedia and Vajiram and Ravi." note="Mountain widths are drawn for looks. Only the heights carry data. Other summits of the same massif, such as the lesser peaks of Kanchenjunga, are left out.">
       <svg viewBox="0 0 1000 560" className="hidden sm:block w-full h-auto" role="img" aria-label={PEAKS.map((p) => `${p[0]} ${p[1]} metres`).join(", ")}>
-        <path d={`M0 ${r2(470 - 8000 * k)}H1000`} stroke="#3a0f3f" strokeDasharray="3 6" /><text x="1000" y={r2(470 - 8000 * k - 7)} textAnchor="end" fontSize="13" fill="#3a0f3f">8,000 m</text>
-        {PEAKS.map(([n, h, s], i) => <g key={n} data-tip={`${fmt(h)} m|${n}|${s}`}>{Peak(50 + i * 100, 128, h, i ? ["#1438c8", "#6a2be0", "#15135c"][i % 3] : "#e8263c", i)}</g>)}
-        {PEAKS.map(([n, h, s], i) => { const [a, ...b] = n.split(" "); return <g key={n} textAnchor="middle" fill="#3a0f3f"><text x={50 + i * 100} y={r2(470 - h * k - 10)} fontSize="24" style={serif}>{fmt(h)}</text><text x={50 + i * 100} y="492" fontSize="14" fontWeight="600">{a}</text><text x={50 + i * 100} y="509" fontSize="14" fontWeight="600">{b.join(" ")}</text><text x={50 + i * 100} y="530" fontSize="13">{s}</text></g>; })}
+        <path d={`M0 ${r2(470 - 8000 * k)}H1000`} stroke="#12263f" strokeDasharray="3 6" /><text x="1000" y={r2(470 - 8000 * k - 7)} textAnchor="end" fontSize="13" fill="#12263f">8,000 m</text>
+        {PEAKS.map(([n, h, s], i) => <g key={n} data-tip={`${fmt(h)} m|${n}|${s}`}>{Peak(50 + i * 100, 128, h, i ? ["#2360d8", "#9dbbf2", "#12263f"][i % 3] : "#ea580c", i)}</g>)}
+        {PEAKS.map(([n, h, s], i) => { const [a, ...b] = n.split(" "); return <g key={n} textAnchor="middle" fill="#12263f"><text x={50 + i * 100} y={r2(470 - h * k - 10)} fontSize="24" style={serif}>{fmt(h)}</text><text x={50 + i * 100} y="492" fontSize="14" fontWeight="600">{a}</text><text x={50 + i * 100} y="509" fontSize="14" fontWeight="600">{b.join(" ")}</text><text x={50 + i * 100} y="530" fontSize="13">{s}</text></g>; })}
       </svg>
       <div className="sm:hidden">
-        <svg viewBox="0 0 1000 470" className="w-full h-[210px]" preserveAspectRatio="none" aria-hidden>{PEAKS.map(([n, h], i) => <g key={n}>{Peak(50 + i * 100, 128, h, i ? ["#1438c8", "#6a2be0", "#15135c"][i % 3] : "#e8263c", i)}</g>)}</svg>
-        <ol className="mt-4">{PEAKS.map(([n, h, w]) => <li key={n} className="flex justify-between items-baseline gap-3 py-1.5 border-t border-[#3a0f3f33]"><span><Name>{n}</Name><Small>{w}</Small></span><span className="font-playfair text-[28px] leading-none whitespace-nowrap">{fmt(h)} m</span></li>)}</ol>
+        <svg viewBox="0 0 1000 470" className="w-full h-[210px]" preserveAspectRatio="none" aria-hidden>{PEAKS.map(([n, h], i) => <g key={n}>{Peak(50 + i * 100, 128, h, i ? ["#2360d8", "#9dbbf2", "#12263f"][i % 3] : "#ea580c", i)}</g>)}</svg>
+        <ol className="mt-4">{PEAKS.map(([n, h, w]) => <li key={n} className="flex justify-between items-baseline gap-3 py-1.5 border-t border-[#12263f33]"><span><Name>{n}</Name><Small>{w}</Small></span><span className="font-playfair text-[28px] leading-none whitespace-nowrap">{fmt(h)} m</span></li>)}</ol>
       </div>
     </StoryPanel>
   );
@@ -360,7 +360,7 @@ export function DustJars() {
       <div className="grid grid-cols-2 sm:grid-cols-5 gap-5">
         {J.map(([n, v, w], j) => (
           <div key={n} data-tip={`${v} micrograms per cubic metre|${n}`}>
-            <svg viewBox="0 0 160 240" className="w-full h-auto" aria-hidden><rect x="6" y="22" width="148" height="212" rx="26" fill="#fff" opacity=".6" /><rect x="26" y="4" width="108" height="22" rx="6" fill={j > 2 ? "#0c3b2e" : "#a51c30"} />{Array.from({ length: 108 }, (_, i) => i).sort((a, b) => rnd(a + j * 311) - rnd(b + j * 311)).slice(0, v).map((i) => { const c = i % 9, r = Math.floor(i / 9); return <circle key={i} cx={r2(24 + c * 14 + (rnd(i + j * 200) - 0.5) * 8)} cy={r2(42 + r * 16 + (rnd(i * 3 + j * 77) - 0.5) * 8)} r="4.6" fill={j > 2 ? "#0c3b2e" : "#a51c30"} />; })}</svg>
+            <svg viewBox="0 0 160 240" className="w-full h-auto" aria-hidden><rect x="6" y="22" width="148" height="212" rx="26" fill="#ffffff" opacity=".6" /><rect x="26" y="4" width="108" height="22" rx="6" fill={j > 2 ? "#12263f" : "#ea580c"} />{Array.from({ length: 108 }, (_, i) => i).sort((a, b) => rnd(a + j * 311) - rnd(b + j * 311)).slice(0, v).map((i) => { const c = i % 9, r = Math.floor(i / 9); return <circle key={i} cx={r2(24 + c * 14 + (rnd(i + j * 200) - 0.5) * 8)} cy={r2(42 + r * 16 + (rnd(i * 3 + j * 77) - 0.5) * 8)} r="4.6" fill={j > 2 ? "#12263f" : "#ea580c"} />; })}</svg>
             <Mid className="mt-2">{v}</Mid><Name>{n}</Name><Small>{w}</Small>
           </div>
         ))}
@@ -371,13 +371,13 @@ export function DustJars() {
 
 /* AI assistants */
 export function AiUsers() {
-  const A: [string, number, number | null, string, string][] = [["ChatGPT", 330, 297, "OpenAI", "#5ee0a0"], ["Gemini", 229, null, "Google", "#8adcf0"], ["Claude", 72.3, 13.3, "Anthropic", "#ffb238"]];
+  const A: [string, number, number | null, string, string][] = [["ChatGPT", 330, 297, "OpenAI", "#0b8f63"], ["Gemini", 229, null, "Google", "#2360d8"], ["Claude", 72.3, 13.3, "Anthropic", "#ea580c"]];
   return (
     <StoryPanel theme={T.space} title="A third of a billion people in India used ChatGPT in May 2026" deck="Monthly users in India, in millions. Solid discs show May 2026. Dashed rings show December 2025 where a figure was reported." source="Sensor Tower, State of AI 2026, as reported by Business Standard and Digit." note="Estimates by a private research firm that count apps and the web. The area of each disc follows the number.">
       <div className="grid sm:grid-cols-3 gap-8 items-end">
         {A.map(([n, v, o, m, c]) => { const r = 118 * Math.sqrt(v / 330), q = o ? 118 * Math.sqrt(o / 330) : 0; return (
           <div key={n} data-tip={`${fmt(v, v % 1 ? 1 : 0)} million|${n}, May 2026${o ? `|${fmt(o, o % 1 ? 1 : 0)} million in December 2025` : ""}`}>
-            <svg viewBox="0 0 240 240" className="w-full max-w-[300px] h-auto" aria-hidden><circle cx="120" cy={238 - r} r={r2(r)} fill={c} />{o && <circle cx="120" cy={238 - r} r={r2(q)} fill="none" stroke="#0b0d2e" strokeWidth="2.5" strokeDasharray="5 5" />}</svg>
+            <svg viewBox="0 0 240 240" className="w-full max-w-[300px] h-auto" aria-hidden><circle cx="120" cy={238 - r} r={r2(r)} fill={c} />{o && <circle cx="120" cy={238 - r} r={r2(q)} fill="none" stroke="#e8edf3" strokeWidth="2.5" strokeDasharray="5 5" />}</svg>
             <Mid className="mt-3">{fmt(v, v % 1 ? 1 : 0)} million</Mid><Name>{n}</Name><Small>{m}{o ? `. Was ${fmt(o, o % 1 ? 1 : 0)} million in December` : ""}</Small>
           </div>
         ); })}
@@ -391,11 +391,11 @@ export function AiUsers() {
 export function FuelDrops() {
   return (
     <StoryPanel theme={T.brick} title="The same litre costs Rs 14 more in Hyderabad than in Delhi" deck={`Petrol and diesel prices on ${FUEL_DATE}, in rupees a litre. Each drop is filled to the price, with the top of the drop at Rs 120.`} source={`Newstrack city list for ${FUEL_DATE}, matched with HDFC Sky.`} note="Prices at Indian Oil, Bharat Petroleum and Hindustan Petroleum pumps. State taxes explain most of the gap between cities.">
-      <Keys className="mb-6" items={[{ c: "#ffd23f", t: "Petrol" }, { c: "#8adcf0", t: "Diesel" }]} />
+      <Keys className="mb-6" items={[{ c: "#ea580c", t: "Petrol" }, { c: "#2360d8", t: "Diesel" }]} />
       <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-x-5 gap-y-8">
         {FUEL.map(([n, p, d], i) => (
           <div key={n} data-tip={`${n}|Petrol Rs ${fmt(p, 2)}|Diesel Rs ${fmt(d, 2)}`}>
-            <div className="flex items-end gap-1">{([[p, "#ffd23f"], [d, "#8adcf0"]] as [number, string][]).map(([v, c], k) => <svg key={k} viewBox="0 0 20 24" className="w-1/2 h-auto" aria-hidden><clipPath id={`f${i}${k}`}><rect x="0" y={r2(23 - (v / 120) * 23)} width="20" height="24" /></clipPath><path d={DROP} fill="#ffffff" opacity=".22" /><path d={DROP} fill={c} clipPath={`url(#f${i}${k})`} /></svg>)}</div>
+            <div className="flex items-end gap-1">{([[p, "#ea580c"], [d, "#2360d8"]] as [number, string][]).map(([v, c], k) => <svg key={k} viewBox="0 0 20 24" className="w-1/2 h-auto" aria-hidden><clipPath id={`f${i}${k}`}><rect x="0" y={r2(23 - (v / 120) * 23)} width="20" height="24" /></clipPath><path d={DROP} fill="#12263f" opacity=".22" /><path d={DROP} fill={c} clipPath={`url(#f${i}${k})`} /></svg>)}</div>
             <p className="font-playfair text-[30px] leading-none mt-3">{fmt(p, 2)}</p><Small>Diesel {fmt(d, 2)}</Small><Name className="mt-1">{n}</Name>
           </div>
         ))}
@@ -414,7 +414,7 @@ export function EclipseSuns() {
       <div className="grid grid-cols-2 sm:grid-cols-5 gap-x-6 gap-y-8">
         {pick.map((e) => { const R = 60, r = 62, sep = R + r - e.mag * 2 * R, a = Math.PI * 0.78; return (
           <div key={e.city} data-tip={`${fmt(e.obsc)}% covered|${e.city}|${pm(e.start)} to ${pm(e.end)}`}>
-            <svg viewBox="-72 -72 144 144" className="w-full h-auto" aria-hidden><circle r="68" fill="#ffb238" opacity=".22" /><clipPath id={`e${e.city}`}><circle r={R} /></clipPath><circle r={R} fill="#ffd23f" /><circle cx={r2(Math.cos(a) * sep)} cy={r2(Math.sin(a) * sep)} r={r} fill="#15135c" clipPath={`url(#e${e.city})`} /></svg>
+            <svg viewBox="-72 -72 144 144" className="w-full h-auto" aria-hidden><circle r="68" fill="#ea580c" opacity=".22" /><clipPath id={`e${e.city}`}><circle r={R} /></clipPath><circle r={R} fill="#f8b48a" /><circle cx={r2(Math.cos(a) * sep)} cy={r2(Math.sin(a) * sep)} r={r} fill="#e8edf3" clipPath={`url(#e${e.city})`} /></svg>
             <p className="font-playfair text-[36px] leading-none mt-2">{fmt(e.obsc)}%</p><Name>{e.city}</Name><Small>Peak at {pm(e.max)}</Small>
           </div>
         ); })}

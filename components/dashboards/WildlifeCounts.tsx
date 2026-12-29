@@ -4,7 +4,7 @@ import { T } from "@/components/stage/themes";
 import { At, Big, Field, Grid, Name, Numbers, Plot, Small, Stroke, area, fmt, line, scale } from "@/components/stage/kit";
 
 const PAW = "M10 9c3.6 0 6.6 3.4 6.6 6.4 0 2.5-1.9 3.6-3.7 3.6-1.2 0-1.8-.5-2.9-.5s-1.7.5-2.9.5c-1.8 0-3.7-1.1-3.7-3.6C3.4 12.4 6.4 9 10 9ZM2.6 6.2c1.2-.3 2.4.7 2.8 2.1.4 1.5-.3 2.9-1.5 3.2S1.5 10.800 1.100 9.400c-.4-1.500.3-2.900 1.500-3.200ZM7.200 1.500c1.300-.1 2.300 1.300 2.300 3S8.600 7.700 7.300 7.700 5 6.300 5 4.600s.900-3.100 2.200-3.100ZM12.800 1.500c1.300 0 2.200 1.400 2.200 3.100s-1 3.100-2.300 3.100-2.200-1.500-2.200-3.200 1-3.100 2.300-3ZM17.400 6.200c1.200.3 1.900 1.700 1.500 3.200s-1.600 2.400-2.800 2.100-1.900-1.700-1.500-3.200 1.600-2.400 2.800-2.100Z";
-const COL = ["#d6f36a", "#ffb238", "#ffe39a", "#8adcf0", "#ff7a5c", "#f0cdf2", "#ffd23f", "#ffffff", "#ff9eb1", "#5ee0a0"];
+const COL = ["#0b8f63", "#ea580c", "#f8b48a", "#2360d8", "#a63c05", "#4c5a6e", "#9dbbf2", "#ffffff", "#153f96", "#8fd0b7"];
 const S = [...data.species].sort((a, b) => b.count - a.count);
 const el = data.elephants;
 const SRC = "NTCA, Wildlife Institute of India, Gujarat Forest Department and other official releases.";
@@ -16,7 +16,7 @@ export default function WildlifeCounts() {
   const pts = W.map((w) => [x(w.year), y(w.count)] as [number, number]);
   const named = el.states.reduce((a, s) => a + s.count, 0);
   const herd = [...el.states.map((s) => ({ n: s.state, c: s.count })), { n: "All other states", c: el.total - named }];
-  const HC = ["#0c3b2e", "#1438c8", "#a51c30", "#6a2be0", "#d9480f", "#ffffff"];
+  const HC = ["#e8edf3", "#2360d8", "#ea580c", "#9dbbf2", "#f8b48a", "#12263f"];
   const r = scale(16000, 30000, 0, 100);
   return (
     <Grid>
@@ -41,7 +41,7 @@ export default function WildlifeCounts() {
                 <div className="flex flex-wrap gap-[3px]">
                   {Array.from({ length: n }, (_, k) => <svg key={k} viewBox="0 0 20 20" className="w-[13px] h-[13px] sm:w-[17px] sm:h-[17px]" aria-hidden><path d={PAW} fill={COL[i]} opacity={s.count < 100 ? 0.55 : 1} /></svg>)}
                 </div>
-                <Small className="mt-2" c="#c2e6d3">{yr(s.year)}</Small>
+                <Small className="mt-2" c="#4c5a6e">{yr(s.year)}</Small>
               </div>
             );
           })}
@@ -78,10 +78,10 @@ export default function WildlifeCounts() {
         <Plot
           className="h-[300px] sm:h-[420px] mb-8"
           label={`Wild ass counts: ${W.map((w) => `${w.year} ${w.count}`).join(", ")}`}
-          svg={<><path d={area(pts)} fill="#ff7a2f" /><Stroke d={line(pts)} c="#3a2406" w={3} /></>}
+          svg={<><path d={area(pts)} fill="#a63c05" /><Stroke d={line(pts)} c="#e8edf3" w={3} /></>}
         >
           {W.map((w, i) => (
-            <At key={w.year} x={x(w.year)} y={y(w.count)} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#3a2406] ring-[3px] ring-[#ffe6a8]" tip={`${fmt(w.count)}|Wild asses in ${w.year}`} >
+            <At key={w.year} x={x(w.year)} y={y(w.count)} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#e8edf3] ring-[3px] ring-[#fde5d6]" tip={`${fmt(w.count)}|Wild asses in ${w.year}`} >
               <span className={`absolute left-1/2 -translate-x-1/2 -top-[34px] font-playfair whitespace-nowrap ${i === W.length - 1 ? "text-[34px] -top-[46px]" : "text-[20px]"} ${i === 2 ? "hidden sm:inline" : ""}`}>{fmt(w.count)}</span>
             </At>
           ))}
@@ -99,11 +99,11 @@ export default function WildlifeCounts() {
         note="The two counts used different methods, so the fall between them is not a like for like change. The scale starts at 16,000."
       >
         <div className="grid lg:grid-cols-[260px_minmax(0,1fr)] gap-8 items-center">
-          <div><Big c="#ffb238" className="!text-[96px] !leading-[84px]">{fmt(el.total)}</Big><Name className="mt-2">best estimate</Name></div>
+          <div><Big c="#153f96" className="!text-[96px] !leading-[84px]">{fmt(el.total)}</Big><Name className="mt-2">best estimate</Name></div>
           <div className="relative h-[170px]">
-            <span className="absolute top-[62px] h-[46px] rounded-full bg-[#ff8fc0]" style={{ left: `${r(el.low)}%`, width: `${r(el.high) - r(el.low)}%` }} data-tip={`${fmt(el.low)} to ${fmt(el.high)}|Range of the estimate`} />
-            <span className="absolute top-[50px] w-[6px] h-[70px] rounded-full bg-[#ffb238] -translate-x-1/2" style={{ left: `${r(el.total)}%` }} />
-            <span className="absolute top-[50px] w-[6px] h-[70px] rounded-full bg-[#8adcf0] -translate-x-1/2" style={{ left: `${r(el.earlier.count)}%` }} />
+            <span className="absolute top-[62px] h-[46px] rounded-full bg-[#0b8f63]" style={{ left: `${r(el.low)}%`, width: `${r(el.high) - r(el.low)}%` }} data-tip={`${fmt(el.low)} to ${fmt(el.high)}|Range of the estimate`} />
+            <span className="absolute top-[50px] w-[6px] h-[70px] rounded-full bg-[#153f96] -translate-x-1/2" style={{ left: `${r(el.total)}%` }} />
+            <span className="absolute top-[50px] w-[6px] h-[70px] rounded-full bg-[#8fd0b7] -translate-x-1/2" style={{ left: `${r(el.earlier.count)}%` }} />
             <span className="absolute top-[14px] -translate-x-1/2 font-plex text-[15px]" style={{ left: `${r(el.total)}%` }}>Estimate</span>
             <span className="absolute top-[14px] -translate-x-1/2 font-plex text-[15px] whitespace-nowrap" style={{ left: `${r(el.earlier.count)}%` }}>{el.earlier.year}</span>
             <span className="absolute top-[126px] -translate-x-1/2 font-playfair text-[24px]" style={{ left: `${r(el.low)}%` }}>{fmt(el.low)}</span>

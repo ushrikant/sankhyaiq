@@ -6,7 +6,7 @@ import { START, YIELD, crossover, emiOf, needed, run, type Home } from "@/lib/re
 import { Pick, Row, Slide, inr } from "./calculators";
 import StoryPanel from "./StoryPanel";
 
-const TH = T.sand, BUY = "#e8263c", RENT = "#1438c8";
+const TH = T.sand, BUY = "#ea580c", RENT = "#2360d8";
 const round = (n: number) => Math.round(n / 500) * 500;
 export function RentOrBuy() {
   const [city, setCity] = useState("Mumbai"), [stay, setStay] = useState(10);
@@ -27,7 +27,7 @@ export function RentOrBuy() {
         <Slide c={BUY} label="Rise in home prices a year" v={h.growth} set={set("growth")} min={0} max={12} step={0.5} show={`${fmt(h.growth, 1)}%`} />
         <Slide c={BUY} label="Return on money you invest" v={h.ret} set={set("ret")} min={4} max={14} step={0.5} show={`${fmt(h.ret, 1)}%`} />
         <Slide c={BUY} label="Home loan rate" v={h.rate} set={set("rate")} min={6} max={13} step={0.1} show={`${fmt(h.rate, 1)}%`} />
-        <details className="border-t border-[#3a240633] pt-3"><summary className="font-plex text-[15px] font-semibold cursor-pointer">More settings</summary><div className="space-y-5 pt-4">
+        <details className="border-t border-[#12263f33] pt-3"><summary className="font-plex text-[15px] font-semibold cursor-pointer">More settings</summary><div className="space-y-5 pt-4">
           <Slide c={BUY} label="Paid upfront" v={h.down} set={set("down")} min={10} max={90} step={5} show={`${h.down}%`} />
           <Slide c={BUY} label="Loan term" v={h.years} set={set("years")} min={5} max={30} step={1} show={`${h.years} years`} />
           <Slide c={BUY} label="Stamp duty, registration and fees" v={h.fees} set={set("fees")} min={0} max={15} step={0.5} show={`${fmt(h.fees, 1)}%`} />
@@ -38,12 +38,12 @@ export function RentOrBuy() {
         <Mid>{d >= 0 ? "Buying" : "Renting"} leaves you {inr(Math.abs(d))} ahead</Mid><Name className="mt-1">after {stay} {stay === 1 ? "year" : "years"}</Name>
         <Keys className="mt-5" items={[{ c: BUY, t: `Buyer, ${inr(Math.max(0, e.buy))}` }, { c: RENT, t: `Renter, ${inr(Math.max(0, e.rent))}` }]} />
         <svg viewBox="0 0 600 290" className="w-full h-auto mt-4" role="img" aria-label={`Wealth over ${n} years. Buyer ${inr(r[n].buy)}, renter ${inr(r[n].rent)}`}>
-          {[0, 0.5, 1].map((t) => <path key={t} d={`M0 ${10 + t * 250}H600`} stroke="#3a2406" strokeOpacity=".22" />)}
+          {[0, 0.5, 1].map((t) => <path key={t} d={`M0 ${10 + t * 250}H600`} stroke="#12263f" strokeOpacity=".22" />)}
           <path d={path("rent")} fill="none" stroke={RENT} strokeWidth="6" strokeLinejoin="round" /><path d={path("buy")} fill="none" stroke={BUY} strokeWidth="6" strokeLinejoin="round" />
           {shown.map((p, i) => <rect key={i} x={r2((i / n) * 600 - 300 / n)} y="0" width={r2(600 / n)} height="265" fill="transparent" data-tip={`Year ${i}|Buyer ${inr(Math.max(0, p.buy))}|Renter ${inr(Math.max(0, p.rent))}`} />)}
         </svg>
         <div className="flex justify-between font-plex text-[13px]"><span>Today</span><span>Year {n}</span></div>
-        <ul className="font-plex text-[15px] leading-6 mt-5 border-t border-[#3a240633] pt-4 space-y-2">
+        <ul className="font-plex text-[15px] leading-6 mt-5 border-t border-[#12263f33] pt-4 space-y-2">
           <li>Home prices must rise <b>{fmt(need, 1)}% a year</b> for buying to match renting over {stay} {stay === 1 ? "year" : "years"}.</li>
           <li>{x ? <>At your settings buying is ahead for good from <b>year {x}</b>.</> : <>At your settings buying does not move ahead for good within <b>30 years</b>.</>}</li>
           <li>The EMI is <b>Rs {fmt(Math.round(emi))}</b> a month against rent of <b>Rs {fmt(h.rent)}</b>.</li>

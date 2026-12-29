@@ -20,10 +20,10 @@ function Wish({ id, v, set }: { id: MeasureId; v: number; set: (n: number) => vo
   const uid = useId(), m = measure(id), n = Math.abs(v), say = v === 0 ? "Ignored" : `${v < 0 ? m.low : m.high}${HOW[n] ? `, ${HOW[n]}` : ""}`;
   return (
     <div>
-      <div className="flex justify-between items-baseline gap-3"><label htmlFor={uid} className="font-plex text-[15px] font-semibold">{m.name}</label><output htmlFor={uid} className="font-plex text-[13px]" style={{ color: v ? "#ffb238" : TH.soft }}>{say}</output></div>
+      <div className="flex justify-between items-baseline gap-3"><label htmlFor={uid} className="font-plex text-[15px] font-semibold">{m.name}</label><output htmlFor={uid} className="font-plex text-[13px]" style={{ color: v ? "#ea580c" : TH.soft }}>{say}</output></div>
       <div className="relative">
         <span className="absolute left-1/2 top-[6px] w-px h-5 bg-white/60" aria-hidden />
-        <input id={uid} type="range" min={-3} max={3} step={1} value={v} aria-valuetext={say} onChange={(e) => set(+e.target.value)} className="relative w-full h-8 cursor-pointer" style={{ accentColor: "#ffb238" }} />
+        <input id={uid} type="range" min={-3} max={3} step={1} value={v} aria-valuetext={say} onChange={(e) => set(+e.target.value)} className="relative w-full h-8 cursor-pointer" style={{ accentColor: "#ea580c" }} />
       </div>
       <div className="flex justify-between font-plex text-[13px] leading-4" style={{ color: TH.soft }}><span>{m.low}</span><span>{m.high}</span></div>
     </div>
@@ -47,7 +47,7 @@ export default function Rules() {
     return () => window.removeEventListener("hashchange", read);
   }, []);
   const list = STATES.filter((s) => uts || !s.ut), { rows, left } = score(w, list), none = !IDS.some((k) => w[k]);
-  const top = rows.slice(0, 3), stand = [1, 0, 2], tall = [176, 136, 112], tone = ["#ffb238", "#5ee0a0", "#ff7a5c"];
+  const top = rows.slice(0, 3), stand = [1, 0, 2], tall = [176, 136, 112], tone = ["#ea580c", "#0b8f63", "#f8b48a"];
   const asked = IDS.filter((k) => w[k]).map((k) => (w[k]! < 0 ? measure(k).low : measure(k).high).toLowerCase());
   return (
     <div ref={box} className="lg:col-span-12 scroll-mt-4">
@@ -63,7 +63,7 @@ export default function Rules() {
               {stand.map((p) => top[p] && (
                 <div key={p} className="flex-1 max-w-[210px] flex flex-col items-center">
                   <div className="h-[84px] sm:h-[120px] w-full grid place-items-end justify-center"><Outline key={top[p].s.name} name={top[p].s.name} fill="#ffffff" className="anim-pop max-w-full h-[80px] sm:h-[114px]" /></div>
-                  <div className="w-full mt-2 rounded-t-[6px] px-2 pt-3 text-center text-[#0c3b2e]" style={{ height: tall[p], background: tone[p] }}><p className="font-playfair text-[44px] sm:text-[58px] leading-[0.9]">{p + 1}</p><p className="font-plex text-[13px] sm:text-[15px] leading-[17px] sm:leading-[19px] font-semibold mt-1.5 text-balance">{short(top[p].s.name)}</p></div>
+                  <div className="w-full mt-2 rounded-t-[6px] px-2 pt-3 text-center text-[#12263f]" style={{ height: tall[p], background: tone[p] }}><p className="font-playfair text-[44px] sm:text-[58px] leading-[0.9]">{p + 1}</p><p className="font-plex text-[13px] sm:text-[15px] leading-[17px] sm:leading-[19px] font-semibold mt-1.5 text-balance">{short(top[p].s.name)}</p></div>
                 </div>
               ))}
             </div>
@@ -71,7 +71,7 @@ export default function Rules() {
               {rows.map((r, i) => (
                 <li key={r.s.name} className="break-inside-avoid"><button type="button" onClick={() => setMe(me === r.s.name ? "" : r.s.name)} aria-pressed={me === r.s.name} className="w-full grid grid-cols-[30px_minmax(0,1fr)_34px] items-center gap-2 py-[5px] px-1.5 -mx-1.5 rounded-[6px] text-left" style={{ background: me === r.s.name ? "#ffffff2e" : undefined }}>
                   <span className="font-playfair text-[20px] leading-none">{i + 1}</span>
-                  <span className="min-w-0"><span className="block font-plex text-[14px] leading-[17px]">{short(r.s.name)}</span><span className="block h-[5px] rounded-full mt-1" style={{ width: `${Math.max(2, r.score)}%`, background: i < 3 ? tone[i] : "#8fc4ad", transition: "width .5s cubic-bezier(.22,1,.36,1)" }} /></span>
+                  <span className="min-w-0"><span className="block font-plex text-[14px] leading-[17px]">{short(r.s.name)}</span><span className="block h-[5px] rounded-full mt-1" style={{ width: `${Math.max(2, r.score)}%`, background: i < 3 ? tone[i] : "#8fd0b7", transition: "width .5s cubic-bezier(.22,1,.36,1)" }} /></span>
                   <span className="font-plex text-[13px] tabular-nums text-right" style={{ color: TH.soft }}>{fmt(r.score)}</span>
                 </button></li>
               ))}

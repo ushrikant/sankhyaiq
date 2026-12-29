@@ -100,15 +100,15 @@ export function Field({ n, cols, d, gw, gh, fill, label, className = "w-full h-a
 export function Numbers({ title = "See every number", columns, rows, note }: { title?: string; columns: string[]; rows: (string | number)[][]; note?: string }) {
   return (
     <details className="border-t border-hair group">
-      <summary className="cursor-pointer list-none flex justify-between items-center gap-4 py-4 font-playfair text-[26px] leading-[30px] text-navy">
+      <summary className="cursor-pointer list-none flex justify-between items-center gap-4 py-4 h-card">
         {title}
-        <span className="font-plex text-[15px] rounded-[10px] bg-cream border border-rule px-4 py-2 group-open:hidden">Open</span>
-        <span className="font-plex text-[15px] rounded-[10px] bg-cream border border-rule px-4 py-2 hidden group-open:inline">Close</span>
+        <span className="font-plex text-[15px] rounded-[4px] border border-pill px-4 py-2 group-open:hidden">Open</span>
+        <span className="font-plex text-[15px] rounded-[4px] border border-pill px-4 py-2 hidden group-open:inline">Close</span>
       </summary>
       {note && <p className="font-plex text-[15px] leading-6 text-muted pb-3 max-w-[78ch]">{note}</p>}
       <div className="overflow-auto max-h-[32rem] pb-4">
         <table className="w-full font-plex text-[15px] leading-5 text-left border-collapse">
-          <thead className="sticky top-0 bg-paper">
+          <thead className="sticky top-0 bg-white">
             <tr>{columns.map((c, i) => <th key={c} className={`py-2.5 pr-5 font-semibold whitespace-nowrap ${i ? "text-right" : ""}`}>{c}</th>)}</tr>
           </thead>
           <tbody>

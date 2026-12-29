@@ -10,27 +10,23 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // Four colours on white: navy, blue, green and orange. The rest are lighter or darker steps of the same four, or grey.
       colors: {
-        navy: "#1b1b16", // Juice ink: all headline and body text
-        cobalt: "#1565c0",
-        sky: "#90caf9",
-        forest: "#1b5e20",
-        emerald: "#2e7d32",
-        mint: "#a5d6a7",
-        surface: "#f6f3e8",
-        paper: "#fffdf0",
-        hair: "#e6e3d5",
-        pill: "#d8d5c7",
-        cream: "#f5f3e7",
-        hover: "#f6f4e8",
-        tan: "#bfae94",
-        dash: "#e1ddcf",
-        info: "#d4c8b0",
-        rule: "#8b897b",
-        sage: "#4f7a3a",
-        muted: "#5c5b50", // Juice secondary ink
-        purple: "#6a1b9a",
-        orange: "#e65100",
+        navy: "#12263f",
+        cobalt: "#2360d8",
+        sky: "#9dbbf2",
+        forest: "#07583d",
+        emerald: "#0b8f63",
+        mint: "#8fd0b7",
+        orange: "#ea580c",
+        muted: "#4c5a6e",
+        rule: "#8594a8",
+        pill: "#c9d3df",
+        hair: "#dde3ea",
+        hover: "#e8edf3",
+        surface: "#f5f7fa",
+        cream: "#f5f7fa",
+        paper: "#ffffff",
       },
       fontFamily: {
         playfair: ["var(--font-playfair)", "Georgia", "serif"],

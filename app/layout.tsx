@@ -4,15 +4,14 @@ import "./globals.css";
 import Analytics from "@/components/Analytics";
 import Motion from "@/components/Motion";
 
-// Display serif for headings. Instrument Serif carries a serifed capital I.
+// Headings and large numbers. IBM Plex Sans Condensed carries a serifed capital I and packs long titles tightly.
 // The variable keeps its old name so every font-playfair class picks up the new face.
+// size-adjust brings it to the scale of the layouts, which were drawn for a smaller face.
 const display = localFont({
   variable: "--font-playfair",
   display: "swap",
-  src: [
-    { path: "./fonts/instrument-serif-latin-400-normal.woff2", weight: "400", style: "normal" },
-    { path: "./fonts/instrument-serif-latin-400-italic.woff2", weight: "400", style: "italic" },
-  ],
+  declarations: [{ prop: "size-adjust", value: "86%" }],
+  src: [{ path: "./fonts/ibm-plex-sans-condensed-latin-600-normal.woff2", weight: "600", style: "normal" }],
 });
 
 // Body sans. IBM Plex Sans also has a serifed capital I, so I and l never look alike.

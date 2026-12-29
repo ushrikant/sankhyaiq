@@ -3,7 +3,7 @@ interface Stat {
   label: string;
 }
 
-const TILE = [["#15135c", "#ffffff"], ["#ffb51f", "#1a1550"], ["#7fe0d3", "#0d2f45"], ["#ffd3df", "#3a0f3f"], ["#d3ee5e", "#15361d"], ["#ff8b73", "#3b0a18"]];
+const TILE = [["#12263f", "#ffffff"], ["#ea580c", "#12263f"], ["#0b8f63", "#12263f"], ["#f8b48a", "#12263f"], ["#8fd0b7", "#12263f"], ["#a63c05", "#12263f"]];
 
 // Headline numbers on colour tiles. Use where a single figure tells the story better than a chart.
 export default function StatGrid({ stats }: { stats: Stat[] }) {

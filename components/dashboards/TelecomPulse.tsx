@@ -10,7 +10,7 @@ const BI = M.findIndex((m) => m.m === "2025-12");
 const SRC = "TRAI monthly subscription reports and press releases.";
 const JUMP = "From December 2025 the total also counts machine to machine connections. The jump that month is a change in what is counted, not growth.";
 const x = scale(0, n - 1, 2, 98);
-const COL: Record<string, string> = { "Reliance Jio": "#1f6bff", "Bharti Airtel": "#ff4d5e", "Vodafone Idea": "#ffd23f", BSNL: "#5ee0a0" };
+const COL: Record<string, string> = { "Reliance Jio": "#2360d8", "Bharti Airtel": "#ea580c", "Vodafone Idea": "#f8b48a", BSNL: "#0b8f63" };
 const SIM = "M2 0h11l7 7v19a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Z";
 
 export default function TelecomPulse() {
@@ -46,8 +46,8 @@ export default function TelecomPulse() {
           <ul className="grid grid-cols-2 lg:grid-cols-1 gap-5">
             {ops.map((o, i) => (
               <li key={o.name} className="flex items-center gap-4">
-                <span className="w-[52px] h-[72px] rounded-[6px] grid place-items-center font-playfair text-[30px] text-[#0b0d2e]" style={{ background: COL[o.name], clipPath: "polygon(0 0,68% 0,100% 22%,100% 100%,0 100%)" }}>{base[i]}</span>
-                <span><Name>{o.name}</Name><Small c="#c3c8ec">{fmt(o.subs, 1)} million</Small></span>
+                <span className="w-[52px] h-[72px] rounded-[6px] grid place-items-center font-playfair text-[30px] text-[#12263f]" style={{ background: COL[o.name], clipPath: "polygon(0 0,68% 0,100% 22%,100% 100%,0 100%)" }}>{base[i]}</span>
+                <span><Name>{o.name}</Name><Small c="#4c5a6e">{fmt(o.subs, 1)} million</Small></span>
               </li>
             ))}
           </ul>
@@ -67,9 +67,9 @@ export default function TelecomPulse() {
           label="Total connections by month"
           svg={
             <>
-              <path d={area(pts.slice(0, BI))} fill="#1438c8" />
-              <path d={area(pts.slice(BI))} fill="#e8263c" />
-              <Stroke d={line([pts[BI - 1], pts[BI]])} c="#3a0f3f" w={2} dash="3 5" />
+              <path d={area(pts.slice(0, BI))} fill="#2360d8" />
+              <path d={area(pts.slice(BI))} fill="#ea580c" />
+              <Stroke d={line([pts[BI - 1], pts[BI]])} c="#12263f" w={2} dash="3 5" />
             </>
           }
         >
@@ -90,9 +90,9 @@ export default function TelecomPulse() {
         <svg viewBox="0 0 280 170" className="w-full h-auto" role="img" aria-label={`${lines} mobile phones and one landline`}>
           {Array.from({ length: lines }, (_, i) => {
             const cols = 9;
-            return <g key={i} transform={`translate(${(i % cols) * 21} ${Math.floor(i / cols) * 58})`}><rect x="2" y="2" width="16" height="50" rx="3.5" fill="#15135c" /><rect x="4" y="7" width="12" height="36" rx="1" fill="#8adcf0" /><circle cx="10" cy="47.5" r="1.8" fill="#8adcf0" /></g>;
+            return <g key={i} transform={`translate(${(i % cols) * 21} ${Math.floor(i / cols) * 58})`}><rect x="2" y="2" width="16" height="50" rx="3.5" fill="#12263f" /><rect x="4" y="7" width="12" height="36" rx="1" fill="#9dbbf2" /><circle cx="10" cy="47.5" r="1.8" fill="#9dbbf2" /></g>;
           })}
-          <g transform="translate(204 44)" fill="#e8263c"><path d="M4 26C4 8 20 2 36 2s32 6 32 24v6a4 4 0 0 1-4 4H52a4 4 0 0 1-4-4v-6H24v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" /><path d="M16 42h40l12 34a5 5 0 0 1-5 6H9a5 5 0 0 1-5-6Z" /><circle cx="36" cy="60" r="11" fill="#ffb51f" /><circle cx="36" cy="60" r="4" /></g>
+          <g transform="translate(204 44)" fill="#ea580c"><path d="M4 26C4 8 20 2 36 2s32 6 32 24v6a4 4 0 0 1-4 4H52a4 4 0 0 1-4-4v-6H24v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z" /><path d="M16 42h40l12 34a5 5 0 0 1-5 6H9a5 5 0 0 1-5-6Z" /><circle cx="36" cy="60" r="11" fill="#f8b48a" /><circle cx="36" cy="60" r="4" /></g>
         </svg>
         <div className="grid grid-cols-2 gap-6 mt-7">
           <div><Mid>{fmt(now.teledensity, 1)}</Mid><Name>connections per 100 people</Name></div>
@@ -115,7 +115,7 @@ export default function TelecomPulse() {
             return (
               <div key={m.m} className="flex-1 h-full flex flex-col justify-end items-center" data-tip={`${fmt(m.wireless_net_add, 2)} million|Added in ${mLong(m.m)}`}>
                 <div className="w-full flex flex-col-reverse gap-[3px]" style={{ height: `${h}%` }}>
-                  {Array.from({ length: Math.max(1, Math.round((m.wireless_net_add / amax) * 9)) }, (_, k) => <span key={k} className="flex-1 rounded-[3px]" style={{ background: m === best ? "#ff5d3a" : k % 2 ? "#0f7a58" : "#0c3b2e" }} />)}
+                  {Array.from({ length: Math.max(1, Math.round((m.wireless_net_add / amax) * 9)) }, (_, k) => <span key={k} className="flex-1 rounded-[3px]" style={{ background: m === best ? "#a63c05" : k % 2 ? "#0b8f63" : "#12263f" }} />)}
                 </div>
               </div>
             );

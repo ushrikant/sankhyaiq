@@ -19,6 +19,32 @@ export type Dashboard = {
 // and register it in components/dashboards/index.ts.
 export const dashboards: Dashboard[] = [
   {
+    slug: "gold-sensex-fd-ppf-returns-since-1990",
+    section: "money-and-economy",
+    title: "What Rs 1,000 from 1990 became in gold, shares, PF, PPF and FD",
+    excerpt: "Yearly returns of the Sensex, Nifty, gold, PF, PPF, bonds, SBI deposits and LIC since 1990. One click takes out inflation. Then add your own money.",
+    kicker: "81 times, or 8 after inflation",
+    updated: "2026-12-29",
+    cadence: "Yearly",
+    play: true,
+    sources: [
+      { name: "BSE Index Services, SENSEX@40 paper", url: "https://www.bseindices.com/Downloads/SENSEX40Paper.pdf", description: "Sensex year end closes and the gain with dividends added" },
+      { name: "DIPAM, Government of India, Market Monitor 31 December 2025", url: "https://www.dipam.gov.in/dipam_docs/mrktMnitr/Market_Monitor-31.12.2025.pdf", description: "Sensex and Nifty closes for 2025" },
+      { name: "SimianX, Nifty 50 and Sensex by year", url: "https://www.simianx.ai/stories/nifty-50-sensex-returns-by-year-every-year-1980-2026-table", description: "Nifty year end closes since 1990, credited to NSE Indices and checked against two other lists" },
+      { name: "RBI Handbook of Statistics, average price of gold and silver", url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23860", description: "Gold in Mumbai, yearly average" },
+      { name: "RBI Handbook of Statistics, central government securities", url: "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23928", description: "Average yield on new bonds since 1995-96" },
+      { name: "RBI Handbook of Statistics 2018-19, central government securities", url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=19101", description: "Average yield on new bonds, 1990-91 to 1994-95" },
+      { name: "RBI Handbook of Statistics 2010-11, structure of interest rates", url: "https://rbi.org.in/scripts/PublicationsView.aspx?id=13662", description: "Bank deposit rates, 1990-91 to 2003-04" },
+      { name: "RBI Handbook of Statistics 2021-22, structure of interest rates", url: "https://www.rbi.org.in/scripts/PublicationsView.aspx?id=21161", description: "Bank deposit rates, 2004-05 to 2007-08" },
+      { name: "SBI, deposit rates for the last 10 years", url: "https://sbi.bank.in/documents/26242/0/NRO_2018.pdf", description: "SBI's own rates to 2018. Later years are from dated news reports of each change" },
+      { name: "EPFO, interest on provident fund since 1952", url: "https://www.epfindia.gov.in/site_docs/PDFs/MiscPDFs/InterestRate_OnPFAccumulationsSince1952.pdf", description: "PF rate for each year" },
+      { name: "RBI Handbook of Statistics, small savings schemes", url: "https://rbi.org.in/Scripts/PublicationsView.aspx?id=23933", description: "PPF rates, matched with the National Savings Institute's list" },
+      { name: "LIC valuation report, March 2021", url: "https://licindia.in/documents/d/guest/valuation-report_english-2020-21-1", description: "Bonus rates of the Endowment plan" },
+      { name: "LIC agents' federation, file on plans 47 and 48", url: "https://liafi.s3.amazonaws.com/wp-content/uploads/2024/07/24114217/4748-Limited-Payment-Endowment-Plan.pdf", description: "One payment premium rates from 1980" },
+      { name: "World Bank inflation series, at the St. Louis Fed", url: "https://fred.stlouisfed.org/series/FPCPITOTLZGIND", description: "Yearly rise in consumer prices" },
+    ],
+  },
+  {
     slug: "my-india-dashboard",
     section: "world-and-india",
     title: "Make your own India dashboard",
@@ -63,10 +89,9 @@ export const dashboards: Dashboard[] = [
     play: true,
     sources: [
       { name: "RBI Bulletin, monthly average price of gold and silver in Mumbai", url: "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24402", description: "Yearly average for 2025-26" },
-      { name: "Tenx Investment, copy of the RBI Handbook series", url: "https://tenxinvestment.com/gold-rate-history-india/", description: "Gold and silver, financial year averages from 1985-86" },
+      { name: "RBI Handbook of Statistics, average price of gold and silver", url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23860", description: "Mumbai averages for every financial year from 1985-86" },
       { name: "US Federal Reserve H.10 annual rates, via datasets/exchange-rates", url: "https://github.com/datasets/exchange-rates", description: "Annual average rupees per US dollar" },
-      { name: "TaxGamma, copy of the World Bank inflation series", url: "https://www.taxgamma.com/inflation-calculator/", description: "Yearly rise in consumer prices, 1986 to 2025" },
-      { name: "in2013dollars, India inflation", url: "https://www.in2013dollars.com/india/inflation", description: "Cross check of the price series" },
+      { name: "World Bank inflation series, at the St. Louis Fed", url: "https://fred.stlouisfed.org/series/FPCPITOTLZGIND", description: "Yearly rise in consumer prices, 1986 to 2025" },
     ],
   },
   {

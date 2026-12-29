@@ -6,11 +6,11 @@ import { Field, Grid, Keys, MON, MONTH, Mid, Name, Numbers, Small, fmt } from "@
 // Complete months in 2026. October was only partly counted at the time of checking.
 const FULL = 9;
 const GROUPS: { name: string; c: string; match: (c: string) => boolean }[] = [
-  { name: "Two wheelers", c: "#1438c8", match: (c) => c.startsWith("TWO WHEELER") },
-  { name: "Three wheelers", c: "#e8263c", match: (c) => c.startsWith("THREE WHEELER") },
-  { name: "Cars and light vehicles", c: "#15135c", match: (c) => ["LIGHT MOTOR VEHICLE", "LIGHT PASSENGER VEHICLE", "FOUR WHEELER (INVALID CARRIAGE)"].includes(c) },
-  { name: "Goods vehicles", c: "#0c7a5b", match: (c) => ["LIGHT GOODS VEHICLE", "MEDIUM GOODS VEHICLE", "HEAVY GOODS VEHICLE"].includes(c) },
-  { name: "Buses", c: "#6a2be0", match: (c) => ["HEAVY PASSENGER VEHICLE", "MEDIUM PASSENGER VEHICLE"].includes(c) },
+  { name: "Two wheelers", c: "#2360d8", match: (c) => c.startsWith("TWO WHEELER") },
+  { name: "Three wheelers", c: "#ea580c", match: (c) => c.startsWith("THREE WHEELER") },
+  { name: "Cars and light vehicles", c: "#12263f", match: (c) => ["LIGHT MOTOR VEHICLE", "LIGHT PASSENGER VEHICLE", "FOUR WHEELER (INVALID CARRIAGE)"].includes(c) },
+  { name: "Goods vehicles", c: "#0b8f63", match: (c) => ["LIGHT GOODS VEHICLE", "MEDIUM GOODS VEHICLE", "HEAVY GOODS VEHICLE"].includes(c) },
+  { name: "Buses", c: "#9dbbf2", match: (c) => ["HEAVY PASSENGER VEHICLE", "MEDIUM PASSENGER VEHICLE"].includes(c) },
 ];
 const data = raw.data as Record<string, Record<string, number[]>>;
 function monthly(year: string, group?: string): number[] {
@@ -32,12 +32,12 @@ function Battery({ i, a, b, max }: { i: number; a: number; b?: number; max: numb
   const up = b ? (b / a - 1) * 100 : 0;
   return (
     <div data-tip={b ? `${lakh(b)}|${MONTH[i]} 2026|${lakh(a)} in 2025` : `${lakh(a)}|${MONTH[i]} 2025|2026 is not complete`}>
-      <div className="mx-auto w-[38%] h-[9px] rounded-t-[4px] bg-[#0b2350]" />
-      <div className="relative h-[190px] lg:h-[300px] rounded-[10px] border-[4px] border-[#0b2350] overflow-hidden bg-white/35">
+      <div className="mx-auto w-[38%] h-[9px] rounded-t-[4px] bg-[#12263f]" />
+      <div className="relative h-[190px] lg:h-[300px] rounded-[10px] border-[4px] border-[#12263f] overflow-hidden bg-white/35">
         <div className="absolute inset-x-0 bottom-0 bg-white" style={{ height: `${h(a)}%` }} />
-        {b && <div className="absolute inset-x-0 bottom-0 bg-[#0c9a6b]" style={{ height: `${h(b)}%` }} />}
-        <div className="absolute inset-x-0 border-t-[3px] border-dashed border-[#0b2350]" style={{ bottom: `${h(a)}%` }} />
-        {b && <svg viewBox="0 0 24 36" className="absolute left-1/2 -translate-x-1/2 bottom-4 w-6" aria-hidden><path d="M14 0 1 21h9L8 36l15-22h-9Z" fill="#ffe14d" /></svg>}
+        {b && <div className="absolute inset-x-0 bottom-0 bg-[#0b8f63]" style={{ height: `${h(b)}%` }} />}
+        <div className="absolute inset-x-0 border-t-[3px] border-dashed border-[#12263f]" style={{ bottom: `${h(a)}%` }} />
+        {b && <svg viewBox="0 0 24 36" className="absolute left-1/2 -translate-x-1/2 bottom-4 w-6" aria-hidden><path d="M14 0 1 21h9L8 36l15-22h-9Z" fill="#ea580c" /></svg>}
       </div>
       <p className="font-playfair text-center text-[24px] leading-[28px] mt-1.5">{b ? `+${fmt(up, 0)}%` : <span className="text-[18px]">2025</span>}</p>
       <Name className="text-center">{MON[i]}</Name>
@@ -93,7 +93,7 @@ export default function EvTracker() {
         source={SRC}
       >
         <div className="flex items-end gap-6 h-[230px]">
-          {([[t25, "2025", "#2e6c57"], [t26, "2026", "#d6f36a"]] as [number, string, string][]).map(([v, l, c]) => (
+          {([[t25, "2025", "#0b8f63"], [t26, "2026", "#8fd0b7"]] as [number, string, string][]).map(([v, l, c]) => (
             <div key={l} className="flex-1">
               <Mid className="!text-[34px]">{fmt(v / 100000, 1)}</Mid>
               <div className="rounded-t-[10px] mt-2" style={{ height: (v / t26) * 165, background: c }} />
@@ -118,7 +118,7 @@ export default function EvTracker() {
             const r25 = k >= 1 ? 48 / Math.sqrt(k) : 48, r26 = k >= 1 ? 48 : 48 * Math.sqrt(k);
             return (
               <div key={g.name} data-tip={`${fmt(g.v26)}|${g.name}, 2026|${fmt(g.v25)} in 2025`}>
-                <svg viewBox="0 0 100 100" className="w-full max-w-[180px] h-auto" aria-hidden><circle cx="50" cy="50" r={r26} fill="#6a2be0" />{k >= 1 ? <circle cx="50" cy="50" r={r25} fill="#fff" /> : <circle cx="50" cy="50" r={r25} fill="none" stroke="#fff" strokeWidth={3} />}<text x="50" y={r25 < 36 && k >= 1 ? 56 : 58} textAnchor="middle" fontSize={r25 < 36 && k >= 1 ? 19 : 24} fill={k >= 1 ? "#2a1260" : "#fff"} style={{ fontFamily: "var(--font-playfair)" }}>{k >= 1 ? "+" : "−"}{fmt(Math.abs(k - 1) * 100, 0)}%</text></svg>
+                <svg viewBox="0 0 100 100" className="w-full max-w-[180px] h-auto" aria-hidden><circle cx="50" cy="50" r={r26} fill="#2360d8" />{k >= 1 ? <circle cx="50" cy="50" r={r25} fill="#ffffff" /> : <circle cx="50" cy="50" r={r25} fill="none" stroke="#ffffff" strokeWidth={3} />}<text x="50" y={r25 < 36 && k >= 1 ? 56 : 58} textAnchor="middle" fontSize={r25 < 36 && k >= 1 ? 19 : 24} fill={k >= 1 ? "#12263f" : "#ffffff"} style={{ fontFamily: "var(--font-playfair)" }}>{k >= 1 ? "+" : "−"}{fmt(Math.abs(k - 1) * 100, 0)}%</text></svg>
                 <Name className="mt-2">{g.name}</Name>
                 <Small>{fmt(g.v26)} in 2026</Small>
               </div>

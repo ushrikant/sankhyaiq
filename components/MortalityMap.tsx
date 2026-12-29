@@ -37,14 +37,14 @@ function getRate(iso: string, year: number): number | null {
 }
 
 function mortalityColor(rate: number | null): string {
-  if (rate === null) return "#d1d5db";
-  if (rate > 40) return "#1c0a08";
-  if (rate > 30) return "#7f1d1d";
-  if (rate > 20) return "#c0392b";
-  if (rate > 10) return "#d97706";
-  if (rate > 6)  return "#ca8a04";
-  if (rate > SMILEY_THRESHOLD) return "#84cc16";
-  return "#16a34a";
+  if (rate === null) return "#c9d3df";
+  if (rate > 40) return "#12263f";
+  if (rate > 30) return "#ea580c";
+  if (rate > 20) return "#f8b48a";
+  if (rate > 10) return "#a63c05";
+  if (rate > 6)  return "#2360d8";
+  if (rate > SMILEY_THRESHOLD) return "#0b8f63";
+  return "#8fd0b7";
 }
 
 // Approximate centroids [lon, lat] for smiley placement
@@ -207,13 +207,13 @@ export default function MortalityMap() {
       </div>
 
       {/* Map */}
-      <div className="relative w-full rounded-2xl overflow-hidden border border-gray-100 shadow-sm bg-[#e8f4fd]">
+      <div className="relative w-full rounded-2xl overflow-hidden border border-gray-100 shadow-sm bg-[#c9d3df]">
         <svg
           viewBox={`0 0 ${W} ${H}`}
           style={{ width: "100%", height: "auto", display: "block" }}
         >
           {/* Ocean background */}
-          <rect width={W} height={H} fill="#e8f4fd" />
+          <rect width={W} height={H} fill="#c9d3df" />
 
           {/* Country paths */}
           {geoFeatures.map(({ id: numId, d }) => {
@@ -271,12 +271,12 @@ export default function MortalityMap() {
       <div className="flex flex-wrap items-center gap-3 mt-4 px-1">
         <span className="font-plex text-xs text-muted font-medium">Child mortality rate:</span>
         {[
-          { color: "#1c0a08", label: "> 40%" },
-          { color: "#c0392b", label: "20–40%" },
-          { color: "#d97706", label: "10–20%" },
-          { color: "#ca8a04", label: "5–10%" },
-          { color: "#16a34a", label: `≤ ${SMILEY_THRESHOLD}% 😊` },
-          { color: "#d1d5db", label: "No data" },
+          { color: "#12263f", label: "> 40%" },
+          { color: "#ea580c", label: "20–40%" },
+          { color: "#f8b48a", label: "10–20%" },
+          { color: "#a63c05", label: "5–10%" },
+          { color: "#0b8f63", label: `≤ ${SMILEY_THRESHOLD}% 😊` },
+          { color: "#c9d3df", label: "No data" },
         ].map(({ color, label }) => (
           <span key={label} className="flex items-center gap-1.5 font-plex text-xs text-muted">
             <span className="w-3 h-3 rounded-sm inline-block flex-shrink-0" style={{ background: color }} />

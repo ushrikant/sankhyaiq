@@ -1,0 +1,27 @@
+{
+ "note": "What Rs 1,000 put in at the end of 1990 earned each year up to 2025. Levels are index closes or prices, so the yearly return is the change from one figure to the next. Rates are per cent a year. Row 1991 is the first year after the money goes in.",
+ "checked": "2026-12-29",
+ "years": [1991, 2025],
+ "levels": {
+  "sensex": [1048.29, 1908.85, 2615.37, 3346.06, 3926.9, 3110.49, 3085.2, 3658.98, 3055.41, 5005.82, 3972.12, 3262.33, 3377.28, 5838.96, 6602.69, 9397.93, 13786.91, 20286.99, 9647.31, 17464.81, 20509.09, 15454.92, 19426.71, 21170.68, 27499.42, 26117.54, 26626.46, 34056.83, 36068.33, 41253.74, 47751.33, 58253.82, 60840.74, 72240.26, 78139.01, 85220.6],
+  "nifty": [330.86, 558.63, 761.31, 1042.5, 1182.2, 908.53, 899.1, 1079.4, 884.25, 1480.45, 1263.55, 1059.05, 1093.5, 1879.75, 2080.5, 2836.55, 3966.4, 6138.6, 2959.15, 5201.05, 6134.5, 4624.3, 5905.1, 6304.0, 8282.7, 7946.35, 8185.8, 10530.7, 10862.55, 12168.45, 13981.75, 17354.05, 18105.3, 21731.4, 23644.8, 26129.6],
+  "gold": [3451.52, 4297.63, 4103.66, 4531.87, 4667.24, 4957.6, 5070.71, 4347.07, 4268.17, 4393.56, 4473.6, 4579.12, 5332.36, 5718.95, 6145.38, 6900.56, 9240.32, 9995.62, 12889.74, 15756.09, 19227.08, 25722.42, 30163.93, 29190.39, 27414.55, 26534.26, 29665.28, 29300.08, 31193.41, 37017.91, 48723.22, 47999.25, 52730.77, 60623.95, 75841.87, 118420.9]
+ },
+ "rates": {
+  "pf": [12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 11.25, 9.5, 9.5, 9.5, 9.5, 8.5, 8.5, 8.5, 8.5, 8.5, 9.5, 8.25, 8.5, 8.75, 8.75, 8.8, 8.65, 8.55, 8.65, 8.5, 8.5, 8.1, 8.15, 8.25, 8.25, 8.25],
+  "ppf": [12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 11.7876, 10.875, 9.4583, 8.9167, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.0, 8.2, 8.8, 8.7, 8.7, 8.7, 8.05, 7.775, 7.8, 7.925, 7.1, 7.1, 7.1, 7.1, 7.1, 7.1],
+  "bonds": [11.78, 12.46, 12.63, 11.9, 13.75, 13.69, 12.01, 11.86, 11.77, 10.95, 9.44, 7.34, 5.71, 6.11, 7.34, 7.89, 8.12, 7.69, 7.23, 7.92, 8.52, 8.36, 8.45, 8.51, 7.89, 7.16, 6.97, 7.78, 6.85, 5.8, 6.28, 7.32, 7.24, 6.96, 6.69],
+  "fd": [9.5, 12.0, 11.0, 10.0, 11.0, 12.0, 11.5, 10.75, 10.0, 9.0, 9.0, 8.0, 5.125, 4.625, 5.5, 6.375, 7.625, 8.375, 8.1, 6.0, 8.25, 9.25, 8.75, 9.0, 8.5, 7.25, 6.9, 6.4, 6.8, 5.7, 5.0, 5.1, 6.8, 6.8, 6.8],
+  "lic": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+ },
+ "basis": {
+  "sensex": "Close on the last trading day of each year, 1990 to 2025. Price only, dividends left out.",
+  "nifty": "Close on the last trading day of each year, 1990 to 2025. Price only, dividends left out. NSE worked out the values before April 1996 backwards.",
+  "gold": "RBI average price of standard gold in Mumbai, rupees for 10 grams, financial years 1990-91 to 2025-26. The row for 1991 is 1991-92 over 1990-91.",
+  "pf": "Rate credited by EPFO for the financial year that starts in April of the row's year. 2000-01 is 12% for three months and 11% for nine.",
+  "ppf": "Rate notified for the financial year that starts in April of the row's year, weighted by months when it changed inside a year.",
+  "bonds": "RBI weighted average yield on new central government bonds sold in the financial year that starts in April of the row's year. Changes in bond prices are left out.",
+  "fd": "Deposit rate on 31 March of the row's year. From 2009 it is SBI's own rate for about one year. Before that it is the middle of the range RBI gives for major banks, 1 to 3 years, because SBI's older rates could not be opened.",
+  "lic": "SankhyaIQ's own calculation for LIC's Endowment plan bought with one payment (Table 48), from published premium and bonus rates. The result is 6.6% to 7.2% a year, shown as 7% in every row."
+ }
+}

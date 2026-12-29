@@ -21,11 +21,11 @@ function Code() {
   const free: [number, number][] = [];
   for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) if (!eye(x, y)) free.push([x, y]);
   const on = free.map((p, i) => ({ p, r: rnd(i + 7) })).sort((a, b) => a.r - b.r).slice(0, lit);
-  const C = ["#15135c", "#15135c", "#15135c", "#1438c8", "#e8263c"];
+  const C = ["#12263f", "#12263f", "#12263f", "#2360d8", "#ea580c"];
   return (
     <svg viewBox="-2 -2 37 37" className="w-full h-auto rounded-[14px] bg-white" role="img" aria-label={`${lit} squares, each ${PER} payments a second`} data-tip={`${fmt(perSec, 0)}|UPI payments a second|Average for ${mLong(now[0])}`}>
       {on.map(({ p, r }, i) => <rect key={i} x={p[0] + 0.06} y={p[1] + 0.06} width={0.88} height={0.88} rx={0.24} fill={C[Math.floor(r * 997) % 5]} />)}
-      {[[0, 0], [N - 7, 0], [0, N - 7]].map(([a, b]) => <g key={`${a}-${b}`}><rect x={a + 0.5} y={b + 0.5} width={6} height={6} rx={1.4} fill="none" stroke="#15135c" /><rect x={a + 2} y={b + 2} width={3} height={3} rx={0.8} fill="#e8263c" /></g>)}
+      {[[0, 0], [N - 7, 0], [0, N - 7]].map(([a, b]) => <g key={`${a}-${b}`}><rect x={a + 0.5} y={b + 0.5} width={6} height={6} rx={1.4} fill="none" stroke="#12263f" /><rect x={a + 2} y={b + 2} width={3} height={3} rx={0.8} fill="#ea580c" /></g>)}
     </svg>
   );
 }
@@ -41,7 +41,7 @@ function Lane({ v, i, per, className }: { v: number; i: number; per: number; cla
         return (
           <g key={k} transform={`translate(${(k % per) * 40 + 2} ${Math.floor(k / per) * 26 + 3})`}>
             {part < 1 && <clipPath id={id}><rect x="0" y="-2" width={37 * part} height="24" /></clipPath>}
-            <g clipPath={part < 1 ? `url(#${id})` : undefined}><path d={CAR} fill={["#ffb238", "#d6f36a", "#ff7a5c", "#8adcf0"][(k + i) % 4]} /><circle cx="9" cy="16.500" r="3.500" fill="#fff" /><circle cx="28" cy="16.500" r="3.500" fill="#fff" /></g>
+            <g clipPath={part < 1 ? `url(#${id})` : undefined}><path d={CAR} fill={["#ea580c", "#0b8f63", "#f8b48a", "#2360d8"][(k + i) % 4]} /><circle cx="9" cy="16.500" r="3.500" fill="#ffffff" /><circle cx="28" cy="16.500" r="3.500" fill="#ffffff" /></g>
           </g>
         );
       })}
@@ -91,10 +91,10 @@ export default function DigitalPublicInfrastructure() {
         <Plot
           className="h-[270px] sm:h-[350px] mb-8"
           label="UPI payments by month"
-          svg={<><path d={area(pts)} fill="#ff8fc0" /><Stroke d={line(pts)} c="#fff" w={4} /></>}
+          svg={<><path d={area(pts)} fill="#ea580c" /><Stroke d={line(pts)} c="#12263f" w={4} /></>}
         >
-          <At x={x(vol.indexOf(peak))} y={y(peak[1])} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ffb238] ring-[3px] ring-white" />
-          <Bands colour="#fff" items={vol.map(([m, v], i) => ({ x: x(i), tip: `${fmt(v, 2)} billion|${mLong(m)}|₹${fmt(val[i][1], 2)} lakh crore` }))} />
+          <At x={x(vol.indexOf(peak))} y={y(peak[1])} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#f8b48a] ring-[3px] ring-white" />
+          <Bands colour="#12263f" items={vol.map(([m, v], i) => ({ x: x(i), tip: `${fmt(v, 2)} billion|${mLong(m)}|₹${fmt(val[i][1], 2)} lakh crore` }))} />
           {[0, 4, 8, 12].map((i) => <At key={i} x={x(i)} y={100} className={`${i === 12 ? "-translate-x-full" : i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px] whitespace-nowrap`}>{mShort(vol[i][0])}</At>)}
         </Plot>
       </Panel>
@@ -107,8 +107,8 @@ export default function DigitalPublicInfrastructure() {
         source={NPCI}
         note="Worked out by SankhyaIQ. The scale runs from ₹1,100 to ₹1,400."
       >
-        <Plot className="h-[270px] sm:h-[350px] mb-8" label="Average UPI payment by month" svg={<><path d={area(tk)} fill="#e8263c" fillOpacity={0.9} /><Stroke d={line(tk)} c="#1a1550" w={4} /></>}>
-          <Bands colour="#1a1550" items={ticket.map(([m, v], i) => ({ x: x(i), tip: `₹${fmt(v, 0)}|Average payment|${mLong(m)}` }))} />
+        <Plot className="h-[270px] sm:h-[350px] mb-8" label="Average UPI payment by month" svg={<><path d={area(tk)} fill="#a63c05" fillOpacity={0.9} /><Stroke d={line(tk)} c="#e8edf3" w={4} /></>}>
+          <Bands colour="#e8edf3" items={ticket.map(([m, v], i) => ({ x: x(i), tip: `₹${fmt(v, 0)}|Average payment|${mLong(m)}` }))} />
           {[0, 6, 12].map((i) => <At key={i} x={x(i)} y={100} className={`${i === 12 ? "-translate-x-full" : i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px] whitespace-nowrap`}>{mShort(vol[i][0])}</At>)}
         </Plot>
       </Panel>
@@ -124,7 +124,7 @@ export default function DigitalPublicInfrastructure() {
       >
         <ul>
           {fv.map(([m, v], i) => (
-            <li key={m} className="flex items-center gap-3 border-b-2 border-dashed border-[#3f7f69] py-1.5" data-tip={`${fmt(v, 1)} million|FASTag, ${mLong(m)}|₹${fmt(fr[i][1], 0)} crore`}>
+            <li key={m} className="flex items-center gap-3 border-b-2 border-dashed border-[#0b8f63] py-1.5" data-tip={`${fmt(v, 1)} million|FASTag, ${mLong(m)}|₹${fmt(fr[i][1], 0)} crore`}>
               <span className="font-plex text-[13px] w-[52px] shrink-0">{mShort(m)}</span>
               <span className="flex-1 min-w-0"><Lane v={v} i={i} per={16} className="hidden sm:block" /><Lane v={v} i={i} per={8} className="sm:hidden" /></span>
               <span className="font-playfair text-[22px] w-[46px] text-right shrink-0">{fmt(v, 0)}</span>

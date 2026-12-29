@@ -20,10 +20,10 @@ const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v));
 const small = (n: string) => n.toLowerCase().replace("us ", "US ");
 
 const ICON: Record<AssetId, JSX.Element> = {
-  gold: <><path d="M9 12h22l7 18H2Z" fill="#c87a0c" /><path d="M12 14h16l5 13H7Z" fill="#ffd23f" /></>,
-  silver: <><circle cx="20" cy="21" r="15" fill="#7f8db5" /><circle cx="20" cy="21" r="12" fill="#dfe6ff" /><circle cx="20" cy="21" r="7.500" fill="none" stroke="#7f8db5" strokeWidth="2" /></>,
-  dollar: <><rect x="2" y="11" width="36" height="20" rx="2.500" fill="#1f7a4a" /><rect x="5" y="14" width="30" height="14" rx="1.500" fill="#5ee0a0" /><circle cx="20" cy="21" r="5" fill="#1f7a4a" /></>,
-  prices: <><path d="M4 16h32l-4 17H8Z" fill="#ff7a5c" /><path d="M12 17l5-10M28 17l-5-10" stroke="#fff" strokeWidth="3" strokeLinecap="round" /><path d="M14 21v8M20 21v8M26 21v8" stroke="#fff" strokeWidth="2.500" strokeLinecap="round" /></>,
+  gold: <><path d="M9 12h22l7 18H2Z" fill="#ea580c" /><path d="M12 14h16l5 13H7Z" fill="#f8b48a" /></>,
+  silver: <><circle cx="20" cy="21" r="15" fill="#2360d8" /><circle cx="20" cy="21" r="12" fill="#c9d3df" /><circle cx="20" cy="21" r="7.500" fill="none" stroke="#2360d8" strokeWidth="2" /></>,
+  dollar: <><rect x="2" y="11" width="36" height="20" rx="2.500" fill="#0b8f63" /><rect x="5" y="14" width="30" height="14" rx="1.500" fill="#8fd0b7" /><circle cx="20" cy="21" r="5" fill="#0b8f63" /></>,
+  prices: <><path d="M4 16h32l-4 17H8Z" fill="#a63c05" /><path d="M12 17l5-10M28 17l-5-10" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" /><path d="M14 21v8M20 21v8M26 21v8" stroke="#ffffff" strokeWidth="2.500" strokeLinecap="round" /></>,
 };
 
 function Lane({ id, name, c, value, top, x, rate, pos }: { id: AssetId; name: string; c: string; value: number; top: number; x: number; rate: number; pos: number }) {
@@ -35,7 +35,7 @@ function Lane({ id, name, c, value, top, x, rate, pos }: { id: AssetId; name: st
         <div className="flex-1 min-w-0">
           <div className="flex justify-between items-baseline gap-3"><Name>{name}</Name><span className="font-playfair text-[27px] sm:text-[32px] leading-[30px] whitespace-nowrap">{rs(v)}</span></div>
           <div className="h-[10px] rounded-full mt-1.5 bg-white/15"><div className="h-full rounded-full" style={{ width: `${r2(Math.max(1.5, (value / top) * 100))}%`, background: c, opacity: id === "prices" ? 0.75 : 1, transition: "width .2s linear" }} /></div>
-          <Small c="#cdd0f7" className="mt-1">{id === "prices" ? "What you would need just to keep up" : x < 0.995 || x > 1.005 ? `${fmt(x, x < 9.95 ? 1 : 0)} times` : "No change"}{rate ? `, ${signed(rate, 1)}% a year` : ""}</Small>
+          <Small c="#4c5a6e" className="mt-1">{id === "prices" ? "What you would need just to keep up" : x < 0.995 || x > 1.005 ? `${fmt(x, x < 9.95 ? 1 : 0)} times` : "No change"}{rate ? `, ${signed(rate, 1)}% a year` : ""}</Small>
         </div>
       </div>
     </li>
@@ -79,7 +79,7 @@ function Machine() {
     return (
       <div role="slider" tabIndex={0} aria-label={which === "buy" ? "Year you buy" : "Year you sell"} aria-valuemin={0} aria-valuemax={LAST} aria-valuenow={i} aria-valuetext={FY[i]} onKeyDown={keys(which)} className="absolute inset-y-0 w-0 outline-none group" style={{ left: `${X(i)}%` }}>
         <span className="absolute inset-y-0 -left-px w-[2px] bg-white" />
-        <span className={`absolute whitespace-nowrap rounded-[6px] px-2.5 py-1.5 font-plex text-[13px] leading-[16px] font-semibold group-focus-visible:ring-2 ring-white ring-offset-2 ring-offset-[#15135c] ${which === "buy" ? "bottom-full mb-1" : "top-full mt-1"} ${side === "right" ? "right-[-1px]" : side === "left" ? "left-[-1px]" : "-translate-x-1/2"}`} style={{ background: which === "buy" ? "#ffb238" : "#ffffff", color: "#15135c" }}>{which === "buy" ? "Buy" : "Sell"} {FY[i]}</span>
+        <span className={`absolute whitespace-nowrap rounded-[6px] px-2.5 py-1.5 font-plex text-[13px] leading-[16px] font-semibold group-focus-visible:ring-2 ring-white ring-offset-2 ring-offset-[#e8edf3] ${which === "buy" ? "bottom-full mb-1" : "top-full mt-1"} ${side === "right" ? "right-[-1px]" : side === "left" ? "left-[-1px]" : "-translate-x-1/2"}`} style={{ background: which === "buy" ? "#ea580c" : "#12263f", color: "#e8edf3" }}>{which === "buy" ? "Buy" : "Sell"} {FY[i]}</span>
       </div>
     );
   };
@@ -97,12 +97,12 @@ function Machine() {
         <div>
           <div ref={field} onPointerDown={down} onPointerMove={(e) => held.current && move(at(e), held.current)} onPointerUp={() => { held.current = null; }} onPointerCancel={() => { held.current = null; }} className="relative cursor-ew-resize select-none" style={{ touchAction: "pan-y" }}>
             <Plot className="h-[300px] sm:h-[400px]" label={`${title}. ${end.map((a) => `${a.name}: ${rs(amt * a.x)}`).join(". ")}`} svg={<>
-              <rect x={X(buy)} width={r2(X(sell) - X(buy))} y={0} height={100} fill="#ffffff" opacity={0.07} />
-              {ticks.map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#ffffff2e" w={1} />)}
+              <rect x={X(buy)} width={r2(X(sell) - X(buy))} y={0} height={100} fill="#12263f" opacity={0.07} />
+              {ticks.map((v) => <Stroke key={v} d={`M0 ${y(v)}H100`} c="#12263f2e" w={1} />)}
               {on.map((a) => <Stroke key={a.id} d={line(SERIES[a.id].slice(buy, sell + 1).map((v, i) => [X(buy + i), y((v / SERIES[a.id][buy]) * amt)]))} c={a.c} w={a.id === "prices" ? 2 : 4} dash={a.id === "prices" ? "6 5" : undefined} />)}
             </>}>
               {ticks.map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[19px] font-plex text-[13px] pointer-events-none">{rs(v)}</At>)}
-              {end.map((a) => <At key={a.id} x={X(sell)} y={y(a.x * amt)} className="w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-[#15135c] pointer-events-none" style={{ background: a.c }} />)}
+              {end.map((a) => <At key={a.id} x={X(sell)} y={y(a.x * amt)} className="w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-[#e8edf3] pointer-events-none" style={{ background: a.c }} />)}
             </Plot>
             {flag("buy")}{flag("sell")}
           </div>
@@ -113,11 +113,11 @@ function Machine() {
           </div>
         </div>
         <div>
-          <div data-nopic className="flex flex-wrap gap-2 mb-6">{ASSETS.map((a) => { const live = !off.includes(a.id); return <Chip key={a.id} th={T.storm} on={live} onClick={() => setOff(live ? (on.length > 1 ? [...off, a.id] : off) : off.filter((x) => x !== a.id))}><span className="w-3 h-3 rounded-full" style={{ background: a.c, boxShadow: "0 0 0 1px #15135c55" }} />{a.name}</Chip>; })}</div>
+          <div data-nopic className="flex flex-wrap gap-2 mb-6">{ASSETS.map((a) => { const live = !off.includes(a.id); return <Chip key={a.id} th={T.storm} on={live} onClick={() => setOff(live ? (on.length > 1 ? [...off, a.id] : off) : off.filter((x) => x !== a.id))}><span className="w-3 h-3 rounded-full" style={{ background: a.c, boxShadow: "0 0 0 1px #e8edf355" }} />{a.name}</Chip>; })}</div>
           <ul className="relative" style={{ height: on.length * 92 }}>{ASSETS.filter((a) => on.includes(a)).map((a) => { const p = end.findIndex((e) => e.id === a.id); return <Lane key={a.id} {...a} value={amt * end[p].x} top={amt * end[0].x} x={end[p].x} rate={end[p].rate} pos={p} />; })}</ul>
           <div className="border-t border-white/25 mt-3 pt-5 grid grid-cols-2 gap-6">
             {([[g0, buy], [g1, sell]] as [number, number][]).map(([g, i]) => (
-              <div key={i}><div className="h-[64px] flex items-end"><svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(5, 128 * Math.sqrt(g / Math.max(g0, g1))))}px` }} className="h-auto" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#c87a0c" /><path d="M46 10H234L262 118H18Z" fill="#ffd23f" /></svg></div><Mid className="mt-2 !text-[30px] !leading-[32px]">{grams(g)}</Mid><Small c="#cdd0f7">Gold that {rs(amt)} bought in {fy(i)}</Small></div>
+              <div key={i}><div className="h-[64px] flex items-end"><svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(5, 128 * Math.sqrt(g / Math.max(g0, g1))))}px` }} className="h-auto" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#f8b48a" /><path d="M46 10H234L262 118H18Z" fill="#a63c05" /></svg></div><Mid className="mt-2 !text-[30px] !leading-[32px]">{grams(g)}</Mid><Small c="#4c5a6e">Gold that {rs(amt)} bought in {fy(i)}</Small></div>
             ))}
           </div>
         </div>
@@ -128,7 +128,7 @@ function Machine() {
 }
 
 // Yearly return, from heavy loss to strong gain.
-const STEPS = [-5, 0, 5, 10, 15], TONE = ["#9c2c0c", "#e8703f", "#c3d3f0", "#86a9e6", "#3f74cc", "#133f94"], WORD = ["Lost over 5%", "Lost up to 5%", "0 to 5%", "5 to 10%", "10 to 15%", "Over 15%"];
+const STEPS = [-5, 0, 5, 10, 15], TONE = ["#ea580c", "#f8b48a", "#2360d8", "#9dbbf2", "#153f96", "#0b8f63"], WORD = ["Lost over 5%", "Lost up to 5%", "0 to 5%", "5 to 10%", "10 to 15%", "Over 15%"];
 const TH = T.sand;
 function Mosaic() {
   const [id, setId] = useState<Exclude<AssetId, "prices">>("gold"), [real, setReal] = useState(false), [hold, setHold] = useState(10), [cell, setCell] = useState({ b: FY.indexOf("2012-13"), h: 3 });
@@ -165,8 +165,8 @@ function Mosaic() {
           <div ref={box} tabIndex={0} role="application" aria-label="Tiles for every buying year and holding period. Use the arrow keys to move." onKeyDown={step} onPointerDown={aim} onPointerMove={aim} className="relative cursor-crosshair rounded-[4px]" style={{ touchAction: "pan-y" }}>
             <Plot className="aspect-square sm:aspect-[7/5]" label={title} svg={<>
               {cells.map(([b, h, t]) => <rect key={`${b}-${h}`} x={r2(b * w)} y={r2(100 - h * w)} width={r2(w * 0.9)} height={r2(w * 0.88)} fill={TONE[t]} opacity={h < hold ? 0.35 : 1} style={{ transition: "fill .4s, opacity .3s" }} />)}
-              <Stroke d={`M0 ${r2(100 - (hold - 1) * w)}H${r2(100 - (hold - 1) * w)}`} c="#3a2406" w={2} />
-              <rect x={r2(cell.b * w)} y={r2(100 - cell.h * w)} width={r2(w * 0.9)} height={r2(w * 0.88)} fill="none" stroke="#3a2406" strokeWidth={4} vectorEffect="non-scaling-stroke" />
+              <Stroke d={`M0 ${r2(100 - (hold - 1) * w)}H${r2(100 - (hold - 1) * w)}`} c="#12263f" w={2} />
+              <rect x={r2(cell.b * w)} y={r2(100 - cell.h * w)} width={r2(w * 0.9)} height={r2(w * 0.88)} fill="none" stroke="#12263f" strokeWidth={4} vectorEffect="non-scaling-stroke" />
             </>}>
               {[10, 20, 30, 40].map((h) => <At key={h} x={0} y={100 - (h - 0.5) * w} className="-translate-x-full -translate-y-1/2 pr-1.5 font-plex text-[13px]">{h}</At>)}
             </Plot>
@@ -174,14 +174,14 @@ function Mosaic() {
           <div className="flex justify-between font-plex text-[13px] mt-2"><span>{FY[0]}</span><span className="font-semibold">Year bought</span><span>{FY[LAST - 1]}</span></div>
         </div>
         <div>
-          <div className="rounded-[6px] p-5 sm:p-6 min-h-[150px]" style={{ background: v < 0 ? "#9c2c0c" : "#133f94", color: "#fff", transition: "background .3s" }} aria-live="polite">
+          <div className="rounded-[6px] p-5 sm:p-6 min-h-[150px]" style={{ background: v < 0 ? "#ea580c" : "#2360d8", color: "#ffffff", transition: "background .3s" }} aria-live="polite">
             <Small>Bought in {FY[cell.b]}, sold in {FY[cell.b + cell.h]}</Small>
             <Mid className="mt-2">{v < 0 ? "Lost" : "Gained"} {fmt(Math.abs(v), 1)}% a year</Mid>
             <p className="font-plex text-[15px] leading-6 mt-3">Rs 10,000 became {rs(became)}{real ? " in the money of the buying year" : ""}, over {cell.h} {cell.h === 1 ? "year" : "years"}.</p>
           </div>
           <div data-nopic className="mt-7">
             <label htmlFor="tm-hold" className="flex justify-between items-baseline"><Name>Count waits of at least</Name><span className="font-playfair text-[26px] leading-none">{hold} {hold === 1 ? "year" : "years"}</span></label>
-            <input id="tm-hold" type="range" min={1} max={25} value={hold} onChange={(e) => setHold(+e.target.value)} className="w-full h-9 cursor-pointer" style={{ accentColor: "#133f94" }} />
+            <input id="tm-hold" type="range" min={1} max={25} value={hold} onChange={(e) => setHold(+e.target.value)} className="w-full h-9 cursor-pointer" style={{ accentColor: "#2360d8" }} />
           </div>
           <div className="mt-6"><Label th={TH}>Change in value a year</Label><ul className="grid grid-cols-2 gap-x-5 gap-y-2 font-plex text-[15px] leading-5">{TONE.map((c, i) => <li key={c} className="flex items-center gap-2.5"><span className="w-5 h-5 rounded-[3px] shrink-0" style={{ background: c }} />{WORD[i]}</li>)}</ul></div>
         </div>

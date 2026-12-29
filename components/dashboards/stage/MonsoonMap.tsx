@@ -64,11 +64,11 @@ export default function MonsoonMap({ season }: { season: Season }) {
       <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] gap-x-10 gap-y-6">
         <div className="flex flex-col justify-between gap-8 order-2 lg:order-1">
           <div className="min-h-[230px] sm:min-h-[270px]" aria-live="polite">
-            <p className="font-playfair text-[104px] leading-[92px] sm:text-[150px] sm:leading-[132px] tracking-[-4px]" style={{ color: s ? stepOf(s.v).fill : "#ffb238" }}>
+            <p className="font-playfair text-[104px] leading-[92px] sm:text-[150px] sm:leading-[132px] tracking-[-4px]" style={{ color: s ? stepOf(s.v).fill : "#ea580c" }}>
               {s ? `${signed(s.v)}%` : `${season.pct}%`}
             </p>
             <p className="font-playfair text-[30px] leading-[33px] mt-3 text-white">{s ? s.name : "of normal rain, June to September"}</p>
-            <p className="font-plex text-base leading-6 mt-2 max-w-[40ch] text-[#cdd0f7]">
+            <p className="font-plex text-base leading-6 mt-2 max-w-[40ch] text-[#4c5a6e]">
               {s
                 ? `${place(s.rank)}. IMD class: ${s.category.toLowerCase()}. Its region, ${s.region}, got ${season.regions[s.region]}% of average.`
                 : `${season.mm} mm fell across India against an average of ${season.lpa} mm. The country ended ${season.gap} mm short.`}
@@ -82,7 +82,7 @@ export default function MonsoonMap({ season }: { season: Season }) {
                   aria-pressed={cat === c}
                   onClick={() => setCat(cat === c ? null : c)}
                   className="font-plex text-[15px] leading-5 px-3 sm:px-4 py-3 rounded-[10px] border transition-colors focus-visible:!outline-white"
-                  style={cat === c ? { background: "#fff", color: "#15135c", borderColor: "#fff" } : { color: "#fff", borderColor: "#7f80c8" }}
+                  style={cat === c ? { background: "#ffffff", color: "#12263f", borderColor: "#ffffff" } : { color: "#ffffff", borderColor: "#2360d8" }}
                 >
                   {c} <span className="font-semibold tabular-nums">{countOf(c)}</span>
                 </button>
@@ -94,7 +94,7 @@ export default function MonsoonMap({ season }: { season: Season }) {
                   <span key={t.label} title={t.label} className="h-3 flex-1 first:rounded-l-[3px] last:rounded-r-[3px]" style={{ background: t.fill }} />
                 ))}
               </div>
-              <div className="flex justify-between font-plex text-[13px] leading-5 mt-1.5 text-[#cdd0f7]">
+              <div className="flex justify-between font-plex text-[13px] leading-5 mt-1.5 text-[#4c5a6e]">
                 <span>40% below or worse</span>
                 <span>Normal</span>
                 <span>20% above</span>
@@ -111,14 +111,14 @@ export default function MonsoonMap({ season }: { season: Season }) {
           onPointerLeave={() => setHover(null)}
         >
           {subs.map((u, i) => (
-            <g key={u.id} fill={stepOf(u.v).fill} stroke="#15135c" strokeWidth={1.4} style={{ opacity: dim(i), transition: "opacity 200ms" }} className="cursor-pointer" onPointerEnter={() => setHover(i)} onClick={() => toggle(i)}>
+            <g key={u.id} fill={stepOf(u.v).fill} stroke="#12263f" strokeWidth={1.4} style={{ opacity: dim(i), transition: "opacity 200ms" }} className="cursor-pointer" onPointerEnter={() => setHover(i)} onClick={() => toggle(i)}>
               {/* No fill here: the region panel reuses this shape in its own colours */}
               <path id={u.id} d={u.d} strokeLinejoin="round" />
-              {u.name === "Lakshadweep" && <circle cx={u.c[0]} cy={u.c[1]} r={17} fill="#15135c" fillOpacity={0.01} stroke={stepOf(u.v).fill} strokeWidth={1.2} />}
+              {u.name === "Lakshadweep" && <circle cx={u.c[0]} cy={u.c[1]} r={17} fill="#12263f" fillOpacity={0.01} stroke={stepOf(u.v).fill} strokeWidth={1.2} />}
               {u.name.startsWith("Andaman") && <rect x={u.c[0] - 14} y={u.c[1] - 28} width={62} height={156} fill="transparent" stroke="none" />}
             </g>
           ))}
-          {at !== null && <path d={subs[at].d} fill="none" stroke="#fff" strokeWidth={3} strokeLinejoin="round" pointerEvents="none" />}
+          {at !== null && <path d={subs[at].d} fill="none" stroke="#ffffff" strokeWidth={3} strokeLinejoin="round" pointerEvents="none" />}
           {subs.map((u, i) => {
             const out = OUTSIDE[u.name];
             return (
@@ -131,7 +131,7 @@ export default function MonsoonMap({ season }: { season: Season }) {
                 fontSize={12}
                 fontWeight={600}
                 pointerEvents="none"
-                fill={out ? "#fff" : stepOf(u.v).text}
+                fill={out ? "#ffffff" : stepOf(u.v).text}
                 style={{ opacity: dim(i), transition: "opacity 200ms" }}
               >
                 {signed(u.v)}
@@ -142,7 +142,7 @@ export default function MonsoonMap({ season }: { season: Season }) {
       </div>
 
       <div className="mt-9">
-        <div className="flex justify-between gap-6 font-plex text-[15px] leading-[21px] text-[#cdd0f7]">
+        <div className="flex justify-between gap-6 font-plex text-[15px] leading-[21px] text-[#4c5a6e]">
           <p>Driest: <span className="text-white">{subs[0].name}, {signed(LO)}%</span></p>
           <p className="text-right">Wettest: <span className="text-white">{subs[35].name}, {signed(HI)}%</span></p>
         </div>

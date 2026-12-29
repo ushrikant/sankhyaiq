@@ -2,38 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Design language ported from the Juice-1 design for SankhyaIQ:
-   warm paper ground, near black ink, warm grey secondary ink, hairline rules,
-   Instrument Serif display type, flat editorial illustrations in 6px frames.
-   Charts and infographics keep the SankhyaIQ blue and green data palette. */
+/* Four colours on white: navy for words, blue, green and orange for data. Pale grey frames hold the charts.
+   Type runs on six sizes: 60, 40 and 24 for headings, 18, 16 and 13 for text. */
 :root {
-  --bg-page: #fffdf0;
-  --bg-search: #f6f3e8;
-  --bg-pill: #f5f3e7;
-  --bg-cat-hover: #f6f4e8;
-  --ink: #1b1b16;
-  --ink-2: #5c5b50;
-  --hair: #e6e3d5;
-  --pill: #d8d5c7;
-  --rule: #8b897b;
-  --img-default: #d8d5c7;
-  --img-lead: #bfae94;
-  --img-dashboard: #e1ddcf;
-  --img-infographic: #d4c8b0;
-  --green: #4f7a3a;
+  --ink: #12263f;
+  --ink-2: #4c5a6e;
+  --hair: #dde3ea;
+  --frame: #f5f7fa;
+  --accent: #2360d8;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --background: var(--bg-page);
-  --foreground: var(--ink);
 }
 
 html {
   scroll-behavior: smooth;
-  background: var(--bg-page);
+  background: #ffffff;
 }
 
 body {
   color: var(--ink);
-  background: var(--bg-page);
+  background: #ffffff;
   font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -44,22 +31,21 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-playfair), Georgia, serif;
 }
 
-/* Instrument Serif ships in one weight. Stop the browser from faking bold. */
+/* The heading face ships in one weight. Stop the browser from faking bold. */
 h1, h2, h3, h4, h5, h6, .font-playfair {
-  font-weight: 400 !important;
+  font-weight: 600 !important;
   font-synthesis: none;
-  font-feature-settings: "lnum" 1;
 }
 
 ::selection {
-  background: #dfe8d5;
+  background: #dbe6fb;
   color: var(--ink);
 }
 
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-  outline: 2px solid var(--green);
+  outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
@@ -70,151 +56,34 @@ input:focus-visible {
 }
 
 @layer components {
-  /* 1252px column, as in the Juice layout */
   .wrap {
     @apply max-w-[1252px] mx-auto px-5 sm:px-7 xl:px-0;
   }
-  .j-meta {
-    @apply font-plex text-[13px] leading-[18px] uppercase tracking-[0.2px] text-muted;
+  .h-page {
+    @apply font-playfair text-[40px] leading-[42px] sm:text-[60px] sm:leading-[60px] tracking-[-0.8px] text-navy text-balance;
   }
-  .j-section-title {
-    @apply font-plex text-base leading-[22px] text-navy;
+  .h-part {
+    @apply font-playfair text-[30px] leading-[33px] sm:text-[40px] sm:leading-[43px] tracking-[-0.4px] text-navy text-balance;
   }
-  .j-view-all {
-    @apply font-plex text-sm text-muted underline underline-offset-[3px] hover:text-navy transition-colors;
+  .h-card {
+    @apply font-playfair text-[24px] leading-[27px] tracking-[-0.1px] text-navy;
   }
-  .j-headline {
-    @apply font-playfair text-[25px] leading-[30px] tracking-[-0.35px] text-navy transition-colors;
+  .t-lead {
+    @apply font-plex text-lg leading-7 text-muted;
   }
-  .j-excerpt {
-    @apply font-plex text-base leading-6 text-muted;
+  .t-meta {
+    @apply font-plex text-[13px] leading-[18px] text-muted;
   }
-  .j-frame {
-    @apply relative w-full overflow-hidden rounded-[6px];
+  .t-link {
+    @apply font-plex text-base font-medium text-cobalt underline-offset-4 hover:underline;
   }
-  .j-btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-rule bg-cream px-[22px] py-[14px] font-plex text-[15px] leading-[18px] text-navy whitespace-nowrap transition-colors hover:border-sage hover:bg-sage hover:text-paper;
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-[4px] bg-cobalt px-5 py-[11px] font-plex text-base font-medium text-white whitespace-nowrap transition-colors hover:bg-navy;
   }
-  .j-pill-btn {
-    @apply inline-flex items-center justify-center rounded-[10px] bg-cream px-[18px] py-3 font-plex text-[15px] leading-[18px] text-navy whitespace-nowrap transition-colors hover:bg-hover;
-  }
-  /* Older helpers kept for pages that still use them */
-  .eyebrow {
-    @apply font-plex text-[13px] leading-[18px] uppercase tracking-[0.2px] text-muted;
-  }
-  .view-all {
-    @apply font-plex text-sm text-muted underline underline-offset-[3px] hover:text-navy transition-colors;
-  }
-  .pill-btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-[10px] border border-rule bg-cream px-5 py-3 font-plex text-[15px] text-navy transition-colors hover:border-sage hover:bg-sage hover:text-paper;
+  .btn-line {
+    @apply inline-flex items-center justify-center gap-2 rounded-[4px] border border-pill bg-white px-4 py-[9px] font-plex text-base text-navy whitespace-nowrap transition-colors hover:border-navy;
   }
 }
-
-/* Images inside Juice frames: cover, with the 3% hover zoom */
-.j-frame img.j-img {
-  transition: transform 250ms ease;
-}
-.j-card:hover .j-frame img.j-img,
-a.j-frame:hover img.j-img {
-  transform: scale(1.03);
-}
-.j-card:hover .j-headline {
-  color: #000;
-}
-
-/* Hairlines. Drawn from the centre (or left) once they are in view. */
-.hairline {
-  position: relative;
-  width: 100%;
-  height: 1px;
-  overflow: hidden;
-}
-.hairline::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--hair);
-  transform-origin: center center;
-  transform: scaleX(1);
-}
-.js-motion .hairline-center::after {
-  transform: scaleX(0);
-  transition: transform 700ms var(--ease);
-}
-.js-motion .hairline-left::after {
-  transform-origin: left center;
-  transform: scaleX(0);
-  transition: transform 500ms var(--ease);
-}
-.js-motion .is-drawn.hairline-center::after,
-.js-motion .is-drawn.hairline-left::after,
-.js-motion .is-drawn .hairline-left::after,
-.js-motion .is-drawn .hairline-center::after {
-  transform: scaleX(1);
-}
-
-/* Header rule draws on load */
-.j-header::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 1px;
-  background: var(--hair);
-  animation: draw-x 600ms var(--ease) both;
-}
-
-/* Nav underline that slides in from the left */
-.nav-u {
-  position: relative;
-}
-.nav-u::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -3px;
-  height: 1px;
-  width: 100%;
-  background: var(--ink);
-  transform: scaleX(0);
-  transform-origin: left center;
-  transition: transform 200ms var(--ease);
-}
-.nav-u:hover::after,
-.nav-u:focus-visible::after,
-.nav-u[aria-current="page"]::after {
-  transform: scaleX(1);
-}
-
-/* Load motion: masthead rises, tagline rules draw, lead frames wipe up */
-@keyframes draw-x {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
-}
-@keyframes rise-in {
-  from { transform: translateY(42px); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
-}
-@keyframes fade-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-@keyframes wipe-up {
-  from { clip-path: inset(100% 0 0 0 round 6px); }
-  to { clip-path: inset(0 0 0 0 round 6px); }
-}
-@keyframes settle {
-  from { transform: scale(1.04); }
-  to { transform: scale(1); }
-}
-
-.anim-rise { animation: rise-in 800ms var(--ease) 150ms both; }
-.anim-fade { animation: fade-in 300ms ease 820ms both; }
-.anim-rule { animation: draw-x 700ms var(--ease) 350ms both; }
-.anim-wipe { animation: wipe-up 900ms var(--ease) 500ms both; }
-.anim-wipe-2 { animation: wipe-up 700ms var(--ease) 620ms both; }
-.anim-wipe-3 { animation: wipe-up 700ms var(--ease) 740ms both; }
 
 /* Dashboards readers can play with: a shape lands when it changes */
 @keyframes pop-in {
@@ -222,39 +91,6 @@ a.j-frame:hover img.j-img {
   to { transform: none; opacity: 1; }
 }
 .anim-pop { animation: pop-in 420ms var(--ease) both; transform-box: fill-box; transform-origin: bottom; }
-
-/* Scroll reveals: thumbnails wipe down, category names fade in */
-.js-motion [data-reveal] .j-frame {
-  clip-path: inset(0 0 100% 0 round 6px);
-  transition: clip-path 600ms var(--ease);
-}
-.js-motion [data-reveal].is-revealed .j-frame {
-  clip-path: inset(0 0 0 0 round 6px);
-}
-.js-motion .j-cat-text {
-  opacity: 0;
-  transition: opacity 400ms ease;
-}
-.js-motion .is-drawn .j-cat-text {
-  opacity: 1;
-}
-
-/* Gentle parallax on the tall infographic thumbnails */
-.j-parallax img.j-img {
-  height: 112% !important;
-  top: -6% !important;
-  transform: translateY(var(--parallax-y, 0px)) scale(1);
-  transition: transform 250ms ease;
-  will-change: transform;
-}
-.j-card:hover .j-parallax img.j-img {
-  transform: translateY(var(--parallax-y, 0px)) scale(1.03);
-}
-
-.j-parallax .j-par-inner {
-  transform: translateY(var(--parallax-y, 0px));
-  transition: transform 250ms ease;
-}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -272,20 +108,20 @@ a.j-frame:hover img.j-img {
 
 .prose p, .prose li, .prose blockquote {
   font-family: var(--font-ibm-plex-sans), system-ui, sans-serif;
-  color: #2a2a22;
+  color: #26374d;
   line-height: 1.8;
 }
 
 .prose blockquote {
-  border-left: 3px solid var(--green);
-  background: var(--bg-search);
+  border-left: 3px solid var(--accent);
+  background: var(--frame);
   padding: 1rem 1.5rem;
   border-radius: 0 0.5rem 0.5rem 0;
   font-style: normal;
 }
 
 .prose a {
-  color: #1565c0;
+  color: var(--accent);
   text-underline-offset: 3px;
 }
 
@@ -312,7 +148,7 @@ svg[role="img"] text {
   position: absolute;
   inset: -240px 0 0;
   opacity: 0.15;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' stroke='%238adcf0' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M30 10l-7 26M92 64l-9 34M150 18l-6 22M206 88l-8 30M58 138l-8 30M128 122l-6 22M178 176l-9 34M20 204l-6 22M104 200l-7 26M224 20l-5 18'/%3E%3C/svg%3E");
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' stroke='%239dbbf2' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M30 10l-7 26M92 64l-9 34M150 18l-6 22M206 88l-8 30M58 138l-8 30M128 122l-6 22M178 176l-9 34M20 204l-6 22M104 200l-7 26M224 20l-5 18'/%3E%3C/svg%3E");
   animation: rain-drift 3.6s linear infinite;
   pointer-events: none;
 }

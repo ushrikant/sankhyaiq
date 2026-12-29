@@ -69,14 +69,14 @@ export default function JobsPulse() {
       >
         <div className="grid lg:grid-cols-[minmax(0,1fr)_250px] gap-8">
           <div>
-            <Field n={100} cols={25} d={PERSON} gw={20} gh={34} pad={1.25} className="w-full h-auto hidden sm:block" label={`${working} working, ${inForce - working} looking for work, ${100 - inForce} outside the labour force`} fill={(i) => (i < working ? "#d6f36a" : i < inForce ? "#ff7a5c" : "#2e6c57")} tip={(i) => (i < working ? `${working} in 100|At work` : i < inForce ? `${inForce - working} in 100|Looking for work` : `${100 - inForce} in 100|Outside the labour force`)} />
-            <Field n={100} cols={10} d={PERSON} gw={20} gh={34} pad={1.2} className="w-full h-auto sm:hidden" label={`${working} working, ${inForce - working} looking for work, ${100 - inForce} outside the labour force`} fill={(i) => (i < working ? "#d6f36a" : i < inForce ? "#ff7a5c" : "#2e6c57")} />
-            <Keys className="mt-6" items={[{ c: "#d6f36a", t: `${working} at work` }, { c: "#ff7a5c", t: `${inForce - working} looking for work` }, { c: "#2e6c57", t: `${100 - inForce} outside the labour force` }]} />
+            <Field n={100} cols={25} d={PERSON} gw={20} gh={34} pad={1.25} className="w-full h-auto hidden sm:block" label={`${working} working, ${inForce - working} looking for work, ${100 - inForce} outside the labour force`} fill={(i) => (i < working ? "#0b8f63" : i < inForce ? "#ea580c" : "#8fd0b7")} tip={(i) => (i < working ? `${working} in 100|At work` : i < inForce ? `${inForce - working} in 100|Looking for work` : `${100 - inForce} in 100|Outside the labour force`)} />
+            <Field n={100} cols={10} d={PERSON} gw={20} gh={34} pad={1.2} className="w-full h-auto sm:hidden" label={`${working} working, ${inForce - working} looking for work, ${100 - inForce} outside the labour force`} fill={(i) => (i < working ? "#0b8f63" : i < inForce ? "#ea580c" : "#8fd0b7")} />
+            <Keys className="mt-6" items={[{ c: "#0b8f63", t: `${working} at work` }, { c: "#ea580c", t: `${inForce - working} looking for work` }, { c: "#8fd0b7", t: `${100 - inForce} outside the labour force` }]} />
           </div>
           <div>
-            <Big c="#ff7a5c" className="!text-[96px] !leading-[84px]">{p1(now.ur)}</Big>
+            <Big c="#ea580c" className="!text-[96px] !leading-[84px]">{p1(now.ur)}</Big>
             <p className="font-playfair text-[26px] leading-[29px] mt-3">unemployment rate</p>
-            <p className="font-plex text-[15px] leading-[23px] mt-2 text-[#c2e6d3]">The rate is the share of the labour force without work. It was {p1(ago.ur)} in {mLong(ago.m)}.</p>
+            <p className="font-plex text-[15px] leading-[23px] mt-2 text-[#4c5a6e]">The rate is the share of the labour force without work. It was {p1(ago.ur)} in {mLong(ago.m)}.</p>
           </div>
         </div>
       </Panel>
@@ -89,7 +89,7 @@ export default function JobsPulse() {
         source={SRC}
         note="The scale starts at 3%."
       >
-        <Gap a="ur_urban" b="ur_rural" ca="#e8263c" cb="#1438c8" na="Urban" nb="Rural" lo={3} hi={8} ink="#1a1550" label="Urban and rural unemployment by month" />
+        <Gap a="ur_urban" b="ur_rural" ca="#f8b48a" cb="#2360d8" na="Urban" nb="Rural" lo={3} hi={8} ink="#12263f" label="Urban and rural unemployment by month" />
       </Panel>
 
       <Panel
@@ -99,16 +99,16 @@ export default function JobsPulse() {
         deck={`Up from ${p1(ago.lfpr_female)} in ${mLong(ago.m)}. The overall figure for men and women is ${p1(now.lfpr)}.`}
         source={SRC}
       >
-        <Field n={100} cols={20} d={PERSON} gw={20} gh={34} pad={1.18} label={`${women} of 100 women in the labour force`} fill={(i) => (i < women ? "#6a2be0" : "#ffffff")} tip={(i) => (i < women ? `${women} in 100|Women in the labour force` : `${100 - women} in 100|Women outside it`)} />
+        <Field n={100} cols={20} d={PERSON} gw={20} gh={34} pad={1.18} label={`${women} of 100 women in the labour force`} fill={(i) => (i < women ? "#9dbbf2" : "#ffffff")} tip={(i) => (i < women ? `${women} in 100|Women in the labour force` : `${100 - women} in 100|Women outside it`)} />
         <Plot
           className="h-[130px] mt-7 mb-7"
           label="Female participation by month"
-          svg={<><path d={area(w)} fill="#6a2be0" fillOpacity={0.22} /><Stroke d={line(w)} c="#6a2be0" w={4} /></>}
+          svg={<><path d={area(w)} fill="#9dbbf2" fillOpacity={0.22} /><Stroke d={line(w)} c="#9dbbf2" w={4} /></>}
         >
-          <Bands colour="#2a1260" items={M.map((m, i) => ({ x: x(i), tip: `${p1(m.lfpr_female)}|${mLong(m.m)}|Women in the labour force` }))} />
+          <Bands colour="#12263f" items={M.map((m, i) => ({ x: x(i), tip: `${p1(m.lfpr_female)}|${mLong(m.m)}|Women in the labour force` }))} />
           <Months />
         </Plot>
-        <Small c="#4b3683">Monthly rate. The scale runs from 32 to 37%.</Small>
+        <Small c="#4c5a6e">Monthly rate. The scale runs from 32 to 37%.</Small>
       </Panel>
 
       <Panel
@@ -121,7 +121,7 @@ export default function JobsPulse() {
         <div className="flex items-end gap-[3px] h-[230px]">
           {M.map((m) => {
             const h = ((m.lfpr - 52) / 5) * 100;
-            const c = m === lowest ? "#ffd23f" : m === now ? "#ffffff" : "#e8737c";
+            const c = m === lowest ? "#a63c05" : m === now ? "#ffffff" : "#153f96";
             return <div key={m.m} className="flex-1 h-full flex items-end" data-tip={`${p1(m.lfpr)}|${mLong(m.m)}|In the labour force`}><span className="block w-full rounded-t-full" style={{ height: `${h}%`, background: c }} /></div>;
           })}
         </div>
@@ -129,7 +129,7 @@ export default function JobsPulse() {
         <div className="grid grid-cols-3 gap-4 mt-6">
           {([["lfpr", "All"], ["lfpr_rural", "Rural"], ["lfpr_urban", "Urban"]] as [K, string][]).map(([k, l]) => <div key={k}><Mid className="!text-[34px]">{p1(now[k])}</Mid><Name>{l}</Name></div>)}
         </div>
-        <Small className="mt-4" c="#ffdbd9">Bars start at 52%, not at zero.</Small>
+        <Small className="mt-4" c="#4c5a6e">Bars start at 52%, not at zero.</Small>
       </Panel>
 
       <Panel
@@ -140,7 +140,7 @@ export default function JobsPulse() {
         source={SRC}
         note="The scale starts at 4%."
       >
-        <Gap a="ur_female" b="ur_male" ca="#6a2be0" cb="#0d2f45" na="Women" nb="Men" lo={4} hi={6.4} ink="#0d2f45" label="Female and male unemployment by month" />
+        <Gap a="ur_female" b="ur_male" ca="#9dbbf2" cb="#12263f" na="Women" nb="Men" lo={4} hi={6.4} ink="#12263f" label="Female and male unemployment by month" />
       </Panel>
 
       <div className="lg:col-span-12 pt-4">

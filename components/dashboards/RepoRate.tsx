@@ -10,7 +10,7 @@ const mon = (d: string) => `${MON[+d.slice(5, 7) - 1]} ${d.slice(2, 4)}`;
 const t = (d: string) => new Date(`${d}T00:00:00Z`).getTime();
 const pct = (v: number) => `${fmt(v, 2)}%`;
 const move = (b: number) => (b === 0 ? "Held" : `${b < 0 ? "Cut" : "Raised"} by ${fmt(Math.abs(b) / 100, 2)} points`);
-const CUT = "#0c7a5b", HIKE = "#e8263c";
+const CUT = "#0b8f63", HIKE = "#ea580c";
 const SRC = "BankBazaar, Finnovate, Bricksnwall, indiainflation.com and Global Rates. Dates up to 2025 were checked across these sites. The December 2026 change is from the RBI resolution.";
 const ASOF = `Figures are as checked on ${day(data.updated)}. Decisions after that date are not included.`;
 
@@ -25,7 +25,7 @@ export default function RepoRate() {
   const gap = data.current.rate - cpi.headline;
   const run = K.slice(K.map((m) => m.bps > 0).lastIndexOf(false) + 1).length, held = K.slice(K.map((m) => m.bps !== 0).lastIndexOf(true) + 1).length;
   const streak = run ? `Raised at ${run === 1 ? "the last meeting" : `the last ${run} meetings`}` : held ? `Held at the last ${held} meetings` : "Cut at the last meeting";
-  const knob = (b: number) => (b < 0 ? "#ffd23f" : b > 0 ? "#ff9eb1" : "#ffffff");
+  const knob = (b: number) => (b < 0 ? "#ea580c" : b > 0 ? "#f8b48a" : "#ffffff");
   return (
     <Grid>
       <Panel
@@ -41,8 +41,8 @@ export default function RepoRate() {
         <Plot className="h-[320px] sm:h-[460px] mb-8" label={`Repo rate from ${pct(data.startRate.rate)} in 2015 to ${pct(last.rate)}`}>
           {steps.map((s) => (
             <At key={s.date} x={s.x0} y={y(s.rate)} className="bottom-0" style={{ width: `${Math.min(100 - s.x0, s.x1 - s.x0 + 0.12)}%` }} tip={`${pct(s.rate)}|${s.bps ? day(s.date) : "Before January 2015"}|${s.bps ? move(s.bps) : "Starting rate"}`}>
-              <span className="absolute inset-0 bg-[#3a2406]" />
-              <span className="absolute inset-x-0 top-0 h-[12px]" style={{ background: s.bps < 0 ? CUT : s.bps > 0 ? HIKE : "#604316" }} />
+              <span className="absolute inset-0 bg-[#12263f]" />
+              <span className="absolute inset-x-0 top-0 h-[12px]" style={{ background: s.bps < 0 ? CUT : s.bps > 0 ? HIKE : "#4c5a6e" }} />
             </At>
           ))}
           {([[steps[0], "left-1"], [steps.find((s) => s.date === low.date)!, ""], [steps.find((s) => s.date === "2023-02-08")!, ""]] as [typeof steps[number], string][]).map(([s]) => (
@@ -66,7 +66,7 @@ export default function RepoRate() {
           {K.map((m) => (
             <div key={m.date} className="text-center" data-tip={`${pct(m.rate)}|${day(m.date)}|${move(m.bps)}`}>
               <svg viewBox="0 0 80 74" className="w-full h-auto" aria-hidden>
-                <rect x="6" y="10" width="68" height="54" rx="27" fill="#0d2690" />
+                <rect x="6" y="10" width="68" height="54" rx="27" fill="#12263f" />
                 <g transform={`rotate(${(-m.bps / 25) * (Math.abs(m.bps) > 25 ? 20 : 26)} 40 37)`}><rect x="16" y="33" width="48" height="8" rx="4" fill={knob(m.bps)} /><circle cx="60" cy="37" r="10" fill={knob(m.bps)} /></g>
               </svg>
               <p className="font-playfair text-[22px] leading-[24px]">{pct(m.rate)}</p>
@@ -74,7 +74,7 @@ export default function RepoRate() {
             </div>
           ))}
         </div>
-        <Keys className="mt-6" items={[{ c: "#ffd23f", t: "Cut" }, { c: "#ffffff", t: "Held" }, { c: "#ff9eb1", t: "Raised" }]} />
+        <Keys className="mt-6" items={[{ c: "#ea580c", t: "Cut" }, { c: "#ffffff", t: "Held" }, { c: "#f8b48a", t: "Raised" }]} />
       </Panel>
 
       <Panel
@@ -86,7 +86,7 @@ export default function RepoRate() {
         note={ASOF}
       >
         <div className="relative flex items-end gap-4 h-[270px]">
-          {([[data.current.rate, "Repo rate", "#1438c8"], [cpi.headline, "Inflation", "#e8263c"]] as [number, string, string][]).map(([v, l, c]) => (
+          {([[data.current.rate, "Repo rate", "#2360d8"], [cpi.headline, "Inflation", "#a63c05"]] as [number, string, string][]).map(([v, l, c]) => (
             <div key={l} className="flex-1 rounded-t-[8px] text-white p-4" style={{ height: `${(v / Math.max(data.current.rate, cpi.headline)) * 96}%`, background: c }} data-tip={`${pct(v)}|${l}`}><Mid>{pct(v)}</Mid><Name className="mt-1">{l}</Name></div>
           ))}
         </div>

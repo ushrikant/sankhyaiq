@@ -31,7 +31,7 @@ export default function TipLayer({ children, className = "" }: { children: React
       {tip && (
         <div
           role="status"
-          className="absolute z-20 pointer-events-none w-max max-w-[184px] rounded-[6px] bg-white px-3 py-2 text-[#15135c] shadow-[0_6px_24px_rgba(11,13,46,0.28)]"
+          className="absolute z-20 pointer-events-none w-max max-w-[184px] rounded-[4px] border border-hair bg-white px-3 py-2 text-navy shadow-[0_4px_16px_rgba(18,38,63,0.16)]"
           style={{ left, top: tip.y < 90 ? tip.y + 22 : tip.y - 14, transform: tip.y < 90 ? "translateX(-50%)" : "translate(-50%, -100%)" }}
         >
           <p className="font-playfair text-[22px] leading-[24px]">{tip.lines[0]}</p>

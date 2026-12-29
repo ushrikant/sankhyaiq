@@ -18,16 +18,16 @@ function Gauge({ m, pct, mm, lpa }: { m: string; pct: number; mm: number | null;
   return (
     <div>
       <svg viewBox="0 0 100 262" className="w-full h-auto" role="img" aria-label={`${MONTH_NAMES[m]}: ${pct}% of the average`}>
-        <path d="M6 6 H94 L76 34 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 V34 Z" fill="#fff" fillOpacity={0.55} />
+        <path d="M6 6 H94 L76 34 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 V34 Z" fill="#ffffff" fillOpacity={0.55} />
         <g className="rain-fill">
-          <path d={`M24 ${y(pct)} H76 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 Z`} fill="#1438c8" />
-          <ellipse cx="50" cy={y(pct)} rx="26" ry="3.5" fill="#5d82ff" />
+          <path d={`M24 ${y(pct)} H76 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 Z`} fill="#2360d8" />
+          <ellipse cx="50" cy={y(pct)} rx="26" ry="3.5" fill="#9dbbf2" />
         </g>
         {[25, 50, 75].map((t) => (
-          <line key={t} x1="24" x2="34" y1={y(t)} y2={y(t)} stroke={t < pct ? "#fff" : "#1a1550"} strokeWidth="1.4" />
+          <line key={t} x1="24" x2="34" y1={y(t)} y2={y(t)} stroke={t < pct ? "#ffffff" : "#12263f"} strokeWidth="1.4" />
         ))}
-        <path d="M6 6 H94 L76 34 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 V34 Z" fill="none" stroke="#1a1550" strokeWidth="2.2" strokeLinejoin="round" />
-        <line x1="0" x2="100" y1={y(100)} y2={y(100)} stroke="#e8263c" strokeWidth="2.4" strokeDasharray="5 3" />
+        <path d="M6 6 H94 L76 34 V252 a8 8 0 0 1 -8 8 H32 a8 8 0 0 1 -8 -8 V34 Z" fill="none" stroke="#12263f" strokeWidth="2.2" strokeLinejoin="round" />
+        <line x1="0" x2="100" y1={y(100)} y2={y(100)} stroke="#ea580c" strokeWidth="2.4" strokeDasharray="5 3" />
       </svg>
       <p className="font-playfair text-[38px] leading-[38px] sm:text-[48px] sm:leading-[46px] mt-3 text-center">{pct}%</p>
       <p className="font-plex text-[15px] leading-5 font-semibold text-center mt-1">
@@ -51,7 +51,7 @@ function Hundred({ name, pct, mm }: { name: string; pct: number; mm: number }) {
         <p className="font-playfair text-[56px] leading-[48px] tracking-[-1px]">{pct}</p>
         <svg viewBox={`0 0 ${MAP_W} ${MAP_H}`} className="h-[58px] w-auto" aria-hidden>
           {subs.map((s) => (
-            <use key={s.id} href={`#${s.id}`} style={{ fill: s.region === name ? "#15135c" : "#ffffff" }} />
+            <use key={s.id} href={`#${s.id}`} style={{ fill: s.region === name ? "#12263f" : "#ffffff" }} />
           ))}
         </svg>
       </div>
@@ -59,7 +59,7 @@ function Hundred({ name, pct, mm }: { name: string; pct: number; mm: number }) {
       <p className="font-plex text-[13px] leading-[18px]" style={{ color: LAGOON.soft }}>{fmt(mm, 1)} mm fell</p>
       <svg viewBox="0 0 200 236" className="w-full h-auto mt-3" role="img" aria-label={`${name}: ${pct} of every 100 drops due`}>
         {Array.from({ length: 100 }, (_, i) => (
-          <path key={i} d={DROP} transform={`translate(${(i % 10) * 20} ${Math.floor(i / 10) * 23.6})`} fill={i < pct ? "#1438c8" : "#ffffff"} fillOpacity={i < pct ? 1 : 0.75} />
+          <path key={i} d={DROP} transform={`translate(${(i % 10) * 20} ${Math.floor(i / 10) * 23.6})`} fill={i < pct ? "#2360d8" : "#ffffff"} fillOpacity={i < pct ? 1 : 0.75} />
         ))}
       </svg>
     </div>
@@ -80,7 +80,7 @@ function Seasons() {
         {years.map((d) => {
           const up = d.pct >= 100;
           const now = d.year === SEASON_YEAR;
-          const colour = now ? "#e8263c" : up ? "#1438c8" : "#ff7a2f";
+          const colour = now ? "#ea580c" : up ? "#2360d8" : "#f8b48a";
           const a = Math.min(top(100), top(d.pct));
           return (
             <div key={d.year} className="relative flex-1">
@@ -189,7 +189,7 @@ export default function MonsoonTracker() {
                   <tr key={s.id} className="border-t border-hair">
                     <td className="py-2 pr-3">{s.name}</td>
                     <td className="py-2 w-[64px] align-top">
-                      <span className="block text-center rounded-[4px] font-semibold tabular-nums py-0.5" style={{ background: stepOf(s.v).fill, color: s.v > -40 ? "#15135c" : "#fff", boxShadow: "inset 0 0 0 1px #15135c1f" }}>
+                      <span className="block text-center rounded-[4px] font-semibold tabular-nums py-0.5" style={{ background: stepOf(s.v).fill, color: s.v > -40 ? "#12263f" : "#ffffff", boxShadow: "inset 0 0 0 1px #12263f1f" }}>
                         {signed(s.v)}%
                       </span>
                     </td>

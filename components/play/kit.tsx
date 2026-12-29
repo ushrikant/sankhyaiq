@@ -57,16 +57,16 @@ const base = "font-plex text-[15px] leading-5 transition-colors";
 // A row of choices where one is on.
 export function Segments<K extends string>({ label, items, v, set, th, className = "" }: { label: string; items: [K, ReactNode][]; v: K; set: (k: K) => void; th: Th; className?: string }) {
   return (
-    <div role="group" aria-label={label} className={`inline-flex rounded-full p-1 ${className}`} style={{ background: `${th.ink}1f` }}>
+    <div role="group" aria-label={label} className={`inline-flex rounded-[6px] p-1 ${className}`} style={{ background: `${th.ink}14` }}>
       {items.map(([k, t]) => (
-        <button key={k} type="button" aria-pressed={v === k} onClick={() => set(k)} className={`${base} rounded-full px-3.5 sm:px-4 min-h-[40px] whitespace-nowrap`} style={v === k ? { background: th.ink, color: th.ground } : { color: th.ink }}>{t}</button>
+        <button key={k} type="button" aria-pressed={v === k} onClick={() => set(k)} className={`${base} rounded-[4px] px-3.5 sm:px-4 min-h-[40px] whitespace-nowrap`} style={v === k ? { background: th.ink, color: th.ground } : { color: th.ink }}>{t}</button>
       ))}
     </div>
   );
 }
 export function Chip({ on, onClick, th, children, className = "", label }: { on?: boolean; onClick: () => void; th: Th; children: ReactNode; className?: string; label?: string }) {
   return (
-    <button type="button" aria-pressed={on} aria-label={label} onClick={onClick} className={`${base} inline-flex items-center gap-2 rounded-full border px-4 min-h-[40px] whitespace-nowrap ${className}`} style={on ? { background: th.ink, color: th.ground, borderColor: th.ink } : { borderColor: `${th.ink}59`, color: th.ink }}>{children}</button>
+    <button type="button" aria-pressed={on} aria-label={label} onClick={onClick} className={`${base} inline-flex items-center gap-2 rounded-[4px] border px-4 min-h-[40px] whitespace-nowrap ${className}`} style={on ? { background: th.ink, color: th.ground, borderColor: th.ink } : { borderColor: `${th.ink}40`, color: th.ink }}>{children}</button>
   );
 }
 export function Switch({ on, set, th, children }: { on: boolean; set: (v: boolean) => void; th: Th; children: ReactNode }) {
@@ -94,7 +94,7 @@ export function Choose({ id, label, v, set, items, th, className = "" }: { id: s
   return (
     <div className={className}>
       <label htmlFor={id} className="sr-only">{label}</label>
-      <select id={id} value={v} onChange={(e) => set(e.target.value)} className="w-full font-plex text-[16px] leading-5 rounded-[6px] pl-3 pr-8 min-h-[44px] border bg-white text-[#15135c]" style={{ borderColor: `${th.ink}40` }}>
+      <select id={id} value={v} onChange={(e) => set(e.target.value)} className="w-full font-plex text-[16px] leading-5 rounded-[4px] pl-3 pr-8 min-h-[44px] border bg-white text-navy" style={{ borderColor: `${th.ink}40` }}>
         {items.map(([k, t]) => <option key={k} value={k}>{t}</option>)}
       </select>
     </div>

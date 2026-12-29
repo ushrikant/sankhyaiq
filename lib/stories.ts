@@ -36,7 +36,7 @@ export const stories: Story[] = [
     kicker: "Rs 2,125 to Rs 1,18,421",
     sources: [
       { name: "RBI Bulletin, monthly average price of gold and silver in Mumbai", url: "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24402", description: "Yearly average for 2025-26 and recent months" },
-      { name: "Tenx Investment, copy of the RBI Handbook series", url: "https://tenxinvestment.com/gold-rate-history-india/", description: "Financial year averages from 1985-86" },
+      { name: "RBI Handbook of Statistics, average price of gold and silver", url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23860", description: "Mumbai averages for every financial year from 1985-86" },
       { name: "Factly, gold and silver prices since 2018-19", url: "https://factly.in/silver-outpaces-gold-as-precious-metal-prices-more-than-triple-since-2018-19/", description: "Cross check of the RBI figures" },
       { name: "Groww, gold rate on 23 December 2026", url: "https://groww.in/gold-rates", description: "Market rate for the latest day" },
     ],
@@ -51,7 +51,7 @@ export const stories: Story[] = [
     kicker: "Rs 1,62,672 a kilo",
     sources: [
       { name: "RBI Bulletin, monthly average price of gold and silver in Mumbai", url: "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24402", description: "Yearly average for 2025-26 and recent months" },
-      { name: "Tenx Investment, copy of the RBI Handbook series", url: "https://tenxinvestment.com/gold-rate-history-india/", description: "Financial year averages from 1985-86" },
+      { name: "RBI Handbook of Statistics, average price of gold and silver", url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23860", description: "Mumbai averages for every financial year from 1985-86" },
       { name: "Factly, gold and silver prices since 2018-19", url: "https://factly.in/silver-outpaces-gold-as-precious-metal-prices-more-than-triple-since-2018-19/", description: "Cross check of the RBI figures" },
       { name: "Silver Info, silver price history in India", url: "https://silverinfo.in/silver-price-history/", description: "Highs and lows in 2026" },
       { name: "Gold Rate Today, silver rate history", url: "https://goldratetoday.net.in/silver-rate-history/", description: "Daily rates in December 2026" },

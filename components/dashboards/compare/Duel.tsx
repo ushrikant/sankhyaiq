@@ -9,7 +9,7 @@ import { MAPNOTE, MEASURES, STATES, byName, short, type MeasureId, type S } from
 import { Outline } from "./Card";
 import { boxOf } from "./geo";
 
-const TH = T.marigold, LEFT = "#15135c", RIGHT = "#c21530";
+const TH = T.marigold, LEFT = "#12263f", RIGHT = "#ea580c";
 const times = (r: number) => `${fmt(r, r < 9.95 ? 1 : 0)} times`;
 const SAY: Record<MeasureId, (a: string, b: string, x: string) => string> = {
   income: (a, b, x) => `Income per person in ${a} is ${x} that of ${b}`,
@@ -67,10 +67,10 @@ export default function Duel({ paired }: { paired?: string }) {
           <div ref={stage} className="grid grid-cols-2 gap-7">{cell(A, LEFT, a)}{cell(B, RIGHT, b, true)}</div>
           <ul>
             {rows.map(({ m, x, y, r }) => {
-              const pull = r === null ? 0 : Math.max(-1, Math.min(1, Math.log2(r) / 5)), at = 50 - pull * 44, c = r === null || Math.max(r, 1 / r) < 1.05 ? "#43300a" : r > 1 ? LEFT : RIGHT;
+              const pull = r === null ? 0 : Math.max(-1, Math.min(1, Math.log2(r) / 5)), at = 50 - pull * 44, c = r === null || Math.max(r, 1 / r) < 1.05 ? "#4c5a6e" : r > 1 ? LEFT : RIGHT;
               const v = (n: number | null) => (n === null ? "No figure" : m.show(n).replace(/ per sq km| sq km/, ""));
               return (
-                <li key={m.id} className="border-t border-[#1a155033]">
+                <li key={m.id} className="border-t border-[#12263f33]">
                   <button type="button" onClick={() => setLead(m.id)} aria-pressed={best.m.id === m.id} disabled={r === null} className="w-full py-3 text-left">
                     <span className="flex justify-between items-baseline gap-3">
                       <span className="font-playfair text-[23px] leading-[24px] sm:text-[27px] whitespace-nowrap" style={{ color: LEFT }}>{v(x)}</span>
@@ -79,7 +79,7 @@ export default function Duel({ paired }: { paired?: string }) {
                     </span>
                     <span className="block relative h-[30px] mt-1.5" aria-hidden>
                       <span className="absolute inset-x-0 top-[13px] h-[4px] rounded-full" style={{ background: `linear-gradient(90deg, ${LEFT} ${at}%, ${RIGHT} ${at}%)`, transition: "background .5s" }} />
-                      <span className="absolute left-1/2 top-[5px] w-px h-[20px] bg-[#1a1550]" />
+                      <span className="absolute left-1/2 top-[5px] w-px h-[20px] bg-[#12263f]" />
                       <span className="absolute top-[4px] h-[22px] min-w-[22px] px-2.5 -translate-x-1/2 rounded-full font-plex text-[13px] leading-[22px] text-white whitespace-nowrap text-center" style={{ left: `${at}%`, background: c, transition: "left .6s cubic-bezier(.22,1,.36,1), background .4s" }}>{r === null ? "" : Math.max(r, 1 / r) < 1.05 ? "Even" : times(Math.max(r, 1 / r))}</span>
                     </span>
                   </button>

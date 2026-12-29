@@ -19,7 +19,7 @@ function Fact({ n, theme, title, deck, note, wide, children }: { n: number; them
 }
 
 // 1. A pulse line for four seconds of each heart.
-const BEATS: [string, number, number, string, string][] = [["Etruscan shrew", 800, 2, "0.8 bn", "#ffd23f"], ["House mouse", 550, 3, "0.9 bn", "#ffffff"], ["Domestic cat", 150, 15, "1.2 bn", "#ffb09c"], ["Human", 70, 73, "2.7 bn", "#8adcf0"], ["Asian elephant", 28, 65, "0.9 bn", "#ffd23f"], ["Blue whale", 8, 85, "0.5 bn", "#ffffff"]];
+const BEATS: [string, number, number, string, string][] = [["Etruscan shrew", 800, 2, "0.8 bn", "#ea580c"], ["House mouse", 550, 3, "0.9 bn", "#ffffff"], ["Domestic cat", 150, 15, "1.2 bn", "#f8b48a"], ["Human", 70, 73, "2.7 bn", "#2360d8"], ["Asian elephant", 28, 65, "0.9 bn", "#ea580c"], ["Blue whale", 8, 85, "0.5 bn", "#ffffff"]];
 function pulse(bpm: number) {
   const n = (bpm / 60) * 8, seg = 500 / n;
   let d = "M0 24";
@@ -43,7 +43,7 @@ const Heartbeats = () => (
 );
 
 // 2. One tick is one body length covered in a second.
-const SPEED: [string, number, string, string][] = [["Californian mite", 322, "0.8 km/h", "#e8263c"], ["Peregrine falcon", 216, "389 km/h in a dive", "#1438c8"], ["Tiger beetle", 120, "9 km/h", "#0c7a5b"], ["Cheetah", 16, "104 km/h", "#6a2be0"], ["Human sprinter", 6, "43 km/h", "#15135c"]];
+const SPEED: [string, number, string, string][] = [["Californian mite", 322, "0.8 km/h", "#ea580c"], ["Peregrine falcon", 216, "389 km/h in a dive", "#2360d8"], ["Tiger beetle", 120, "9 km/h", "#0b8f63"], ["Cheetah", 16, "104 km/h", "#9dbbf2"], ["Human sprinter", 6, "43 km/h", "#12263f"]];
 const Speed = () => (
   <ul className="space-y-5">
     {SPEED.map(([n, v, abs, c]) => (
@@ -64,8 +64,8 @@ const Sleep = () => (
       return (
         <div key={n} className="text-center" data-tip={`${h} hours|${n} asleep in a day`}>
           <svg viewBox="-50 -50 100 100" className="w-full max-w-[120px] h-auto mx-auto" aria-hidden>
-            <circle r="48" fill="#2d2a86" /><path d={`M0 0V-48A48 48 0 ${h > 12 ? 1 : 0} 1 ${r2(Math.cos(a) * 48)} ${r2(Math.sin(a) * 48)}Z`} fill="#ffe9a8" />
-            {[[-16, -20, 6], [18, 10, 9], [-8, 24, 5], [22, -22, 4]].map(([x, y, r]) => <circle key={x} cx={x} cy={y} r={r} fill="#15135c" opacity="0.13" />)}
+            <circle r="48" fill="#12263f" /><path d={`M0 0V-48A48 48 0 ${h > 12 ? 1 : 0} 1 ${r2(Math.cos(a) * 48)} ${r2(Math.sin(a) * 48)}Z`} fill="#f8b48a" />
+            {[[-16, -20, 6], [18, 10, 9], [-8, 24, 5], [22, -22, 4]].map(([x, y, r]) => <circle key={x} cx={x} cy={y} r={r} fill="#12263f" opacity="0.13" />)}
           </svg>
           <p className="font-playfair text-[26px] sm:text-[34px] leading-none mt-2">{h} h</p><Name className="mt-1 !text-[13px] sm:!text-[15px]">{n}</Name>
         </div>
@@ -75,7 +75,7 @@ const Sleep = () => (
 );
 
 // 4. One bead is ten days.
-const WAIT: [string, number, string][] = [["Virginia opossum", 13, "#e8263c"], ["House mouse", 20, "#ff7a2f"], ["Domestic dog", 63, "#1438c8"], ["Human", 280, "#6a2be0"], ["Giraffe", 455, "#0c7a5b"], ["Black rhino", 480, "#3a0f3f"], ["African elephant", 660, "#a51c30"]];
+const WAIT: [string, number, string][] = [["Virginia opossum", 13, "#ea580c"], ["House mouse", 20, "#f8b48a"], ["Domestic dog", 63, "#2360d8"], ["Human", 280, "#9dbbf2"], ["Giraffe", 455, "#0b8f63"], ["Black rhino", 480, "#12263f"], ["African elephant", 660, "#a63c05"]];
 const Waiting = () => (
   <ul className="space-y-3.5">
     {WAIT.map(([n, d, c]) => (
@@ -90,19 +90,19 @@ const Waiting = () => (
 );
 
 // 5. All the leaps start from one spot. Height and reach follow body lengths.
-const JUMP: [string, number, string][] = [["Flea", 150, "#e8263c"], ["Froghopper", 100, "#6a2be0"], ["Grasshopper", 20, "#0c7a5b"], ["Bush baby", 10, "#1438c8"], ["Kangaroo", 7, "#d9480f"], ["Human", 5, "#0b2350"]];
+const JUMP: [string, number, string][] = [["Flea", 150, "#ea580c"], ["Froghopper", 100, "#2360d8"], ["Grasshopper", 20, "#0b8f63"], ["Bush baby", 10, "#9dbbf2"], ["Kangaroo", 7, "#f8b48a"], ["Human", 5, "#12263f"]];
 const Jumping = () => (
   <>
     <svg viewBox="0 0 600 300" className="w-full h-auto" role="img" aria-label={JUMP.map((j) => `${j[0]} ${j[1]} body lengths`).join(", ")}>
       {JUMP.map(([n, v, c]) => { const w = (v / 150) * 580; return <path key={n} d={`M8 290Q${r2(8 + w / 2)} ${r2(290 - w * 0.96)} ${r2(8 + w)} 290`} fill={c} fillOpacity="0.16" stroke={c} strokeWidth="4" data-tip={`${v} body lengths|${n}`} />; })}
-      <path d="M0 292H600" stroke="#0b2350" strokeWidth="3" />
+      <path d="M0 292H600" stroke="#12263f" strokeWidth="3" />
     </svg>
-    <div className="grid grid-cols-3 gap-x-4 gap-y-4 mt-5">{[...JUMP, ["Elephant", 0, "#4b5d7a"] as [string, number, string]].map(([n, v, c]) => <div key={n}><Mid c={c} className="!text-[32px] !leading-[32px]">{v ? `${v}×` : "None"}</Mid><Name>{n}</Name></div>)}</div>
+    <div className="grid grid-cols-3 gap-x-4 gap-y-4 mt-5">{[...JUMP, ["Elephant", 0, "#2360d8"] as [string, number, string]].map(([n, v, c]) => <div key={n}><Mid c={c} className="!text-[32px] !leading-[32px]">{v ? `${v}×` : "None"}</Mid><Name>{n}</Name></div>)}</div>
   </>
 );
 
 // 6. A coil wound to scale: length along it is years lived.
-const LIFE: [string, string, number, string][] = [["Mayfly", "1 day", 1 / 365, "#ffffff"], ["Housefly", "28 days", 28 / 365, "#ffe39a"], ["Mouse", "2.5 years", 2.5, "#ff9eb1"], ["Dog", "13 years", 13, "#8adcf0"], ["Human", "73 years", 73, "#ffb238"], ["Galapagos tortoise", "150 years", 150, "#d6f36a"], ["Bowhead whale", "200 years", 200, "#3da5ff"], ["Greenland shark", "400 years", 400, "#ff7a5c"], ["Ocean quahog", "507 years", 507, "#ffd23f"]];
+const LIFE: [string, string, number, string][] = [["Mayfly", "1 day", 1 / 365, "#ffffff"], ["Housefly", "28 days", 28 / 365, "#ea580c"], ["Mouse", "2.5 years", 2.5, "#f8b48a"], ["Dog", "13 years", 13, "#2360d8"], ["Human", "73 years", 73, "#a63c05"], ["Galapagos tortoise", "150 years", 150, "#0b8f63"], ["Bowhead whale", "200 years", 200, "#9dbbf2"], ["Greenland shark", "400 years", 400, "#153f96"], ["Ocean quahog", "507 years", 507, "#8fd0b7"]];
 function Lifespan() {
   const pts: [number, number, number][] = [];
   let len = 0;
@@ -120,7 +120,7 @@ function Lifespan() {
 }
 
 // 7. Rings spread with the decibel level. Water and air are kept apart because their scales differ.
-const LOUD: [string, string, [string, number, string][]][] = [["In water", "#8adcf0", [["Sperm whale", 230, "clicks"], ["Snapping shrimp", 218, "a thumb long"], ["Blue whale", 188, "call"]]], ["In air", "#ff8fc0", [["Howler monkey", 140, "call"], ["Kakapo", 132, "boom"], ["Human", 90, "shout"]]]];
+const LOUD: [string, string, [string, number, string][]][] = [["In water", "#2360d8", [["Sperm whale", 230, "clicks"], ["Snapping shrimp", 218, "a thumb long"], ["Blue whale", 188, "call"]]], ["In air", "#ea580c", [["Howler monkey", 140, "call"], ["Kakapo", 132, "boom"], ["Human", 90, "shout"]]]];
 const Loudness = () => (
   <div className="space-y-7">
     {LOUD.map(([where, c, list]) => (
@@ -129,7 +129,7 @@ const Loudness = () => (
         <div className="grid grid-cols-3 gap-4 mt-2">
           {list.map(([n, db, s]) => { const k = Math.round((db - 60) / 18); return (
             <div key={n} className="text-center" data-tip={`${db} decibels|${n}, ${s}`}>
-              <svg viewBox="-60 -60 120 120" className="w-full max-w-[170px] mx-auto h-auto" aria-hidden>{Array.from({ length: k }, (_, i) => <circle key={i} r={6 + (i + 1) * 5.500} fill="none" stroke={c} strokeWidth="2.600" opacity={r2(1 - i / (k + 2))} />)}<circle r="6" fill="#ffb238" /></svg>
+              <svg viewBox="-60 -60 120 120" className="w-full max-w-[170px] mx-auto h-auto" aria-hidden>{Array.from({ length: k }, (_, i) => <circle key={i} r={6 + (i + 1) * 5.500} fill="none" stroke={c} strokeWidth="2.600" opacity={r2(1 - i / (k + 2))} />)}<circle r="6" fill="#ea580c" /></svg>
               <p className="font-playfair text-[30px] leading-none">{db}</p><Name>{n}</Name><Small>{s}</Small>
             </div>
           ); })}
@@ -140,17 +140,17 @@ const Loudness = () => (
 );
 
 // 8. Eyeballs at one true scale.
-const EYES: [string, number, string, string][] = [["Colossal squid", 27, "#e8263c", "27 cm"], ["Blue whale", 15, "#1438c8", "15 cm"], ["Ostrich", 5, "#7a3208", "5 cm"], ["Human", 2.4, "#0c7a5b", "2.4 cm"], ["Tarsier", 1.6, "#ff7a2f", "1.6 cm"]];
+const EYES: [string, number, string, string][] = [["Colossal squid", 27, "#ea580c", "27 cm"], ["Blue whale", 15, "#2360d8", "15 cm"], ["Ostrich", 5, "#f8b48a", "5 cm"], ["Human", 2.4, "#0b8f63", "2.4 cm"], ["Tarsier", 1.6, "#a63c05", "1.6 cm"]];
 function Eyes() {
   const X = [140, 360, 478, 552, 606];
   return (
     <svg viewBox="0 0 640 340" className="w-full h-auto" role="img" aria-label={EYES.map((e) => `${e[0]} ${e[3]}`).join(", ")}>
       {EYES.map(([n, d, c, s], i) => { const r = d * 5, cx = X[i], cy = 278 - r; return (
         <g key={n} data-tip={`${s}|Eye of a ${n.toLowerCase()}`}>
-          <circle cx={cx} cy={cy} r={r} fill="#fff" stroke="#0d2f45" strokeWidth={Math.max(1, r * 0.025)} /><circle cx={cx} cy={cy} r={r * 0.62} fill={c} />
-          {r > 20 && Array.from({ length: 36 }, (_, k) => <path key={k} d={`M0 ${-r * 0.34}V${-r * 0.6}`} transform={`translate(${cx} ${cy}) rotate(${k * 10})`} stroke="#fff" strokeOpacity="0.35" strokeWidth={r * 0.02} />)}
-          <circle cx={cx} cy={cy} r={r * 0.32} fill="#0b0d2e" /><circle cx={cx - r * 0.16} cy={cy - r * 0.2} r={r * 0.11} fill="#fff" />
-          <text x={cx} y={302} textAnchor="middle" fontSize={i < 2 ? 17 : 13} fontWeight={600} fill="#0d2f45" className="hidden sm:block">{n}</text><text x={cx} y={324} textAnchor="middle" fontSize="16" fill="#0d2f45" className="hidden sm:block">{s}</text>
+          <circle cx={cx} cy={cy} r={r} fill="#ffffff" stroke="#12263f" strokeWidth={Math.max(1, r * 0.025)} /><circle cx={cx} cy={cy} r={r * 0.62} fill={c} />
+          {r > 20 && Array.from({ length: 36 }, (_, k) => <path key={k} d={`M0 ${-r * 0.34}V${-r * 0.6}`} transform={`translate(${cx} ${cy}) rotate(${k * 10})`} stroke="#ffffff" strokeOpacity="0.35" strokeWidth={r * 0.02} />)}
+          <circle cx={cx} cy={cy} r={r * 0.32} fill="#12263f" /><circle cx={cx - r * 0.16} cy={cy - r * 0.2} r={r * 0.11} fill="#ffffff" />
+          <text x={cx} y={302} textAnchor="middle" fontSize={i < 2 ? 17 : 13} fontWeight={600} fill="#12263f" className="hidden sm:block">{n}</text><text x={cx} y={324} textAnchor="middle" fontSize="16" fill="#12263f" className="hidden sm:block">{s}</text>
         </g>
       ); })}
     </svg>
@@ -158,7 +158,7 @@ function Eyes() {
 }
 
 // 9. Each full ring is one trip around the Earth.
-const TRIPS: [string, number, string][] = [["Arctic tern", 90000, "#ffd23f"], ["Sooty shearwater", 64000, "#5ee0a0"], ["Leatherback turtle", 16000, "#8adcf0"], ["Humpback whale", 16000, "#ff9eb1"], ["Caribou", 5000, "#ffffff"], ["Monarch butterfly", 4000, "#ff7a5c"]];
+const TRIPS: [string, number, string][] = [["Arctic tern", 90000, "#ea580c"], ["Sooty shearwater", 64000, "#0b8f63"], ["Leatherback turtle", 16000, "#2360d8"], ["Humpback whale", 16000, "#f8b48a"], ["Caribou", 5000, "#ffffff"], ["Monarch butterfly", 4000, "#a63c05"]];
 const Migration = () => (
   <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-8">
     {TRIPS.map(([n, km, c]) => {
@@ -166,7 +166,7 @@ const Migration = () => (
       return (
         <div key={n} className="text-center" data-tip={`${fmt(km)} km|${n}, in a year|${fmt(laps, 1)} times around the Earth`}>
           <svg viewBox="-70 -70 140 140" className="w-full max-w-[190px] mx-auto h-auto" aria-hidden>
-            <circle r="27" fill="#1f6bff" /><path d="M-17-13q9-9 19-6t12 6-9 10-3 10-13-3-6-17Z" fill="#5ee0a0" />
+            <circle r="27" fill="#2360d8" /><path d="M-17-13q9-9 19-6t12 6-9 10-3 10-13-3-6-17Z" fill="#0b8f63" />
             {Array.from({ length: Math.ceil(laps) }, (_, k) => { const p = Math.min(1, laps - k), r = 38 + k * 12, L = 2 * Math.PI * r; return <circle key={k} r={r} fill="none" stroke={c} strokeWidth="6" strokeLinecap="round" strokeDasharray={p === 1 ? undefined : `${r2(L * p)} ${r2(L)}`} transform="rotate(-90)" />; })}
           </svg>
           <p className="font-playfair text-[28px] sm:text-[34px] leading-none mt-1">{fmt(km)}</p><Name>{n}</Name>
@@ -176,12 +176,12 @@ const Migration = () => (
   </div>
 );
 
-const BLOOD: [string, string, string, string][] = [["Red", "Iron", "Most animals with a backbone", "#c01a31"], ["Blue", "Copper", "Horseshoe crab and octopus", "#1f6bff"], ["Green", "Biliverdin", "Some New Guinea skinks", "#3f9b3a"], ["Violet", "Hemerythrin", "Peanut worms", "#8a4fd0"], ["Clear", "No pigment", "Antarctic icefish", "#fffdf4"]];
+const BLOOD: [string, string, string, string][] = [["Red", "Iron", "Most animals with a backbone", "#ea580c"], ["Blue", "Copper", "Horseshoe crab and octopus", "#2360d8"], ["Green", "Biliverdin", "Some New Guinea skinks", "#0b8f63"], ["Violet", "Hemerythrin", "Peanut worms", "#9dbbf2"], ["Clear", "No pigment", "Antarctic icefish", "#c9d3df"]];
 const Blood = () => (
   <div className="grid grid-cols-2 sm:grid-cols-5 gap-x-5 gap-y-8">
     {BLOOD.map(([n, p, who, c]) => (
       <div key={n} className="text-center" data-tip={`${n}|${p}|${who}`}>
-        <svg viewBox="0 0 20 24" className="w-full max-w-[120px] mx-auto h-auto" aria-hidden><path d={DROP} fill={c} stroke={n === "Clear" ? "#3a2406" : "none"} strokeWidth="0.300" /><path d="M5.200 15.500a5 5 0 0 0 3 4.600" fill="none" stroke="#fff" strokeOpacity={n === "Clear" ? 0 : 0.6} strokeWidth="1.100" strokeLinecap="round" /></svg>
+        <svg viewBox="0 0 20 24" className="w-full max-w-[120px] mx-auto h-auto" aria-hidden><path d={DROP} fill={c} stroke={n === "Clear" ? "#12263f" : "none"} strokeWidth="0.300" /><path d="M5.200 15.500a5 5 0 0 0 3 4.600" fill="none" stroke="#ffffff" strokeOpacity={n === "Clear" ? 0 : 0.6} strokeWidth="1.100" strokeLinecap="round" /></svg>
         <Mid className="mt-3">{n}</Mid><Name>{p}</Name><Small>{who}</Small>
       </div>
     ))}

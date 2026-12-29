@@ -1,11 +1,11 @@
 // Shared chart tokens. Categorical order validated for colour-blind separation
 // (green, blue, orange, purple). Never cycle: a fifth series folds into "Other".
-export const SERIES = ["#2e7d32", "#1565c0", "#c56a1a", "#8e5a9e"] as const;
-export const ACCENT = "#1565c0";
-export const MUTED_MARK = "#b8c4cc";
-export const GRID = "#e6ebef";
-export const AXIS_TEXT = "#546e7a";
-export const INK = "#0d2b52";
+export const SERIES = ["#0b8f63", "#2360d8", "#ea580c", "#9dbbf2"] as const;
+export const ACCENT = "#2360d8";
+export const MUTED_MARK = "#c9d3df";
+export const GRID = "#c9d3df";
+export const AXIS_TEXT = "#2360d8";
+export const INK = "#12263f";
 
 export function fmt(n: number, digits = 0): string {
   return n.toLocaleString("en-IN", { maximumFractionDigits: digits, minimumFractionDigits: digits });

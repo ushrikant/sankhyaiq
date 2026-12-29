@@ -8,7 +8,7 @@ const find = (n: string) => data.find((m) => m.m === n) as M;
 const PER_PERSON = new Set(["GDP per person", "CO2 per person", "Electricity per person"]);
 const SHORT: Record<string, string> = { "GDP (PPP)": "Size of economy", "Electricity generated": "Electricity made", "GDP per person": "Income per person", "Electricity per person": "Power per person" };
 const nm = (m: M) => SHORT[m.m] ?? m.m;
-const HOT = ["#e8263c", "#ff7a2f", "#1438c8", "#6a2be0", "#0c7a5b", "#d6249f", "#e8263c", "#ff7a2f", "#1438c8"];
+const HOT = ["#ea580c", "#f8b48a", "#2360d8", "#9dbbf2", "#0b8f63", "#a63c05", "#ea580c", "#f8b48a", "#2360d8"];
 const val = (m: M) => `${fmt(m.value, m.value < 100 ? 1 : 0)} ${m.unit.replace("Million", "million").replace("Trillion", "trillion").replace("Tonnes", "tonnes").replace("Int. $", "intl. $").replace("int. $", "intl. $")}`;
 const SRC = "Our World in Data, CO2 and energy datasets.";
 
@@ -18,9 +18,9 @@ const high = (rank: number, of: number) => (of - rank) / (of - 1);
 function KiteShape({ c, ghost }: { c: string; ghost?: boolean }) {
   return (
     <svg viewBox="0 0 48 66" className="w-10 sm:w-12 h-auto block overflow-visible" aria-hidden>
-      <path d="M24 1 46 24 24 47 2 24Z" fill={ghost ? "#ffffff66" : c} stroke={ghost ? "#0b2350" : "none"} strokeDasharray="4 3" strokeWidth={ghost ? 1.4 : 0} />
-      {!ghost && <path d="M24 1 46 24 24 24Z" fill="#fff" fillOpacity={0.32} />}
-      {!ghost && <path d="M24 1V47M2 24Q24 14 46 24" fill="none" stroke="#fff" strokeOpacity={0.8} strokeWidth={1.4} />}
+      <path d="M24 1 46 24 24 47 2 24Z" fill={ghost ? "#ffffff66" : c} stroke={ghost ? "#12263f" : "none"} strokeDasharray="4 3" strokeWidth={ghost ? 1.4 : 0} />
+      {!ghost && <path d="M24 1 46 24 24 24Z" fill="#ffffff" fillOpacity={0.32} />}
+      {!ghost && <path d="M24 1V47M2 24Q24 14 46 24" fill="none" stroke="#ffffff" strokeOpacity={0.8} strokeWidth={1.4} />}
       {!ghost && <path d="m17 60 7-13 7 13Z" fill={c} />}
     </svg>
   );
@@ -28,21 +28,21 @@ function KiteShape({ c, ghost }: { c: string; ghost?: boolean }) {
 
 function Kite({ m, i }: { m: M; i: number }) {
   const pp = PER_PERSON.has(m.m);
-  const c = pp ? "#0b2350" : HOT[i % HOT.length];
+  const c = pp ? "#12263f" : HOT[i % HOT.length];
   const y = 74 - high(m.rank, m.of) * 72;
   const y0 = 74 - high(m.rank0, m.of) * 72;
   return (
     <div data-tip={`${ordinal(m.rank)} of ${m.of}|${m.m}, ${m.year}|${val(m)}|${ordinal(m.rank0)} in ${m.year0}`}>
       <div className="relative h-[210px] sm:h-[250px] lg:h-[430px]">
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="absolute inset-0 w-full h-full" aria-hidden>
-          <path d={`M50 100Q ${i % 2 ? 72 : 30} ${(100 + y) / 2 + 8} 50 ${y + 8}`} fill="none" stroke="#0b2350" strokeOpacity={0.5} strokeWidth={1.2} vectorEffect="non-scaling-stroke" />
+          <path d={`M50 100Q ${i % 2 ? 72 : 30} ${(100 + y) / 2 + 8} 50 ${y + 8}`} fill="none" stroke="#12263f" strokeOpacity={0.5} strokeWidth={1.2} vectorEffect="non-scaling-stroke" />
         </svg>
         {Math.abs(y0 - y) > 2.4 && (
           <div className="absolute left-1/2 -translate-x-1/2" style={{ top: `${y0}%` }}><KiteShape c={c} ghost /></div>
         )}
         <div className="absolute left-1/2 -translate-x-1/2" style={{ top: `${y}%` }}><KiteShape c={c} /></div>
       </div>
-      <div className="text-center pt-2 border-t-2 border-[#0b2350]">
+      <div className="text-center pt-2 border-t-2 border-[#12263f]">
         <p className="font-playfair text-[30px] leading-[30px]">{ordinal(m.rank)}</p>
         <Small className="mt-1 px-0.5">{nm(m)}</Small>
       </div>
@@ -67,7 +67,7 @@ export default function WorldRankings() {
         source={SRC}
         note="Ranks count every country or territory with a reported figure for that year."
       >
-        <Keys className="mb-6" items={[{ c: "#e8263c", t: "Bright kites: totals for the country" }, { c: "#0b2350", t: "Dark kites: per person" }]} />
+        <Keys className="mb-6" items={[{ c: "#ea580c", t: "Bright kites: totals for the country" }, { c: "#12263f", t: "Dark kites: per person" }]} />
         <div className="grid grid-cols-4 sm:grid-cols-6 lg:grid-cols-12 gap-x-2 gap-y-8">
           {order.map((m, i) => <Kite key={m.m} m={m} i={i} />)}
         </div>
@@ -92,7 +92,7 @@ export default function WorldRankings() {
                 <div className="flex gap-1 mt-1.5" aria-hidden>
                   {Array.from({ length: maxMove }, (_, i) => (
                     <svg key={i} viewBox="0 0 20 16" className="flex-1 min-w-0 h-5">
-                      {i < Math.abs(d) && <path d={d > 0 ? "M10 1 19 15H1Z" : "M10 15 1 1h18Z"} fill={d > 0 ? "#3b0a18" : "#ffffff"} />}
+                      {i < Math.abs(d) && <path d={d > 0 ? "M10 1 19 15H1Z" : "M10 15 1 1h18Z"} fill={d > 0 ? "#12263f" : "#ffffff"} />}
                     </svg>
                   ))}
                 </div>
@@ -100,7 +100,7 @@ export default function WorldRankings() {
             );
           })}
         </ul>
-        <Keys className="mt-6" items={[{ c: "#3b0a18", t: "Up" }, { c: "#ffffff", t: "Down" }]} />
+        <Keys className="mt-6" items={[{ c: "#12263f", t: "Up" }, { c: "#ffffff", t: "Down" }]} />
       </Panel>
 
       <Panel
@@ -118,7 +118,7 @@ export default function WorldRankings() {
                   const india = m.top[k] === "India";
                   return (
                     <div key={k} className="flex-1 min-w-0 h-full flex flex-col justify-end" data-tip={`${ordinal(k + 1)}|${m.top[k]}|${m.m}, ${m.year}`}>
-                      <div className="rounded-t-[4px] flex justify-center pt-1.5" style={{ height: `${[100, 72, 50][k]}%`, background: india ? "#ffd23f" : "#5b76e8", color: india ? "#15135c" : "#fff" }}>
+                      <div className="rounded-t-[4px] flex justify-center pt-1.5" style={{ height: `${[100, 72, 50][k]}%`, background: india ? "#f8b48a" : "#2360d8", color: india ? "#12263f" : "#ffffff" }}>
                         <span className="font-playfair text-[28px] leading-[28px]">{k + 1}</span>
                       </div>
                     </div>
@@ -126,7 +126,7 @@ export default function WorldRankings() {
                 })}
               </div>
               <Name className="mt-2.5">{nm(m)}</Name>
-              <Small c="#dbe3ff">{m.top.map((c) => (c === "United States" ? "US" : c)).join(", ")}</Small>
+              <Small c="#4c5a6e">{m.top.map((c) => (c === "United States" ? "US" : c)).join(", ")}</Small>
             </div>
           ))}
         </div>
@@ -147,12 +147,12 @@ export default function WorldRankings() {
             return (
               <div key={m.m} data-tip={`${x >= 10 ? fmt(x, 0) : fmt(x, 1)} times|${m.m}|${fmt(m.value0, m.value0 < 100 ? 1 : 0)} in ${m.year0}|${fmt(m.value, m.value < 100 ? 1 : 0)} in ${m.year}`}>
                 <svg viewBox="0 0 100 100" className="w-full max-w-[150px] h-auto" role="img" aria-label={`${m.m}: ${fmt(x, 1)} times the level ten years earlier`}>
-                  <circle cx="50" cy="50" r="48" fill="#0c3b2e" />
+                  <circle cx="50" cy="50" r="48" fill="#12263f" />
                   <circle cx="50" cy={98 - r} r={r} fill="#ffffff" />
                 </svg>
                 <Mid className="mt-2 !text-[34px] !leading-[34px]">{x >= 10 ? fmt(x, 0) : fmt(x, 1)}×</Mid>
                 <Name className="mt-1">{nm(m)}</Name>
-                <Small c="#33501d">{val(m)}</Small>
+                <Small c="#4c5a6e">{val(m)}</Small>
               </div>
             );
           })}

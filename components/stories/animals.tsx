@@ -20,8 +20,8 @@ export function TigerStripeChart({ className = "h-[330px] sm:h-[430px]" }: { cla
           <div key={y} data-tip={`${fmt(v)}|Wild tigers in India, ${y}`}>
             <div className={`${className} flex flex-col justify-end`}>
               <p className="font-playfair text-center text-[24px] sm:text-[40px] leading-none pb-2">{fmt(v)}</p>
-              <svg viewBox={`0 0 100 ${n * 12}`} preserveAspectRatio="none" className="w-full rounded-t-[8px]" style={{ height: `${(v / 3682) * 86}%`, background: "#ff7a2f" }} aria-hidden>
-                {Array.from({ length: n }, (_, k) => <path key={k} d={stripe(k, c * 11)} transform={`translate(0 ${k * 12})`} fill="#1d0a05" />)}
+              <svg viewBox={`0 0 100 ${n * 12}`} preserveAspectRatio="none" className="w-full rounded-t-[8px]" style={{ height: `${(v / 3682) * 86}%`, background: "#ea580c" }} aria-hidden>
+                {Array.from({ length: n }, (_, k) => <path key={k} d={stripe(k, c * 11)} transform={`translate(0 ${k * 12})`} fill="#12263f" />)}
               </svg>
             </div>
             <Name className="text-center mt-2">{y}</Name>
@@ -48,7 +48,7 @@ export function TigerStates() {
           <li key={n} className="grid grid-cols-[104px_minmax(0,1fr)] sm:grid-cols-[190px_minmax(0,1fr)] items-center gap-3" data-tip={`${v}|Tigers in ${n}`}>
             <Name className="text-right">{n}</Name>
             <span className="flex items-center gap-2.5">
-              <svg viewBox="0 0 100 20" preserveAspectRatio="none" className="h-8 sm:h-9 shrink-0" style={{ width: `${(v / 785) * 82}%` }} aria-hidden><path d="M0 3C22 0 46 9 100 10 52 13 24 20 0 17Z" fill={i < 4 ? "#ff8a3d" : "#d6f36a"} /></svg>
+              <svg viewBox="0 0 100 20" preserveAspectRatio="none" className="h-8 sm:h-9 shrink-0" style={{ width: `${(v / 785) * 82}%` }} aria-hidden><path d="M0 3C22 0 46 9 100 10 52 13 24 20 0 17Z" fill={i < 4 ? "#ea580c" : "#0b8f63"} /></svg>
               <span className="font-playfair text-[24px] leading-none">{v}</span>
             </span>
           </li>
@@ -68,11 +68,11 @@ export function LionManes() {
           return (
             <div key={y} className="text-center" data-tip={`${v}|Asiatic lions, ${y}`}>
               <svg viewBox="-60 -60 120 120" className="w-full h-auto" aria-hidden>
-                {Array.from({ length: n }, (_, k) => <path key={k} d="M-3.200 -24C-4 -38 -1 -52 0 -57 1 -52 4 -38 3.200 -24Z" transform={`rotate(${r2((k / n) * 360)}) scale(1 ${k % 2 ? 0.86 : 1})`} fill={k % 2 ? "#3b0a18" : "#a51c30"} />)}
-                <circle cx="-19" cy="-19" r="7" fill="#ffc46b" /><circle cx="19" cy="-19" r="7" fill="#ffc46b" />
-                <circle r="26" fill="#ffc46b" />
-                <circle cx="-9" cy="-5" r="2.600" fill="#3b0a18" /><circle cx="9" cy="-5" r="2.600" fill="#3b0a18" />
-                <path d="M-5 5h10l-5 6ZM0 11v4M0 15q-5 5-9 1M0 15q5 5 9 1" fill="#3b0a18" stroke="#3b0a18" strokeWidth="1.600" strokeLinejoin="round" fillRule="evenodd" fillOpacity={1} strokeLinecap="round" />
+                {Array.from({ length: n }, (_, k) => <path key={k} d="M-3.200 -24C-4 -38 -1 -52 0 -57 1 -52 4 -38 3.200 -24Z" transform={`rotate(${r2((k / n) * 360)}) scale(1 ${k % 2 ? 0.86 : 1})`} fill={k % 2 ? "#12263f" : "#ea580c"} />)}
+                <circle cx="-19" cy="-19" r="7" fill="#f8b48a" /><circle cx="19" cy="-19" r="7" fill="#f8b48a" />
+                <circle r="26" fill="#f8b48a" />
+                <circle cx="-9" cy="-5" r="2.600" fill="#12263f" /><circle cx="9" cy="-5" r="2.600" fill="#12263f" />
+                <path d="M-5 5h10l-5 6ZM0 11v4M0 15q-5 5-9 1M0 15q5 5 9 1" fill="#12263f" stroke="#12263f" strokeWidth="1.600" strokeLinejoin="round" fillRule="evenodd" fillOpacity={1} strokeLinecap="round" />
               </svg>
               <Mid>{v}</Mid><Name>{y}</Name>
             </div>
@@ -101,7 +101,7 @@ export function LeopardSpots() {
         {LEO.map(([n, v]) => (
           <div key={n} data-tip={`${fmt(v)}|Leopards in ${n}`}>
             <div className="flex items-baseline gap-3"><Mid>{fmt(v)}</Mid><Name>{n}</Name></div>
-            <div className="flex flex-wrap gap-1 mt-2">{Array.from({ length: Math.round(v / 50) }, (_, k) => <svg key={k} viewBox="0 0 20 20" className="w-5 h-5 sm:w-[25px] sm:h-[25px]" style={{ transform: `rotate(${Math.round(rnd(k) * 360)}deg)` }} aria-hidden><path d={spot} fill={k % 3 ? "#1a0f05" : "#7a3208"} /></svg>)}</div>
+            <div className="flex flex-wrap gap-1 mt-2">{Array.from({ length: Math.round(v / 50) }, (_, k) => <svg key={k} viewBox="0 0 20 20" className="w-5 h-5 sm:w-[25px] sm:h-[25px]" style={{ transform: `rotate(${Math.round(rnd(k) * 360)}deg)` }} aria-hidden><path d={spot} fill={k % 3 ? "#12263f" : "#ea580c"} /></svg>)}</div>
           </div>
         ))}
       </div>
@@ -115,7 +115,7 @@ export function SnowLeopards() {
       <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-8">
         {SNOW.map(([n, v], i) => (
           <div key={n} className="text-center" data-tip={`${v}|Snow leopards in ${n}`}>
-            <Sunflower n={v} c={["#ffffff", "#8adcf0", "#ffd23f", "#ff9eb1", "#5ee0a0", "#ffb238"][i]} size={Math.sqrt(v) * 11.6} label={`${n}: ${v}`} />
+            <Sunflower n={v} c={["#12263f", "#2360d8", "#ea580c", "#f8b48a", "#0b8f63", "#a63c05"][i]} size={Math.sqrt(v) * 11.6} label={`${n}: ${v}`} />
             <Mid className="mt-3">{v}</Mid><Name>{n}</Name>
           </div>
         ))}
@@ -131,12 +131,12 @@ export function SleepSky() {
   return (
     <StoryPanel theme={T.space} title="Small animals sleep long. Big ones barely rest" deck="Each star is one of 83 mammals. Higher means more hours asleep in a day. Further right means heavier." source="Savage and West (2007), PNAS, via the msleep dataset." note="Body weight is on a log scale, so each step right is ten times heavier.">
       <Plot className="h-[420px] sm:h-[540px] mb-12" label="Hours of sleep against body weight for 83 mammals">
-        {[5, 10, 15, 20].map((h) => <At key={h} x={0} y={y(h)} className="w-full border-t border-white/15 font-plex text-[13px] text-[#c3c8ec]"><span className="absolute -top-[20px] right-0">{h} hours</span></At>)}
+        {[5, 10, 15, 20].map((h) => <At key={h} x={0} y={y(h)} className="w-full border-t border-white/15 font-plex text-[13px] text-[#4c5a6e]"><span className="absolute -top-[20px] right-0">{h} hours</span></At>)}
         {S.map(([n, h, kg], i) => {
           const L = LAB[n], big = !!L;
           return (
             <At key={n} x={x(kg)} y={y(h)} className="-translate-x-1/2 -translate-y-1/2 w-6 h-6 grid place-items-center" tip={`${fmt(h, 1)} hours|${n}|${kg < 1 ? `${fmt(kg * 1000, 0)} g` : `${fmt(kg, kg < 10 ? 1 : 0)} kg`}`}>
-              <svg viewBox="0 0 24 24" className={big ? "w-7 h-7" : "w-[15px] h-[15px]"} aria-hidden><path d="M12 0 14.500 9.500 24 12 14.500 14.500 12 24 9.500 14.500 0 12 9.500 9.500Z" fill={big ? "#ffd23f" : ["#8adcf0", "#ffffff", "#ff9eb1", "#5ee0a0"][i % 4]} /></svg>
+              <svg viewBox="0 0 24 24" className={big ? "w-7 h-7" : "w-[15px] h-[15px]"} aria-hidden><path d="M12 0 14.500 9.500 24 12 14.500 14.500 12 24 9.500 14.500 0 12 9.500 9.500Z" fill={big ? "#ea580c" : ["#2360d8", "#12263f", "#f8b48a", "#0b8f63"][i % 4]} /></svg>
               {L && <span className={`absolute left-1/2 -translate-x-1/2 font-plex text-[13px] font-semibold whitespace-nowrap pointer-events-none ${["Dog", "Laboratory rat", "Domestic cat", "Cow", "Horse", "Asian elephant"].includes(n) ? "hidden sm:block" : ""}`} style={{ top: L[1] < 0 ? -16 : 28, marginLeft: L[0] }}>{n}</span>}
             </At>
           );
@@ -154,8 +154,8 @@ export function SleepClocks() {
         {NIGHT.map(([n, h]) => (
           <li key={n} className="grid grid-cols-[104px_minmax(0,1fr)] sm:grid-cols-[150px_minmax(0,1fr)] gap-3 items-center" data-tip={`${fmt(h, 1)} hours asleep|${n}|${fmt(24 - h, 1)} hours awake`}>
             <Name className="text-right">{n}</Name>
-            <span className="flex h-10 rounded-full overflow-hidden bg-[#ffd23f]">
-              <span className="bg-[#2a1260] flex items-center justify-end pr-1.5 rounded-full" style={{ width: `${(h / 24) * 100}%` }}><svg viewBox="0 0 20 20" className={`w-6 h-6 ${h < 6 ? "hidden" : ""}`} aria-hidden><path d="M14 2a8.500 8.500 0 1 0 4 11.500A7 7 0 0 1 14 2Z" fill="#ffe9a8" /></svg></span>
+            <span className="flex h-10 rounded-full overflow-hidden bg-[#ea580c]">
+              <span className="bg-[#12263f] flex items-center justify-end pr-1.5 rounded-full" style={{ width: `${(h / 24) * 100}%` }}><svg viewBox="0 0 20 20" className={`w-6 h-6 ${h < 6 ? "hidden" : ""}`} aria-hidden><path d="M14 2a8.500 8.500 0 1 0 4 11.500A7 7 0 0 1 14 2Z" fill="#f8b48a" /></svg></span>
               <span className="self-center pl-2.5 font-playfair text-[22px] leading-none whitespace-nowrap">{fmt(h, 1)} h</span>
             </span>
           </li>
@@ -165,7 +165,7 @@ export function SleepClocks() {
   );
 }
 
-const DOL: [string, number, string][] = [["Uttar Pradesh", 2397, "#8adcf0"], ["Bihar", 2220, "#3da5ff"], ["West Bengal", 815, "#5ee0a0"], ["Assam", 635, "#ffd23f"], ["Jharkhand", 162, "#ff9eb1"], ["Rajasthan and MP", 95, "#ff7a5c"], ["Punjab (Indus dolphin)", 3, "#ffffff"]];
+const DOL: [string, number, string][] = [["Uttar Pradesh", 2397, "#2360d8"], ["Bihar", 2220, "#9dbbf2"], ["West Bengal", 815, "#0b8f63"], ["Assam", 635, "#ea580c"], ["Jharkhand", 162, "#f8b48a"], ["Rajasthan and MP", 95, "#a63c05"], ["Punjab (Indus dolphin)", 3, "#ffffff"]];
 export function DolphinRiver() {
   const total = DOL.reduce((a, d) => a + d[1], 0);
   const wave = (y: number, k: number) => Array.from({ length: 41 }, (_, i) => [i * 2.5, y + Math.sin(i / 5.2 + k * 0.1) * 3.4 + Math.sin(i / 2.7) * 1.1] as [number, number]);
@@ -182,11 +182,11 @@ export function DolphinRiver() {
         })}
       >
         {bands.slice(0, 4).map((b) => (
-          <At key={b.n} x={7} y={b.a + b.h / 2 + 2.5} className="-translate-y-1/2 flex items-center gap-4 text-[#06283a] pointer-events-none whitespace-nowrap">
+          <At key={b.n} x={7} y={b.a + b.h / 2 + 2.5} className="-translate-y-1/2 flex items-center gap-4 text-[#e8edf3] pointer-events-none whitespace-nowrap">
             <span className={`font-playfair leading-none ${b.v > 1000 ? "text-[34px] sm:text-[52px]" : "text-[24px] sm:text-[34px]"}`}>{fmt(b.v)}</span><Name>{b.n}</Name>
           </At>
         ))}
-        {bands.slice(0, 2).map((b, i) => <At key={`d${b.n}`} x={72 + i * 6} y={b.a + b.h / 2 + 1} className="-translate-y-1/2 w-[90px] sm:w-[150px] pointer-events-none"><svg viewBox="0 0 150 70" aria-hidden><path d="M4 40C14 30 34 24 54 20 60 8 72 4 80 3 78 10 78 15 80 19 104 22 120 32 132 44 140 44 146 50 148 58 140 54 134 54 130 56 132 62 130 66 126 68 124 60 118 54 110 50 88 56 62 54 44 48 36 58 28 62 20 62 24 56 26 50 28 45 18 44 8 44 2 44Z" fill="#063f55" /></svg></At>)}
+        {bands.slice(0, 2).map((b, i) => <At key={`d${b.n}`} x={72 + i * 6} y={b.a + b.h / 2 + 1} className="-translate-y-1/2 w-[90px] sm:w-[150px] pointer-events-none"><svg viewBox="0 0 150 70" aria-hidden><path d="M4 40C14 30 34 24 54 20 60 8 72 4 80 3 78 10 78 15 80 19 104 22 120 32 132 44 140 44 146 50 148 58 140 54 134 54 130 56 132 62 130 66 126 68 124 60 118 54 110 50 88 56 62 54 44 48 36 58 28 62 20 62 24 56 26 50 28 45 18 44 8 44 2 44Z" fill="#e8edf3" /></svg></At>)}
       </Plot>
       <div className="flex flex-wrap gap-x-10 gap-y-4 mt-7">{bands.slice(4).map((b) => <div key={b.n}><Mid c={b.c}>{b.v}</Mid><Small>{b.n}</Small></div>)}</div>
     </StoryPanel>

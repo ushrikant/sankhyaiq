@@ -34,10 +34,10 @@ const RE_DATA: YearData[] = [
 ];
 
 const CATEGORIES = [
-  { key: "smallHydro", label: "Small Hydro", color: "#38bdf8" },
-  { key: "biomass",    label: "Bio-power",   color: "#22c55e" },
-  { key: "wind",       label: "Wind",        color: "#06b6d4" },
-  { key: "solar",      label: "Solar",       color: "#fbbf24" },
+  { key: "smallHydro", label: "Small Hydro", color: "#2360d8" },
+  { key: "biomass",    label: "Bio-power",   color: "#0b8f63" },
+  { key: "wind",       label: "Wind",        color: "#9dbbf2" },
+  { key: "solar",      label: "Solar",       color: "#ea580c" },
 ] as const;
 
 type CatKey = (typeof CATEGORIES)[number]["key"];
@@ -243,9 +243,9 @@ export default function IndiaREChart() {
             return (
               <g key={gw}>
                 <line x1={PAD_L} y1={y} x2={PAD_L + CW} y2={y}
-                  stroke="#e2e8f0" strokeWidth="1" strokeDasharray={gw === 0 ? "0" : "4,3"} />
+                  stroke="#c9d3df" strokeWidth="1" strokeDasharray={gw === 0 ? "0" : "4,3"} />
                 <text x={PAD_L - 6} y={y + 4} textAnchor="end"
-                  className="font-plex" fontSize={10} fill="#94a3b8">{gw}</text>
+                  className="font-plex" fontSize={10} fill="#2360d8">{gw}</text>
               </g>
             );
           })}
@@ -254,7 +254,7 @@ export default function IndiaREChart() {
           <text
             x={12} y={PAD_T + CH / 2}
             textAnchor="middle"
-            fontSize={10} fill="#64748b"
+            fontSize={10} fill="#9dbbf2"
             transform={`rotate(-90, 12, ${PAD_T + CH / 2})`}
             fontFamily="'IBM Plex Sans', sans-serif"
           >
@@ -285,7 +285,7 @@ export default function IndiaREChart() {
                 {(d.year % 2 === 0 || i === N - 1) && (
                   <text
                     x={bx + BAR_W / 2} y={PAD_T + CH + 14}
-                    textAnchor="middle" fontSize={9} fill="#64748b"
+                    textAnchor="middle" fontSize={9} fill="#9dbbf2"
                     fontFamily="'IBM Plex Sans', sans-serif"
                   >
                     {d.label}
@@ -300,13 +300,13 @@ export default function IndiaREChart() {
             <g style={{ transition: `opacity ${ARC_FADE_MS}ms ease`, opacity: ghost.opacity }}>
               <path
                 d={ghost.path}
-                fill="none" stroke="#fbbf24" strokeWidth="1.5"
+                fill="none" stroke="#ea580c" strokeWidth="1.5"
                 strokeDasharray="5,4" opacity={0.7}
               />
               {ghost.label && (
                 <text
                   x={ghost.peakX} y={ghost.peakY - 6}
-                  textAnchor="middle" fontSize={9} fill="#d97706" fontWeight="600"
+                  textAnchor="middle" fontSize={9} fill="#f8b48a" fontWeight="600"
                   fontFamily="'IBM Plex Sans', sans-serif"
                 >
                   {ghost.label}
@@ -321,33 +321,33 @@ export default function IndiaREChart() {
             {smiling && (
               <circle
                 cx={sunPos.x} cy={sunPos.y} r={sunR + 10}
-                fill="#fef08a" opacity={0.35}
+                fill="#fde5d6" opacity={0.35}
               />
             )}
             {/* rays */}
             <path
               d={sunRays(sunPos.x, sunPos.y, sunR, smiling)}
-              stroke="#f59e0b" strokeWidth={smiling ? 2.2 : 1.8} strokeLinecap="round"
+              stroke="#a63c05" strokeWidth={smiling ? 2.2 : 1.8} strokeLinecap="round"
             />
             {/* body */}
-            <circle cx={sunPos.x} cy={sunPos.y} r={sunR} fill="#fbbf24" />
+            <circle cx={sunPos.x} cy={sunPos.y} r={sunR} fill="#ea580c" />
             {/* eyes */}
-            <circle cx={sunPos.x - sunR * 0.3} cy={sunPos.y - sunR * 0.2} r={sunR * 0.12} fill="#78350f" />
-            <circle cx={sunPos.x + sunR * 0.3} cy={sunPos.y - sunR * 0.2} r={sunR * 0.12} fill="#78350f" />
+            <circle cx={sunPos.x - sunR * 0.3} cy={sunPos.y - sunR * 0.2} r={sunR * 0.12} fill="#153f96" />
+            <circle cx={sunPos.x + sunR * 0.3} cy={sunPos.y - sunR * 0.2} r={sunR * 0.12} fill="#153f96" />
             {/* smile */}
             {smiling ? (
               <path
                 d={`M${sunPos.x - sunR * 0.38},${sunPos.y + sunR * 0.18}
                     Q${sunPos.x},${sunPos.y + sunR * 0.6}
                     ${sunPos.x + sunR * 0.38},${sunPos.y + sunR * 0.18}`}
-                fill="none" stroke="#78350f" strokeWidth={sunR * 0.1} strokeLinecap="round"
+                fill="none" stroke="#153f96" strokeWidth={sunR * 0.1} strokeLinecap="round"
               />
             ) : (
               <path
                 d={`M${sunPos.x - sunR * 0.3},${sunPos.y + sunR * 0.25}
                     Q${sunPos.x},${sunPos.y + sunR * 0.45}
                     ${sunPos.x + sunR * 0.3},${sunPos.y + sunR * 0.25}`}
-                fill="none" stroke="#78350f" strokeWidth={sunR * 0.09} strokeLinecap="round"
+                fill="none" stroke="#153f96" strokeWidth={sunR * 0.09} strokeLinecap="round"
               />
             )}
           </g>
@@ -356,15 +356,15 @@ export default function IndiaREChart() {
           {phase === "complete" && (
             <g>
               <rect x={PAD_L + 6} y={PAD_T + 4} width={160} height={48} rx={8}
-                fill="#fef9c3" stroke="#fde68a" strokeWidth={1} />
+                fill="#0b8f63" stroke="#8fd0b7" strokeWidth={1} />
               <text x={PAD_L + 86} y={PAD_T + 22}
-                textAnchor="middle" fontSize={11} fontWeight="700" fill="#92400e"
+                textAnchor="middle" fontSize={11} fontWeight="700" fill="#07583d"
                 fontFamily="'IBM Plex Sans', sans-serif"
               >
                 243.5 GW, Aug 2026
               </text>
               <text x={PAD_L + 86} y={PAD_T + 38}
-                textAnchor="middle" fontSize={10} fill="#b45309"
+                textAnchor="middle" fontSize={10} fill="#12263f"
                 fontFamily="'IBM Plex Sans', sans-serif"
               >
                 295.6 GW with large hydro
@@ -375,7 +375,7 @@ export default function IndiaREChart() {
           {/* ── Current year badge ── */}
           {phase === "animating" && (
             <text x={PAD_L + 6} y={PAD_T - 8}
-              fontSize={13} fontWeight="700" fill="#1d4ed8"
+              fontSize={13} fontWeight="700" fill="#2360d8"
               fontFamily="'Playfair Display', serif"
             >
               {RE_DATA[idx].label}: {totalGW(RE_DATA[idx]).toFixed(1)} GW
