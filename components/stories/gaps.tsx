@@ -26,12 +26,12 @@ export function PayGap() {
   const L = ["Lowest tenth", "Lowest quarter", "Middle", "Top quarter", "Top tenth"], S = ["earns less than", "earns less than", "earner gets", "starts at", "starts at"];
   return (
     <StoryPanel theme={T.coral} title="At the middle, a salaried woman earns Rs 10,000. A man earns Rs 16,500" deck="Monthly pay at five points of the scale. The gap narrows as pay rises." source={PLFS}>
-      <Keys className="mb-6" items={[{ c: "#2360d8", t: "Men" }, { c: "#ffffff", t: "Women" }]} />
+      <Keys className="mb-6" items={[{ c: "#2360d8", t: "Men" }, { c: "#ea580c", t: "Women" }]} />
       <ul className="space-y-6">
         {POINTS.map((p, i) => (
           <li key={p} data-tip={`${L[i]}|Men Rs ${fmt(m[i])}|Women Rs ${fmt(w[i])}|Women get ${fmt((w[i] / m[i]) * 100)}% of men's pay`}>
             <Name>{L[i]} <span className="font-normal">{S[i]}</span></Name>
-            {[[m[i], "#2360d8", "#12263f"], [w[i], "#ffffff", "#12263f"]].map(([v, c, t]) => <div key={c as string} className="flex items-center gap-3 mt-1.5"><span className="h-7 sm:h-9 rounded-r-full" style={{ width: `${r2(((v as number) / max) * 72)}%`, background: c as string }} /><span className="font-playfair text-[22px] sm:text-[28px] leading-none" style={{ color: t as string }}>{fmt(v as number)}</span></div>)}
+            {[[m[i], "#2360d8", "#12263f"], [w[i], "#ea580c", "#12263f"]].map(([v, c, t]) => <div key={c as string} className="flex items-center gap-3 mt-1.5"><span className="h-7 sm:h-9 rounded-r-full" style={{ width: `${r2(((v as number) / max) * 72)}%`, background: c as string }} /><span className="font-playfair text-[22px] sm:text-[28px] leading-none" style={{ color: t as string }}>{fmt(v as number)}</span></div>)}
           </li>
         ))}
       </ul>
@@ -42,7 +42,7 @@ export function FilerBlocks() {
   const C = ["#ea580c", "#f8b48a", "#a63c05", "#2360d8"];
   return (
     <StoryPanel theme={T.mint} title="Eight in ten people who file tax returns report under Rs 10 lakh a year" deck="Individual income tax returns filed in 2025-26, by yearly income. The width of each block is its share." source="Income Tax e-Filing Portal, as compiled by ITR Stats. 8.22 crore individual returns.">
-      <div className="flex h-[150px] sm:h-[200px] gap-1">{FILERS.map((f, i) => <div key={f.label} className="flex items-end p-2 sm:p-4 overflow-hidden" style={{ flex: `${f.share} 1 0`, background: C[i], color: i > 1 ? "#ffffff" : "#12263f" }} data-tip={`${fmt(f.share, 1)}%|${f.label}`}>{f.share > 10 && <span className="font-playfair text-[28px] sm:text-[52px] leading-none">{fmt(f.share, 1)}%</span>}</div>)}</div>
+      <div className="flex h-[150px] sm:h-[200px] gap-1">{FILERS.map((f, i) => <div key={f.label} className="flex items-end p-2 sm:p-4 overflow-hidden" style={{ flex: `${f.share} 1 0`, background: C[i], color: i !== 1 ? "#ffffff" : "#12263f" }} data-tip={`${fmt(f.share, 1)}%|${f.label}`}>{f.share > 10 && <span className="font-playfair text-[28px] sm:text-[52px] leading-none">{fmt(f.share, 1)}%</span>}</div>)}</div>
       <Keys className="mt-5" items={FILERS.map((f, i) => ({ c: C[i], t: `${f.label}, ${fmt(f.share, 1)}%` }))} />
     </StoryPanel>
   );
@@ -53,7 +53,7 @@ export const PayTable = () => <OpenTable caption="Monthly pay of regular wage an
 const CEA = "Central Electricity Authority, average rates of electricity supply as on 31 March 2026, compiled by WealthMetric.";
 const MAPS = "Map merged from Census 2011 district boundaries by DataMeet (CC BY). Edges are simplified.";
 export function PowerMap() {
-  const st = [1300, 1700, 2100, 2500], C = ["#f8b48a", "#ea580c", "#a63c05", "#2360d8", "#9dbbf2"];
+  const st = [1300, 1700, 2100, 2500], C = ["#fde5d6", "#f8b48a", "#f2853f", "#c2410c", "#7a2c04"];
   return (
     <StoryPanel theme={T.lagoon} title="The same 300 units cost Rs 1,169 in Delhi and Rs 3,839 in Maharashtra" deck="Monthly bill for a home that uses 300 units, before any subsidy." source={`${CEA} ${MAPS}`} note="Includes the fixed charge and electricity duty. Leaves out subsidies, free units and fuel surcharges. Urban rates where a state has separate ones. Maharashtra means the state company, outside Mumbai.">
       <Keys className="mb-6" items={["Under Rs 1,300", "Rs 1,300 to 1,700", "Rs 1,700 to 2,100", "Rs 2,100 to 2,500", "Over Rs 2,500"].map((t, i) => ({ c: C[i], t }))} />
@@ -88,8 +88,8 @@ export function CensusSteps() {
       <svg viewBox="0 60 920 200" className="hidden sm:block w-full h-auto" role="img" aria-label={Y.map(([y, p]) => `${y}: ${p} crore`).join(", ")}>
         <path d={`M${x(1951)} 190H${x(2011)}`} stroke="#12263f" strokeWidth="3" /><path d={`M${x(2011)} 190H${x(2027)}`} stroke="#ea580c" strokeWidth="3" strokeDasharray="4 8" />
         {Y.map(([y, p], i) => <g key={y} data-tip={`${fmt(p, 1)} crore|Census ${y}`}><circle cx={x(y)} cy={190 - R(p)} r={r2(R(p))} fill={["#2360d8", "#12263f"][i % 2]} /><text x={x(y)} y={190 - R(p) + 7} textAnchor="middle" fontSize="21" fill="#ffffff" style={{ fontFamily: "var(--font-playfair)" }}>{fmt(p, 1)}</text><text x={x(y)} y="218" textAnchor="middle" fontSize="16" fontWeight="600" fill="#12263f">{y}</text></g>)}
-        <g data-tip="142.3 crore|Projection for 2026"><circle cx={x(2027)} cy={135} r="54" fill="#ffffff" fillOpacity=".5" stroke="#ea580c" strokeWidth="3" strokeDasharray="7 7" /><text x={x(2027)} y={143} textAnchor="middle" fontSize="24" fill="#f8b48a" style={{ fontFamily: "var(--font-playfair)" }}>142.3?</text><text x={x(2027)} y="218" textAnchor="middle" fontSize="16" fontWeight="600" fill="#f8b48a">2027</text></g>
-        <text x={(x(2011) + x(2027)) / 2} y="248" textAnchor="middle" fontSize="16" fill="#f8b48a" fontWeight="600">16 years</text>
+        <g data-tip="142.3 crore|Projection for 2026"><circle cx={x(2027)} cy={135} r="54" fill="#ffffff" fillOpacity=".5" stroke="#ea580c" strokeWidth="3" strokeDasharray="7 7" /><text x={x(2027)} y={143} textAnchor="middle" fontSize="24" fill="#c2410c" style={{ fontFamily: "var(--font-playfair)" }}>142.3?</text><text x={x(2027)} y="218" textAnchor="middle" fontSize="16" fontWeight="600" fill="#c2410c">2027</text></g>
+        <text x={(x(2011) + x(2027)) / 2} y="248" textAnchor="middle" fontSize="16" fill="#c2410c" fontWeight="600">16 years</text>
       </svg>
       <ul className="sm:hidden space-y-2">{[...Y, [2027, 142.3] as [number, number]].map(([y, p]) => <li key={y} className="grid grid-cols-[46px_1fr] items-center gap-3"><Name>{y}</Name><span className="flex items-center gap-2"><span className="h-7 rounded-r-full" style={{ width: `${(p / 142.3) * 66}%`, background: y === 2027 ? "#ea580c" : "#2360d8" }} /><span className="font-playfair text-[22px] leading-none">{fmt(p, 1)}{y === 2027 ? "?" : ""}</span></span></li>)}</ul>
     </StoryPanel>
@@ -113,7 +113,7 @@ export function CensusCalendar() {
   const day = 86400000, start = Date.UTC(2027, 0, 1);
   const M: [string, number, number][] = [["January 2027", 0, 31], ["February 2027", 31, 28], ["March 2027", 59, 7]];
   const kind = (i: number) => (i >= 9 && i <= 23 ? 1 : i >= 24 && i <= 58 ? 2 : i >= 59 && i <= 63 ? 3 : 0);
-  const C = ["#ffffff55", "#2360d8", "#ea580c", "#12263f"], N = ["", "Fill the form online", "Enumerator visits homes", "Final check"];
+  const C = ["#e8edf3", "#2360d8", "#ea580c", "#12263f"], N = ["", "Fill the form online", "Enumerator visits homes", "Final check"];
   return (
     <StoryPanel theme={T.petal} title="Fill it online from 10 to 24 January, or wait for the visit" deck="Census dates for most of India. Four states finished their online window in November." source="Notification of 30 October 2026, as reported by PTI and Daily Pioneer." note="These dates cover every state and territory except Uttar Pradesh, Punjab, Goa, Uttarakhand and the snow bound areas, which had earlier dates. Manipur's dates are not announced yet.">
       <Keys className="mb-6" items={[1, 2, 3].map((k) => ({ c: C[k], t: N[k] }))} />

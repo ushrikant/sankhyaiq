@@ -2,12 +2,9 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import StoryCard from "@/components/StoryCard";
-import JImage from "@/components/JImage";
-import { storyImage } from "@/lib/images";
+import { Cards, StoryCard } from "@/components/Card";
 import DataSources from "@/components/DataSources";
 import ShareButtons from "@/components/ShareButtons";
-import NewsletterStrip from "@/components/NewsletterStrip";
 import { getSectionBySlug } from "@/lib/sections";
 import { getArticleStories, getStoryBySlug, getStoriesBySection, stories } from "@/lib/stories";
 import { site } from "@/lib/site";
@@ -60,7 +57,6 @@ export default async function StoryPage({ params }: Props) {
 
   const seo = storySeo[story.slug];
   const path = `/${story.section}/${story.slug}`;
-  const illo = storyImage(story.slug);
   const publishedDate = new Date(story.publishedAt).toLocaleDateString("en-IN", {
     day: "numeric",
     month: "long",
@@ -80,30 +76,14 @@ export default async function StoryPage({ params }: Props) {
       />
       <Navbar />
 
-      <header>
-        <div className="max-w-[1000px] mx-auto px-5 sm:px-7 pt-12 sm:pt-[58px] text-center">
-          <Link href={`/${section.slug}`} className="j-meta hover:text-navy">
-            {section.label}
-          </Link>
-          <div className="overflow-hidden pb-1.5 mt-5">
-            <h1 className="anim-rise font-playfair text-[44px] leading-[48px] sm:text-[64px] sm:leading-[66px] lg:text-[76px] lg:leading-[78px] tracking-[-1.5px] text-navy text-balance">{story.title}</h1>
-          </div>
-          <p className="anim-fade j-excerpt !text-lg !leading-7 mt-6 max-w-2xl mx-auto">{story.excerpt}</p>
-          <p className="j-meta mt-[26px]">
-            By {site.author || "SankhyaIQ"} &bull; {story.readTime} min read &bull; {publishedDate}
-          </p>
-        </div>
-        {illo && (
-          <div className="px-5 sm:px-7 mt-10">
-            <div className="anim-wipe max-w-[780px] mx-auto">
-              <JImage src={illo.src} alt={illo.alt} height={440} ground="#bfae94" priority sizes="(min-width: 840px) 780px, 100vw" />
-            </div>
-          </div>
-        )}
-        <div className="hairline hairline-center mt-12" data-draw />
+      <header className="max-w-3xl mx-auto px-5 sm:px-6 pt-10 sm:pt-14">
+        <Link href={`/${section.slug}`} className="t-link">{section.label}</Link>
+        <h1 className="h-page mt-3">{story.title}</h1>
+        <p className="t-lead mt-4">{story.excerpt}</p>
+        <p className="font-plex text-base leading-6 text-muted mt-4 pb-6 border-b border-hair">By {site.author || "SankhyaIQ"}, {publishedDate}. {story.readTime} min read</p>
       </header>
 
-      <main className="max-w-3xl mx-auto px-5 sm:px-6 py-12">
+      <main className="max-w-3xl mx-auto px-5 sm:px-6 py-8">
         <article>
           {seo && <ShortAnswer text={seo.answer} />}
           <Body />
@@ -114,7 +94,7 @@ export default async function StoryPage({ params }: Props) {
 
         <DataSources sources={story.sources} />
 
-        <p className="mt-8 font-plex text-xs text-muted leading-relaxed">
+        <p className="mt-8 t-meta">
           {site.contactEmail ? (
             <>
               Spotted an error? Write to{" "}
@@ -129,20 +109,12 @@ export default async function StoryPage({ params }: Props) {
       </main>
 
       {moreStories.length > 0 && (
-        <section className="pt-14">
-          <div className="hairline" />
-          <div className="wrap pt-14">
-            <h2 className="!font-plex j-section-title !tracking-normal mb-[34px]">More Stories</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-[54px]">
-              {moreStories.map((s, i) => (
-                <StoryCard key={s.slug} story={s} col={i % 3} showExcerpt />
-              ))}
-            </div>
-          </div>
+        <section className="wrap mt-8 pt-10 border-t border-hair">
+          <h2 className="h-part mb-6">More in {section.label}</h2>
+          <Cards three>{moreStories.map((x) => <StoryCard key={x.slug} story={x} />)}</Cards>
         </section>
       )}
 
-      <NewsletterStrip />
       <Footer />
     </>
   );

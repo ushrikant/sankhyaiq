@@ -4,7 +4,7 @@ import { T } from "@/components/stage/themes";
 import { At, Big, Field, Grid, Name, Numbers, Plot, Small, Stroke, area, fmt, line, scale } from "@/components/stage/kit";
 
 const PAW = "M10 9c3.6 0 6.6 3.4 6.6 6.4 0 2.5-1.9 3.6-3.7 3.6-1.2 0-1.8-.5-2.9-.5s-1.7.5-2.9.5c-1.8 0-3.7-1.1-3.7-3.6C3.4 12.4 6.4 9 10 9ZM2.6 6.2c1.2-.3 2.4.7 2.8 2.1.4 1.5-.3 2.9-1.5 3.2S1.5 10.800 1.100 9.400c-.4-1.500.3-2.900 1.500-3.200ZM7.200 1.500c1.300-.1 2.300 1.300 2.300 3S8.600 7.700 7.300 7.700 5 6.300 5 4.600s.900-3.100 2.200-3.100ZM12.800 1.500c1.300 0 2.200 1.400 2.200 3.100s-1 3.100-2.300 3.100-2.200-1.500-2.200-3.200 1-3.100 2.300-3ZM17.400 6.200c1.200.3 1.900 1.700 1.500 3.200s-1.600 2.400-2.800 2.100-1.900-1.700-1.500-3.200 1.600-2.400 2.800-2.100Z";
-const COL = ["#0b8f63", "#ea580c", "#f8b48a", "#2360d8", "#a63c05", "#4c5a6e", "#9dbbf2", "#ffffff", "#153f96", "#8fd0b7"];
+const COL = ["#0b8f63", "#ea580c", "#5f8ee6", "#2360d8", "#c2410c", "#4c5a6e", "#f2853f", "#12263f", "#153f96", "#47ad8a"];
 const S = [...data.species].sort((a, b) => b.count - a.count);
 const el = data.elephants;
 const SRC = "NTCA, Wildlife Institute of India, Gujarat Forest Department and other official releases.";
@@ -16,7 +16,7 @@ export default function WildlifeCounts() {
   const pts = W.map((w) => [x(w.year), y(w.count)] as [number, number]);
   const named = el.states.reduce((a, s) => a + s.count, 0);
   const herd = [...el.states.map((s) => ({ n: s.state, c: s.count })), { n: "All other states", c: el.total - named }];
-  const HC = ["#e8edf3", "#2360d8", "#ea580c", "#9dbbf2", "#f8b48a", "#12263f"];
+  const HC = ["#0b8f63", "#2360d8", "#ea580c", "#9dbbf2", "#f8b48a", "#c9d3df"];
   const r = scale(16000, 30000, 0, 100);
   return (
     <Grid>
@@ -78,10 +78,10 @@ export default function WildlifeCounts() {
         <Plot
           className="h-[300px] sm:h-[420px] mb-8"
           label={`Wild ass counts: ${W.map((w) => `${w.year} ${w.count}`).join(", ")}`}
-          svg={<><path d={area(pts)} fill="#a63c05" /><Stroke d={line(pts)} c="#e8edf3" w={3} /></>}
+          svg={<><path d={area(pts)} fill="#fde5d6" /><Stroke d={line(pts)} c="#ea580c" w={3} /></>}
         >
           {W.map((w, i) => (
-            <At key={w.year} x={x(w.year)} y={y(w.count)} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#e8edf3] ring-[3px] ring-[#fde5d6]" tip={`${fmt(w.count)}|Wild asses in ${w.year}`} >
+            <At key={w.year} x={x(w.year)} y={y(w.count)} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ea580c] ring-[3px] ring-white" tip={`${fmt(w.count)}|Wild asses in ${w.year}`} >
               <span className={`absolute left-1/2 -translate-x-1/2 -top-[34px] font-playfair whitespace-nowrap ${i === W.length - 1 ? "text-[34px] -top-[46px]" : "text-[20px]"} ${i === 2 ? "hidden sm:inline" : ""}`}>{fmt(w.count)}</span>
             </At>
           ))}

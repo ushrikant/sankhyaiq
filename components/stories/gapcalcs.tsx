@@ -21,8 +21,8 @@ export function SalaryRank() {
       </>}>
         <Mid>{edge === "high" ? "You are in the top 10%" : edge === "low" ? "You are in the lowest 10%" : `You earn more than ${n} in 100`}</Mid>
         <Name className="mt-1">among {g} in {where}</Name>
-        <svg viewBox="0 0 575 160" className="w-full h-auto mt-6" role="img" aria-label={`${n} of 100 figures earn less`}>{Array.from({ length: 100 }, (_, i) => <path key={i} d={PERSON} transform={`translate(${(i % 25) * 23} ${Math.floor(i / 25) * 40})`} fill={edge === "low" ? (i < 10 ? "#ea580c" : "#ffffff") : edge === "high" ? (i < 90 ? "#2360d8" : "#ea580c") : i < n ? "#2360d8" : i === n ? "#ea580c" : "#ffffff"} />)}</svg>
-        <Small className="mt-3">{edge ? "Red marks your group." : "Purple earns less than you. Red is you."}</Small>
+        <svg viewBox="0 0 575 160" className="w-full h-auto mt-6" role="img" aria-label={`${n} of 100 figures earn less`}>{Array.from({ length: 100 }, (_, i) => <path key={i} d={PERSON} transform={`translate(${(i % 25) * 23} ${Math.floor(i / 25) * 40})`} fill={edge === "low" ? (i < 10 ? "#ea580c" : "#c9d3df") : edge === "high" ? (i < 90 ? "#2360d8" : "#ea580c") : i < n ? "#2360d8" : i === n ? "#ea580c" : "#c9d3df"} />)}</svg>
+        <Small className="mt-3">{edge ? "Red marks your group." : "Blue earns less than you. Orange is you."}</Small>
         <p className="font-plex text-[15px] leading-6 mt-5 border-t border-[#12263f33] pt-4">At Rs {fmt(yr / 1e5, 1)} lakh a year you fall in the <b>{FILERS[f].label}</b> group of people who file tax returns. {above > 0 ? `${fmt(above, 1)}% of filers are in higher groups.` : "This is the top group."}</p>
       </Row>
     </StoryPanel>

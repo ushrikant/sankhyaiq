@@ -7,7 +7,7 @@ const lt = data.longTerm.categories, cur = data.current.categories, pr = data.pr
 const nOf = (g: typeof lt, l: string) => g.find((c) => c.label === l)!.count;
 const SRC = "State of India's Birds partnership, SoIB 2023 counts as reported by Factly and IAS Score.";
 const BIRD = "M0 4C-3-1-8-3-13-2-8 0-5 3-3 7L0 10 3 7C5 3 8 0 13-2 8-3 3-1 0 4Z";
-const FALL = "#ea580c", STEADY = "#ffffff", RISE = "#0b8f63";
+const FALL = "#ea580c", STEADY = "#c9d3df", RISE = "#0b8f63";
 
 // Every bird is one species. A flock is spread evenly over its own band of sky with a little scatter.
 function flock(n: number, x0: number, x1: number, y0: number, y1: number, seed: number) {
@@ -59,7 +59,7 @@ export default function IndiaBirds() {
       >
         <div className="flex flex-col gap-1.5 h-[330px]">
           {cur.slice().reverse().map((c) => {
-            const k = { Declined: ["#a63c05", "#ffffff"], Stable: ["#ffffff", "#12263f"], Increased: ["#12263f", "#ffffff"] }[c.label] as string[];
+            const k = { Declined: ["#c2410c", "#ffffff"], Stable: ["#c9d3df", "#12263f"], Increased: ["#0b8f63", "#ffffff"] }[c.label] as string[];
             return (
               <div key={c.label} className="rounded-[6px] px-4 flex items-center justify-between gap-3 min-h-[44px]" style={{ flexGrow: c.count, flexBasis: 0, background: k[0], color: k[1] }} data-tip={`${fmt((c.count / now) * 100, 0)}%|${c.label}|${c.count} of ${now} species`}>
                 <Name>{c.label}</Name><span className="font-playfair text-[34px] leading-none">{c.count}</span>
@@ -96,7 +96,7 @@ export default function IndiaBirds() {
             const v = +g.decline.replace(/\D/g, "");
             return (
               <div key={g.group} data-tip={`${g.decline}|${g.group}`}>
-                <div className="relative h-[130px] rounded-[8px] overflow-hidden bg-[#12263f]"><span className="absolute inset-y-0 right-0 bg-[#153f96]" style={{ width: `${v}%` }} /><svg viewBox="-14 -4 28 16" className="absolute left-5 top-1/2 -translate-y-1/2 w-12" aria-hidden><path d={BIRD} fill={v > 70 ? "#0b8f63" : "#ffffff"} /></svg></div>
+                <div className="relative h-[130px] rounded-[8px] overflow-hidden bg-[#12263f]"><span className="absolute inset-y-0 right-0 bg-[#9dbbf2]" style={{ width: `${v}%` }} /><svg viewBox="-14 -4 28 16" className="absolute left-5 top-1/2 -translate-y-1/2 w-12" aria-hidden><path d={BIRD} fill={"#ffffff"} /></svg></div>
                 <p className="font-playfair text-[32px] leading-[36px] mt-3">{g.decline}</p>
                 <Name>{g.group}</Name>
               </div>

@@ -99,7 +99,7 @@ export default function JobsPulse() {
         deck={`Up from ${p1(ago.lfpr_female)} in ${mLong(ago.m)}. The overall figure for men and women is ${p1(now.lfpr)}.`}
         source={SRC}
       >
-        <Field n={100} cols={20} d={PERSON} gw={20} gh={34} pad={1.18} label={`${women} of 100 women in the labour force`} fill={(i) => (i < women ? "#9dbbf2" : "#ffffff")} tip={(i) => (i < women ? `${women} in 100|Women in the labour force` : `${100 - women} in 100|Women outside it`)} />
+        <Field n={100} cols={20} d={PERSON} gw={20} gh={34} pad={1.18} label={`${women} of 100 women in the labour force`} fill={(i) => (i < women ? "#2360d8" : "#c9d3df")} tip={(i) => (i < women ? `${women} in 100|Women in the labour force` : `${100 - women} in 100|Women outside it`)} />
         <Plot
           className="h-[130px] mt-7 mb-7"
           label="Female participation by month"
@@ -121,7 +121,7 @@ export default function JobsPulse() {
         <div className="flex items-end gap-[3px] h-[230px]">
           {M.map((m) => {
             const h = ((m.lfpr - 52) / 5) * 100;
-            const c = m === lowest ? "#a63c05" : m === now ? "#ffffff" : "#153f96";
+            const c = m === lowest ? "#ea580c" : m === now ? "#0b8f63" : "#2360d8";
             return <div key={m.m} className="flex-1 h-full flex items-end" data-tip={`${p1(m.lfpr)}|${mLong(m.m)}|In the labour force`}><span className="block w-full rounded-t-full" style={{ height: `${h}%`, background: c }} /></div>;
           })}
         </div>

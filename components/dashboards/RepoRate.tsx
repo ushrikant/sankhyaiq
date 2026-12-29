@@ -25,7 +25,7 @@ export default function RepoRate() {
   const gap = data.current.rate - cpi.headline;
   const run = K.slice(K.map((m) => m.bps > 0).lastIndexOf(false) + 1).length, held = K.slice(K.map((m) => m.bps !== 0).lastIndexOf(true) + 1).length;
   const streak = run ? `Raised at ${run === 1 ? "the last meeting" : `the last ${run} meetings`}` : held ? `Held at the last ${held} meetings` : "Cut at the last meeting";
-  const knob = (b: number) => (b < 0 ? "#ea580c" : b > 0 ? "#f8b48a" : "#ffffff");
+  const knob = (b: number) => (b < 0 ? "#47ad8a" : b > 0 ? "#f2853f" : "#ffffff");
   return (
     <Grid>
       <Panel
@@ -74,7 +74,7 @@ export default function RepoRate() {
             </div>
           ))}
         </div>
-        <Keys className="mt-6" items={[{ c: "#ea580c", t: "Cut" }, { c: "#ffffff", t: "Held" }, { c: "#f8b48a", t: "Raised" }]} />
+        <Keys className="mt-6" items={[{ c: "#47ad8a", t: "Cut" }, { c: "#c9d3df", t: "Held" }, { c: "#f2853f", t: "Raised" }]} />
       </Panel>
 
       <Panel

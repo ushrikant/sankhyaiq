@@ -9,9 +9,9 @@ const src = (section: string, slug: string, thumb = false) =>
 
 // A wall of posters. Thumbnails load as they scroll into view; a click opens the full size one.
 export default function PosterGallery({
-  section, accent, label, posters,
+  section, posters,
 }: {
-  section: string; accent: string; label: string; posters: Poster[];
+  section: string; posters: Poster[];
 }) {
   const [open, setOpen] = useState<number | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -57,30 +57,19 @@ export default function PosterGallery({
 
   const current = open === null ? null : posters[open];
   const button =
-    "rounded-full border border-white/40 px-4 py-2 font-plex text-sm text-white hover:bg-white/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white transition-colors";
+    "rounded-[4px] border border-white/40 px-4 py-2 font-plex text-base text-white hover:bg-white/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white transition-colors";
 
   return (
-    <section id="posters" className="mb-[84px] scroll-mt-24" aria-labelledby="posters-heading">
-      <div className="mb-8">
-        <p className="eyebrow inline-flex items-center gap-2 mb-3">
-          <span className="w-2 h-2 rounded-full" style={{ background: accent }} aria-hidden />
-          {n} posters
-        </p>
-        <h2 id="posters-heading" className="font-playfair text-[40px] lg:text-[56px] text-navy leading-[1.02] tracking-[-0.025em]">
-          {label}, in pictures
-        </h2>
-        <p className="font-plex text-base lg:text-lg text-muted max-w-2xl mt-3 leading-relaxed">
-          One idea per poster, each drawn a different way. Open any one to see it full size or save it.
-        </p>
-      </div>
+    <section id="posters" className="scroll-mt-6" aria-labelledby="posters-heading">
+      <h2 id="posters-heading" className="h-part mb-6">{n} posters</h2>
 
-      <ul className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 lg:gap-5">
+      <ul className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-7">
         {posters.map((p, i) => (
           <li key={p.slug}>
             <button
               type="button"
               onClick={(e) => { openerRef.current = e.currentTarget; setOpen(i); }}
-              className="group block w-full overflow-hidden rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cobalt transition-all duration-200"
+              className="group block w-full overflow-hidden rounded-[4px] border border-hair hover:border-cobalt focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cobalt transition-colors"
               aria-label={`Open poster: ${p.title}`}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}

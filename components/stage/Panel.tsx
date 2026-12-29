@@ -49,6 +49,7 @@ export default function Panel({
 }) {
   return (
     <section
+      data-panel
       className={`relative overflow-hidden rounded-[4px] border-t-[3px] border-cobalt flex flex-col px-5 py-6 sm:p-8 ${className}`}
       style={{ background: theme.ground, color: theme.ink }}
     >

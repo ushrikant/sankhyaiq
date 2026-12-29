@@ -5,7 +5,7 @@ import { geoMercator, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import mortData from "@/lib/mortality-data.json";
 
-const GEO_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
+const GEO_URL = "/data/world-110m.json";
 
 const START_YEAR = 1950;
 const END_YEAR = 2024;
@@ -36,15 +36,13 @@ function getRate(iso: string, year: number): number | null {
   return r !== undefined ? r : null;
 }
 
-function mortalityColor(rate: number | null): string {
+function mortalityColor(rate: number | null) {
   if (rate === null) return "#c9d3df";
-  if (rate > 40) return "#12263f";
-  if (rate > 30) return "#ea580c";
-  if (rate > 20) return "#f8b48a";
-  if (rate > 10) return "#a63c05";
-  if (rate > 6)  return "#2360d8";
-  if (rate > SMILEY_THRESHOLD) return "#0b8f63";
-  return "#8fd0b7";
+  if (rate > 40) return "#7a2c04";
+  if (rate > 20) return "#ea580c";
+  if (rate > 10) return "#f8b48a";
+  if (rate > SMILEY_THRESHOLD) return "#fde5d6";
+  return "#0b8f63";
 }
 
 // Approximate centroids [lon, lat] for smiley placement
@@ -190,7 +188,7 @@ export default function MortalityMap() {
         {!finished && (
           <button
             onClick={() => setPlaying((p) => !p)}
-            className="flex items-center gap-2 px-4 py-2 rounded-full border border-gray-200 text-sm font-plex font-medium text-navy hover:bg-surface transition-colors"
+            className="flex items-center gap-2 px-4 py-2 rounded-[4px] border border-pill text-sm font-plex font-medium text-navy hover:bg-surface transition-colors"
           >
             {playing ? (
               <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -207,13 +205,13 @@ export default function MortalityMap() {
       </div>
 
       {/* Map */}
-      <div className="relative w-full rounded-2xl overflow-hidden border border-gray-100 shadow-sm bg-[#c9d3df]">
+      <div className="relative w-full rounded-[4px] overflow-hidden border border-hair bg-[#e8edf3]">
         <svg
           viewBox={`0 0 ${W} ${H}`}
           style={{ width: "100%", height: "auto", display: "block" }}
         >
           {/* Ocean background */}
-          <rect width={W} height={H} fill="#c9d3df" />
+          <rect width={W} height={H} fill="#e8edf3" />
 
           {/* Country paths */}
           {geoFeatures.map(({ id: numId, d }) => {
@@ -249,17 +247,17 @@ export default function MortalityMap() {
                 y={pt[1]}
                 textAnchor="middle"
                 dominantBaseline="central"
-                fontSize={7}
+                fontSize={10} fill="#ffffff" fontWeight={700}
                 style={{ userSelect: "none", pointerEvents: "none" }}
               >
-                😊
+                ✓
               </text>
             );
           })}
         </svg>
 
         {/* Progress bar */}
-        <div className="absolute bottom-0 left-0 right-0 h-1 bg-white/30">
+        <div className="absolute bottom-0 left-0 right-0 h-1 bg-navy/10">
           <div
             className="h-full bg-cobalt transition-all"
             style={{ width: `${((year - START_YEAR) / (END_YEAR - START_YEAR)) * 100}%`, transitionDuration: `${FRAME_MS}ms` }}
@@ -271,11 +269,11 @@ export default function MortalityMap() {
       <div className="flex flex-wrap items-center gap-3 mt-4 px-1">
         <span className="font-plex text-xs text-muted font-medium">Child mortality rate:</span>
         {[
-          { color: "#12263f", label: "> 40%" },
-          { color: "#ea580c", label: "20–40%" },
-          { color: "#f8b48a", label: "10–20%" },
-          { color: "#a63c05", label: "5–10%" },
-          { color: "#0b8f63", label: `≤ ${SMILEY_THRESHOLD}% 😊` },
+          { color: "#7a2c04", label: "> 40%" },
+          { color: "#ea580c", label: "20-40%" },
+          { color: "#f8b48a", label: "10-20%" },
+          { color: "#fde5d6", label: `${SMILEY_THRESHOLD}-10%` },
+          { color: "#0b8f63", label: `≤ ${SMILEY_THRESHOLD}%` },
           { color: "#c9d3df", label: "No data" },
         ].map(({ color, label }) => (
           <span key={label} className="flex items-center gap-1.5 font-plex text-xs text-muted">
@@ -283,9 +281,6 @@ export default function MortalityMap() {
             {label}
           </span>
         ))}
-        <span className="font-plex text-xs text-muted/70 ml-auto">
-          Source: Gapminder; UN IGME via Our World in Data
-        </span>
       </div>
 
       {/* Replay button */}
@@ -300,7 +295,7 @@ export default function MortalityMap() {
               setNewlyClear(new Set());
               setPlaying(true);
             }}
-            className="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-500 text-amber-900 font-plex font-semibold text-sm px-5 py-2 rounded-full transition-colors"
+            className="btn"
           >
             <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clipRule="evenodd" />

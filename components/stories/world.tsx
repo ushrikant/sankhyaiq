@@ -19,7 +19,7 @@ export function TwoGiants() {
   const yr = I[cut][0];
   const last = (s: P[]) => s[s.length - 1][1];
   return (
-    <StoryPanel theme={T.marigold} title="India passed China in the early 2020s and the gap is set to grow" deck="Population in millions, 1950 to 2100. Red shows by how much China led. Blue shows by how much India leads. After 2024 the figures are UN projections." source="UN World Population Prospects 2024." note="Projections are mid-year values from the medium variant. The high and low variants differ by several hundred million by 2100.">
+    <StoryPanel theme={T.marigold} title="India passed China in the early 2020s and the gap is set to grow" deck="Population in millions, 1950 to 2100. Orange shows by how much China led. Blue shows by how much India leads. After 2024 the figures are UN projections." source="UN World Population Prospects 2024." note="Projections are mid-year values from the medium variant. The high and low variants differ by several hundred million by 2100.">
       <Keys className="mb-5" items={[{ c: "#2360d8", t: "India" }, { c: "#ea580c", t: "China" }]} />
       <Plot
         className="h-[350px] sm:h-[480px] mb-8"
@@ -47,7 +47,7 @@ export function TwoGiants() {
 const CLOUD = "M24 60C8 60 0 50 0 39c0-10 8-18 18-19C21 8 32 0 45 0c12 0 22 6 27 16 4-2 8-2 12-1 9 2 15 9 16 18 7 3 10 8 10 14 0 8-7 13-15 13Z";
 export function CarbonClouds() {
   const e = (k: string) => { const s = (co2 as unknown as Record<string, P[]>)[k]; return s[s.length - 1][1]; };
-  const L: [string, number, string][] = [["India", e("India"), "#ea580c"], ["World", e("World"), "#2360d8"], ["European Union", e("European Union (27)"), "#9dbbf2"], ["China", e("China"), "#12263f"], ["United States", e("United States"), "#12263f"]];
+  const L: [string, number, string][] = [["India", e("India"), "#ea580c"], ["World", e("World"), "#2360d8"], ["European Union", e("European Union (27)"), "#9dbbf2"], ["China", e("China"), "#0b8f63"], ["United States", e("United States"), "#12263f"]];
   const m = L[4][1];
   return (
     <StoryPanel theme={T.sky} title="One American emits as much as six Indians" deck="Carbon dioxide per person in 2024, in tonnes. The area of each cloud follows the number." source="Global Carbon Budget 2025, via Our World in Data." note="Fossil fuels and cement. Emissions from land use change are left out.">
@@ -72,7 +72,7 @@ export function CarbonClouds() {
 }
 export function CarbonPaths() {
   const S = co2 as unknown as Record<string, P[]>;
-  const L: [string, string][] = [["United States", "#ea580c"], ["China", "#f8b48a"], ["World", "#2360d8"], ["India", "#12263f"]];
+  const L: [string, string][] = [["United States", "#12263f"], ["China", "#0b8f63"], ["World", "#2360d8"], ["India", "#ea580c"]];
   const x = scale(1950, 2024, 0, 87), y = scale(0, 23.5, 100, 2);
   return (
     <StoryPanel theme={T.storm} title="America is coming down. China went past Europe. India is still low" deck="Tonnes of carbon dioxide per person each year, 1950 to 2024." source="Global Carbon Budget 2025, via Our World in Data." note="Fossil fuels and cement. Emissions from land use change are left out.">
@@ -80,10 +80,10 @@ export function CarbonPaths() {
       <Plot
         className="h-[340px] sm:h-[460px] mb-8"
         label="Carbon dioxide per person from 1950 to 2024"
-        svg={<>{[5, 10, 15, 20].map((v) => <Stroke key={v} d={`M0 ${y(v)}H87`} c="#12263f2b" w={1} />)}{L.map(([n, c]) => { const p = S[n].map(([a, v]) => [x(a), y(v)] as [number, number]); return <g key={n}>{n === "India" && <path d={area(p)} fill="#a63c05" />}<Stroke d={line(p)} c={c} w={n === "India" ? 5 : 4} /></g>; })}</>}
+        svg={<>{[5, 10, 15, 20].map((v) => <Stroke key={v} d={`M0 ${y(v)}H87`} c="#12263f2b" w={1} />)}{L.map(([n, c]) => { const p = S[n].map(([a, v]) => [x(a), y(v)] as [number, number]); return <g key={n}>{n === "India" && <path d={area(p)} fill="#fde5d6" />}<Stroke d={line(p)} c={c} w={n === "India" ? 5 : 4} /></g>; })}</>}
       >
         {[5, 10, 15, 20].map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[20px] font-plex text-[13px]">{v} t</At>)}
-        {L.map(([n, c]) => { const v = S[n][S[n].length - 1][1]; return <At key={n} x={88} y={y(v)} className="-translate-y-1/2 font-playfair text-[21px] sm:text-[30px] leading-none whitespace-nowrap" style={{ color: c }}>{fmt(v, 1)} t</At>; })}
+        {L.map(([n, c]) => { const v = S[n][S[n].length - 1][1]; return <At key={n} x={88} y={y(v)} className="-translate-y-1/2 font-playfair text-[21px] sm:text-[30px] leading-none whitespace-nowrap" style={{ color: ({ "#f8b48a": "#c2410c", "#9dbbf2": "#2360d8" } as Record<string, string>)[c] ?? c }}>{fmt(v, 1)} t</At>; })}
         {[1950, 1975, 2000, 2024].map((v, i) => <At key={v} x={x(v)} y={100} className={`${i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px]`}>{v}</At>)}
         <Bands colour="#12263f" items={S.India.map(([a]) => ({ x: x(a), tip: `${a}|${L.map(([n]) => `${n} ${fmt(at(S[n], a) ?? 0, 1)} t`).join("|")}` }))} />
       </Plot>
@@ -91,7 +91,7 @@ export function CarbonPaths() {
   );
 }
 export function CarbonStock() {
-  const L: [string, number, string][] = [["United States", 23.5, "#12263f"], ["China", 15.4, "#ea580c"], ["India", 3.6, "#f8b48a"], ["Everyone else", 57.5, "#ffffff"]];
+  const L: [string, number, string][] = [["United States", 23.5, "#12263f"], ["China", 15.4, "#0b8f63"], ["India", 3.6, "#ea580c"], ["Everyone else", 57.5, "#c9d3df"]];
   const cells = [47, 31, 7, 115];
   const seq = cells.flatMap((n, i) => Array(n).fill(i) as number[]);
   return (
@@ -104,7 +104,7 @@ export function CarbonStock() {
 
 export function ShareTides() {
   const S = share as unknown as Record<string, P[]>;
-  const L: [string, string][] = [["United States", "#2360d8"], ["China", "#ea580c"], ["India", "#f8b48a"]];
+  const L: [string, string][] = [["United States", "#12263f"], ["China", "#0b8f63"], ["India", "#ea580c"]];
   const x = scale(1850, 2022, 0, 100), top = Math.max(...L.flatMap(([n]) => S[n].filter((p) => p[0] >= 1850).map((p) => p[1])));
   const y = scale(0, top, 100, 0);
   return (
@@ -114,7 +114,7 @@ export function ShareTides() {
           const s = S[n].filter((p) => p[0] >= 1850), p = s.map(([a, v]) => [x(a), y(v)] as [number, number]), last = s[s.length - 1];
           const peak = s.reduce((a, b) => (b[1] > a[1] ? b : a)), low = s.reduce((a, b) => (b[1] < a[1] ? b : a));
           return (
-            <div key={n} className="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[170px_minmax(0,1fr)] gap-4 items-end border-b border-white/40">
+            <div key={n} className="grid grid-cols-[88px_minmax(0,1fr)] sm:grid-cols-[170px_minmax(0,1fr)] gap-4 items-end border-b border-hair">
               <div className="pb-2"><Mid c={c}>{fmt(last[1], 1)}%</Mid><Name>{n}</Name><Small c="#4c5a6e">{n === "United States" ? `Peak ${fmt(peak[1], 1)}% in ${peak[0]}` : `Low ${fmt(low[1], 1)}% in ${low[0]}`}</Small></div>
               <Plot className="h-[120px] sm:h-[150px]" label={`${n} share of world output`} svg={<><path d={area(p)} fill={c} />{[1947, 1991].map((v) => <Stroke key={v} d={`M${x(v)} 0V100`} c="#12263f88" w={1} dash="3 5" />)}</>}>
                 <Bands colour="#e8edf3" items={s.map(([a, v]) => ({ x: x(a), tip: `${fmt(v, 1)}%|${n}, ${a}` }))} />

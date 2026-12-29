@@ -107,7 +107,7 @@ export default function DigitalPublicInfrastructure() {
         source={NPCI}
         note="Worked out by SankhyaIQ. The scale runs from ₹1,100 to ₹1,400."
       >
-        <Plot className="h-[270px] sm:h-[350px] mb-8" label="Average UPI payment by month" svg={<><path d={area(tk)} fill="#a63c05" fillOpacity={0.9} /><Stroke d={line(tk)} c="#e8edf3" w={4} /></>}>
+        <Plot className="h-[270px] sm:h-[350px] mb-8" label="Average UPI payment by month" svg={<><path d={area(tk)} fill="#ea580c" fillOpacity={0.9} /><Stroke d={line(tk)} c="#12263f" w={4} /></>}>
           <Bands colour="#e8edf3" items={ticket.map(([m, v], i) => ({ x: x(i), tip: `₹${fmt(v, 0)}|Average payment|${mLong(m)}` }))} />
           {[0, 6, 12].map((i) => <At key={i} x={x(i)} y={100} className={`${i === 12 ? "-translate-x-full" : i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px] whitespace-nowrap`}>{mShort(vol[i][0])}</At>)}
         </Plot>

@@ -2,15 +2,15 @@
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { BrandMark } from "@/components/stage/Panel";
-import { T, type ThemeName } from "@/components/stage/themes";
+import { T, TILE_T, type TileColour } from "@/components/stage/themes";
 import { Chip, Choose, Glyph, Label, Switch, Take, calm, linkWith, readHash, useIso } from "@/components/play/kit";
 import { STATES, byName, short } from "@/lib/state-play";
 import type { Facts } from "@/lib/board";
 import { Face, TILE, TILES, type Size } from "./tiles";
 
-type Item = { id: string; s: Size; c?: ThemeName };
+type Item = { id: string; s: Size; c?: TileColour };
 type Saved = { items: Item[]; set: string; state: string; city: string; name: string; opt: Record<string, string> };
-const KEY = "sankhyaiq-board-v1", NAMES = Object.keys(T) as ThemeName[];
+const KEY = "sankhyaiq-board-v1", NAMES = Object.keys(TILE_T) as TileColour[];
 const it = (s: string): Item[] => s.split(" ").map((x) => { const [id, z = "s"] = x.split("."); return { id, s: z as Size }; });
 
 // Ready-made boards. Each is only a starting point.
@@ -21,12 +21,10 @@ const READY: [string, Item[]][] = [
   ["India now", it("people.w upi.w world.w jobs phones ev inflation rain isro")],
   ["Curious", it("poster.l eclipse.w tigers isro rain world people.w day.w upi.w")],
 ];
-const SETS: Record<string, { name: string; use: ThemeName[] | null }> = {
-  own: { name: "Festival", use: null },
-  night: { name: "Night", use: ["storm", "ocean", "plum", "space", "forest", "cobalt"] },
-  rain: { name: "Monsoon", use: ["lagoon", "ocean", "sky", "forest", "mint", "cobalt"] },
-  mango: { name: "Mango", use: ["marigold", "brick", "sand", "coral", "lime", "petal"] },
-  soft: { name: "Soft", use: ["petal", "sky", "sand", "lilac", "mint", "lagoon"] },
+const SETS: Record<string, { name: string; use: TileColour[] | null }> = {
+  own: { name: "Plain", use: null },
+  four: { name: "Four colours", use: ["navy", "blue", "green", "orange"] },
+  dark: { name: "Navy and blue", use: ["navy", "blue"] },
 };
 const START: Saved = { items: READY[0][1], set: "own", state: "Maharashtra", city: "Mumbai", name: "", opt: {} };
 const SPAN: Record<Size, string> = { s: "col-span-1", w: "col-span-2", l: "col-span-2 row-span-2" };
@@ -71,7 +69,7 @@ export default function Board({ facts }: { facts: Facts }) {
     try { localStorage.setItem(KEY, JSON.stringify(b)); } catch { /* Private windows cannot save */ }
   }, [b, ready]);
 
-  const themeOf = (x: Item): ThemeName => { const u = SETS[b.set].use; return x.c ?? (u ? u[TILES.findIndex((t) => t.id === x.id) % u.length] : TILE.get(x.id)!.theme); };
+  const themeOf = (x: Item): TileColour => { const u = SETS[b.set].use; return x.c ?? (u ? u[TILES.findIndex((t) => t.id === x.id) % u.length] : TILE.get(x.id)!.theme); };
   const change = (id: string, p: Partial<Item>) => put({ items: b.items.map((x) => (x.id === id ? { ...x, ...p } : x)) });
   const shift = (id: string, d: number) => { const l = [...b.items], i = l.findIndex((x) => x.id === id), j = i + d; if (j < 0 || j >= l.length) return; [l[i], l[j]] = [l[j], l[i]]; put({ items: l }); setSay(`${TILE.get(id)!.name} is now number ${j + 1} of ${l.length}`); };
   const toggle = (id: string) => put({ items: b.items.some((x) => x.id === id) ? b.items.filter((x) => x.id !== id) : [...b.items, { id, s: TILE.get(id)!.sizes[0] }] });
@@ -117,20 +115,20 @@ export default function Board({ facts }: { facts: Facts }) {
     return () => { cancelAnimationFrame(raf); window.removeEventListener("pointermove", move); window.removeEventListener("pointerup", drop); window.removeEventListener("pointercancel", drop); };
   }, [drag]);
 
-  const paper = { ink: "#1b1b16", ground: "#fffdf0", soft: "#5c5b50" };
+  const paper = T.sand;
   const link = () => linkWith({ t: b.items.map((x) => [x.id, x.s, ...(x.c ? [NAMES.indexOf(x.c)] : [])].join(".")).join("_"), c: b.set, s: String(STATES.findIndex((s) => s.name === b.state)), p: b.city });
   const full = () => { const el = grid.current?.closest("section"); if (document.fullscreenElement) document.exitFullscreen(); else el?.requestFullscreen?.().catch(() => setSay("This browser cannot go full screen")); };
   const groups = Array.from(new Set(TILES.map((t) => t.group)));
 
   return (
     <div>
-      <div className="rounded-[6px] border border-hair bg-surface p-5 sm:p-7 mb-5 space-y-6">
+      <div className="rounded-[4px] border border-hair bg-surface p-5 sm:p-7 mb-5 space-y-6">
         <div><Label th={paper}>Start with a ready board</Label><div className="flex gap-2 overflow-x-auto clip-ok -mx-5 px-5 sm:mx-0 sm:px-0 sm:flex-wrap">{READY.map(([n, l]) => <Chip key={n} th={paper} on={b.items.map((x) => x.id + x.s).join() === l.map((x) => x.id + x.s).join()} onClick={() => { put({ items: l }); setSay(`${n} board`); }}>{n}</Chip>)}</div></div>
         <div className="grid grid-cols-2 lg:grid-cols-[1.2fr_1.2fr_1fr_auto] gap-x-4 gap-y-5 items-end">
-          <div className="col-span-2 lg:col-span-1"><Label th={paper}>Name your board</Label><input value={b.name} maxLength={28} placeholder="My India" aria-label="Name your board" onChange={(e) => put({ name: e.target.value })} className="w-full font-plex text-[16px] rounded-[6px] px-3 min-h-[44px] border border-[#1b1b1640] bg-white text-[#15135c]" /></div>
+          <div className="col-span-2 lg:col-span-1"><Label th={paper}>Name your board</Label><input value={b.name} maxLength={28} placeholder="My India" aria-label="Name your board" onChange={(e) => put({ name: e.target.value })} className="w-full font-plex text-[16px] rounded-[4px] px-3 min-h-[44px] border border-pill bg-white text-navy" /></div>
           <div><Label th={paper}>My state</Label><Choose id="bd-state" label="My state" v={b.state} set={(v) => put({ state: v })} th={paper} items={STATES.map((s) => [s.name, short(s.name)])} /></div>
           <div><Label th={paper}>My city</Label><Choose id="bd-city" label="My city" v={b.city} set={(v) => put({ city: v })} th={paper} items={[...cities].sort().map((x) => [x, x])} /></div>
-          <div className="col-span-2 lg:col-span-1"><Label th={paper}>Colours</Label><div role="group" aria-label="Colours" className="flex gap-2">{Object.entries(SETS).map(([k, s]) => <button key={k} type="button" aria-label={s.name} title={s.name} aria-pressed={b.set === k} onClick={() => put({ set: k, items: b.items.map(({ id, s: z }) => ({ id, s: z })) })} className="w-11 h-11 rounded-full overflow-hidden grid grid-cols-2 border-[3px]" style={{ borderColor: b.set === k ? paper.ink : "#fffdf0", boxShadow: "0 0 0 1px #1b1b1640" }}>{(s.use ?? (["plum", "marigold", "lagoon", "brick"] as ThemeName[])).slice(0, 4).map((n) => <span key={n} style={{ background: T[n].ground }} />)}</button>)}</div></div>
+          <div className="col-span-2 lg:col-span-1"><Label th={paper}>Colours</Label><div role="group" aria-label="Colours" className="flex gap-2">{Object.entries(SETS).map(([k, s]) => <button key={k} type="button" aria-label={s.name} title={s.name} aria-pressed={b.set === k} onClick={() => put({ set: k, items: b.items.map(({ id, s: z }) => ({ id, s: z })) })} className="w-11 h-11 rounded-full overflow-hidden grid grid-cols-2 border-[3px]" style={{ borderColor: b.set === k ? paper.ink : "#fffdf0", boxShadow: "0 0 0 1px #1b1b1640" }}>{(s.use ?? (["light", "navy", "blue", "light"] as TileColour[])).slice(0, 4).map((n) => <span key={n} style={{ background: TILE_T[n].ground }} />)}</button>)}</div></div>
         </div>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
           <Chip th={paper} on={open} onClick={() => setOpen(!open)}>{open ? "Close the tile box" : "Add or remove tiles"}</Chip>
@@ -138,7 +136,7 @@ export default function Board({ facts }: { facts: Facts }) {
         </div>
         {open && (
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-5 border-t border-hair pt-5">
-            {groups.map((g) => <div key={g}><Label th={paper}>{g}</Label><ul className="space-y-1.5">{TILES.filter((t) => t.group === g).map((t) => { const on = b.items.some((x) => x.id === t.id); return <li key={t.id}><button type="button" aria-pressed={on} onClick={() => toggle(t.id)} className="w-full flex items-center gap-2.5 min-h-[36px] text-left font-plex text-[15px] leading-5"><span className="w-6 h-6 rounded-[5px] grid place-items-center shrink-0" style={{ background: on ? T[themeOf(b.items.find((x) => x.id === t.id)!)].ground : "transparent", color: on ? T[themeOf(b.items.find((x) => x.id === t.id)!)].ink : undefined, boxShadow: "inset 0 0 0 1px #1b1b1640" }}>{on && <Glyph d="M5 12l5 5 9-10" className="w-4 h-4" />}</span>{t.name}</button></li>; })}</ul></div>)}
+            {groups.map((g) => <div key={g}><Label th={paper}>{g}</Label><ul className="space-y-1.5">{TILES.filter((t) => t.group === g).map((t) => { const on = b.items.some((x) => x.id === t.id); return <li key={t.id}><button type="button" aria-pressed={on} onClick={() => toggle(t.id)} className="w-full flex items-center gap-2.5 min-h-[36px] text-left font-plex text-[15px] leading-5"><span className="w-6 h-6 rounded-[5px] grid place-items-center shrink-0" style={{ background: on ? TILE_T[themeOf(b.items.find((x) => x.id === t.id)!)].ground : "transparent", color: on ? TILE_T[themeOf(b.items.find((x) => x.id === t.id)!)].ink : undefined, boxShadow: "inset 0 0 0 1px #1b1b1640" }}>{on && <Glyph d="M5 12l5 5 9-10" className="w-4 h-4" />}</span>{t.name}</button></li>; })}</ul></div>)}
           </div>
         )}
         <span role="status" className="sr-only">{say}</span>
@@ -151,10 +149,10 @@ export default function Board({ facts }: { facts: Facts }) {
         </div>
         <div ref={grid} className="relative grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 [grid-auto-flow:dense] [grid-auto-rows:196px] sm:[grid-auto-rows:206px]">
           {b.items.map((x, i) => {
-            const t = TILE.get(x.id)!, th = T[themeOf(x)], held = drag === x.id;
+            const t = TILE.get(x.id)!, th = TILE_T[themeOf(x)], held = drag === x.id;
             const btn = "w-10 h-10 grid place-items-center rounded-full disabled:opacity-30", bs = { background: th.ink, color: th.ground };
             return (
-              <div key={x.id} ref={(n) => { if (n) els.current.set(x.id, n); else els.current.delete(x.id); }} className={`relative rounded-[6px] ${SPAN[x.s]} ${held ? "z-30 shadow-[0_18px_50px_rgba(11,13,46,0.4)]" : ""}`} style={{ background: th.ground, color: th.ink, transition: "background-color .4s" }}>
+              <div key={x.id} ref={(n) => { if (n) els.current.set(x.id, n); else els.current.delete(x.id); }} className={`relative rounded-[4px] ${SPAN[x.s]} ${held ? "z-30 shadow-[0_18px_50px_rgba(11,13,46,0.4)]" : ""}`} style={{ background: th.ground, color: th.ink, transition: "background-color .4s" }}>
                 <div className="absolute inset-0" style={edit ? { opacity: 0.4, pointerEvents: "none" } : undefined}><Face tile={t} c={{ f: facts, size: x.s, th, state: b.state, city: b.city, now, opt: b.opt[x.id] ?? "", setOpt: (v) => setB((p) => ({ ...p, opt: { ...p.opt, [x.id]: v } })) }} /></div>
                 {edit && (
                   <div data-nopic className="absolute inset-0 cursor-grab active:cursor-grabbing select-none" onPointerDown={(e) => { if (e.pointerType === "mouse" && e.target === e.currentTarget) grab(x.id)(e); }}>

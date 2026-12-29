@@ -9,13 +9,13 @@ export const PETAL = T.petal;
 
 // Diverging scale. Breaks at 20 match the IMD line between normal, deficient and excess.
 export const STEPS = [
-  { min: -Infinity, fill: "#ea580c", text: "#ffffff", label: "40% or more below" },
-  { min: -39, fill: "#f8b48a", text: "#12263f", label: "30 to 39% below" },
-  { min: -29, fill: "#a63c05", text: "#12263f", label: "20 to 29% below" },
-  { min: -19, fill: "#2360d8", text: "#12263f", label: "10 to 19% below" },
-  { min: -9, fill: "#c9d3df", text: "#12263f", label: "Within 9%" },
+  { min: -Infinity, fill: "#7a2c04", text: "#ffffff", label: "40% or more below" },
+  { min: -39, fill: "#c2410c", text: "#ffffff", label: "30 to 39% below" },
+  { min: -29, fill: "#f2853f", text: "#12263f", label: "20 to 29% below" },
+  { min: -19, fill: "#f8b48a", text: "#12263f", label: "10 to 19% below" },
+  { min: -9, fill: "#dde3ea", text: "#12263f", label: "Within 9%" },
   { min: 10, fill: "#9dbbf2", text: "#12263f", label: "10 to 19% above" },
-  { min: 20, fill: "#153f96", text: "#12263f", label: "20% or more above" },
+  { min: 20, fill: "#2360d8", text: "#ffffff", label: "20% or more above" },
 ];
 export const stepOf = (v: number) => [...STEPS].reverse().find((s) => v >= s.min)!;
 

@@ -56,7 +56,7 @@ export function GoldForALakh() {
       <div className="flex flex-wrap items-end gap-x-8 gap-y-8">
         {Y.map(({ f, g }) => { const s = Math.sqrt(g / max); return (
           <div key={f} data-tip={`${fmt(g, 1)} grams|For Rs 1 lakh in ${f}`}>
-            <svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(280 * s, 10))}px`, maxWidth: "80vw" }} className="h-auto block" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#ea580c" /><path d="M46 10H234L262 118H18Z" fill="#f8b48a" /><path d="M46 10H234L240 34H40Z" fill="#ffffff" /></svg>
+            <svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(280 * s, 10))}px`, maxWidth: "80vw" }} className="h-auto block" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#ea580c" /><path d="M46 10H234L262 118H18Z" fill="#f8b48a" /><path d="M46 10H234L240 34H40Z" fill="#fde5d6" /></svg>
             <p className="font-playfair text-[34px] sm:text-[44px] leading-none mt-3">{fmt(g, g < 100 ? 1 : 0)} g</p><Name>{f}</Name>
           </div>
         ); })}
@@ -109,14 +109,14 @@ export const SilverTable = () => <OpenTable tall caption="Silver price in India 
 /* Income tax */
 const SLABS: [string, number, number][] = [["Up to 4 lakh", 0, 4], ["4 to 8 lakh", 5, 4], ["8 to 12 lakh", 10, 4], ["12 to 16 lakh", 15, 4], ["16 to 20 lakh", 20, 4], ["20 to 24 lakh", 25, 4], ["Above 24 lakh", 30, 4]];
 export function TaxStairs() {
-  const C = ["#0b8f63", "#8fd0b7", "#2360d8", "#ea580c", "#f8b48a", "#a63c05", "#9dbbf2"];
+  const C = ["#dbe6fb", "#bcd1f7", "#9dbbf2", "#5f8ee6", "#2360d8", "#153f96", "#12263f"];
   return (
     <StoryPanel theme={T.cobalt} title="Each step taxes only the income that stands on it" deck="Slabs in the new regime for 2026-27. Crossing into a higher slab does not raise the tax on the income below it." source="Income Tax Department. Income-tax Act 2025, section 202." note="Before the rebate, standard deduction and 4% cess.">
       <div className="hidden sm:flex items-end h-[380px]">
         {SLABS.map(([n, r], i) => (
           <div key={n} className="flex-1 flex flex-col justify-end h-full" data-tip={`${r ? `${r}%` : "No tax"}|On income ${n.toLowerCase()}`}>
             <p className="font-playfair text-[44px] leading-none pb-2 pl-2">{r ? `${r}%` : "Nil"}</p>
-            <div className="px-2 pt-2" style={{ background: C[i], height: `${8 + (r / 30) * 72}%`, color: "#e8edf3" }} />
+            <div className="px-2 pt-2" style={{ background: C[i], height: `${8 + (r / 30) * 72}%`, color: "#ffffff" }} />
             <Name className="pt-3 pl-2">{n}</Name>
           </div>
         ))}
@@ -136,7 +136,7 @@ export function SavingsJars() {
         {SCHEMES.map(([n, r, w], i) => (
           <li key={n} data-tip={`${fmt(r, 1)}%|${n}|${w}`}>
             <div className="flex items-baseline justify-between gap-3"><Name>{n}</Name><span className="font-playfair text-[38px] leading-none">{fmt(r, 1)}%</span></div>
-            <svg viewBox="0 0 360 40" className="w-full h-auto mt-2" aria-hidden>{Array.from({ length: 9 }, (_, k) => { const f = Math.max(0, Math.min(1, r - k)); return <g key={k}><circle cx={20 + k * 40} cy="20" r="18" fill="#ffffff" opacity=".55" />{f > 0 && <><clipPath id={`j${i}${k}`}><rect x={k * 40 + 2} y="0" width={r2(36 * f)} height="40" /></clipPath><circle cx={20 + k * 40} cy="20" r="18" fill={C[i]} clipPath={`url(#j${i}${k})`} /></>}</g>; })}</svg>
+            <svg viewBox="0 0 360 40" className="w-full h-auto mt-2" aria-hidden>{Array.from({ length: 9 }, (_, k) => { const f = Math.max(0, Math.min(1, r - k)); return <g key={k}><circle cx={20 + k * 40} cy="20" r="18" fill="#c9d3df" opacity=".55" />{f > 0 && <><clipPath id={`j${i}${k}`}><rect x={k * 40 + 2} y="0" width={r2(36 * f)} height="40" /></clipPath><circle cx={20 + k * 40} cy="20" r="18" fill={C[i]} clipPath={`url(#j${i}${k})`} /></>}</g>; })}</svg>
             <Small className="mt-1">{w}</Small>
           </li>
         ))}
@@ -168,13 +168,13 @@ export function UpiCaps() {
 const GDP: [string, number][] = [["United States", 32.64], ["China", 21.55], ["Germany", 5.47], ["Japan", 4.34], ["United Kingdom", 4.27], ["India", 4.06], ["France", 3.55], ["Russia", 2.86], ["Italy", 2.7], ["Brazil", 2.65]];
 const IMF = "IMF World Economic Outlook, October 2026, as reported by Admirals, Axi and Careerindia.";
 export function EconomyBlocks() {
-  const C: Record<string, string> = { "United States": "#2360d8", China: "#ea580c", India: "#f8b48a" };
+  const C: Record<string, string> = { "United States": "#2360d8", China: "#12263f", India: "#ea580c" };
   const total = GDP.reduce((a, g) => a + g[1], 0);
   // Three bands of a treemap: the two giants, then two rows of four.
   const [a, b, ...rest] = GDP, r1 = rest.slice(0, 4), r3 = rest.slice(4);
   const s = (l: [string, number][]) => l.reduce((p, q) => p + q[1], 0);
   const Block = ([n, v]: [string, number], base: number) => (
-    <div key={n} className="relative p-2 sm:p-4 min-w-0 overflow-hidden" style={{ flex: `${v} 1 0`, background: C[n] ?? "#9dbbf2", color: C[n] ? "#e8edf3" : "#12263f" }} data-tip={`$${fmt(v, 2)} trillion|${n}, 2026|${fmt((v / total) * 100, 1)}% of the top ten`}>
+    <div key={n} className="relative p-2 sm:p-4 min-w-0 overflow-hidden" style={{ flex: `${v} 1 0`, background: C[n] ?? "#9dbbf2", color: C[n] ? "#ffffff" : "#12263f" }} data-tip={`$${fmt(v, 2)} trillion|${n}, 2026|${fmt((v / total) * 100, 1)}% of the top ten`}>
       <p className={`font-playfair leading-none ${base > 9 ? "text-[34px] sm:text-[64px]" : "text-[21px] sm:text-[36px]"}`}>{fmt(v, 2)}</p>
       <p className="font-plex text-[13px] sm:text-[15px] font-semibold leading-tight mt-1.5">{n}</p>
     </div>
@@ -219,7 +219,7 @@ export function IndiaMap({ fill, tip, stroke, label, dot, text }: { fill: (s: S)
   );
 }
 const MAPNOTE = "Map merged from Census 2011 district boundaries by DataMeet (CC BY). Edges are simplified.";
-const PASTEL = ["#ea580c", "#f8b48a", "#0b8f63", "#2360d8", "#8fd0b7", "#a63c05", "#9dbbf2"];
+const PASTEL = ["#9dbbf2", "#dbe6fb", "#8fd0b7", "#d8efe6", "#f8b48a", "#fde5d6", "#c9d3df"];
 // Colours picked so that no two neighbours match.
 const HUE: Record<string, number> = { "Jammu and Kashmir": 1, Ladakh: 0, "Himachal Pradesh": 2, Punjab: 3, Chandigarh: 0, Haryana: 0, Delhi: 1, Uttarakhand: 5, "Uttar Pradesh": 6, Rajasthan: 1, Gujarat: 4, "Madhya Pradesh": 2, Bihar: 0, Jharkhand: 4, "West Bengal": 1, Sikkim: 2, Assam: 3, "Arunachal Pradesh": 5, Nagaland: 0, Manipur: 1, Mizoram: 4, Tripura: 5, Meghalaya: 0, Chhattisgarh: 5, Odisha: 3, Maharashtra: 3, Telangana: 0, "Andhra Pradesh": 1, Karnataka: 6, Goa: 1, Kerala: 0, "Tamil Nadu": 4, Puducherry: 1, Lakshadweep: 0, "Andaman and Nicobar Islands": 1, "Dadra and Nagar Haveli and Daman and Diu": 1 };
 const SHORT: Record<string, string> = { Rajasthan: "Jaipur", Gujarat: "Gandhinagar", "Madhya Pradesh": "Bhopal", Maharashtra: "Mumbai", Karnataka: "Bengaluru", "Uttar Pradesh": "Lucknow", Bihar: "Patna", Odisha: "Bhubaneswar", Telangana: "Hyderabad", "Andhra Pradesh": "Amaravati", "Tamil Nadu": "Chennai", Chhattisgarh: "Raipur", Jharkhand: "Ranchi", Ladakh: "Leh", "Arunachal Pradesh": "Itanagar", Punjab: "Chandigarh", Uttarakhand: "Dehradun" };
@@ -227,7 +227,7 @@ export function CapitalsMap() {
   return (
     <StoryPanel theme={T.ocean} title="28 states, 8 union territories" deck="Touch any state for its capital, area and population." source={`Capitals and areas from Wikipedia's list, which follows Census and state records. Population projections for 1 March 2026 from the Technical Group on Population Projections. ${MAPNOTE}`} note="City names are state capitals, placed in the middle of the state and not at the city itself. Small territories are marked with a circle. India's official boundary is shown.">
       <div className="max-w-[760px] mx-auto">
-        <IndiaMap stroke="#e8edf3" label="Map of India's states and union territories with their capitals" fill={(s) => PASTEL[HUE[s.name]]} tip={(s) => `${s.name}|Capital: ${s.capital}${s.also ? ` (${s.also})` : ""}|${fmt(s.area)} sq km, ${s.pop >= 1e7 ? `${fmt(s.pop / 1e7, 1)} crore` : `${fmt(s.pop / 1e5, 1)} lakh`} people`} text={(s) => (SHORT[s.name] ? { t: SHORT[s.name], c: "#e8edf3" } : null)} />
+        <IndiaMap stroke="#ffffff" label="Map of India's states and union territories with their capitals" fill={(s) => PASTEL[HUE[s.name]]} tip={(s) => `${s.name}|Capital: ${s.capital}${s.also ? ` (${s.also})` : ""}|${fmt(s.area)} sq km, ${s.pop >= 1e7 ? `${fmt(s.pop / 1e7, 1)} crore` : `${fmt(s.pop / 1e5, 1)} lakh`} people`} text={(s) => (SHORT[s.name] ? { t: SHORT[s.name], c: "#12263f" } : null)} />
       </div>
     </StoryPanel>
   );
@@ -247,7 +247,7 @@ export function AreaTiles() {
           </div>
         ); })}
       </div>
-      <Small className="mt-5">The small red square is Goa, {fmt(by.get("Goa")!.area)} sq km. Touch any square for its name and size.</Small>
+      <Small className="mt-5">The small orange square is Goa, {fmt(by.get("Goa")!.area)} sq km. Touch any square for its name and size.</Small>
     </StoryPanel>
   );
 }
@@ -260,7 +260,7 @@ const TG = "Technical Group on Population Projections, Government of India (July
 export function PeopleCrowd() {
   const s = [...states].sort((a, b) => b.pop - a.pop), top = s.slice(0, 8), rest = s.slice(8).reduce((a, b) => a + b.pop, 0);
   const g = [...top.map((x) => ({ n: x.name, p: x.pop })), { n: "The other 28", p: rest }];
-  const C = ["#ea580c", "#f8b48a", "#2360d8", "#a63c05", "#12263f", "#9dbbf2", "#153f96", "#0b8f63", "#ffffff"];
+  const C = ["#ea580c", "#f8b48a", "#2360d8", "#a63c05", "#12263f", "#9dbbf2", "#153f96", "#0b8f63", "#c9d3df"];
   const units = g.map((x) => Math.round(x.p / 5e6)); const who: number[] = []; units.forEach((u, i) => { for (let k = 0; k < u; k++) who.push(i); });
   return (
     <StoryPanel theme={T.coral} title="Every sixth Indian lives in Uttar Pradesh" deck="India's 142.3 crore people in 2026. Each figure is 50 lakh people." source={TG}>
@@ -271,12 +271,12 @@ export function PeopleCrowd() {
   );
 }
 export function DensityMap() {
-  const D = (s: S) => s.pop / s.area, st = [100, 250, 500, 1000], C = ["#2360d8", "#9dbbf2", "#ea580c", "#f8b48a", "#fde5d6"];
+  const D = (s: S) => s.pop / s.area, st = [100, 250, 500, 1000], C = ["#fde5d6", "#f8b48a", "#f2853f", "#c2410c", "#7a2c04"];
   const c = (v: number) => C[st.filter((t) => v >= t).length];
   return (
     <StoryPanel theme={T.storm} title="Bihar packs 1,405 people into each square kilometre" deck="People per square kilometre in 2026. Arunachal Pradesh has 19." source={`${TG} ${MAPNOTE}`} note="Density is worked out by SankhyaIQ from projected population and state area.">
       <Keys className="mb-6" items={["Under 100", "100 to 250", "250 to 500", "500 to 1,000", "Over 1,000"].map((t, i) => ({ c: C[i], t }))} />
-      <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#e8edf3" dot="#12263f" label="Population density by state" fill={(s) => c(D(s))} tip={(s) => `${fmt(D(s))} people per sq km|${s.name}`} /></div>
+      <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#ffffff" dot="#12263f" label="Population density by state" fill={(s) => c(D(s))} tip={(s) => `${fmt(D(s))} people per sq km|${s.name}`} /></div>
     </StoryPanel>
   );
 }
@@ -285,10 +285,10 @@ export const PopulationTable = () => <OpenTable caption="Population of Indian st
 /* Income by state */
 const NSDP = "Reserve Bank of India and National Statistics Office, per capita net state domestic product at current prices, 2024-25, as compiled by FindEasy.";
 export function IncomeMap() {
-  const st = [120000, 180000, 260000, 340000], C = ["#ea580c", "#f8b48a", "#a63c05", "#2360d8", "#12263f"];
-  const c = (s: S) => (s.income ? C[st.filter((t) => s.income! >= t).length] : "#ffffff");
+  const st = [120000, 180000, 260000, 340000], C = ["#dbe6fb", "#9dbbf2", "#5f8ee6", "#2360d8", "#153f96"];
+  const c = (s: S) => (s.income ? C[st.filter((t) => s.income! >= t).length] : "#c9d3df");
   return (
-    <StoryPanel theme={T.sky} title="The south and west earn more. The Gangetic plain earns less" deck="Income per person in 2024-25, in rupees a year at current prices." source={`${NSDP} ${MAPNOTE}`} note="White means no figure in the source.">
+    <StoryPanel theme={T.sky} title="The south and west earn more. The Gangetic plain earns less" deck="Income per person in 2024-25, in rupees a year at current prices." source={`${NSDP} ${MAPNOTE}`} note="Grey means no figure in the source.">
       <Keys className="mb-6" items={["Under 1.2 lakh", "1.2 to 1.8 lakh", "1.8 to 2.6 lakh", "2.6 to 3.4 lakh", "Over 3.4 lakh"].map((t, i) => ({ c: C[i], t }))} />
       <div className="max-w-[700px] mx-auto"><IndiaMap stroke="#9dbbf2" dot="#12263f" label="Per capita income by state" fill={c} tip={(s) => (s.income ? `Rs ${fmt(s.income)}|${s.name}, 2024-25` : `No figure|${s.name}`)} /></div>
     </StoryPanel>
@@ -317,13 +317,13 @@ export function RiverLines() {
   const k = 860 / 3180, C = ["#2360d8", "#0b8f63", "#ea580c", "#2360d8", "#f8b48a", "#0b8f63", "#ea580c", "#2360d8", "#f8b48a", "#0b8f63"];
   const wave = (a: number, b: number, y: number) => { let d = `M${r2(a)} ${r2(y + Math.sin(a / 26) * 6)}`; for (let x = a + 6; x < b; x += 6) d += `L${r2(x)} ${r2(y + Math.sin(x / 26) * 6)}`; return `${d}L${r2(b)} ${r2(y + Math.sin(b / 26) * 6)}`; };
   return (
-    <StoryPanel theme={T.ocean} title="The Ganga is the longest river in India at 2,525 km" deck="Ten long rivers drawn to one scale. The bright part flows in India. The faint part flows outside it." source="Central Water Commission lengths, as listed by Vajiram and Ravi and SSC Adda.">
+    <StoryPanel theme={T.ocean} title="The Ganga is the longest river in India at 2,525 km" deck="Ten long rivers drawn to one scale. The coloured part flows in India. The grey part flows outside it." source="Central Water Commission lengths, as listed by Vajiram and Ravi and SSC Adda.">
       <svg viewBox="0 0 880 780" className="hidden sm:block w-full h-auto" role="img" aria-label={RIVERS.map((r) => `${r[0]} ${r[1]} km`).join(", ")}>
         {RIVERS.map(([n, l, t, w], i) => { const y = 52 + i * 76; return (
           <g key={n} data-tip={`${fmt(l)} km in India|${n}${t ? `|${fmt(t)} km in all` : ""}|${w}`}>
             {t && <path d={wave(l * k, t * k, y)} fill="none" stroke="#12263f" strokeOpacity=".25" strokeWidth="11" />}
             <path d={wave(4, l * k, y)} fill="none" stroke={C[i]} strokeWidth="13" strokeLinecap="round" />
-            <text x="0" y={y - 18} fontSize="19" fontWeight="600" fill="#ffffff">{n}</text><text x={r2(l * k + 12)} y={y - 16} fontSize="26" fill="#ffffff" style={serif}>{fmt(l)} km{t ? ` in India, ${fmt(t)} km in all` : ""}</text>
+            <text x="0" y={y - 18} fontSize="19" fontWeight="600" fill="#12263f">{n}</text><text x={r2(l * k + 12)} y={y - 16} fontSize="26" fill="#12263f" style={serif}>{fmt(l)} km{t ? ` in India, ${fmt(t)} km in all` : ""}</text>
           </g>
         ); })}
       </svg>
@@ -360,7 +360,7 @@ export function DustJars() {
       <div className="grid grid-cols-2 sm:grid-cols-5 gap-5">
         {J.map(([n, v, w], j) => (
           <div key={n} data-tip={`${v} micrograms per cubic metre|${n}`}>
-            <svg viewBox="0 0 160 240" className="w-full h-auto" aria-hidden><rect x="6" y="22" width="148" height="212" rx="26" fill="#ffffff" opacity=".6" /><rect x="26" y="4" width="108" height="22" rx="6" fill={j > 2 ? "#12263f" : "#ea580c"} />{Array.from({ length: 108 }, (_, i) => i).sort((a, b) => rnd(a + j * 311) - rnd(b + j * 311)).slice(0, v).map((i) => { const c = i % 9, r = Math.floor(i / 9); return <circle key={i} cx={r2(24 + c * 14 + (rnd(i + j * 200) - 0.5) * 8)} cy={r2(42 + r * 16 + (rnd(i * 3 + j * 77) - 0.5) * 8)} r="4.6" fill={j > 2 ? "#12263f" : "#ea580c"} />; })}</svg>
+            <svg viewBox="0 0 160 240" className="w-full h-auto" aria-hidden><rect x="6" y="22" width="148" height="212" rx="26" fill="#ffffff" stroke="#c9d3df" strokeWidth="2" /><rect x="26" y="4" width="108" height="22" rx="6" fill={j > 2 ? "#12263f" : "#ea580c"} />{Array.from({ length: 108 }, (_, i) => i).sort((a, b) => rnd(a + j * 311) - rnd(b + j * 311)).slice(0, v).map((i) => { const c = i % 9, r = Math.floor(i / 9); return <circle key={i} cx={r2(24 + c * 14 + (rnd(i + j * 200) - 0.5) * 8)} cy={r2(42 + r * 16 + (rnd(i * 3 + j * 77) - 0.5) * 8)} r="4.6" fill={j > 2 ? "#12263f" : "#ea580c"} />; })}</svg>
             <Mid className="mt-2">{v}</Mid><Name>{n}</Name><Small>{w}</Small>
           </div>
         ))}
@@ -414,7 +414,7 @@ export function EclipseSuns() {
       <div className="grid grid-cols-2 sm:grid-cols-5 gap-x-6 gap-y-8">
         {pick.map((e) => { const R = 60, r = 62, sep = R + r - e.mag * 2 * R, a = Math.PI * 0.78; return (
           <div key={e.city} data-tip={`${fmt(e.obsc)}% covered|${e.city}|${pm(e.start)} to ${pm(e.end)}`}>
-            <svg viewBox="-72 -72 144 144" className="w-full h-auto" aria-hidden><circle r="68" fill="#ea580c" opacity=".22" /><clipPath id={`e${e.city}`}><circle r={R} /></clipPath><circle r={R} fill="#f8b48a" /><circle cx={r2(Math.cos(a) * sep)} cy={r2(Math.sin(a) * sep)} r={r} fill="#e8edf3" clipPath={`url(#e${e.city})`} /></svg>
+            <svg viewBox="-72 -72 144 144" className="w-full h-auto" aria-hidden><circle r="68" fill="#ea580c" opacity=".22" /><clipPath id={`e${e.city}`}><circle r={R} /></clipPath><circle r={R} fill="#f8b48a" /><circle cx={r2(Math.cos(a) * sep)} cy={r2(Math.sin(a) * sep)} r={r} fill="#12263f" clipPath={`url(#e${e.city})`} /></svg>
             <p className="font-playfair text-[36px] leading-none mt-2">{fmt(e.obsc)}%</p><Name>{e.city}</Name><Small>Peak at {pm(e.max)}</Small>
           </div>
         ); })}

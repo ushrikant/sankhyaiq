@@ -23,7 +23,7 @@ export function PlanetRise() {
                 <path d={`M${X(i) - 1.500} ${r2(top)}L${X(i) - 7} ${base}H${X(i) + 7}L${X(i) + 1.500} ${r2(top)}Z`} fill={c} opacity={0.55} />
                 <circle cx={X(i)} cy={r2(top - r * 0.5)} r={r2(r)} fill={c} />
                 {n > 140 && <ellipse cx={X(i)} cy={r2(top - r * 0.5)} rx={r2(r * 1.5)} ry={r2(r * 0.32)} fill="none" stroke="#12263f" strokeWidth={1.500} transform={`rotate(-18 ${X(i)} ${r2(top - r * 0.5)})`} />}
-                {[2014, 2016, 2021].includes(y) && <text x={X(i)} y={r2(top - r * 1.5 - 10)} textAnchor="middle" fontSize="30" fill="#ffffff" style={{ fontFamily: "var(--font-playfair)" }}>{fmt(n)}</text>}
+                {[2014, 2016, 2021].includes(y) && <text x={X(i)} y={r2(top - r * 1.5 - 10)} textAnchor="middle" fontSize="30" fill="#12263f" style={{ fontFamily: "var(--font-playfair)" }}>{fmt(n)}</text>}
                 {y % 5 === 0 && <text x={X(i)} y="498" textAnchor="middle" fontSize="16" fill="#4c5a6e">{y}</text>}
               </g>
             );

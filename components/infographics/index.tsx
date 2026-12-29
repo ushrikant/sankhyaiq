@@ -1,5 +1,4 @@
 import { Gallery, PlateList, type PlateSpec } from "./kit";
-import { getSectionBySlug } from "@/lib/sections";
 import * as worldAndIndia from "./world-and-india";
 import * as peopleAndSociety from "./people-and-society";
 import * as mapsAndGeography from "./maps-and-geography";
@@ -29,16 +28,12 @@ export function hasInfographics(slug: string) {
 // The ten-plate gallery shown at the top of a section page.
 export default function SectionInfographics({ slug }: { slug: string }) {
   const set = SETS[slug];
-  const section = getSectionBySlug(slug);
-  if (!set || !section) return null;
+  if (!set) return null;
   return (
     <Gallery
       id="infographics"
-      accent={section.accentColor}
-      kicker="Ten infographics"
       title={set.meta.title}
       intro={set.meta.intro}
-      index={set.plates.map((p, i) => ({ n: i + 1, label: p.topic }))}
     >
       <PlateList id="infographics" plates={set.plates} />
     </Gallery>

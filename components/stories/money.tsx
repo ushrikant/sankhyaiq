@@ -28,7 +28,7 @@ export function IncomeHill() {
         {[5000, 10000, 15000].map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[20px] font-plex text-[13px]">${fmt(v)}</At>)}
         <At x={x(1947)} y={0} className="-translate-x-full pr-2 text-right"><Name>1947</Name><Small>Independence</Small></At>
         <At x={x(1991)} y={0} className="-translate-x-full pr-2 text-right"><Name>1991</Name><Small>Reforms</Small></At>
-        {([[C, "#f8b48a"], [W, "#2360d8"], [I, "#12263f"]] as [P[], string][]).map(([s, c], i) => <At key={i} x={89} y={y(s[s.length - 1][1])} className="-translate-y-1/2 font-playfair text-[19px] sm:text-[30px] leading-none" style={{ color: c }}>${fmt(s[s.length - 1][1])}</At>)}
+        {([[C, "#f8b48a"], [W, "#2360d8"], [I, "#12263f"]] as [P[], string][]).map(([s, c], i) => <At key={i} x={89} y={y(s[s.length - 1][1])} className="-translate-y-1/2 font-playfair text-[19px] sm:text-[30px] leading-none" style={{ color: ({ "#f8b48a": "#c2410c", "#9dbbf2": "#2360d8" } as Record<string, string>)[c] ?? c }}>${fmt(s[s.length - 1][1])}</At>)}
         {[1850, 1900, 1950, 2000].map((v, i) => <At key={v} x={x(v)} y={100} className={`${i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px]`}>{v}</At>)}
         <Bands colour="#12263f" items={hover.map(([a, v]) => ({ x: x(a), tip: `$${fmt(v)}|India, ${a}${a >= 1950 ? `|China $${fmt(near(C, a)[1])}` : ""}` }))} />
       </Plot>
@@ -50,7 +50,7 @@ export function RupeeRise() {
         svg={<>{[25, 50, 75].map((v) => <Stroke key={v} d={`M0 ${y(v)}H97`} c="#12263f33" w={1} />)}<path d={area(b)} fill="#f8b48a" /><path d={area(a)} fill="#ea580c" /><Stroke d={line(b)} c="#12263f" w={4} /></>}
       >
         {[25, 50, 75].map((v) => <At key={v} x={0} y={y(v)} className="-translate-y-[20px] font-plex text-[13px]">Rs {v}</At>)}
-        {([[1966, 7.5, "1966 devaluation"], [1991, F.find((p) => p[0] === 1991)![1], "1991 crisis"], [2008, F.find((p) => p[0] === 2008)![1], "2008 slide begins"]] as [number, number, string][]).map(([p, q, t]) => <At key={p} x={x(p)} y={y(q)} className="w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ea580c] ring-[3px] ring-[#a63c05]"><span className={`absolute font-plex text-[13px] sm:text-[15px] whitespace-nowrap ${p === 2008 ? "-right-[52px] sm:right-auto sm:left-0 top-[22px] font-semibold text-[#e8edf3]" : p === 1966 ? "-right-[50px] sm:right-0 bottom-[22px]" : "right-0 bottom-[22px]"}`}>{t}</span></At>)}
+        {([[1966, 7.5, "1966 devaluation"], [1991, F.find((p) => p[0] === 1991)![1], "1991 crisis"], [2008, F.find((p) => p[0] === 2008)![1], "2008 slide begins"]] as [number, number, string][]).map(([p, q, t]) => <At key={p} x={x(p)} y={y(q)} className="w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ea580c] ring-[3px] ring-[#a63c05]"><span className={`absolute font-plex text-[13px] sm:text-[15px] whitespace-nowrap ${p === 2008 ? "-right-[52px] sm:right-auto sm:left-0 top-[22px] font-semibold text-navy" : p === 1966 ? "-right-[50px] sm:right-0 bottom-[22px]" : "right-0 bottom-[22px]"}`}>{t}</span></At>)}
         {[1947, 1970, 1990, 2010, 2025].map((v, i) => <At key={v} x={x(v)} y={100} className={`${i ? "-translate-x-1/2" : ""} pt-2 font-plex text-[13px]`}>{v}</At>)}
         <Bands colour="#12263f" items={[...([[1947, 3.31], [1950, 4.76], [1955, 4.76], [1960, 4.76], [1965, 4.76], [1968, 7.5], [1971, 7.5]] as P[]), ...F].map(([p, q]) => ({ x: x(p), tip: `Rs ${fmt(q, 2)}|For one dollar, ${p}` }))} />
       </Plot>
@@ -80,9 +80,9 @@ export function CoinStacks() {
 
 const UPI: [string, number, string][] = [["FY17", 2, ""], ["FY18", 92, ""], ["FY23", 8375, ""], ["FY24", 13116, ""], ["FY25", 18586, "derived"], ["FY26", 24162, ""]];
 export function UpiBloom() {
-  const C = ["#12263f", "#ea580c", "#f8b48a", "#a63c05", "#2360d8", "#ffffff"];
+  const C = ["#12263f", "#153f96", "#2360d8", "#9dbbf2", "#8fd0b7", "#ea580c"];
   return (
-    <StoryPanel theme={T.coral} title="From 2 crore payments to 24,162 crore in nine years" deck="UPI payments in each financial year, in crore. The area of each circle follows the number. The first year is the small white dot at the bottom." source="Press Information Bureau releases from the Ministry of Finance and the Department of Financial Services." note="FY2025 is worked out from the 30% growth PIB reports for FY2026. Years without an official figure are not shown.">
+    <StoryPanel theme={T.coral} title="From 2 crore payments to 24,162 crore in nine years" deck="UPI payments in each financial year, in crore. The area of each circle follows the number. The first year is the small orange dot at the bottom." source="Press Information Bureau releases from the Ministry of Finance and the Department of Financial Services." note="FY2025 is worked out from the 30% growth PIB reports for FY2026. Years without an official figure are not shown.">
       <div className="grid sm:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] gap-10 items-center">
         <svg viewBox="0 0 400 404" className="w-full h-auto" role="img" aria-label={UPI.map((u) => `${u[0]} ${u[1]} crore`).join(", ")}>
           {[...UPI].reverse().map(([y, v, n]) => { const r = Math.max(2.4, Math.sqrt(v / 24162) * 198), i = UPI.findIndex((u) => u[0] === y); return <circle key={y} cx="200" cy={402 - r} r={r} fill={C[5 - i]} data-tip={`${fmt(v)} crore|UPI payments, ${y}${n ? "|Worked out from growth" : ""}`} />; })}

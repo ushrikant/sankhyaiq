@@ -86,7 +86,7 @@ export function SipCalculator() {
   const v = sipValue(m, r, y), inv = m * 12 * y;
   const pts = Array.from({ length: y }, (_, i) => [m * 12 * (i + 1), sipValue(m, r, i + 1)] as const);
   return (
-    <StoryPanel theme={T.forest} title="SIP calculator: small sums, long years" deck="Green is what you put in. Yellow is growth. Watch how late the growth arrives." source="Standard SIP formula with monthly compounding. Calculated by SankhyaIQ." note="The return is your own assumption. Mutual fund returns are not fixed and can be negative. This is arithmetic, not investment advice.">
+    <StoryPanel theme={T.forest} title="SIP calculator: small sums, long years" deck="Green is what you put in. Orange is growth. Watch how late the growth arrives." source="Standard SIP formula with monthly compounding. Calculated by SankhyaIQ." note="The return is your own assumption. Mutual fund returns are not fixed and can be negative. This is arithmetic, not investment advice.">
       <Row controls={<><Slide c="#ea580c" label="Every month" v={m} set={setM} min={500} max={100000} step={500} show={`Rs ${fmt(m)}`} /><Slide c="#ea580c" label="Assumed return a year" v={r} set={setR} min={1} max={20} step={0.5} show={`${fmt(r, r % 1 ? 1 : 0)}%`} /><Slide c="#ea580c" label="Years" v={y} set={setY} min={1} max={40} step={1} show={`${y}`} /></>}>
         <Mid>{inr(v)}</Mid><Name>from {inr(inv)} invested. Growth is {fmt(((v - inv) / v) * 100)}% of the total</Name>
         <div className="flex items-end gap-[2px] h-[240px] mt-6">{pts.map(([p, t], i) => <div key={i} className="flex-1 flex flex-col justify-end h-full" data-tip={`${inr(t)}|After ${i + 1} ${i ? "years" : "year"}|${inr(p)} invested`}><div style={{ height: `${r2(((t - p) / v) * 100)}%`, background: "#ea580c" }} /><div style={{ height: `${r2((p / v) * 100)}%`, background: "#0b8f63" }} /></div>)}</div>
@@ -101,10 +101,10 @@ export function EmiCalculator() {
   const bal: number[] = []; let b = p; for (let k = 1; k <= y * 12; k++) { b = b * (1 + r / 1200) - e; if (k % 12 === 0) bal.push(Math.max(0, b)); }
   const intr = bal.map((q, k) => { const paid = (k ? bal[k - 1] : p) - q; return e * 12 - paid; });
   return (
-    <StoryPanel theme={T.coral} title="EMI calculator: see where each year's payment goes" deck="Dark is interest paid to the bank. White is loan repaid. Early years are mostly interest." source="Standard reducing balance formula. Calculated by SankhyaIQ." note="Assumes a fixed rate for the full term, without fees or prepayments. Your lender's schedule is final.">
+    <StoryPanel theme={T.coral} title="EMI calculator: see where each year's payment goes" deck="Dark is interest paid to the bank. Grey is loan repaid. Early years are mostly interest." source="Standard reducing balance formula. Calculated by SankhyaIQ." note="Assumes a fixed rate for the full term, without fees or prepayments. Your lender's schedule is final.">
       <Row controls={<><Slide c="#2360d8" label="Loan amount" v={p} set={setP} min={50000} max={20000000} step={50000} show={inr(p)} /><Slide c="#2360d8" label="Interest rate a year" v={r} set={setR} min={5} max={20} step={0.1} show={`${fmt(r, 1)}%`} /><Slide c="#2360d8" label="Years" v={y} set={setY} min={1} max={30} step={1} show={`${y}`} /></>}>
         <Mid>Rs {fmt(Math.round(e))} a month</Mid><Name>{inr(total)} in all, of which {inr(i)} is interest</Name>
-        <div className="flex items-end gap-[2px] h-[240px] mt-6">{intr.map((q, k) => <div key={k} className="flex-1 flex flex-col justify-end h-full" data-tip={`Year ${k + 1}|Interest ${inr(q)}|Loan repaid ${inr(e * 12 - q)}`}><div style={{ height: `${r2((1 - q / (e * 12)) * 100)}%`, background: "#ffffff" }} /><div style={{ height: `${r2((q / (e * 12)) * 100)}%`, background: "#12263f" }} /></div>)}</div>
+        <div className="flex items-end gap-[2px] h-[240px] mt-6">{intr.map((q, k) => <div key={k} className="flex-1 flex flex-col justify-end h-full" data-tip={`Year ${k + 1}|Interest ${inr(q)}|Loan repaid ${inr(e * 12 - q)}`}><div style={{ height: `${r2((1 - q / (e * 12)) * 100)}%`, background: "#c9d3df" }} /><div style={{ height: `${r2((q / (e * 12)) * 100)}%`, background: "#12263f" }} /></div>)}</div>
         <div className="flex justify-between font-plex text-[13px] pt-2"><span>Year 1</span><span>Year {y}</span></div>
       </Row>
     </StoryPanel>
@@ -135,15 +135,15 @@ export function RunningCost() {
 }
 
 /* PM2.5 to AQI, using CPCB breakpoints */
-const BP: [number, number, number, number, string, string, string][] = [[0, 30, 0, 50, "Good", "#0b8f63", "Minimal impact"], [30, 60, 51, 100, "Satisfactory", "#8fd0b7", "Minor breathing discomfort for sensitive people"], [60, 90, 101, 200, "Moderate", "#ea580c", "Breathing discomfort for people with lung or heart disease, children and older adults"], [90, 120, 201, 300, "Poor", "#f8b48a", "Breathing discomfort for most people on long exposure"], [120, 250, 301, 400, "Very poor", "#a63c05", "Respiratory illness on long exposure"], [250, 380, 401, 500, "Severe", "#2360d8", "Affects healthy people and seriously affects those with existing disease"]];
+const BP: [number, number, number, number, string, string, string][] = [[0, 30, 0, 50, "Good", "#0b8f63", "Minimal impact"], [30, 60, 51, 100, "Satisfactory", "#8fd0b7", "Minor breathing discomfort for sensitive people"], [60, 90, 101, 200, "Moderate", "#f8b48a", "Breathing discomfort for people with lung or heart disease, children and older adults"], [90, 120, 201, 300, "Poor", "#ea580c", "Breathing discomfort for most people on long exposure"], [120, 250, 301, 400, "Very poor", "#c2410c", "Respiratory illness on long exposure"], [250, 380, 401, 500, "Severe", "#7a2c04", "Affects healthy people and seriously affects those with existing disease"]];
 export function AqiConverter() {
   const [v, setV] = useState(96);
   const b = BP.find((q) => v <= q[1]) ?? BP[5], aqi = Math.min(500, Math.round(b[2] + ((Math.min(v, b[1]) - b[0]) / (b[1] - b[0])) * (b[3] - b[2])));
-  const dark = b[4] === "Good" || b[4] === "Very poor" || b[4] === "Severe";
+  const dark = b[4] === "Satisfactory" || b[4] === "Moderate";
   return (
     <StoryPanel theme={T.storm} title="Turn a PM2.5 reading into India's AQI" deck="Move the slider to a 24 hour PM2.5 reading. The scale has six bands." source="Central Pollution Control Board, National Air Quality Index breakpoints. Calculated by SankhyaIQ." note="The published AQI takes the worst of up to eight pollutants, so it can be higher than the PM2.5 value alone.">
       <Row controls={<><Slide c="#ea580c" label="PM2.5, 24 hour average" v={v} set={setV} min={0} max={380} step={1} show={`${v} µg/m³`} /><p className="font-plex text-[15px] leading-6">{b[6]}.</p></>}>
-        <div className="p-6 rounded-[6px]" style={{ background: b[5], color: dark ? "#12263f" : "#e8edf3" }}><p className="font-playfair text-[96px] leading-[88px]">{aqi}</p><p className="font-plex text-[20px] font-semibold mt-2">{b[4]}</p></div>
+        <div className="p-6 rounded-[6px]" style={{ background: b[5], color: dark ? "#12263f" : "#ffffff" }}><p className="font-playfair text-[96px] leading-[88px]">{aqi}</p><p className="font-plex text-[20px] font-semibold mt-2">{b[4]}</p></div>
         <div className="flex mt-5 h-6" aria-hidden>{BP.map((q) => <div key={q[4]} className="flex-1" style={{ background: q[5], outline: q === b ? "3px solid #12263f" : undefined, zIndex: q === b ? 1 : 0 }} />)}</div>
         <div className="flex font-plex text-[13px] pt-2">{BP.map((q) => <span key={q[4]} className="flex-1">{q[2]}</span>)}</div>
       </Row>

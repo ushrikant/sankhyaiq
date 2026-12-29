@@ -6,7 +6,7 @@ import shared from "./share-images.json";
 export const SITE_URL = "https://www.sankhyaiq.in";
 export const abs = (path = "/") => `${SITE_URL}${path === "/" ? "" : path}`;
 
-// Share pictures are made by scripts/covers.py. A page without one uses the site default.
+// Share pictures are made by scripts/share.js. A page without one uses the site default.
 export function shareImage(key: string) {
   return `/images/share/${shared.includes(key) ? key : "default"}.jpg`;
 }

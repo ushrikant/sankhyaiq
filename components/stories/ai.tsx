@@ -63,7 +63,7 @@ const PHONE = "M3 0h12a3 3 0 0 1 3 3v28a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3V3a3 3 0 0 
 export function DataPrice() {
   const r = 150, s = r / Math.sqrt(269 / 8.31);
   const Coin = ({ cx, cy, rr, t }: { cx: number; cy: number; rr: number; t: string }) => (
-    <g><circle cx={cx} cy={cy} r={rr} fill="#ea580c" /><circle cx={cx} cy={cy} r={rr * 0.86} fill="none" stroke="#f8b48a" strokeWidth={rr * 0.03} strokeDasharray={`${rr * 0.05} ${rr * 0.05}`} /><text x={cx} y={cy + rr * 0.27} textAnchor="middle" fontSize={rr * 0.76} fill="#f8b48a" style={{ fontFamily: "var(--font-playfair)" }}>{t}</text></g>
+    <g><circle cx={cx} cy={cy} r={rr} fill="#ea580c" /><circle cx={cx} cy={cy} r={rr * 0.86} fill="none" stroke="#f8b48a" strokeWidth={rr * 0.03} strokeDasharray={`${rr * 0.05} ${rr * 0.05}`} /><text x={cx} y={cy + rr * 0.27} textAnchor="middle" fontSize={rr * 0.76} fill="#ffffff" style={{ fontFamily: "var(--font-playfair)" }}>{t}</text></g>
   );
   return (
     <StoryPanel theme={T.marigold} title="One gigabyte went from Rs 269 to Rs 8.31" deck="Average cost of 1 GB of mobile data. The size of each coin follows the price." source="Minister of State for Communications, statement to Parliament as reported by All India Radio, December 2024, based on TRAI data.">

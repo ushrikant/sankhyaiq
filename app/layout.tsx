@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import Analytics from "@/components/Analytics";
-import Motion from "@/components/Motion";
 
 // Headings and large numbers. IBM Plex Sans Condensed carries a serifed capital I and packs long titles tightly.
 // The variable keeps its old name so every font-playfair class picks up the new face.
@@ -30,7 +29,7 @@ const plex = localFont({
 export const metadata: Metadata = {
   title: "SankhyaIQ | Data Stories from India and the World",
   description:
-    "Numbers made visual. Facts made beautiful. SankhyaIQ is India's home for data storytelling across science, society, maps, nature, economy and more.",
+    "Charts and dashboards on India and the world: money, people, places and nature. Every number names its source.",
   metadataBase: new URL("https://www.sankhyaiq.in"),
   applicationName: "SankhyaIQ",
   alternates: { types: { "application/rss+xml": "/feed.xml" } },
@@ -50,19 +49,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en-IN" suppressHydrationWarning>
-      <head>
-        {/* Turn on scroll motion before first paint, unless the reader prefers reduced motion */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html:
-              "try{if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('js-motion')}}catch(e){}",
-          }}
-        />
-      </head>
+    <html lang="en-IN">
       <body className={`${display.variable} ${plex.variable} font-plex bg-paper text-navy antialiased`}>
         {children}
-        <Motion />
         <Analytics />
       </body>
     </html>

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { Bars } from "@/components/Logo";
+import { sections } from "@/lib/sections";
 import { site } from "@/lib/site";
 
 const ICONS = {
@@ -14,54 +16,22 @@ const ICONS = {
 };
 
 export default function Footer() {
-  const year = new Date().getFullYear();
-  const socials = (
-    [
-      { label: "LinkedIn", href: site.social.linkedin, icon: ICONS.linkedin },
-      { label: "X", href: site.social.x, icon: ICONS.x },
-      { label: "Instagram", href: site.social.instagram, icon: ICONS.instagram },
-    ] as const
-  ).filter((s) => s.href);
-
+  const socials = ([["LinkedIn", site.social.linkedin, ICONS.linkedin], ["X", site.social.x, ICONS.x], ["Instagram", site.social.instagram, ICONS.instagram]] as const).filter((s) => s[1]);
+  const link = "font-plex text-base leading-6 text-white/80 hover:text-white";
+  const more: [string, string][] = [["/dashboards", "Dashboards"], ["/gallery", "Posters and infographics"], ["/universe", "Big Bang to today"], ["/about", "About and method"], ["/about#privacy", "Privacy"]];
   return (
-    <footer>
-      <div className="wrap pt-16 pb-[42px]">
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
-          <Link href="/" className="font-playfair text-[64px] leading-[64px] sm:text-[86px] sm:leading-[86px] tracking-[-3px] text-navy">
-            SankhyaIQ
-          </Link>
-          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-            {[
-              { href: "/about", label: "About" },
-              { href: "/dashboards", label: "Dashboards" },
-              { href: "/universe", label: "Big Bang to today" },
-              { href: "/newsletter", label: "Newsletter" },
-              { href: "/#sections", label: "Sections" },
-              { href: "/about#privacy", label: "Privacy" },
-            ].map((l) => (
-              <Link key={l.href} href={l.href} className="font-plex text-sm leading-5 text-muted hover:text-navy transition-colors">
-                {l.label}
-              </Link>
-            ))}
-            {/* Social icons: only profiles set in lib/site.ts are shown */}
-            {socials.length > 0 && (
-              <div className="flex items-center gap-2.5">
-                {socials.map((s) => (
-                  <a key={s.label} href={s.href} aria-label={s.label} target="_blank" rel="noopener noreferrer" className="w-7 h-7 inline-flex items-center justify-center text-muted hover:text-navy transition-colors [&_svg]:w-[18px] [&_svg]:h-[18px]">
-                    {s.icon}
-                  </a>
-                ))}
-              </div>
-            )}
-          </div>
+    <footer className="mt-20 bg-navy text-white">
+      <div className="wrap py-12 grid gap-10 lg:grid-cols-[1.4fr_1.4fr_1fr]">
+        <div>
+          <Link href="/" className="inline-flex items-end gap-2 font-playfair text-[28px] leading-[22px]"><Bars first="#ffffff" />SankhyaIQ</Link>
+          <p className="font-plex text-base leading-6 text-white/80 mt-4 max-w-[34ch]">India in charts, with the source under every number.</p>
+          {site.contactEmail && <a href={`mailto:${site.contactEmail}`} className={`${link} block mt-4 underline underline-offset-4`}>{site.contactEmail}</a>}
+          {socials.length > 0 && <div className="flex gap-4 mt-5">{socials.map(([label, href, icon]) => <a key={label} href={href} aria-label={label} target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white">{icon}</a>)}</div>}
         </div>
-
-        <div className="mt-10 flex flex-col sm:flex-row justify-between gap-3 font-plex text-[13px] leading-[18px] text-muted">
-          <span>&copy; {year} SankhyaIQ. All rights reserved. Made with data, for India.</span>
-          <span>Numbers made visual. Facts made beautiful.</span>
-        </div>
+        <ul className="grid grid-cols-2 gap-x-6 gap-y-2 content-start">{sections.map((s) => <li key={s.slug}><Link href={`/${s.slug}`} prefetch={false} className={link}>{s.label}</Link></li>)}</ul>
+        <ul className="grid gap-y-2 content-start">{more.map(([href, label]) => <li key={href}><Link href={href} prefetch={false} className={link}>{label}</Link></li>)}</ul>
       </div>
-      <div className="hairline" />
+      <div className="wrap border-t border-white/20 py-5 font-plex text-[13px] leading-[18px] text-white/70">&copy; {new Date().getFullYear()} SankhyaIQ</div>
     </footer>
   );
 }

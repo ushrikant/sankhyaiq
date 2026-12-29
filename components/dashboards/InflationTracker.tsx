@@ -22,7 +22,7 @@ const SHORT: Record<string, string> = {
   "Paan, tobacco and intoxicants": "Paan and tobacco",
   "Food and beverages": "Food and drinks",
 };
-const TAG = ["#ea580c", "#ffffff", "#f8b48a", "#2360d8"];
+const TAG = ["#ea580c", "#2360d8", "#0b8f63", "#12263f"];
 
 const Months = () => <>{M.map((m, i) => (i % 5 === 0 ? <At key={m.m} x={x(i)} y={100} className={`${i ? "-translate-x-1/2" : ""} ${i === 5 ? "hidden sm:block" : ""} pt-2 font-plex text-[13px] whitespace-nowrap`}>{mShort(m.m)}</At> : null))}</>;
 
@@ -53,7 +53,7 @@ export default function InflationTracker() {
             <div key={g.name} className="flex-1 min-w-0 flex flex-col items-center" data-tip={`${p2(g.value)}|${g.name}`}>
               <span className="w-[2px] bg-[#4c5a6e]" style={{ height: 14 + (g.value / gmax) * 330 }} />
               <svg viewBox="0 0 90 26" className="w-full h-auto block -mb-px" aria-hidden><path d="M0 26 24 2a6 6 0 0 1 4-2h34a6 6 0 0 1 4 2l24 24Z" fill={TAG[i % 4]} /><circle cx="45" cy="13" r="5" fill="#ea580c" /></svg>
-              <div className="w-full rounded-b-[6px] px-1.5 pb-3 pt-1 text-center text-[#e8edf3]" style={{ background: TAG[i % 4] }}>
+              <div className="w-full rounded-b-[6px] px-1.5 pb-3 pt-1 text-center text-[#ffffff]" style={{ background: TAG[i % 4] }}>
                 <p className="font-playfair text-[27px] leading-[29px]">{fmt(g.value, 1)}%</p>
                 <Small className="break-words">{SHORT[g.name] ?? g.name}</Small>
               </div>
@@ -64,7 +64,7 @@ export default function InflationTracker() {
           {groups.map((g, i) => (
             <li key={g.name} className="flex items-center" data-tip={`${p2(g.value)}|${g.name}`}>
               <span className="h-[2px] bg-[#4c5a6e] shrink-0" style={{ width: `${4 + (g.value / gmax) * 34}%` }} />
-              <span className="rounded-[6px] px-3 py-1.5 text-[#e8edf3] flex items-baseline gap-2" style={{ background: TAG[i % 4] }}><b className="font-playfair text-[22px] leading-[24px]">{fmt(g.value, 1)}%</b><span className="font-plex text-[13px] leading-[16px]">{SHORT[g.name] ?? g.name}</span></span>
+              <span className="rounded-[6px] px-3 py-1.5 text-[#ffffff] flex items-baseline gap-2" style={{ background: TAG[i % 4] }}><b className="font-playfair text-[22px] leading-[24px]">{fmt(g.value, 1)}%</b><span className="font-plex text-[13px] leading-[16px]">{SHORT[g.name] ?? g.name}</span></span>
             </li>
           ))}
         </ul>
@@ -75,7 +75,7 @@ export default function InflationTracker() {
         headClass="max-w-[36ch]"
         theme={T.ocean}
         title={`From ${p2(M[lowI].headline)} to ${p2(now.headline)} in ${n - 1 - lowI} months`}
-        deck={`Headline inflation by month. The pale band is the RBI range of ${lo} to ${hi}%. The bright line inside it is the ${data.rbi.cpi_target}% target.`}
+        deck={`Headline inflation by month. The grey band is the RBI range of ${lo} to ${hi}%. The dashed line inside it is the ${data.rbi.cpi_target}% target.`}
         source={`${SRC} The repo rate is from the RBI.`}
         note={`${BASE} The target and range are the standard RBI framework and were not read from an RBI page.`}
       >
@@ -94,7 +94,7 @@ export default function InflationTracker() {
               </>
             }
           >
-            <At x={36} y={y(4)} className="-translate-y-[24px] font-plex text-[13px] text-[#f8b48a]">Target 4%</At>
+            <At x={36} y={y(4)} className="-translate-y-[24px] font-plex text-[13px] text-[#c2410c] font-semibold">Target 4%</At>
             <At x={(x(BREAK) + x(BREAK - 1)) / 2} y={0} className="-translate-x-full pr-2 font-plex text-[13px] text-[#2360d8]">2012 base</At>
             <At x={(x(BREAK) + x(BREAK - 1)) / 2} y={0} className="pl-2 font-plex text-[13px] text-[#2360d8]">2024 base</At>
             {[lowI, n - 1].map((i) => <At key={i} x={x(i)} y={y(M[i].headline)} className="w-4 h-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#f8b48a] ring-[3px] ring-[#e8edf3]" />)}
@@ -122,7 +122,7 @@ export default function InflationTracker() {
             const zero = yf(0), v = yf(m.food);
             return (
               <div key={m.m} className="relative flex-1" data-tip={`${signed(m.food, 2)}%|Food, ${mLong(m.m)}|Headline ${signed(m.headline, 2)}%`}>
-                <span className={`absolute inset-x-0 ${m.food >= 0 ? "rounded-t-full" : "rounded-b-full"}`} style={{ top: `${Math.min(zero, v)}%`, height: `${Math.max(1, Math.abs(v - zero))}%`, background: m.food >= 0 ? "#9dbbf2" : "#e8edf3" }} />
+                <span className={`absolute inset-x-0 ${m.food >= 0 ? "rounded-t-full" : "rounded-b-full"}`} style={{ top: `${Math.min(zero, v)}%`, height: `${Math.max(1, Math.abs(v - zero))}%`, background: m.food >= 0 ? "#2360d8" : "#ea580c" }} />
               </div>
             );
           })}

@@ -13,10 +13,10 @@ export const YEARS = FY.map((f) => +f.slice(0, 4));
 export const LAST = FY.length - 1;
 export const SERIES: Record<AssetId, number[]> = { gold: M.map((r) => r[1]), silver: M.map((r) => r[2]), dollar: YEARS.map((y) => USD.get(y)!), prices: YEARS.map((y) => CPI.get(y)!) };
 export const ASSETS: { id: AssetId; name: string; c: string }[] = [
-  { id: "gold", name: "Gold", c: "#ffb238" },
-  { id: "silver", name: "Silver", c: "#b9c4ff" },
-  { id: "dollar", name: "US dollars", c: "#5ee0a0" },
-  { id: "prices", name: "Rising prices", c: "#ffffff" },
+  { id: "gold", name: "Gold", c: "#ea580c" },
+  { id: "silver", name: "Silver", c: "#2360d8" },
+  { id: "dollar", name: "US dollars", c: "#0b8f63" },
+  { id: "prices", name: "Rising prices", c: "#12263f" },
 ];
 export const grown = (id: AssetId, buy: number, sell: number) => SERIES[id][sell] / SERIES[id][buy];
 // Yearly growth rate between two years, in per cent.

@@ -1,31 +1,17 @@
 import type { CSSProperties, ReactNode } from "react";
 
 // One frame and one set of drawing parts for every infographic plate on the site.
-// Colour rule: a plate is blue or green. Amber marks the single thing to look at.
+// Colour rule: a plate is blue or green. Orange marks the single thing to look at.
 // Text always wears ink or muted, never a data colour.
 
 export type Tone = "blue" | "green";
 export type Shade = "strong" | "deep" | "mid" | "soft" | "pale" | "hl" | "alt";
 
 const TONES: Record<Tone, Record<string, string>> = {
-  blue: {
-    "--strong": "#1565c0",
-    "--deep": "#0d2b52",
-    "--mid": "#5b9fe3",
-    "--soft": "#b9d7f4",
-    "--wash": "#f2f7fd",
-    "--alt": "#2e7d32",
-  },
-  green: {
-    "--strong": "#2e7d32",
-    "--deep": "#1b5e20",
-    "--mid": "#66b36a",
-    "--soft": "#c1e2c3",
-    "--wash": "#f1f8f1",
-    "--alt": "#1565c0",
-  },
+  blue: { "--strong": "#2360d8", "--deep": "#153f96", "--mid": "#5f8ee6", "--soft": "#9dbbf2", "--wash": "#f5f7fa", "--alt": "#0b8f63" },
+  green: { "--strong": "#0b8f63", "--deep": "#07583d", "--mid": "#47ad8a", "--soft": "#8fd0b7", "--wash": "#f5f7fa", "--alt": "#2360d8" },
 };
-const SHARED = { "--hl": "#e8930c", "--pale": "#e3e9ee", "--ink": "#0d2b52", "--muted": "#546e7a" };
+const SHARED = { "--hl": "#ea580c", "--pale": "#dde3ea", "--ink": "#12263f", "--muted": "#4c5a6e" };
 
 export const shade = (s: Shade = "strong") => `var(--${s})`;
 
@@ -44,40 +30,12 @@ export type PlateSpec = {
   visual: ReactNode;
 };
 
-export function Gallery({
-  id, accent, kicker, title, intro, index, children,
-}: {
-  id: string; accent: string; kicker: string; title: string; intro: string;
-  index: { n: number; label: string }[]; children: ReactNode;
-}) {
+export function Gallery({ id, title, intro, children }: { id: string; title: string; intro: string; children: ReactNode }) {
   return (
-    <section id={id} className="mb-20 scroll-mt-24">
-      <div className="mb-8">
-        <p className="eyebrow inline-flex items-center gap-2 mb-3">
-          <span className="w-2 h-2 rounded-full" style={{ background: accent }} aria-hidden />
-          {kicker}
-        </p>
-        <h2 className="font-playfair text-[40px] lg:text-[56px] text-navy leading-[1.02] tracking-[-0.025em] max-w-4xl">{title}</h2>
-        <p className="font-plex text-base lg:text-lg text-muted max-w-2xl mt-3 leading-relaxed">{intro}</p>
-      </div>
-      <nav aria-label={`${title}: jump to an infographic`} className="mb-8">
-        <ol className="flex flex-wrap gap-2">
-          {index.map((it) => (
-            <li key={it.n}>
-              <a
-                href={`#${id}-${it.n}`}
-                className="inline-flex items-center gap-2 rounded-full border border-pill bg-paper pl-1 pr-3 py-1 font-plex text-[13px] text-navy hover:border-navy hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-cobalt transition-colors"
-              >
-                <span className="grid place-items-center w-6 h-6 rounded-full text-[11px] font-semibold text-white" style={{ background: accent }}>
-                  {it.n}
-                </span>
-                {it.label}
-              </a>
-            </li>
-          ))}
-        </ol>
-      </nav>
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">{children}</div>
+    <section id={id} className="scroll-mt-6">
+      <h2 className="h-part">{title}</h2>
+      <p className="t-lead mt-2 mb-6 max-w-[62ch]">{intro}</p>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-7">{children}</div>
     </section>
   );
 }
@@ -92,12 +50,12 @@ export function Plate({
   const head = (
     <header>
       <div className="flex items-center gap-2.5 mb-4">
-        <span className="grid place-items-center w-8 h-8 rounded-full bg-[var(--strong)] font-playfair text-[15px] font-bold text-white leading-none">
+        <span className="grid place-items-center w-8 h-8 rounded-[4px] bg-[var(--strong)] font-playfair text-[15px] font-bold text-white leading-none">
           {n}
         </span>
         <span className="font-plex text-[13px] font-semibold text-[var(--deep)]">{topic}</span>
       </div>
-      <h3 className="font-playfair text-[26px] sm:text-[28px] lg:text-[32px] text-navy leading-[1.08] text-balance">{title}</h3>
+      <h3 className="font-playfair text-[30px] leading-[33px] text-navy text-balance">{title}</h3>
       <p className="font-plex text-[15px] text-muted leading-relaxed mt-2.5">{deck}</p>
     </header>
   );
@@ -108,7 +66,7 @@ export function Plate({
     </footer>
   );
   const panel = (
-    <div className="rounded-xl bg-[var(--wash)] p-4 sm:p-5 flex items-center min-w-0 w-full">
+    <div className="rounded-[4px] bg-[var(--wash)] p-4 sm:p-5 flex items-center min-w-0 w-full">
       <div className="w-full min-w-0">{children}</div>
     </div>
   );
@@ -116,7 +74,7 @@ export function Plate({
     <article
       id={id}
       style={vars}
-      className={`scroll-mt-24 flex flex-col rounded-md bg-[#fffef9] border border-hair overflow-hidden ${wide ? "lg:col-span-2" : ""}`}
+      className={`scroll-mt-24 flex flex-col rounded-[4px] bg-white border border-hair overflow-hidden ${wide ? "lg:col-span-2" : ""}`}
     >
       <div className="h-1 bg-[var(--strong)]" />
       {wide ? (

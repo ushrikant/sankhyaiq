@@ -131,7 +131,7 @@ export function SleepSky() {
   return (
     <StoryPanel theme={T.space} title="Small animals sleep long. Big ones barely rest" deck="Each star is one of 83 mammals. Higher means more hours asleep in a day. Further right means heavier." source="Savage and West (2007), PNAS, via the msleep dataset." note="Body weight is on a log scale, so each step right is ten times heavier.">
       <Plot className="h-[420px] sm:h-[540px] mb-12" label="Hours of sleep against body weight for 83 mammals">
-        {[5, 10, 15, 20].map((h) => <At key={h} x={0} y={y(h)} className="w-full border-t border-white/15 font-plex text-[13px] text-[#4c5a6e]"><span className="absolute -top-[20px] right-0">{h} hours</span></At>)}
+        {[5, 10, 15, 20].map((h) => <At key={h} x={0} y={y(h)} className="w-full border-t border-hair font-plex text-[13px] text-[#4c5a6e]"><span className="absolute -top-[20px] right-0">{h} hours</span></At>)}
         {S.map(([n, h, kg], i) => {
           const L = LAB[n], big = !!L;
           return (
@@ -165,7 +165,7 @@ export function SleepClocks() {
   );
 }
 
-const DOL: [string, number, string][] = [["Uttar Pradesh", 2397, "#2360d8"], ["Bihar", 2220, "#9dbbf2"], ["West Bengal", 815, "#0b8f63"], ["Assam", 635, "#ea580c"], ["Jharkhand", 162, "#f8b48a"], ["Rajasthan and MP", 95, "#a63c05"], ["Punjab (Indus dolphin)", 3, "#ffffff"]];
+const DOL: [string, number, string][] = [["Uttar Pradesh", 2397, "#2360d8"], ["Bihar", 2220, "#153f96"], ["West Bengal", 815, "#0b8f63"], ["Assam", 635, "#ea580c"], ["Jharkhand", 162, "#f2853f"], ["Rajasthan and MP", 95, "#a63c05"], ["Punjab (Indus dolphin)", 3, "#12263f"]];
 export function DolphinRiver() {
   const total = DOL.reduce((a, d) => a + d[1], 0);
   const wave = (y: number, k: number) => Array.from({ length: 41 }, (_, i) => [i * 2.5, y + Math.sin(i / 5.2 + k * 0.1) * 3.4 + Math.sin(i / 2.7) * 1.1] as [number, number]);
@@ -182,7 +182,7 @@ export function DolphinRiver() {
         })}
       >
         {bands.slice(0, 4).map((b) => (
-          <At key={b.n} x={7} y={b.a + b.h / 2 + 2.5} className="-translate-y-1/2 flex items-center gap-4 text-[#e8edf3] pointer-events-none whitespace-nowrap">
+          <At key={b.n} x={7} y={b.a + b.h / 2 + 2.5} className="-translate-y-1/2 flex items-center gap-4 text-white pointer-events-none whitespace-nowrap">
             <span className={`font-playfair leading-none ${b.v > 1000 ? "text-[34px] sm:text-[52px]" : "text-[24px] sm:text-[34px]"}`}>{fmt(b.v)}</span><Name>{b.n}</Name>
           </At>
         ))}

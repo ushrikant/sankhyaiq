@@ -93,7 +93,7 @@ export default function EvTracker() {
         source={SRC}
       >
         <div className="flex items-end gap-6 h-[230px]">
-          {([[t25, "2025", "#0b8f63"], [t26, "2026", "#8fd0b7"]] as [number, string, string][]).map(([v, l, c]) => (
+          {([[t25, "2025", "#8fd0b7"], [t26, "2026", "#0b8f63"]] as [number, string, string][]).map(([v, l, c]) => (
             <div key={l} className="flex-1">
               <Mid className="!text-[34px]">{fmt(v / 100000, 1)}</Mid>
               <div className="rounded-t-[10px] mt-2" style={{ height: (v / t26) * 165, background: c }} />
@@ -118,7 +118,7 @@ export default function EvTracker() {
             const r25 = k >= 1 ? 48 / Math.sqrt(k) : 48, r26 = k >= 1 ? 48 : 48 * Math.sqrt(k);
             return (
               <div key={g.name} data-tip={`${fmt(g.v26)}|${g.name}, 2026|${fmt(g.v25)} in 2025`}>
-                <svg viewBox="0 0 100 100" className="w-full max-w-[180px] h-auto" aria-hidden><circle cx="50" cy="50" r={r26} fill="#2360d8" />{k >= 1 ? <circle cx="50" cy="50" r={r25} fill="#ffffff" /> : <circle cx="50" cy="50" r={r25} fill="none" stroke="#ffffff" strokeWidth={3} />}<text x="50" y={r25 < 36 && k >= 1 ? 56 : 58} textAnchor="middle" fontSize={r25 < 36 && k >= 1 ? 19 : 24} fill={k >= 1 ? "#12263f" : "#ffffff"} style={{ fontFamily: "var(--font-playfair)" }}>{k >= 1 ? "+" : "−"}{fmt(Math.abs(k - 1) * 100, 0)}%</text></svg>
+                <svg viewBox="0 0 100 100" className="w-full max-w-[180px] h-auto" aria-hidden><circle cx="50" cy="50" r={r26} fill="#2360d8" />{k >= 1 ? <circle cx="50" cy="50" r={r25} fill="#9dbbf2" /> : <circle cx="50" cy="50" r={r25} fill="none" stroke="#ffffff" strokeWidth={3} />}<text x="50" y={r25 < 36 && k >= 1 ? 56 : 58} textAnchor="middle" fontSize={r25 < 36 && k >= 1 ? 19 : 24} fill={k >= 1 ? "#12263f" : "#ffffff"} style={{ fontFamily: "var(--font-playfair)" }}>{k >= 1 ? "+" : "−"}{fmt(Math.abs(k - 1) * 100, 0)}%</text></svg>
                 <Name className="mt-2">{g.name}</Name>
                 <Small>{fmt(g.v26)} in 2026</Small>
               </div>

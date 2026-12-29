@@ -25,7 +25,7 @@ export function CoastRulers() {
   );
 }
 
-const COAST: [string, number, string][] = [["Andaman and Nicobar", 3083.5, "#ea580c"], ["Gujarat", 2340.62, "#f8b48a"], ["Tamil Nadu", 1068.69, "#a63c05"], ["Andhra Pradesh", 1053.07, "#0b8f63"], ["Maharashtra", 877.97, "#8fd0b7"], ["West Bengal", 721.02, "#2360d8"], ["Kerala", 600.15, "#9dbbf2"], ["Odisha", 574.71, "#153f96"], ["Karnataka", 343.3, "#07583d"], ["Goa", 193.95, "#12263f"], ["Lakshadweep", 144.8, "#ffffff"], ["Daman and Diu", 54.38, "#c9d3df"], ["Puducherry", 42.65, "#4c5a6e"]];
+const COAST: [string, number, string][] = [["Andaman and Nicobar", 3083.5, "#ea580c"], ["Gujarat", 2340.62, "#f8b48a"], ["Tamil Nadu", 1068.69, "#a63c05"], ["Andhra Pradesh", 1053.07, "#0b8f63"], ["Maharashtra", 877.97, "#8fd0b7"], ["West Bengal", 721.02, "#2360d8"], ["Kerala", 600.15, "#9dbbf2"], ["Odisha", 574.71, "#153f96"], ["Karnataka", 343.3, "#07583d"], ["Goa", 193.95, "#12263f"], ["Lakshadweep", 144.8, "#f2853f"], ["Daman and Diu", 54.38, "#c9d3df"], ["Puducherry", 42.65, "#4c5a6e"]];
 export function CoastCoil() {
   // One rope, wound from the outside in. Length along the rope is the length of coast.
   const total = COAST.reduce((a, c) => a + c[1], 0);
@@ -48,11 +48,11 @@ export function CoastCoil() {
       <div className="grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-10 items-center">
         <svg viewBox="-305 -305 610 610" className="w-full h-auto" role="img" aria-label={COAST.map((c) => `${c[0]} ${fmt(c[1], 0)} km`).join(", ")}>
           {parts.map((p) => <path key={p.n} d={p.d} fill="none" stroke={p.c} strokeWidth={23} strokeLinejoin="round" data-tip={`${fmt(p.km, 1)} km|${p.n}`} />)}
-          <text textAnchor="middle" y="14" fontSize="54" fill="#ffffff" style={{ fontFamily: "var(--font-playfair)" }}>{fmt(total, 0)}</text>
+          <text textAnchor="middle" y="14" fontSize="54" fill="#12263f" style={{ fontFamily: "var(--font-playfair)" }}>{fmt(total, 0)}</text>
           <text textAnchor="middle" y="40" fontSize="17" fill="#4c5a6e">km</text>
         </svg>
         <ul className="grid grid-cols-1 gap-y-1.5">
-          {COAST.map(([n, km, c]) => <li key={n} className="flex items-baseline gap-3 border-b border-white/15 pb-1.5"><span className="w-3.5 h-3.5 rounded-full self-center shrink-0" style={{ background: c }} /><Name className="flex-1">{n}</Name><span className="font-playfair text-[22px] leading-none">{fmt(km, 1)}</span></li>)}
+          {COAST.map(([n, km, c]) => <li key={n} className="flex items-baseline gap-3 border-b border-hair pb-1.5"><span className="w-3.5 h-3.5 rounded-full self-center shrink-0" style={{ background: c }} /><Name className="flex-1">{n}</Name><span className="font-playfair text-[22px] leading-none">{fmt(km, 1)}</span></li>)}
         </ul>
       </div>
     </StoryPanel>
@@ -98,7 +98,7 @@ export function Balloons() {
           return (
             <div key={a.name} className="text-center" data-tip={`${fmt(a.ratio, 1)} times|${SH[a.name] ?? a.name}|Drawn larger than true size`}>
               <div className="relative mx-auto rounded-full grid place-items-center" style={{ width: d, height: d, background: C[i] }}><span className="block rounded-full bg-[#e8edf3]" style={{ width: 58, height: 58, maxWidth: "100%" }} /></div>
-              <span className="block w-px h-6 bg-white/70 mx-auto" />
+              <span className="block w-px h-6 bg-pill mx-auto" />
               <Mid className="!text-[34px]">{fmt(a.ratio, 1)}×</Mid><Name>{SH[a.name] ?? a.name}</Name>
             </div>
           );

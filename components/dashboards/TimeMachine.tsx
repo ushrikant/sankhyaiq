@@ -34,7 +34,7 @@ function Lane({ id, name, c, value, top, x, rate, pos }: { id: AssetId; name: st
         <svg viewBox="0 0 40 40" className="w-9 h-9 shrink-0" aria-hidden>{ICON[id]}</svg>
         <div className="flex-1 min-w-0">
           <div className="flex justify-between items-baseline gap-3"><Name>{name}</Name><span className="font-playfair text-[27px] sm:text-[32px] leading-[30px] whitespace-nowrap">{rs(v)}</span></div>
-          <div className="h-[10px] rounded-full mt-1.5 bg-white/15"><div className="h-full rounded-full" style={{ width: `${r2(Math.max(1.5, (value / top) * 100))}%`, background: c, opacity: id === "prices" ? 0.75 : 1, transition: "width .2s linear" }} /></div>
+          <div className="h-[10px] rounded-full mt-1.5 bg-navy/10"><div className="h-full rounded-full" style={{ width: `${r2(Math.max(1.5, (value / top) * 100))}%`, background: c, opacity: id === "prices" ? 0.75 : 1, transition: "width .2s linear" }} /></div>
           <Small c="#4c5a6e" className="mt-1">{id === "prices" ? "What you would need just to keep up" : x < 0.995 || x > 1.005 ? `${fmt(x, x < 9.95 ? 1 : 0)} times` : "No change"}{rate ? `, ${signed(rate, 1)}% a year` : ""}</Small>
         </div>
       </div>
@@ -78,8 +78,8 @@ function Machine() {
     const i = which === "buy" ? buy : sell, side = i > LAST * 0.84 ? "right" : i < LAST * 0.16 ? "left" : "mid";
     return (
       <div role="slider" tabIndex={0} aria-label={which === "buy" ? "Year you buy" : "Year you sell"} aria-valuemin={0} aria-valuemax={LAST} aria-valuenow={i} aria-valuetext={FY[i]} onKeyDown={keys(which)} className="absolute inset-y-0 w-0 outline-none group" style={{ left: `${X(i)}%` }}>
-        <span className="absolute inset-y-0 -left-px w-[2px] bg-white" />
-        <span className={`absolute whitespace-nowrap rounded-[6px] px-2.5 py-1.5 font-plex text-[13px] leading-[16px] font-semibold group-focus-visible:ring-2 ring-white ring-offset-2 ring-offset-[#e8edf3] ${which === "buy" ? "bottom-full mb-1" : "top-full mt-1"} ${side === "right" ? "right-[-1px]" : side === "left" ? "left-[-1px]" : "-translate-x-1/2"}`} style={{ background: which === "buy" ? "#ea580c" : "#12263f", color: "#e8edf3" }}>{which === "buy" ? "Buy" : "Sell"} {FY[i]}</span>
+        <span className="absolute inset-y-0 -left-px w-[2px] bg-navy" />
+        <span className={`absolute whitespace-nowrap rounded-[6px] px-2.5 py-1.5 font-plex text-[13px] leading-[16px] font-semibold group-focus-visible:ring-2 ring-cobalt ring-offset-2 ring-offset-[#e8edf3] ${which === "buy" ? "bottom-full mb-1" : "top-full mt-1"} ${side === "right" ? "right-[-1px]" : side === "left" ? "left-[-1px]" : "-translate-x-1/2"}`} style={{ background: which === "buy" ? "#ea580c" : "#12263f", color: "#e8edf3" }}>{which === "buy" ? "Buy" : "Sell"} {FY[i]}</span>
       </div>
     );
   };
@@ -115,7 +115,7 @@ function Machine() {
         <div>
           <div data-nopic className="flex flex-wrap gap-2 mb-6">{ASSETS.map((a) => { const live = !off.includes(a.id); return <Chip key={a.id} th={T.storm} on={live} onClick={() => setOff(live ? (on.length > 1 ? [...off, a.id] : off) : off.filter((x) => x !== a.id))}><span className="w-3 h-3 rounded-full" style={{ background: a.c, boxShadow: "0 0 0 1px #e8edf355" }} />{a.name}</Chip>; })}</div>
           <ul className="relative" style={{ height: on.length * 92 }}>{ASSETS.filter((a) => on.includes(a)).map((a) => { const p = end.findIndex((e) => e.id === a.id); return <Lane key={a.id} {...a} value={amt * end[p].x} top={amt * end[0].x} x={end[p].x} rate={end[p].rate} pos={p} />; })}</ul>
-          <div className="border-t border-white/25 mt-3 pt-5 grid grid-cols-2 gap-6">
+          <div className="border-t border-hair mt-3 pt-5 grid grid-cols-2 gap-6">
             {([[g0, buy], [g1, sell]] as [number, number][]).map(([g, i]) => (
               <div key={i}><div className="h-[64px] flex items-end"><svg viewBox="0 0 280 130" style={{ width: `${r2(Math.max(5, 128 * Math.sqrt(g / Math.max(g0, g1))))}px` }} className="h-auto" aria-hidden><path d="M38 0H242L280 130H0Z" fill="#f8b48a" /><path d="M46 10H234L262 118H18Z" fill="#a63c05" /></svg></div><Mid className="mt-2 !text-[30px] !leading-[32px]">{grams(g)}</Mid><Small c="#4c5a6e">Gold that {rs(amt)} bought in {fy(i)}</Small></div>
             ))}
@@ -128,7 +128,7 @@ function Machine() {
 }
 
 // Yearly return, from heavy loss to strong gain.
-const STEPS = [-5, 0, 5, 10, 15], TONE = ["#ea580c", "#f8b48a", "#2360d8", "#9dbbf2", "#153f96", "#0b8f63"], WORD = ["Lost over 5%", "Lost up to 5%", "0 to 5%", "5 to 10%", "10 to 15%", "Over 15%"];
+const STEPS = [-5, 0, 5, 10, 15], TONE = ["#c2410c", "#f8b48a", "#dbe6fb", "#9dbbf2", "#5f8ee6", "#153f96"], WORD = ["Lost over 5%", "Lost up to 5%", "0 to 5%", "5 to 10%", "10 to 15%", "Over 15%"];
 const TH = T.sand;
 function Mosaic() {
   const [id, setId] = useState<Exclude<AssetId, "prices">>("gold"), [real, setReal] = useState(false), [hold, setHold] = useState(10), [cell, setCell] = useState({ b: FY.indexOf("2012-13"), h: 3 });

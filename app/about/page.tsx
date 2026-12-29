@@ -1,13 +1,12 @@
 import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { PageHero } from "@/components/SectionHero";
-import NewsletterStrip from "@/components/NewsletterStrip";
+import PageHead from "@/components/PageHead";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "About | SankhyaIQ",
-  description: "Who is behind SankhyaIQ, why it exists and how we work with data.",
+  description: "Why SankhyaIQ exists and how we work with data.",
   path: "/about",
   image: "default",
 });
@@ -17,18 +16,13 @@ export default function AboutPage() {
     <>
       <Navbar />
 
-      <PageHero
-        eyebrow="About"
-        title="Why I built SankhyaIQ"
-        descriptor="Who is behind SankhyaIQ, why it exists and how we work with data."
-        texture="world-and-india"
-      />
+      <PageHead title="Why I built SankhyaIQ" text="Why it exists and how we work with data." />
 
-      <main className="max-w-2xl mx-auto px-4 sm:px-6 py-14">
+      <main className="wrap"><div className="max-w-2xl">
 
         {/* Story */}
         <div className="prose max-w-none">
-          <p className="font-plex text-lg text-navy/80 leading-relaxed mb-6">
+          <p className="font-plex text-lg text-navy leading-relaxed mb-6">
             I have been fascinated by numbers since school. Not the kind you memorise for exams, the kind that describe the world around you. How many tigers are left in Madhya Pradesh. What percentage of India uses the internet. How much the rupee has moved against the dollar since liberalisation.
           </p>
           <p className="font-plex text-base text-muted leading-relaxed mb-6">
@@ -38,28 +32,30 @@ export default function AboutPage() {
             Sankhya (संख्या) is the Sanskrit word for number. IQ is self-explanatory. Together, they capture what I want this site to be: a place where numbers are given the respect and clarity they deserve.
           </p>
 
-          <hr className="border-gray-100 my-10" />
+          <hr className="border-hair my-10" />
 
-          <h2 className="font-playfair text-2xl font-bold text-navy mb-5">How we work with data</h2>
+          {site.author && <><h2 className="h-part mb-5">Who runs it</h2><p className="font-plex text-base text-muted leading-relaxed mb-10"><b className="font-semibold text-navy">{site.author}</b>{site.authorBio && `. ${site.authorBio}`}</p><hr className="border-hair my-10" /></>}
 
-          <h3 className="font-playfair text-lg font-semibold text-navy mb-3">Sourcing</h3>
+          <h2 className="h-part mb-5">How we work with data</h2>
+
+          <h3 className="font-playfair text-[24px] leading-[27px] text-navy mb-3">Sourcing</h3>
           <p className="font-plex text-base text-muted leading-relaxed mb-5">
             Every story is built on publicly available data. We do not fabricate or estimate numbers when primary sources exist. Where estimates are used, we say so clearly and cite the methodology.
           </p>
 
-          <h3 className="font-playfair text-lg font-semibold text-navy mb-3">Verification</h3>
+          <h3 className="font-playfair text-[24px] leading-[27px] text-navy mb-3">Verification</h3>
           <p className="font-plex text-base text-muted leading-relaxed mb-5">
             Before any chart goes live, we cross-check the numbers against at least two independent sources where possible. If sources disagree, we note the discrepancy rather than picking the number that makes a better story.
           </p>
 
-          <h3 className="font-playfair text-lg font-semibold text-navy mb-3">Visualisation</h3>
+          <h3 className="font-playfair text-[24px] leading-[27px] text-navy mb-3">Visualisation</h3>
           <p className="font-plex text-base text-muted leading-relaxed mb-10">
             Charts on SankhyaIQ are drawn directly from the data files that sit alongside each story, so every number on a chart can be traced to its source. The goal is always clarity, not complexity. A chart that needs a legend longer than itself has failed its purpose.
           </p>
 
-          <hr className="border-gray-100 my-10" />
+          <hr className="border-hair my-10" />
 
-          <h2 className="font-playfair text-2xl font-bold text-navy mb-5">Data sources we rely on</h2>
+          <h2 className="h-part mb-5">Data sources we rely on</h2>
           <ul className="space-y-3 mb-10">
             {[
               "Census of India and ORGI (Office of the Registrar General)",
@@ -86,16 +82,16 @@ export default function AboutPage() {
             ))}
           </ul>
 
-          <hr className="border-gray-100 my-10" />
+          <hr className="border-hair my-10" />
 
-          <h2 className="font-playfair text-2xl font-bold text-navy mb-4">Corrections policy</h2>
+          <h2 className="h-part mb-4">Corrections policy</h2>
           <p className="font-plex text-base text-muted leading-relaxed">
-            If you spot an error, please reach out{site.contactEmail ? <> at <a href={`mailto:${site.contactEmail}`} className="underline underline-offset-2">{site.contactEmail}</a></> : null}. We will correct it promptly and note the correction at the bottom of the story. Getting it right matters more than getting it first.
+            {site.contactEmail && <>If you spot an error, write to <a href={`mailto:${site.contactEmail}`} className="underline underline-offset-2">{site.contactEmail}</a>. </>}We correct errors promptly and note the correction at the bottom of the story. Getting it right matters more than getting it first.
           </p>
 
-          <hr className="border-gray-100 my-10" />
+          <hr className="border-hair my-10" />
 
-          <h2 id="privacy" className="font-playfair text-2xl font-bold text-navy mb-4 scroll-mt-28">Privacy</h2>
+          <h2 id="privacy" className="h-part mb-4 scroll-mt-28">Privacy</h2>
           <p className="font-plex text-base text-muted leading-relaxed mb-5">
             This site uses Google Analytics to count visits and see which stories people read. It sets cookies and sends Google details such as the page, the type of device and the approximate location. We use this only to improve the site. Advertising features are turned off. For visitors in the European Economic Area, the United Kingdom and Switzerland, analytics cookies are off.
           </p>
@@ -103,9 +99,8 @@ export default function AboutPage() {
             Numbers you enter in the calculators stay on your device. To block Google Analytics on every site, use <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Google&apos;s opt out add-on</a>. To see how Google handles data, read <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">how Google uses information from sites that use its services</a>.
           </p>
         </div>
-      </main>
+      </div></main>
 
-      <NewsletterStrip />
       <Footer />
     </>
   );

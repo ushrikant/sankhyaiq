@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...dashboards.map((d) => ({ url: abs(`/dashboards/${d.slug}`), lastModified: d.updated, images: [abs(shareImage(`dashboard-${d.slug}`))] })),
     ...sections.map((x) => ({ url: abs(`/${x.slug}`), lastModified: newest([...stories.filter((s) => s.section === x.slug).map((s) => s.publishedAt), ...dashboards.filter((d) => d.section === x.slug).map((d) => d.updated)]) })),
     { url: abs("/dashboards"), lastModified: newest(dashboards.map((d) => d.updated)) },
+    { url: abs("/gallery") },
+    ...sections.map((x) => ({ url: abs(`/gallery/${x.slug}`) })),
     { url: abs("/universe") },
     { url: abs("/about") },
   ];

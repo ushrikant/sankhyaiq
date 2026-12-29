@@ -15,7 +15,7 @@ const VIEWS: [View, string][] = [["map", "Map"], ["rank", "Ranking"], ["pair", "
 const strength = (r: number) => { const a = Math.abs(r); return a < 0.2 ? "hardly any link" : a < 0.4 ? "a weak link" : a < 0.7 ? "a fair link" : "a strong link"; };
 
 export default function CompareStates() {
-  const [id, setId] = useState<MeasureId>("income"), [id2, setId2] = useState<MeasureId>("bill"), [view, setView] = useState<View>("map"), [paint, setPaint] = useState("gulal"), [name, setName] = useState("Maharashtra"), [hide, setHide] = useState(false), [left, setLeft] = useState("");
+  const [id, setId] = useState<MeasureId>("income"), [id2, setId2] = useState<MeasureId>("bill"), [view, setView] = useState<View>("map"), [paint, setPaint] = useState("blue"), [name, setName] = useState("Maharashtra"), [hide, setHide] = useState(false), [left, setLeft] = useState("");
   useEffect(() => {
     const read = () => {
       const h = readHash(), ok = (v: string | null) => MEASURES.some((m) => m.id === v), v = h.get("v");

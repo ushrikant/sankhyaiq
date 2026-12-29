@@ -19,7 +19,7 @@ function Fact({ n, theme, title, deck, note, wide, children }: { n: number; them
 }
 
 // 1. A pulse line for four seconds of each heart.
-const BEATS: [string, number, number, string, string][] = [["Etruscan shrew", 800, 2, "0.8 bn", "#ea580c"], ["House mouse", 550, 3, "0.9 bn", "#ffffff"], ["Domestic cat", 150, 15, "1.2 bn", "#f8b48a"], ["Human", 70, 73, "2.7 bn", "#2360d8"], ["Asian elephant", 28, 65, "0.9 bn", "#ea580c"], ["Blue whale", 8, 85, "0.5 bn", "#ffffff"]];
+const BEATS: [string, number, number, string, string][] = [["Etruscan shrew", 800, 2, "0.8 bn", "#ea580c"], ["House mouse", 550, 3, "0.9 bn", "#12263f"], ["Domestic cat", 150, 15, "1.2 bn", "#f8b48a"], ["Human", 70, 73, "2.7 bn", "#2360d8"], ["Asian elephant", 28, 65, "0.9 bn", "#ea580c"], ["Blue whale", 8, 85, "0.5 bn", "#12263f"]];
 function pulse(bpm: number) {
   const n = (bpm / 60) * 8, seg = 500 / n;
   let d = "M0 24";
@@ -82,7 +82,7 @@ const Waiting = () => (
       <li key={n} className="grid grid-cols-[104px_minmax(0,1fr)] sm:grid-cols-[140px_minmax(0,1fr)] gap-3 items-center" data-tip={`${d} days|${n}`}>
         <span><Name>{n}</Name><Small>{d} days</Small></span>
         <span className="flex flex-wrap gap-[3px]">
-          {Array.from({ length: Math.ceil(d / 10) }, (_, i) => { const part = Math.min(1, d / 10 - i); return <span key={i} className="w-[11px] h-[11px] rounded-full overflow-hidden bg-white"><span className="block h-full" style={{ width: `${part * 100}%`, background: c }} /></span>; })}
+          {Array.from({ length: Math.ceil(d / 10) }, (_, i) => { const part = Math.min(1, d / 10 - i); return <span key={i} className="w-[11px] h-[11px] rounded-full overflow-hidden bg-pill"><span className="block h-full" style={{ width: `${part * 100}%`, background: c }} /></span>; })}
         </span>
       </li>
     ))}
@@ -102,7 +102,7 @@ const Jumping = () => (
 );
 
 // 6. A coil wound to scale: length along it is years lived.
-const LIFE: [string, string, number, string][] = [["Mayfly", "1 day", 1 / 365, "#ffffff"], ["Housefly", "28 days", 28 / 365, "#ea580c"], ["Mouse", "2.5 years", 2.5, "#f8b48a"], ["Dog", "13 years", 13, "#2360d8"], ["Human", "73 years", 73, "#a63c05"], ["Galapagos tortoise", "150 years", 150, "#0b8f63"], ["Bowhead whale", "200 years", 200, "#9dbbf2"], ["Greenland shark", "400 years", 400, "#153f96"], ["Ocean quahog", "507 years", 507, "#8fd0b7"]];
+const LIFE: [string, string, number, string][] = [["Mayfly", "1 day", 1 / 365, "#0b8f63"], ["Housefly", "28 days", 28 / 365, "#ea580c"], ["Mouse", "2.5 years", 2.5, "#f8b48a"], ["Dog", "13 years", 13, "#2360d8"], ["Human", "73 years", 73, "#a63c05"], ["Galapagos tortoise", "150 years", 150, "#0b8f63"], ["Bowhead whale", "200 years", 200, "#9dbbf2"], ["Greenland shark", "400 years", 400, "#153f96"], ["Ocean quahog", "507 years", 507, "#8fd0b7"]];
 function Lifespan() {
   const pts: [number, number, number][] = [];
   let len = 0;
@@ -114,7 +114,7 @@ function Lifespan() {
       <svg viewBox="-200 -200 400 400" className="w-full h-auto" role="img" aria-label={LIFE.map((l) => `${l[0]} ${l[1]}`).join(", ")}>
         {[...LIFE].reverse().map(([n, l, y, c]) => <path key={n} d={path(upTo(y).length > 1 ? upTo(y) : pts.slice(0, 2))} fill="none" stroke={c} strokeWidth="19" strokeLinecap="butt" data-tip={`${l}|${n}`} />)}
       </svg>
-      <ul className="space-y-2">{[...LIFE].reverse().map(([n, l, , c]) => <li key={n} className="flex items-baseline gap-3 border-b border-white/20 pb-2"><span className="w-4 h-4 rounded-full self-center" style={{ background: c }} /><Name className="flex-1">{n}</Name><span className="font-playfair text-[25px] leading-none">{l}</span></li>)}</ul>
+      <ul className="space-y-2">{[...LIFE].reverse().map(([n, l, , c]) => <li key={n} className="flex items-baseline gap-3 border-b border-hair pb-2"><span className="w-4 h-4 rounded-full self-center" style={{ background: c }} /><Name className="flex-1">{n}</Name><span className="font-playfair text-[25px] leading-none">{l}</span></li>)}</ul>
     </div>
   );
 }
@@ -158,7 +158,7 @@ function Eyes() {
 }
 
 // 9. Each full ring is one trip around the Earth.
-const TRIPS: [string, number, string][] = [["Arctic tern", 90000, "#ea580c"], ["Sooty shearwater", 64000, "#0b8f63"], ["Leatherback turtle", 16000, "#2360d8"], ["Humpback whale", 16000, "#f8b48a"], ["Caribou", 5000, "#ffffff"], ["Monarch butterfly", 4000, "#a63c05"]];
+const TRIPS: [string, number, string][] = [["Arctic tern", 90000, "#ea580c"], ["Sooty shearwater", 64000, "#0b8f63"], ["Leatherback turtle", 16000, "#2360d8"], ["Humpback whale", 16000, "#f8b48a"], ["Caribou", 5000, "#12263f"], ["Monarch butterfly", 4000, "#a63c05"]];
 const Migration = () => (
   <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-8">
     {TRIPS.map(([n, km, c]) => {
@@ -176,7 +176,7 @@ const Migration = () => (
   </div>
 );
 
-const BLOOD: [string, string, string, string][] = [["Red", "Iron", "Most animals with a backbone", "#ea580c"], ["Blue", "Copper", "Horseshoe crab and octopus", "#2360d8"], ["Green", "Biliverdin", "Some New Guinea skinks", "#0b8f63"], ["Violet", "Hemerythrin", "Peanut worms", "#9dbbf2"], ["Clear", "No pigment", "Antarctic icefish", "#c9d3df"]];
+const BLOOD: [string, string, string, string][] = [["Red", "Iron", "Most animals with a backbone", "#c2410c"], ["Blue", "Copper", "Horseshoe crab and octopus", "#2360d8"], ["Green", "Biliverdin", "Some New Guinea skinks", "#0b8f63"], ["Violet", "Hemerythrin", "Peanut worms", "#153f96"], ["Clear", "No pigment", "Antarctic icefish", "#c9d3df"]];
 const Blood = () => (
   <div className="grid grid-cols-2 sm:grid-cols-5 gap-x-5 gap-y-8">
     {BLOOD.map(([n, p, who, c]) => (
@@ -191,10 +191,10 @@ const Blood = () => (
 export default function AnimalComparisons() {
   return (
     <section id="field-notes" className="mb-20 scroll-mt-6">
-      <h2 className="font-playfair text-[40px] leading-[42px] lg:text-[60px] lg:leading-[60px] tracking-[-1px] text-navy max-w-[20ch]">Ten uncommon facts from the animal kingdom</h2>
+      <h2 className="h-part">Ten uncommon facts from the animal kingdom</h2>
       <p className="font-plex text-base lg:text-lg text-muted max-w-2xl mt-3 leading-relaxed">Measurements that overturn what size, speed and time seem to promise. Hover or tap any picture for the number.</p>
       <nav aria-label="Jump to an animal fact" className="my-8 flex flex-wrap gap-2">
-        {TOPICS.map((t, i) => <a key={t} href={`#field-notes-${i + 1}`} className="rounded-full border border-pill px-[18px] py-2.5 font-plex text-[15px] text-navy hover:bg-hover transition-colors">{t}</a>)}
+        {TOPICS.map((t, i) => <a key={t} href={`#field-notes-${i + 1}`} className="btn-line">{t}</a>)}
       </nav>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
         <Fact n={1} theme={T.brick} title="Many hearts get about a billion beats" deck="Eight seconds of heartbeat for each animal. The number on the right is the total over a lifetime." note="A shrew's heart hammers at about 800 beats a minute and it lives around two years. A blue whale's beats about 8 times and it lives past eighty. Multiply rate by lifespan and many mammals land near a billion. Humans get about 2.7 billion."><Heartbeats /></Fact>

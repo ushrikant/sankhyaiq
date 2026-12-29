@@ -92,7 +92,7 @@ export default function WorldRankings() {
                 <div className="flex gap-1 mt-1.5" aria-hidden>
                   {Array.from({ length: maxMove }, (_, i) => (
                     <svg key={i} viewBox="0 0 20 16" className="flex-1 min-w-0 h-5">
-                      {i < Math.abs(d) && <path d={d > 0 ? "M10 1 19 15H1Z" : "M10 15 1 1h18Z"} fill={d > 0 ? "#12263f" : "#ffffff"} />}
+                      {i < Math.abs(d) && <path d={d > 0 ? "M10 1 19 15H1Z" : "M10 15 1 1h18Z"} fill={d > 0 ? "#12263f" : "#ea580c"} />}
                     </svg>
                   ))}
                 </div>
@@ -100,7 +100,7 @@ export default function WorldRankings() {
             );
           })}
         </ul>
-        <Keys className="mt-6" items={[{ c: "#12263f", t: "Up" }, { c: "#ffffff", t: "Down" }]} />
+        <Keys className="mt-6" items={[{ c: "#12263f", t: "Up" }, { c: "#ea580c", t: "Down" }]} />
       </Panel>
 
       <Panel
@@ -118,7 +118,7 @@ export default function WorldRankings() {
                   const india = m.top[k] === "India";
                   return (
                     <div key={k} className="flex-1 min-w-0 h-full flex flex-col justify-end" data-tip={`${ordinal(k + 1)}|${m.top[k]}|${m.m}, ${m.year}`}>
-                      <div className="rounded-t-[4px] flex justify-center pt-1.5" style={{ height: `${[100, 72, 50][k]}%`, background: india ? "#f8b48a" : "#2360d8", color: india ? "#12263f" : "#ffffff" }}>
+                      <div className="rounded-t-[4px] flex justify-center pt-1.5" style={{ height: `${[100, 72, 50][k]}%`, background: india ? "#ea580c" : "#c9d3df", color: india ? "#ffffff" : "#12263f" }}>
                         <span className="font-playfair text-[28px] leading-[28px]">{k + 1}</span>
                       </div>
                     </div>
@@ -137,7 +137,7 @@ export default function WorldRankings() {
         headClass=""
         theme={T.lime}
         title="Ten years of growth, side by side"
-        deck="India's own figure then and now. The dark circle is the latest year. The white circle inside is ten years earlier. Circle area follows the number."
+        deck="India's own figure then and now. The dark circle is the latest year. The pale circle inside is ten years earlier. Circle area follows the number."
         source={SRC}
       >
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-5 gap-y-8">
@@ -148,7 +148,7 @@ export default function WorldRankings() {
               <div key={m.m} data-tip={`${x >= 10 ? fmt(x, 0) : fmt(x, 1)} times|${m.m}|${fmt(m.value0, m.value0 < 100 ? 1 : 0)} in ${m.year0}|${fmt(m.value, m.value < 100 ? 1 : 0)} in ${m.year}`}>
                 <svg viewBox="0 0 100 100" className="w-full max-w-[150px] h-auto" role="img" aria-label={`${m.m}: ${fmt(x, 1)} times the level ten years earlier`}>
                   <circle cx="50" cy="50" r="48" fill="#12263f" />
-                  <circle cx="50" cy={98 - r} r={r} fill="#ffffff" />
+                  <circle cx="50" cy={98 - r} r={r} fill="#9dbbf2" />
                 </svg>
                 <Mid className="mt-2 !text-[34px] !leading-[34px]">{x >= 10 ? fmt(x, 0) : fmt(x, 1)}×</Mid>
                 <Name className="mt-1">{nm(m)}</Name>

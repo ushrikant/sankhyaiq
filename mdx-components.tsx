@@ -19,7 +19,7 @@ import * as world from "@/components/stories/world";
 
 function Callout({ children }: { children: ReactNode }) {
   return (
-    <aside className="my-10 rounded-[6px] bg-[#aeddff] px-6 py-5 font-plex text-[17px] text-[#0b2350] leading-relaxed">
+    <aside className="my-10 border-l-[3px] border-cobalt bg-surface px-6 py-5 font-plex text-base text-navy leading-relaxed">
       {children}
     </aside>
   );
@@ -28,9 +28,9 @@ function Callout({ children }: { children: ReactNode }) {
 // Story typography and the chart components available inside every .mdx story.
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
-    h2: ({ children }) => <h2 className="font-playfair text-[34px] leading-[38px] tracking-[-0.5px] text-navy mt-14 mb-4">{children}</h2>,
-    h3: ({ children }) => <h3 className="font-playfair text-xl font-semibold text-navy mt-8 mb-3">{children}</h3>,
-    p: ({ children }) => <p className="font-plex text-base sm:text-[17px] text-navy/85 leading-relaxed mb-5">{children}</p>,
+    h2: ({ children }) => <h2 className="h-part mt-14 mb-4">{children}</h2>,
+    h3: ({ children }) => <h3 className="h-card mt-8 mb-3">{children}</h3>,
+    p: ({ children }) => <p className="font-plex text-base text-navy/85 leading-relaxed mb-5">{children}</p>,
     ul: ({ children }) => <ul className="font-plex text-base text-navy/85 leading-relaxed mb-5 list-disc pl-6 space-y-1.5">{children}</ul>,
     ol: ({ children }) => <ol className="font-plex text-base text-navy/85 leading-relaxed mb-5 list-decimal pl-6 space-y-1.5">{children}</ol>,
     a: ({ children, href }) => (

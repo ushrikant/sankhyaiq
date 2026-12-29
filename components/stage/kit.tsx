@@ -61,17 +61,20 @@ export function Bands({ items, colour }: { items: { x: number; tip: string }[]; 
     </>
   );
 }
+// Pale steps are for shapes. Words in the same family use the full colour.
+const WORD: Record<string, string> = { "#f8b48a": "#c2410c", "#9dbbf2": "#2360d8", "#8fd0b7": "#0b8f63", "#c9d3df": "#4c5a6e" };
+const word = (c?: string) => (c ? WORD[c] ?? c : c);
 export const Big = ({ children, c, className = "" }: { children: ReactNode; c?: string; className?: string }) => (
-  <p className={`font-playfair text-[84px] leading-[76px] sm:text-[128px] sm:leading-[112px] tracking-[-3px] ${className}`} style={{ color: c }}>{children}</p>
+  <p className={`font-playfair text-[84px] leading-[76px] sm:text-[128px] sm:leading-[112px] tracking-[-3px] ${className}`} style={{ color: word(c) }}>{children}</p>
 );
 export const Mid = ({ children, c, className = "" }: { children: ReactNode; c?: string; className?: string }) => (
-  <p className={`font-playfair text-[38px] leading-[38px] sm:text-[50px] sm:leading-[48px] tracking-[-0.8px] ${className}`} style={{ color: c }}>{children}</p>
+  <p className={`font-playfair text-[38px] leading-[38px] sm:text-[50px] sm:leading-[48px] tracking-[-0.8px] ${className}`} style={{ color: word(c) }}>{children}</p>
 );
 export const Name = ({ children, className = "" }: { children: ReactNode; className?: string }) => (
   <p className={`font-plex text-[15px] leading-5 font-semibold ${className}`}>{children}</p>
 );
 export const Small = ({ children, className = "", c }: { children: ReactNode; className?: string; c?: string }) => (
-  <p className={`font-plex text-[13px] leading-[18px] ${className}`} style={{ color: c }}>{children}</p>
+  <p className={`font-plex text-[13px] leading-[18px] ${className}`} style={{ color: word(c) }}>{children}</p>
 );
 export function Keys({ items, className = "" }: { items: { c: string; t: ReactNode; ring?: boolean }[]; className?: string }) {
   return (

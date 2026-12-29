@@ -51,7 +51,7 @@ function Hundred({ name, pct, mm }: { name: string; pct: number; mm: number }) {
         <p className="font-playfair text-[56px] leading-[48px] tracking-[-1px]">{pct}</p>
         <svg viewBox={`0 0 ${MAP_W} ${MAP_H}`} className="h-[58px] w-auto" aria-hidden>
           {subs.map((s) => (
-            <use key={s.id} href={`#${s.id}`} style={{ fill: s.region === name ? "#12263f" : "#ffffff" }} />
+            <use key={s.id} href={`#${s.id}`} style={{ fill: s.region === name ? "#12263f" : "#c9d3df" }} />
           ))}
         </svg>
       </div>
@@ -59,7 +59,7 @@ function Hundred({ name, pct, mm }: { name: string; pct: number; mm: number }) {
       <p className="font-plex text-[13px] leading-[18px]" style={{ color: LAGOON.soft }}>{fmt(mm, 1)} mm fell</p>
       <svg viewBox="0 0 200 236" className="w-full h-auto mt-3" role="img" aria-label={`${name}: ${pct} of every 100 drops due`}>
         {Array.from({ length: 100 }, (_, i) => (
-          <path key={i} d={DROP} transform={`translate(${(i % 10) * 20} ${Math.floor(i / 10) * 23.6})`} fill={i < pct ? "#2360d8" : "#ffffff"} fillOpacity={i < pct ? 1 : 0.75} />
+          <path key={i} d={DROP} transform={`translate(${(i % 10) * 20} ${Math.floor(i / 10) * 23.6})`} fill={i < pct ? "#2360d8" : "#c9d3df"} fillOpacity={i < pct ? 1 : 0.75} />
         ))}
       </svg>
     </div>
@@ -137,7 +137,7 @@ export default function MonsoonTracker() {
         className="lg:col-span-5"
         theme={MARIGOLD}
         title="June gave 65% of its usual rain. Only July kept up"
-        deck="Rain in each month as a share of that month's own average. The red dashes mark 100%."
+        deck="Rain in each month as a share of that month's own average. The orange dashes mark 100%."
         source="IMD figures as reported by Business Standard and ETV Bharat."
         note="Millimetres are shown where the sources give them."
       >
@@ -152,7 +152,7 @@ export default function MonsoonTracker() {
         className="lg:col-span-7"
         theme={LAGOON}
         title="Of every 100 drops due, the east and north east got 74"
-        deck="Each block is 100 drops, the normal season for that region. Blue drops fell. White drops never came."
+        deck="Each block is 100 drops, the normal season for that region. Blue drops fell. Grey drops never came."
         source="IMD regional figures as reported by ETV Bharat and Business Standard. Not read from an IMD release."
       >
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-x-6 gap-y-9">
@@ -189,7 +189,7 @@ export default function MonsoonTracker() {
                   <tr key={s.id} className="border-t border-hair">
                     <td className="py-2 pr-3">{s.name}</td>
                     <td className="py-2 w-[64px] align-top">
-                      <span className="block text-center rounded-[4px] font-semibold tabular-nums py-0.5" style={{ background: stepOf(s.v).fill, color: s.v > -40 ? "#12263f" : "#ffffff", boxShadow: "inset 0 0 0 1px #12263f1f" }}>
+                      <span className="block text-center rounded-[4px] font-semibold tabular-nums py-0.5" style={{ background: stepOf(s.v).fill, color: stepOf(s.v).text, boxShadow: "inset 0 0 0 1px #12263f1f" }}>
                         {signed(s.v)}%
                       </span>
                     </td>

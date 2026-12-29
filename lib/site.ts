@@ -2,6 +2,8 @@
 export const site = {
   // Byline on stories. Leave empty to hide.
   author: "",
+  // One or two lines about the author, shown on the About page.
+  authorBio: "",
   // Address for corrections and contact. Leave empty to hide.
   contactEmail: "",
   // Beehiiv subscribe form URL, e.g. "https://embeds.beehiiv.com/xxxxxxxx". Empty = "launching soon".

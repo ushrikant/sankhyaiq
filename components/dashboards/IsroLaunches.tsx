@@ -4,7 +4,7 @@ import { T } from "@/components/stage/themes";
 import { Big, Grid, Keys, MONTH, Mid, Name, Numbers, Small, fmt, r2 } from "@/components/stage/kit";
 
 type Outcome = "success" | "partial" | "failure";
-const COL: Record<Outcome, string> = { success: "#2360d8", partial: "#ea580c", failure: "#f8b48a" };
+const COL: Record<Outcome, string> = { success: "#2360d8", partial: "#f8b48a", failure: "#ea580c" };
 const WORD: Record<Outcome, string> = { success: "Success", partial: "Partial success", failure: "Failure" };
 const VEH = ["SLV", "ASLV", "SSLV", "PSLV", "GSLV", "LVM3"] as const;
 const ABOUT: Record<string, string> = { SLV: "the first Indian rocket", ASLV: "the stretched SLV", SSLV: "the small satellite rocket", PSLV: "the workhorse", GSLV: "for high orbits", LVM3: "the heaviest lifter" };
@@ -43,8 +43,8 @@ export default function IsroLaunches() {
         <p className="sm:hidden font-plex text-[15px] mt-4">Swipe sideways to follow the years.</p>
         <div className="overflow-x-auto clip-ok -mx-5 px-5 sm:mx-0 sm:px-0">
           <svg viewBox="-20 20 1040 542" className="w-full min-w-[720px] h-auto mt-4" role="img" aria-label={`Fan of ${total} launches: ${ok} successes, ${count("partial")} partial, ${count("failure")} failures`}>
-            {Array.from({ length: 70 }, (_, i) => <circle key={i} cx={(i * 137) % 1040 - 20} cy={20 + ((i * 89) % 300)} r={0.8 + (i % 3) * 0.4} fill="#ffffff" opacity={0.35} />)}
-            {VEH.map((v) => <path key={v} d={`M${pos(Math.PI * 0.02, ring(v)).join(" ")}A${ring(v)} ${ring(v)} 0 0 1 ${pos(Math.PI * 0.98, ring(v)).join(" ")}`} fill="none" stroke="#ffffff" strokeOpacity={0.13} />)}
+            {Array.from({ length: 70 }, (_, i) => <circle key={i} cx={(i * 137) % 1040 - 20} cy={20 + ((i * 89) % 300)} r={0.8 + (i % 3) * 0.4} fill="#c9d3df" opacity={0.35} />)}
+            {VEH.map((v) => <path key={v} d={`M${pos(Math.PI * 0.02, ring(v)).join(" ")}A${ring(v)} ${ring(v)} 0 0 1 ${pos(Math.PI * 0.98, ring(v)).join(" ")}`} fill="none" stroke="#c9d3df"  />)}
             {L.map((l, i) => {
               const a = angle(i), [x0, y0] = pos(a, R0), [x1, y1] = pos(a, ring(l.vehicle));
               return (
@@ -58,7 +58,7 @@ export default function IsroLaunches() {
             <circle cx={CX} cy={CY} r={R0 - 4} fill="#2360d8" />
             <path d={`M${CX - 120} ${CY - 142}q40-26 84-16t70 4q10 18-22 28t-44 24q-20 12-52 2t-52-18Z`} fill="#0b8f63" />
             {yearMarks.map(({ y, i }) => { const [tx, ty] = pos(angle(i), R0 - 22); return <text key={y} x={tx} y={ty + 4} textAnchor="middle" fontSize={14} fontWeight={600} fill="#ffffff">{y}</text>; })}
-            {VEH.map((v) => { const [tx, ty] = pos(Math.PI * 0.5, ring(v)); return <text key={v} x={tx} y={ty - 6} textAnchor="middle" fontSize={13} fill="#ffffff" stroke="#12263f" strokeWidth={4} paintOrder="stroke">{v}</text>; })}
+            {VEH.map((v) => { const [tx, ty] = pos(Math.PI * 0.5, ring(v)); return <text key={v} x={tx} y={ty - 6} textAnchor="middle" fontSize={13} fill="#12263f" stroke="#f5f7fa" strokeWidth={4} paintOrder="stroke">{v}</text>; })}
           </svg>
         </div>
       </Panel>
@@ -78,20 +78,20 @@ export default function IsroLaunches() {
               <div key={v} className="grid grid-cols-[84px_minmax(0,1fr)] sm:grid-cols-[130px_minmax(0,1fr)] gap-3 items-center">
                 <div><p className="font-playfair text-[28px] leading-[28px]">{v}</p><Small>{ABOUT[v]}</Small></div>
                 <div className="flex flex-wrap gap-x-[5px] gap-y-1">
-                  {set.map((l, i) => <svg key={i} viewBox="-3 -1 22 42" className="h-[30px] w-auto" data-tip={tip(l)} aria-hidden><path d={ROCKET} fill={l.outcome === "success" ? "#12263f" : l.outcome === "partial" ? "#ea580c" : "#ffffff"} /></svg>)}
+                  {set.map((l, i) => <svg key={i} viewBox="-3 -1 22 42" className="h-[30px] w-auto" data-tip={tip(l)} aria-hidden><path d={ROCKET} fill={l.outcome === "success" ? "#12263f" : l.outcome === "partial" ? "#f8b48a" : "#ea580c"} /></svg>)}
                 </div>
               </div>
             );
           })}
         </div>
-        <Keys className="mt-6" items={[{ c: "#12263f", t: "Success" }, { c: "#ea580c", t: "Partial" }, { c: "#ffffff", t: "Failure" }]} />
+        <Keys className="mt-6" items={[{ c: "#12263f", t: "Success" }, { c: "#f8b48a", t: "Partial" }, { c: "#ea580c", t: "Failure" }]} />
       </Panel>
 
       <Panel
         className="lg:col-span-5"
         theme={T.lilac}
         title="The 2010s were the busiest years"
-        deck="Launch attempts in each decade. White marks partial successes and failures."
+        deck="Launch attempts in each decade. Orange marks partial successes and failures."
         source={SRC}
         note="The 1970s hold one launch, so they are joined with the 1980s."
       >
@@ -102,7 +102,7 @@ export default function IsroLaunches() {
               <div key={d.a} className="flex-1 min-w-0" data-tip={`${d.set.length} launches|${d.a} to ${d.b}|${good} successes`}>
                 <p className="font-playfair text-[32px] leading-[36px] text-center">{d.set.length}</p>
                 <div className="rounded-t-full overflow-hidden flex flex-col" style={{ height: (d.set.length / dmax) * 220 }}>
-                  <span className="bg-white" style={{ height: `${((d.set.length - good) / d.set.length) * 100}%` }} />
+                  <span className="bg-[#ea580c]" style={{ height: `${((d.set.length - good) / d.set.length) * 100}%` }} />
                   <span className="flex-1 bg-[#9dbbf2]" />
                 </div>
               </div>
