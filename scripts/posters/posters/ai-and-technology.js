@@ -37,7 +37,7 @@ links:['https://w3techs.com/technologies/history_overview/content_language','htt
  const d=[['Russian',3.4,210],['Portuguese',4.2,269],['French',4.6,334],['Japanese',4.8,126],['German',5.9,133],['Spanish',6.1,561],['English',49.4,1493],['Hindi',null,611],['Chinese',1.2,1183],['Arabic',.7,335],['Bengali',.1,274],['Indonesian',1.3,255],['Urdu',null,246]],POP=8140.897523,IND=['Hindi','Bengali','Urdu'];
  const n=d.length,q=(1368-72)/n,tw=80,cols=8,cw=tw/cols,rh=12.4,wy=1278,R=rnd(11);let s=`<defs>${lin('sea3',[[0,'#071b66',1],[.72,'#0a2ba0',.75],[1,'#1645cc',0]])}${rad('glow3',[[0,'#5b8bff',.6],[.5,'#3c6df0',.22],[1,'#1747d1',0]])}${lin('tw3',[[0,'#0b2272'],[1,'#06164f']],0)}</defs>`;
  for(let i=0;i<150;i++){const x=40+R()*1360,y=k.top-10+R()*600,z=.8+R()*1.5,o=.25+R()*.6;if(x>180&&x<668&&y<k.top+240||x>786&&x<1250&&y>k.top+375)continue;s+=C(x,y,z,'#dfe9ff',`opacity="${o.toFixed(2)}"`);}
- s+=`<ellipse cx="720" cy="${wy}" rx="760" ry="330" fill="url(#glow3)"/>`+B(0,wy,1440,1675-wy,'url(#sea3)');
+ s+=`<ellipse cx="720" cy="${wy}" rx="760" ry="330" fill="url(#glow3)"/>`+B(0,wy,1440,1652-wy,'url(#sea3)');
  const busy=d.map(([,,sp],i)=>({x:72+i*q+q/2,y:wy+58+Math.ceil(Math.round(sp/POP*1000)/cols)*rh+20}));
  for(let i=0;i<150;i++){const y=wy+52+R()*310,w=26+R()*90,x=R()*1440-w/2,o=.12+R()*.2;if(busy.some(b=>x<b.x+52&&x+w>b.x-52&&y<b.y+26))continue;s+=B(x,y,w,1.8,'#7fa6ff',1,`opacity="${o.toFixed(2)}"`);}
  d.forEach(([nm,web,sp],i)=>{const x=72+i*q+(q-tw)/2,cx=x+tw/2,ind=IND.includes(nm),en=nm==='English',W=web==null?0:Math.round(web*10),Pp=Math.round(sp/POP*1000),pc=(sp/POP*100).toFixed(1)+'%';let topY=wy;
@@ -133,12 +133,12 @@ links:['https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_tec
  // the ridge passes through every climber's feet
  const rg=[[0,1520],[22,1440],[44,1290],[66,1230]];pt.forEach(([x,y],i)=>{rg.push([x-(i<2?62:34),y],[x+34,y]);const n=pt[i+1];if(n){const dx=n[0]-x-(i===0?96:68),dy=n[1]-y;rg.push([x+34+dx*.38,y+dy*.42+6],[x+34+dx*.6,y+dy*.5+(i===0?0:9)]);}});rg.push([1330,640],[1366,606],[1396,634],[1440,690]);
  const ridge=x=>{for(let i=1;i<rg.length;i++)if(x<=rg[i][0]){const[a,b]=[rg[i-1],rg[i]];return a[1]+(b[1]-a[1])*(x-a[0])/((b[0]-a[0])||1);}return rg.at(-1)[1];};
- const shape=`M0 1800V${rg[0][1]}`+rg.map(p=>`L${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('')+'V1800Z';
+ const shape=`M0 1652V${rg[0][1]}`+rg.map(p=>`L${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('')+'V1652Z';
  let s=`<defs>${lin('sky7',[[0,'#f4efff',0],[.35,'#ffe3ee',.9],[1,'#ffc9a8',1]])}${hold('mt7',`<path d="${shape}"/>`)}${hold('up7',`<rect x="0" y="0" width="1440" height="${y100}"/>`)}${hold('dn7',`<rect x="0" y="${y100}" width="1440" height="1000"/>`)}${lin('foot7',[[0,'#e3dcfe',0],[1,'#e3dcfe',1]])}</defs>`;
- s+=B(0,430,1440,1245,'url(#sky7)')+C(560,634,146,'#ff9e7a','opacity=".28"')+C(560,634,108,'#ff7f6b');
+ s+=B(0,430,1440,1222,'url(#sky7)')+C(560,634,146,'#ff9e7a','opacity=".28"')+C(560,634,108,'#ff7f6b');
  const cloud=(x,y,z)=>G(`translate(${x} ${y}) scale(${z})`,`<g fill="#fff" opacity=".85"><rect x="-90" y="-14" width="180" height="34" rx="17"/><circle cx="-26" cy="-20" r="32"/><circle cx="22" cy="-12" r="24"/></g>`);s+=cloud(196,560,1)+cloud(690,690,.72)+cloud(960,530,.8);
  // far hills
- const hill=(b,a,c,sd)=>{const r=rnd(sd);let p='M0 1675';for(let x=0;x<=1440;x+=60)p+=`L${x} ${(b-Math.abs(Math.sin(x/170+sd))*a-r()*a*.35).toFixed(0)}`;return P(p+'L1440 1675Z',c);};s+=hill(1130,190,'#d9b8e8',3)+hill(1250,170,'#b697dd',8);
+ const hill=(b,a,c,sd)=>{const r=rnd(sd);let p='M0 1652';for(let x=0;x<=1440;x+=60)p+=`L${x} ${(b-Math.abs(Math.sin(x/170+sd))*a-r()*a*.35).toFixed(0)}`;return P(p+'L1440 1652Z',c);};s+=hill(1130,190,'#d9b8e8',3)+hill(1250,170,'#b697dd',8);
  // low poly rock
  const pts=[];for(let y=560;y<=1720;y+=58)for(let x=-40;x<=1480;x+=62)pts.push([x+(R()-.5)*50+(Math.round(y/58)%2)*31,y+(R()-.5)*44]);const dl=d3.Delaunay.from(pts),z=pts.map(()=>R()),tr=dl.triangles;const low=d3.interpolateRgbBasis(['#7550d8','#5a33bd','#43219a','#2c1273']),snow=d3.interpolateRgb('#cfc3fa','#ffffff');let a='',b='';
  for(let i=0;i<tr.length;i+=3){const[p,g,h]=[tr[i],tr[i+1],tr[i+2]],P0=pts[p],P1=pts[g],P2=pts[h],my=(P0[1]+P1[1]+P2[1])/3,mx=(P0[0]+P1[0]+P2[0])/3;if(Math.max(P0[1],P1[1],P2[1])<ridge(mx)-90)continue;const u=[P1[0]-P0[0],P1[1]-P0[1],(z[g]-z[p])*60],v=[P2[0]-P0[0],P2[1]-P0[1],(z[h]-z[p])*60];let n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];const l=Math.hypot(...n)*(n[2]<0?-1:1);n=n.map(c=>c/l);const li=Math.max(0,Math.min(1,.5+n[0]*-.55+n[1]*-.55));const path=`M${P0.map(c=>c.toFixed(1)).join(' ')}L${P1.map(c=>c.toFixed(1)).join(' ')}L${P2.map(c=>c.toFixed(1)).join(' ')}Z`;
@@ -149,8 +149,74 @@ links:['https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_tec
  // climbers
  const bot=(x,y,c,win)=>G(`translate(${x} ${y})`,`${Ln(26,-66,26,2,'#180d3c',4,'stroke-linecap="round"')}${win?P('M26 -92L62 -80L26 -66Z','#f72585')+Ln(26,-94,26,-60,'#180d3c',4,'stroke-linecap="round"'):''}<g stroke="#180d3c" stroke-width="3" stroke-linejoin="round">${B(-14,-14,10,14,c,3)}${B(4,-14,10,14,c,3)}${B(-20,-46,40,34,c,8)}${P('M20 -38q9 2 8 -10','none','stroke-linecap="round" stroke-width="6"')}${B(-30,-42,9,24,c,4.5)}${B(-17,-76,34,27,c,9)}${P('M-20 -70a20 15 0 0 1 40 0z',win?'#f72585':'#ff8600')}</g>${C(-7,-61,3.6,'#180d3c')}${C(7,-61,3.6,'#180d3c')}${B(-10,-37,20,10,'#180d3c',3)}`);
  // mist at the foot, then the count of tests in the rock
- s+=B(0,1500,1440,175,'url(#foot7)');
+ s+=B(0,1500,1440,152,'url(#foot7)');
  s+=T(980,1330,'2 of 8',{s:170,f:'serif',a:'middle',c:'#fff'})+T(980,1384,'tests now have a best AI score',{s:29,a:'middle',c:'#e4d9ff'})+T(980,1422,'above the human score',{s:29,a:'middle',c:'#e4d9ff'});
  pt.forEach(([x,y],i)=>{const[n1,n2,ai,h]=d[i],win=ai>h,ly=Math.max(y+52,y100+58);s+=bot(x,y,win?'#ffe45e':'#ffffff',win);
   s+=T(x,ly,n1,{s:23,w:600,a:'middle',c:'#fff'})+T(x,ly+28,n2,{s:23,w:600,a:'middle',c:'#fff'})+T(x,ly+84,ai+'%',{s:52,f:'serif',a:'middle',c:'#ffe45e'})+T(x,ly+118,`People ${h}%`,{s:21,w:500,a:'middle',c:'#efe8ff'});});
  return s;}});
+
+// ---------- 8 a strand of DNA falling down a cliff of prices
+K.poster({slug:'genome-cliff',section:S,theme:'teal',title:'A human genome cost $95 million to read\nin 2001. By 2022 it cost $525',deck:'Cost to read the DNA of one person, in US dollars of the day. Each line down is ten times cheaper. The official series ends in 2022.',source:'US National Human Genome Research Institute, via Our World in Data. Not adjusted for inflation.',
+links:['https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome'],draw:k=>{
+ const v=[95263070,61448420,40157556,18519312,13801124,10474556,7147571.5,342502.06,70333.33,29091.73,7743.44,5901.29,5096.08,4008.11,1245.31,1175.74,1015.38,1232.28,606.32,511.97,454.05,524.62];
+ const X=i=>300+i*(1290-300)/21,yT=k.top+46,dec=182,Y=c=>yT+(8-Math.log10(c))*dec,pts=v.map((c,i)=>[X(i),Y(c)]),bot=1652;
+ const line=d3.line().curve(d3.curveMonotoneX),dn=line([[X(0)-46,pts[0][1]-6],...pts,[1350,pts[21][1]+4]]);
+ let s=`<defs>${lin('rk8',[[0,'#0f6b80',1],[.6,'#0a4a5e',.9],[1,'#073b4c',0]])}</defs>`;
+ // the cliff in four layers under the strand
+ const edge=o=>line([[-20,pts[0][1]+o*.9+34],[X(0)-60,pts[0][1]+o+34],...pts.map(([x,y])=>[x-o*.55,y+o*.62+40]),[1460,pts[21][1]+o*.62+44]])+`L1460 ${bot}L-20 ${bot}Z`;
+ s+=`<defs>${hold('cl8',B(0,k.top-20,1440,bot-k.top+20,'#000'))}</defs><g clip-path="url(#cl8)">${[[26,.55],[92,.5],[170,.5],[262,.55]].map(([o,op])=>P(edge(o),'url(#rk8)',`opacity="${op}"`)).join('')}</g>`;
+ for(let e=8;e>=3;e--){const y=yT+(8-e)*dec,n=['$1,000','$10,000','$100,000','$1 million','$10 million','$100 million'][e-3];s+=Ln(72,y,1368,y,'#ffffff',1.6,'stroke-dasharray="2 9" stroke-linecap="round" opacity=".4"')+T(72,y-12,n,{s:24,w:500,c:'#d5ecf2'});}
+ // the double helix follows the prices
+ const N=[],path=(()=>{const f=[];const g=d3.scaleLinear();const xs=[X(0)-70,...pts.map(p=>p[0]),1350];const seg=dn.match(/[-\d.]+/g).map(Number);let c=[seg[0],seg[1]];for(let i=2;i<seg.length;i+=6){const[a,b,d1,e1,g1,h1]=seg.slice(i,i+6);for(let t=0;t<1;t+=.02){const m=1-t;f.push([m*m*m*c[0]+3*m*m*t*a+3*m*t*t*d1+t*t*t*g1,m*m*m*c[1]+3*m*m*t*b+3*m*t*t*e1+t*t*t*h1]);}c=[g1,h1];}f.push(c);return f;})();
+ let L=0;path.forEach((p,i)=>{if(i)L+=Math.hypot(p[0]-path[i-1][0],p[1]-path[i-1][1]);const a=path[Math.max(0,i-3)],b=path[Math.min(path.length-1,i+3)],q=Math.hypot(b[0]-a[0],b[1]-a[1])||1;N.push({x:p[0],y:p[1],l:L,nx:-(b[1]-a[1])/q,ny:(b[0]-a[0])/q});});
+ const at=l=>{let i=N.findIndex(n=>n.l>=l);if(i<1)i=1;const a=N[i-1],b=N[i],t=(l-a.l)/((b.l-a.l)||1);return{x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t,nx:a.nx+(b.nx-a.nx)*t,ny:a.ny+(b.ny-a.ny)*t};},turns=9.5,AM=43,ph=l=>l/L*turns*2*Math.PI+.6,st=(l,m)=>{const p=at(l),o=Math.sin(ph(l))*AM*m;return[p.x+p.nx*o,p.y+p.ny*o];};
+ const base=[['#06d6a0','#ffd166'],['#ef476f','#4cc9f0'],['#ffd166','#06d6a0'],['#4cc9f0','#ef476f']],R=rnd(9);let back='',front='',rung='';
+ for(let l=8;l<L-4;l+=16.5){const a=st(l,1),b=st(l,-1),m=[(a[0]+b[0])/2,(a[1]+b[1])/2],c=base[Math.floor(R()*4)];rung+=Ln(a[0],a[1],m[0],m[1],c[0],7)+Ln(m[0],m[1],b[0],b[1],c[1],7);}
+ for(const m of[1,-1]){let cur=null,z0=null;const put=()=>{if(cur&&cur.length>1){const d='M'+cur.map(p=>p.map(c=>c.toFixed(1)).join(' ')).join('L'),f=z0>0;const g=P(d,'none',`stroke="#05222d" stroke-width="19" stroke-linecap="round"`)+P(d,'none',`stroke="${f?'#f7ffff':'#7fb4c4'}" stroke-width="12" stroke-linecap="round"`);f?front+=g:back+=g;}};for(let l=0;l<=L;l+=4){const z=Math.cos(ph(l))*m>=0?1:-1;if(z!==z0){const last=cur&&cur.at(-1);put();cur=last?[last]:[];z0=z;}cur.push(st(l,m));}put();}
+ s+=back+rung+front;
+ // prices beside the strand
+ const lab=(i,t,dx,dy,a='start',z=44,c='#ffd166')=>T(pts[i][0]+dx,pts[i][1]+dy,t,{s:z,f:'serif',a,c})+T(pts[i][0]+dx,pts[i][1]+dy+29,2001+i,{s:23,w:500,a,c:'#d5ecf2'}),dot=i=>C(pts[i][0],pts[i][1],8.5,'#05222d','stroke="#ffd166" stroke-width="5"');
+ for(const i of[0,3,6,7,8,10,14,21])s+=dot(i);
+ s+=T(X(0)+66,k.top+22,'$95.3 million',{s:44,f:'serif',c:'#ffd166'})+T(X(0)+66+width('$95.3 million',44,'serif')+12,k.top+22,2001,{s:23,w:500,c:'#d5ecf2'})+lab(3,'$18.5 million',44,-66)+lab(6,'$7.1 million',72,-26)+lab(7,'$343,000',76,-2)+lab(8,'$70,300',80,4)+lab(10,'$7,743',62,-52)+lab(14,'$1,245',22,-92);
+ s+=T(1368,pts[21][1]-116,'$525',{s:110,f:'serif',a:'end',c:'#ffd166'})+T(1368,pts[21][1]-80,2022,{s:26,w:600,a:'end',c:'#f7ffff'});
+ s+=T(1368,yT+118,'180,000 times',{s:108,f:'serif',a:'end',c:'#f7ffff'})+T(1368,yT+160,'cheaper in 21 years',{s:30,a:'end',c:k.soft})+T(1368,yT+dec+100,'95% cheaper',{s:80,f:'serif',a:'end',c:'#ff8fa8'})+T(1368,yT+dec+144,'between 2007 and 2008 alone',{s:28,a:'end',c:k.soft});
+ return s;}});
+
+// ---------- 9 a bookcase of Wikipedias
+K.poster({slug:'wikipedia-shelves',section:S,theme:'tan',title:'Urdu leads India’s languages on Wikipedia\nwith 7.5 lakh articles. Hindi has 1.7 lakh',deck:'Articles in 20 scheduled languages of India, December 2026. One book stands for 2,000 articles. English, with 72.8 lakh, would fill 37 such shelves.',source:'Wikipedia, List of Wikipedias, December 2026. Urdu also checked on the page about the Urdu Wikipedia.',
+links:['https://en.wikipedia.org/wiki/List_of_Wikipedias','https://en.wikipedia.org/wiki/Urdu_Wikipedia'],draw:k=>{
+ const n={Urdu:747514,Bengali:196626,Tamil:193284,Hindi:172718,Telugu:132687,Marathi:104931,Malayalam:89680,Punjabi:59853,Kannada:36538,Gujarati:30987,Nepali:30211,Assamese:28148,Sindhi:24212,Odia:21446,Santali:16800,Maithili:14408,Sanskrit:12603,Kashmiri:12074,Meitei:10534,Konkani:3648};
+ const col={Urdu:'#1b6b74',Bengali:'#b5382a',Tamil:'#d98e04',Hindi:'#e2571b',Telugu:'#5b3a8e',Marathi:'#2f7d4f',Malayalam:'#c23b6b',Punjabi:'#2b61a8',Kannada:'#a3541f',Gujarati:'#3f8f8a',Nepali:'#8b2e4f',Assamese:'#6b8e23',Sindhi:'#c98a1b',Odia:'#3b5ba5',Santali:'#b0483a',Maithili:'#2e8a6a',Sanskrit:'#7a4fa3',Kashmiri:'#d0702a',Meitei:'#3a7ca5',Konkani:'#a8324a'};
+ const bk=l=>Math.round(n[l]/2000),rows=[[['Urdu',94]],[['Urdu',94]],[['Urdu',93]],[['Urdu',93]],[['Bengali']],[['Tamil']],[['Hindi']],[['Telugu'],['Punjabi']],[['Marathi'],['Malayalam']],[['Kannada'],['Gujarati'],['Nepali'],['Assamese'],['Sindhi']],[['Odia'],['Santali'],['Maithili'],['Sanskrit'],['Kashmiri'],['Meitei'],['Konkani']]];
+ const x0=72,x1=1368,y0=k.top+2,y1=1652,side=18,xi=x0+side+8,wi=x1-x0-2*side-16,rh=(y1-y0-14)/11,bd=31,pit=wi/98,R=rnd(17);let s=`<defs>${lin('wd9',[[0,'#b57a42'],[1,'#8f5a2b']])}${lin('bk9',[[0,'#3a2110'],[1,'#54331a']])}${lin('sp9',[[0,'#fff',.0],[.25,'#fff',.26],[.55,'#fff',0],[1,'#000',.28]],0)}</defs>`;let total=0;
+ s+=B(x0,y0,x1-x0,y1-y0,'#7a4a22',10)+B(x0+side,y0+14,x1-x0-2*side,y1-y0-14,'url(#bk9)');
+ const book=(x,yb,l,j)=>{const h=rh-bd-9-R()*15,w=pit-1.1,c0=d3.hsl(col[l]);c0.l=Math.max(.22,Math.min(.66,c0.l+(R()-.5)*.17));c0.h+=(R()-.5)*14;const c=c0.formatHex(),y=yb-h,t=R();let g=B(x,y,w,h,c,1.6);if(t<.4)g+=B(x,y+7,w,2.6,'#f6e2b3')+B(x,y+h-12,w,2.6,'#f6e2b3');else if(t<.68)g+=B(x+2,y+h*.24,w-4,h*.34,'#f6e2b3',1);else if(t<.84)g+=B(x,y+h*.62,w,5,'#2b1708');return g+B(x,y,w,h,'url(#sp9)',1.6);};
+ rows.forEach((r,q)=>{const yb=y0+14+(q+1)*rh-bd,small=q>8,cell=wi/r.length;
+  s+=B(x0+side,yb,x1-x0-2*side,bd,'url(#wd9)')+B(x0+side,yb,x1-x0-2*side,2.5,'#d9a066')+(q<10?B(x0+side,yb+bd,x1-x0-2*side,7,'#1f0f05',0,'opacity=".45"'):'');let x=xi;
+  r.forEach(([l,m],g)=>{const c=m||bk(l);total+=c;const bx=small?xi+cell*g+(cell-c*pit)/2:x;for(let j=0;j<c;j++)s+=book(bx+j*pit,yb,l,j);
+   const txt=l==='Urdu'&&q?'Urdu, continued':null,fz=q===10?20.5:22,w1=width(l,fz,'plex',600),num=inr(n[l]);if(txt)s+=T(bx+2,yb+23,txt,{s:21,w:400,c:'#ffe9c9',ok:true});else{const wt=w1+9+width(num,fz,'plex',400),tx=small?bx+c*pit/2-wt/2:bx+2;s+=T(tx,yb+23,l,{s:fz,w:600,c:'#fff8ea',ok:true})+T(tx+w1+9,yb+23,num,{s:fz,c:'#ffe9c9',ok:true});}
+   x+=c*pit+(small?0:pit*(98-(bk(r[0][0])+(r[1]?bk(r[1][0]):0)))*(r.length>1?1:0));});
+  if(q===6){const px=xi+pit*92,yy=yb;s+=P(`M${px-22} ${yy-30}h44l-6 30h-32z`,'#d98e04')+['-26 -58','-12 -70','6 -72','22 -60','-2 -52'].map(o=>{const[a,b]=o.split(' ').map(Number);return P(`M${px} ${yy-30}Q${px+a*.4} ${yy+b} ${px+a} ${yy+b}Q${px+a*.9} ${yy-38} ${px} ${yy-30}Z`,'#4f8a3c');}).join('');}
+ });
+ console.log('books',total);return s;}});
+
+// ---------- 10 a silicon wafer shared out
+K.poster({slug:'chip-wafer',section:S,theme:'indigo',title:'One Taiwanese company earns 74 of every\n100 dollars spent on contract chips',deck:'Share of revenue among firms that make chips designed by others, July to September 2026. One square on the wafer is 0.1% of the market.',source:'TrendForce, 10 December 2026, with the full table from Evertiq.',
+links:['https://www.trendforce.com/presscenter/news/20261210-13349.html','https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion'],draw:k=>{
+ const Rw=594,cx=720,cy=k.top+Rw+1,Ri=Rw-14;let c=0,cells=[],off=0;
+ find:for(let z=33.6;z>31;z-=.01)for(const o of[0,.1,.2,.3,.4,.5]){const a=[];const m=Math.ceil(Ri/z)+1;for(let r=-m;r<m;r++)for(let q=-m;q<m;q++){const x=(q+.5)*z,y=(r+o)*z;if([[x,y],[x+z,y],[x,y+z],[x+z,y+z]].every(([u,v])=>u*u+v*v<=Ri*Ri))a.push([x,y,r,q]);}if(a.length===1000){c=z;cells=a;off=o;break find;}}
+ // shares worked out from revenue and rounded to whole squares, 1,000 in all. From the bottom row up
+ const g=[['tsmc',740],['Samsung',54,'5.4%','#facc15'],['SMIC',51,'5.1%','#fb7a3c'],['UMC',37,'3.7%','#f472b6'],['GlobalFoundries',30,'3.0%','#4ade80'],['Huahong',23,'2.2%','#ff5d6c'],['four',31,'','#ffe9a8'],['Others',34,'3.4%','#aeb4d6']];
+ cells.sort((a,b)=>b[2]-a[2]||a[3]-b[3]);const own=[];g.forEach(([n,m],i)=>{for(let j=0;j<m;j++)own.push(i);});
+ const iri=d3.interpolateRgbBasis(['#3b3fd8','#7c4dff','#c04df0','#5f6bff','#22b8ee','#35e0d0','#3f8cff','#3b3fd8']);
+ let s=`<defs>${rad('wf10',[[0,'#2b2f7a'],[.93,'#23205f'],[1,'#585fae']])}<symbol id="die" viewBox="0 0 30 30"><g fill="#05082a" opacity=".3"><rect x="4" y="4" width="9" height="12" rx="1"/><rect x="15" y="4" width="11" height="5" rx="1"/><rect x="15" y="11" width="11" height="5" rx="1"/><rect x="4" y="18" width="22" height="2.6" rx="1"/><rect x="4" y="22.6" width="6" height="3.4" rx="1"/><rect x="12" y="22.6" width="14" height="3.4" rx="1"/></g></symbol></defs>`;
+ s+=C(cx,cy,Rw,'url(#wf10)')+`<circle cx="${cx}" cy="${cy}" r="${Rw-3}" fill="none" stroke="#a7adf5" stroke-width="3" opacity=".7"/>`+P(`M${cx-15} ${cy+Rw+1}L${cx} ${cy+Rw-17}L${cx+15} ${cy+Rw+1}Z`,'#191150');
+ const mid={};cells.forEach(([x,y,r],i)=>{const o=own[i],a=(Math.atan2(y+c/2,x+c/2)/Math.PI/2+1.1)%1,rr=Math.hypot(x,y)/Ri,f=o?g[o][3]:iri(.5+.5*Math.sin(a*2*Math.PI+rr*2.6));(mid[o]??=[]).push([x,y]);s+=B(cx+x+1.1,cy+y+1.1,c-2.2,c-2.2,f,2.6)+`<use href="#die" x="${(cx+x+1.1).toFixed(1)}" y="${(cy+y+1.1).toFixed(1)}" width="${(c-2.2).toFixed(1)}" height="${(c-2.2).toFixed(1)}"/>`;});
+ // labels in the four corners
+ const ends={};cells.forEach(([x,y])=>{const e=ends[y]??=[x,x];e[0]=Math.min(e[0],x);e[1]=Math.max(e[1],x);});
+ const tag=(i,sd,ly,l1,l2,z=46)=>{const q=mid[i],hit=q.filter(p=>p[0]===ends[p[1]][sd<0?0:1]).sort((a,b)=>sd<0?a[1]-b[1]:b[1]-a[1])[0]||q[0],px=cx+hit[0]+(sd<0?-3:c+3),py=cy+hit[1]+c/2,tx=sd<0?72:1368,a=sd<0?'start':'end',w=Math.max(width(l1,26,'plex',600),l2?width(l2,z,'serif'):0),ex=tx+(sd<0?w+12:-w-12);return T(tx,ly,l1,{s:26,w:600,a})+(l2?T(tx,ly+z*.92,l2,{s:z,f:'serif',a,c:g[i][3]}):'')+P(`M${ex} ${ly-8}H${sd<0?Math.max(ex+4,px-34):Math.min(ex-4,px+34)}L${px} ${py}`,'none',`stroke="${g[i][3]}" stroke-width="2.4" stroke-linejoin="round"`)+C(px,py,4.5,g[i][3]);};
+ const Yc=v=>cy+v;s+=tag(7,1,k.top+34,'All others','3.4%')+tag(5,1,k.top+124,'Huahong','2.2%')+tag(3,1,k.top+214,'UMC','3.7%')+tag(1,1,k.top+304,'Samsung','5.4%',46);
+ s+=T(72,k.top+34,'Tower, Nexchip, VIS',{s:26,w:600})+T(72,k.top+66,'and PSMC, under 1% each',{s:23,c:k.soft})+tag(4,-1,k.top+150,'GlobalFoundries','3.0%')+tag(2,-1,k.top+262,'SMIC','5.1%');
+ {const hit=mid[6].filter(p=>p[0]===ends[p[1]][0]).sort((a,b)=>a[1]-b[1])[0],px=cx+hit[0]-3,py=cy+hit[1]+c/2;s+=P(`M${72+width('Tower, Nexchip, VIS',26,'plex',600)+12} ${k.top+26}H${px-30}L${px} ${py}`,'none',`stroke="${g[6][3]}" stroke-width="2.4" stroke-linejoin="round"`)+C(px,py,4.5,g[6][3]);}
+ s+=T(72,1522,'TSMC, Taiwan',{s:28,w:600})+T(72,1640,'74%',{s:140,f:'serif',c:'#8fd8ff'})+T(1368,1596,'$60.9 billion',{s:50,f:'serif',a:'end',c:'#fff'})+T(1368,1632,'earned by the top ten',{s:23,a:'end',c:k.soft});
+ console.log('square',c.toFixed(2),'px, squares',cells.length,own.length);return s;}});

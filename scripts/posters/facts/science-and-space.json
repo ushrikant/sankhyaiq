@@ -1,0 +1,2634 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "moon-calendar-2027",
+  "claims": [
+   {
+    "shown": "It will be full on 12 nights",
+    "value": 12,
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "ephem.next_full_moon for 2027, turned to Indian time: 22 Jan, 21 Feb, 22 Mar, 21 Apr, 20 May, 19 Jun, 18 Jul, 17 Aug, 16 Sep, 15 Oct, 14 Nov, 13 Dec",
+    "year": "2027"
+   },
+   {
+    "shown": "22 Jan",
+    "value": "22 Jan",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "21 Feb",
+    "value": "21 Feb",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "22 Mar",
+    "value": "22 Mar",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "21 Apr",
+    "value": "21 Apr",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "20 May",
+    "value": "20 May",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "19 Jun",
+    "value": "19 Jun",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "18 Jul",
+    "value": "18 Jul",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "17 Aug",
+    "value": "17 Aug",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "16 Sep",
+    "value": "16 Sep",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "15 Oct",
+    "value": "15 Oct",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "14 Nov",
+    "value": "14 Nov",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "13 Dec",
+    "value": "13 Dec",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Full Moon on this Indian date",
+    "year": "2027"
+   },
+   {
+    "shown": "The shape of the Moon at 9 pm Indian time on each night",
+    "value": "365 shapes",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "lit share of the disc at 15:30 UTC for every date, kept in data/moon2027.json",
+    "year": "2027"
+   },
+   {
+    "shown": "Column heads 1, 5, 10, 15, 20, 25, 30",
+    "value": "day of the month",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "calendar days",
+    "year": "2027"
+   }
+  ],
+  "worked_out": "Lit share worked out with PyEphem for 9 pm Indian time on each date. The night closest to each full Moon is yellow.",
+  "second_source": "The IMO 2027 calendar, Table 4, lists full Moons on Jan 22, Feb 20, Mar 22, Apr 20, May 20, Jun 19, Jul 18, Aug 17, Sep 15, Oct 15, Nov 14 and Dec 13 in universal time. February, April and September fall one day later in India."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "night-sky-india",
+  "claims": [
+   {
+    "shown": "2,575 stars",
+    "value": 2575,
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Stars of stars.6.json with altitude above 0 for latitude 21.1458, longitude 79.0882 at 2027/1/1 15:30 UTC, standard air pressure 1010 mbar",
+    "year": "2027"
+   },
+   {
+    "shown": "magnitude 6",
+    "value": 6,
+    "source_name": "d3-celestial star catalogue (Hipparcos), stars.6.json",
+    "url": "https://github.com/ofrohn/d3-celestial",
+    "quote": "stars.6.json: the number indicates limit magnitude. It holds 5,044 stars, faintest 6.0",
+    "year": "n/a"
+   },
+   {
+    "shown": "75 of them, magnitude 3 or better",
+    "value": 75,
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "count of the same list with magnitude 3 or less",
+    "year": "2027"
+   },
+   {
+    "shown": "Jupiter 9:01 pm",
+    "value": "21:01:17",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "next_rising(Jupiter) 2027/1/1 15:31:17 UTC",
+    "year": "2027"
+   },
+   {
+    "shown": "Mars 10:01 pm",
+    "value": "22:00:43",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "next_rising(Mars), Indian time 22:00:43",
+    "year": "2027"
+   },
+   {
+    "shown": "The Moon 2:03 am",
+    "value": "02:02:56 on 2 January",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "next_rising(Moon), Indian time 02:02:56",
+    "year": "2027"
+   },
+   {
+    "shown": "Saturn",
+    "value": "altitude 42.66, azimuth 250.78",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Saturn alt 42.66 az 250.78 mag 0.85",
+    "year": "2027"
+   },
+   {
+    "shown": "Names of 19 constellations in English and 11 in Hindi",
+    "value": "names",
+    "source_name": "d3-celestial star catalogue (Hipparcos), stars.6.json",
+    "url": "https://github.com/ofrohn/d3-celestial",
+    "quote": "constellations.json, fields name and hi. Two spellings changed to standard Hindi: सप्तर्षि and ययाति",
+    "year": "n/a"
+   },
+   {
+    "shown": "Names of 13 stars and the Pleiades",
+    "value": "names",
+    "source_name": "d3-celestial star catalogue (Hipparcos), stars.6.json",
+    "url": "https://github.com/ofrohn/d3-celestial",
+    "quote": "starnames.json, field name",
+    "year": "n/a"
+   },
+   {
+    "shown": "Blue stars are hotter, orange ones cooler",
+    "value": "colour index",
+    "source_name": "d3-celestial star catalogue (Hipparcos), stars.6.json",
+    "url": "https://github.com/ofrohn/d3-celestial",
+    "quote": "field bv, blue minus visual magnitude color index",
+    "year": "n/a"
+   }
+  ],
+  "worked_out": "Every star turned to altitude and azimuth with PyEphem and drawn in a stereographic view with the zenith in the middle, north up and east on the left. Bending of light by the air is included, which lifts 32 more stars over the horizon. Without it the count is 2,543. Magnitude 6 as the limit of a good eye is the usual convention in astronomy.",
+  "second_source": "Second count with air pressure set to 0: 2,543"
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "sunspot-spiral",
+  "claims": [
+   {
+    "shown": "In 326 years of counting",
+    "value": 326,
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "rows 1700.5 to 2025.5",
+    "year": "1700 to 2025"
+   },
+   {
+    "shown": "never spottier than in 1957, 269",
+    "value": 269.3,
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "1957 269.3",
+    "year": "1957"
+   },
+   {
+    "shown": "257 in 1778, the old record",
+    "value": 257.3,
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "1778 257.3",
+    "year": "1778"
+   },
+   {
+    "shown": "155 in 2024, the latest peak",
+    "value": 154.7,
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "2024.5 154.7 22.0 12265",
+    "year": "2024"
+   },
+   {
+    "shown": "1700 and 2025, start and end",
+    "value": "8.3 and 123.2",
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "1700 8.3; 2025.5 123.2 17.8 12473",
+    "year": "1700 and 2025"
+   },
+   {
+    "shown": "One full turn is 11 years",
+    "value": 11,
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "scale of the drawing. Peaks of the series fall 11.0 years apart on average from 1705 to 2024",
+    "year": ""
+   },
+   {
+    "shown": "the band, one value a year",
+    "value": "326 values",
+    "source_name": "WDC-SILSO, Royal Observatory of Belgium, SN_y_tot_V2.0",
+    "url": "https://www.sidc.be/SILSO/DATA/SN_y_tot_V2.0.txt",
+    "quote": "1700 8.3; 1701 18.3; 1702 26.7; 1703 38.3; 1704 60.0; 1705 96.7; 1706 48.3; 1707 33.3; 1708 16.7; 1709 13.3; 1710 5.0; 1711 0.0; 1712 0.0; 1713 3.3; 1714 18.3; 1715 45.0; 1716 78.3; 1717 105.0; 1718 100.0; 1719 65.0; 1720 46.7; 1721 43.3; 1722 36.7; 1723 18.3; 1724 35.0; 1725 66.7; 1726 130.0; 1727 203.3; 1728 171.7; 1729 121.7; 1730 78.3; 1731 58.3; 1732 18.3; 1733 8.3; 1734 26.7; 1735 56.7; 1736 116.7; 1737 135.0; 1738 185.0; 1739 168.3; 1740 121.7; 1741 66.7; 1742 33.3; 1743 26.7; 1744 8.3; 1745 18.3; 1746 36.7; 1747 66.7; 1748 100.0; 1749 134.8; 1750 139.0; 1751 79.5; 1752 79.7; 1753 51.2; 1754 20.3; 1755 16.0; 1756 17.0; 1757 54.0; 1758 79.3; 1759 90.0; 1760 104.8; 1761 143.2; 1762 102.0; 1763 75.2; 1764 60.7; 1765 34.8; 1766 19.0; 1767 63.0; 1768 116.3; 1769 176.8; 1770 168.0; 1771 136.0; 1772 110.8; 1773 58.0; 1774 51.0; 1775 11.7; 1776 33.0; 1777 154.2; 1778 257.3; 1779 209.8; 1780 141.3; 1781 113.5; 1782 64.2; 1783 38.0; 1784 17.0; 1785 40.2; 1786 138.2; 1787 220.0; 1788 218.2; 1789 196.8; 1790 149.8; 1791 111.0; 1792 100.0; 1793 78.2; 1794 68.3; 1795 35.5; 1796 26.7; 1797 10.7; 1798 6.8; 1799 11.3; 1800 24.2; 1801 56.7; 1802 75.0; 1803 71.8; 1804 79.2; 1805 70.3; 1806 46.8; 1807 16.8; 1808 13.5; 1809 4.2; 1810 0.0; 1811 2.3; 1812 8.3; 1813 20.3; 1814 23.2; 1815 59.0; 1816 76.3; 1817 68.3; 1818 52.9; 1819 38.5; 1820 24.2; 1821 9.2; 1822 6.3; 1823 2.2; 1824 11.4; 1825 28.2; 1826 59.9; 1827 83.0; 1828 108.5; 1829 115.2; 1830 117.4; 1831 80.8; 1832 44.3; 1833 13.4; 1834 19.5; 1835 85.8; 1836 192.7; 1837 227.3; 1838 168.7; 1839 143.0; 1840 105.5; 1841 63.3; 1842 40.3; 1843 18.1; 1844 25.1; 1845 65.8; 1846 102.7; 1847 166.3; 1848 208.3; 1849 182.5; 1850 126.3; 1851 122.0; 1852 102.7; 1853 74.1; 1854 39.0; 1855 12.7; 1856 8.2; 1857 43.4; 1858 104.4; 1859 178.3; 1860 182.2; 1861 146.6; 1862 112.1; 1863 83.5; 1864 89.2; 1865 57.8; 1866 30.7; 1867 13.9; 1868 62.8; 1869 123.6; 1870 232.0; 1871 185.3; 1872 169.2; 1873 110.1; 1874 74.5; 1875 28.3; 1876 18.9; 1877 20.7; 1878 5.7; 1879 10.0; 1880 53.7; 1881 90.5; 1882 99.0; 1883 106.1; 1884 105.8; 1885 86.3; 1886 42.4; 1887 21.8; 1888 11.2; 1889 10.4; 1890 11.8; 1891 59.5; 1892 121.7; 1893 142.0; 1894 130.0; 1895 106.6; 1896 69.4; 1897 43.8; 1898 44.4; 1899 20.2; 1900 15.7; 1901 4.6; 1902 8.5; 1903 40.8; 1904 70.1; 1905 105.5; 1906 90.1; 1907 102.8; 1908 80.9; 1909 73.2; 1910 30.9; 1911 9.5; 1912 6.0; 1913 2.4; 1914 16.1; 1915 79.0; 1916 95.0; 1917 173.6; 1918 134.6; 1919 105.7; 1920 62.7; 1921 43.5; 1922 23.7; 1923 9.7; 1924 27.9; 1925 74.0; 1926 106.5; 1927 114.7; 1928 129.7; 1929 108.2; 1930 59.4; 1931 35.1; 1932 18.6; 1933 9.2; 1934 14.6; 1935 60.2; 1936 132.8; 1937 190.6; 1938 182.6; 1939 148.0; 1940 113.0; 1941 79.2; 1942 50.8; 1943 27.1; 1944 16.1; 1945 55.3; 1946 154.3; 1947 214.7; 1948 193.0; 1949 190.7; 1950 118.9; 1951 98.3; 1952 45.0; 1953 20.1; 1954 6.6; 1955 54.2; 1956 200.7; 1957 269.3; 1958 261.7; 1959 225.1; 1960 159.0; 1961 76.4; 1962 53.4; 1963 39.9; 1964 15.0; 1965 22.0; 1966 66.8; 1967 132.9; 1968 150.0; 1969 149.4; 1970 148.0; 1971 94.4; 1972 97.6; 1973 54.1; 1974 49.2; 1975 22.5; 1976 18.4; 1977 39.3; 1978 131.0; 1979 220.1; 1980 218.9; 1981 198.9; 1982 162.4; 1983 91.0; 1984 60.5; 1985 20.6; 1986 14.8; 1987 33.9; 1988 123.0; 1989 211.1; 1990 191.8; 1991 203.3; 1992 133.0; 1993 76.1; 1994 44.9; 1995 25.1; 1996 11.6; 1997 28.9; 1998 88.3; 1999 136.3; 2000 173.9; 2001 170.4; 2002 163.6; 2003 99.3; 2004 65.3; 2005 45.8; 2006 24.7; 2007 12.6; 2008 4.2; 2009 4.8; 2010 24.9; 2011 80.8; 2012 84.5; 2013 94.0; 2014 113.3; 2015 69.8; 2016 39.8; 2017 21.7; 2018 7.0; 2019 3.6; 2020 8.8; 2021 29.6; 2022 83.2; 2023 125.5; 2024 154.7; 2025 123.2",
+    "year": "1700 to 2025"
+   }
+  ],
+  "worked_out": "Thickness of the band is the yearly mean, 16.9 px for 269.3. Values between years are joined with a smooth curve. Before 1957 no year was higher than 1778.",
+  "second_source": "The older version 1 series in the Python package statsmodels (1700 to 2008) gives the same numbers after the known factors 1.67 before 1947 and 1.42 after it, so the figures were copied correctly. Licence of the SILSO data: CC BY-NC 4.0, which asks for credit and does not allow commercial use."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "element-discovery",
+  "claims": [
+   {
+    "shown": "Only 13 elements were known before 1600",
+    "value": 13,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "\"Known to the ancients\" for C, S, Fe, Cu, Zn, As, Ag, Sn, Sb, Au, Hg, Pb, Bi",
+    "year": "before 1600"
+   },
+   {
+    "shown": "28 since 1940, 1940 to 2010",
+    "value": 28,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "At, Np, Pu, Am, Cm, Pm, Bk, Cf, Es, Fm, Md, No, Lr, Rf, Db, Sg, Bh, Hs, Mt, Ds, Rg, Cn, Nh, Fl, Mc, Lv, Ts, Og",
+    "year": "1940 to 2010"
+   },
+   {
+    "shown": "19, 1669 to 1799",
+    "value": 19,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "count of the years below",
+    "year": "1669 to 1799"
+   },
+   {
+    "shown": "26, 1800 to 1849",
+    "value": 26,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "count of the years below",
+    "year": "1800 to 1849"
+   },
+   {
+    "shown": "25, 1850 to 1899",
+    "value": 25,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "count of the years below",
+    "year": "1850 to 1899"
+   },
+   {
+    "shown": "7, 1900 to 1939",
+    "value": 7,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "Eu, Lu, Pa, Hf, Re, Tc, Fr",
+    "year": "1900 to 1939"
+   },
+   {
+    "shown": "All 118 elements",
+    "value": 118,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "118 rows",
+    "year": "2026"
+   },
+   {
+    "shown": "Fourteen that follow La, fourteen that follow Ac",
+    "value": 14,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "elements 58 to 71 and 90 to 103",
+    "year": "n/a"
+   },
+   {
+    "shown": "1 H 1766",
+    "value": 1766,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1766; PubChem 1766",
+    "year": "1766"
+   },
+   {
+    "shown": "2 He 1868",
+    "value": 1868,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1895; PubChem 1868; Wikipedia 1868. The year of the other two is printed",
+    "year": "1868"
+   },
+   {
+    "shown": "3 Li 1817",
+    "value": 1817,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1817; PubChem 1817",
+    "year": "1817"
+   },
+   {
+    "shown": "4 Be 1798",
+    "value": 1798,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1798; PubChem 1798",
+    "year": "1798"
+   },
+   {
+    "shown": "5 B 1808",
+    "value": 1808,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1808; PubChem 1808",
+    "year": "1808"
+   },
+   {
+    "shown": "6 C old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "7 N 1772",
+    "value": 1772,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1772; PubChem 1772",
+    "year": "1772"
+   },
+   {
+    "shown": "8 O 1774",
+    "value": 1774,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1774; PubChem 1774",
+    "year": "1774"
+   },
+   {
+    "shown": "9 F 1886",
+    "value": 1886,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1886; PubChem 1670",
+    "year": "1886"
+   },
+   {
+    "shown": "10 Ne 1898",
+    "value": 1898,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1898; PubChem 1898",
+    "year": "1898"
+   },
+   {
+    "shown": "11 Na 1807",
+    "value": 1807,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1807; PubChem 1807",
+    "year": "1807"
+   },
+   {
+    "shown": "12 Mg 1808",
+    "value": 1808,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1808; PubChem 1808",
+    "year": "1808"
+   },
+   {
+    "shown": "13 Al 1825",
+    "value": 1825,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1825; PubChem Ancient",
+    "year": "1825"
+   },
+   {
+    "shown": "14 Si 1824",
+    "value": 1824,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1824; PubChem 1854",
+    "year": "1824"
+   },
+   {
+    "shown": "15 P 1669",
+    "value": 1669,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1669; PubChem 1669",
+    "year": "1669"
+   },
+   {
+    "shown": "16 S old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "17 Cl 1774",
+    "value": 1774,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1774; PubChem 1774",
+    "year": "1774"
+   },
+   {
+    "shown": "18 Ar 1894",
+    "value": 1894,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1894; PubChem 1894",
+    "year": "1894"
+   },
+   {
+    "shown": "19 K 1807",
+    "value": 1807,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1807; PubChem 1807",
+    "year": "1807"
+   },
+   {
+    "shown": "20 Ca 1808",
+    "value": 1808,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1808; PubChem Ancient",
+    "year": "1808"
+   },
+   {
+    "shown": "21 Sc 1879",
+    "value": 1879,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1879; PubChem 1879",
+    "year": "1879"
+   },
+   {
+    "shown": "22 Ti 1791",
+    "value": 1791,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1791; PubChem 1791",
+    "year": "1791"
+   },
+   {
+    "shown": "23 V 1801",
+    "value": 1801,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1830; PubChem 1801; Wikipedia 1801. The year of the other two is printed",
+    "year": "1801"
+   },
+   {
+    "shown": "24 Cr 1797",
+    "value": 1797,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1797; PubChem 1797",
+    "year": "1797"
+   },
+   {
+    "shown": "25 Mn 1774",
+    "value": 1774,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1774; PubChem 1774",
+    "year": "1774"
+   },
+   {
+    "shown": "26 Fe old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "27 Co 1735",
+    "value": 1735,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1739; PubChem 1735; Wikipedia 1735. The year of the other two is printed",
+    "year": "1735"
+   },
+   {
+    "shown": "28 Ni 1751",
+    "value": 1751,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1751; PubChem 1751",
+    "year": "1751"
+   },
+   {
+    "shown": "29 Cu old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "30 Zn old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem 1746",
+    "year": "before 1600"
+   },
+   {
+    "shown": "31 Ga 1875",
+    "value": 1875,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1875; PubChem 1875",
+    "year": "1875"
+   },
+   {
+    "shown": "32 Ge 1886",
+    "value": 1886,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1886; PubChem 1886",
+    "year": "1886"
+   },
+   {
+    "shown": "33 As old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "34 Se 1817",
+    "value": 1817,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1818; PubChem 1817; Wikipedia 1817. The year of the other two is printed",
+    "year": "1817"
+   },
+   {
+    "shown": "35 Br 1826",
+    "value": 1826,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1826; PubChem 1826",
+    "year": "1826"
+   },
+   {
+    "shown": "36 Kr 1898",
+    "value": 1898,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1898; PubChem 1898",
+    "year": "1898"
+   },
+   {
+    "shown": "37 Rb 1861",
+    "value": 1861,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1861; PubChem 1861",
+    "year": "1861"
+   },
+   {
+    "shown": "38 Sr 1790",
+    "value": 1790,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1790; PubChem 1790",
+    "year": "1790"
+   },
+   {
+    "shown": "39 Y 1794",
+    "value": 1794,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1789; PubChem 1794; Wikipedia 1794. The year of the other two is printed",
+    "year": "1794"
+   },
+   {
+    "shown": "40 Zr 1789",
+    "value": 1789,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1789; PubChem 1789",
+    "year": "1789"
+   },
+   {
+    "shown": "41 Nb 1801",
+    "value": 1801,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1801; PubChem 1801",
+    "year": "1801"
+   },
+   {
+    "shown": "42 Mo 1778",
+    "value": 1778,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1778; PubChem 1778",
+    "year": "1778"
+   },
+   {
+    "shown": "43 Tc 1937",
+    "value": 1937,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1937; PubChem 1937",
+    "year": "1937"
+   },
+   {
+    "shown": "44 Ru 1844",
+    "value": 1844,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1844; PubChem 1827",
+    "year": "1844"
+   },
+   {
+    "shown": "45 Rh 1803",
+    "value": 1803,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1803; PubChem 1803",
+    "year": "1803"
+   },
+   {
+    "shown": "46 Pd 1803",
+    "value": 1803,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1803; PubChem 1803",
+    "year": "1803"
+   },
+   {
+    "shown": "47 Ag old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "48 Cd 1817",
+    "value": 1817,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1817; PubChem 1817",
+    "year": "1817"
+   },
+   {
+    "shown": "49 In 1863",
+    "value": 1863,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1863; PubChem 1863",
+    "year": "1863"
+   },
+   {
+    "shown": "50 Sn old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "51 Sb old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "52 Te 1782",
+    "value": 1782,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1782; PubChem 1782",
+    "year": "1782"
+   },
+   {
+    "shown": "53 I 1811",
+    "value": 1811,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1811; PubChem 1811",
+    "year": "1811"
+   },
+   {
+    "shown": "54 Xe 1898",
+    "value": 1898,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1898; PubChem 1898",
+    "year": "1898"
+   },
+   {
+    "shown": "55 Cs 1860",
+    "value": 1860,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1860; PubChem 1860",
+    "year": "1860"
+   },
+   {
+    "shown": "56 Ba 1808",
+    "value": 1808,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1808; PubChem 1808",
+    "year": "1808"
+   },
+   {
+    "shown": "57 La 1839",
+    "value": 1839,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1839; PubChem 1839",
+    "year": "1839"
+   },
+   {
+    "shown": "58 Ce 1803",
+    "value": 1803,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1803; PubChem 1803",
+    "year": "1803"
+   },
+   {
+    "shown": "59 Pr 1885",
+    "value": 1885,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1885; PubChem 1885",
+    "year": "1885"
+   },
+   {
+    "shown": "60 Nd 1885",
+    "value": 1885,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1925; PubChem 1885; Wikipedia 1841 as didymium. The year of the other two is printed",
+    "year": "1885"
+   },
+   {
+    "shown": "61 Pm 1945",
+    "value": 1945,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1945; PubChem 1945",
+    "year": "1945"
+   },
+   {
+    "shown": "62 Sm 1879",
+    "value": 1879,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1879; PubChem 1879",
+    "year": "1879"
+   },
+   {
+    "shown": "63 Eu 1901",
+    "value": 1901,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1901; PubChem 1901",
+    "year": "1901"
+   },
+   {
+    "shown": "64 Gd 1880",
+    "value": 1880,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1880; PubChem 1880",
+    "year": "1880"
+   },
+   {
+    "shown": "65 Tb 1843",
+    "value": 1843,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1843; PubChem 1843",
+    "year": "1843"
+   },
+   {
+    "shown": "66 Dy 1886",
+    "value": 1886,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1886; PubChem 1886",
+    "year": "1886"
+   },
+   {
+    "shown": "67 Ho 1878",
+    "value": 1878,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1878; PubChem 1878",
+    "year": "1878"
+   },
+   {
+    "shown": "68 Er 1843",
+    "value": 1843,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1843; PubChem 1843",
+    "year": "1843"
+   },
+   {
+    "shown": "69 Tm 1879",
+    "value": 1879,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1879; PubChem 1879",
+    "year": "1879"
+   },
+   {
+    "shown": "70 Yb 1878",
+    "value": 1878,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1878; PubChem 1878",
+    "year": "1878"
+   },
+   {
+    "shown": "71 Lu 1907",
+    "value": 1907,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1907; PubChem 1907",
+    "year": "1907"
+   },
+   {
+    "shown": "72 Hf 1923",
+    "value": 1923,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1923; PubChem 1923",
+    "year": "1923"
+   },
+   {
+    "shown": "73 Ta 1802",
+    "value": 1802,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1802; PubChem 1802",
+    "year": "1802"
+   },
+   {
+    "shown": "74 W 1783",
+    "value": 1783,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1783; PubChem 1783",
+    "year": "1783"
+   },
+   {
+    "shown": "75 Re 1925",
+    "value": 1925,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1925; PubChem 1925",
+    "year": "1925"
+   },
+   {
+    "shown": "76 Os 1803",
+    "value": 1803,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1804; PubChem 1803; Wikipedia 1803. The year of the other two is printed",
+    "year": "1803"
+   },
+   {
+    "shown": "77 Ir 1803",
+    "value": 1803,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1804; PubChem 1803; Wikipedia 1803. The year of the other two is printed",
+    "year": "1803"
+   },
+   {
+    "shown": "78 Pt 1735",
+    "value": 1735,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1735; PubChem 1735",
+    "year": "1735"
+   },
+   {
+    "shown": "79 Au old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "80 Hg old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "81 Tl 1861",
+    "value": 1861,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1861; PubChem 1861",
+    "year": "1861"
+   },
+   {
+    "shown": "82 Pb old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem Ancient",
+    "year": "before 1600"
+   },
+   {
+    "shown": "83 Bi old",
+    "value": "old",
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev Known to the ancients; PubChem 1753",
+    "year": "before 1600"
+   },
+   {
+    "shown": "84 Po 1898",
+    "value": 1898,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1898; PubChem 1898",
+    "year": "1898"
+   },
+   {
+    "shown": "85 At 1940",
+    "value": 1940,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1940; PubChem 1940",
+    "year": "1940"
+   },
+   {
+    "shown": "86 Rn 1898",
+    "value": 1898,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1898; PubChem 1900",
+    "year": "1898"
+   },
+   {
+    "shown": "87 Fr 1939",
+    "value": 1939,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1939; PubChem 1939",
+    "year": "1939"
+   },
+   {
+    "shown": "88 Ra 1898",
+    "value": 1898,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1898; PubChem 1898",
+    "year": "1898"
+   },
+   {
+    "shown": "89 Ac 1899",
+    "value": 1899,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1899; PubChem 1899",
+    "year": "1899"
+   },
+   {
+    "shown": "90 Th 1828",
+    "value": 1828,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1828; PubChem 1828",
+    "year": "1828"
+   },
+   {
+    "shown": "91 Pa 1913",
+    "value": 1913,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1917; PubChem 1913; Wikipedia 1913. The year of the other two is printed",
+    "year": "1913"
+   },
+   {
+    "shown": "92 U 1789",
+    "value": 1789,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1789; PubChem 1789",
+    "year": "1789"
+   },
+   {
+    "shown": "93 Np 1940",
+    "value": 1940,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1940; PubChem 1940",
+    "year": "1940"
+   },
+   {
+    "shown": "94 Pu 1940",
+    "value": 1940,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1940; PubChem 1940",
+    "year": "1940"
+   },
+   {
+    "shown": "95 Am 1944",
+    "value": 1944,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 1945; PubChem 1944; Wikipedia 1944. The year of the other two is printed",
+    "year": "1944"
+   },
+   {
+    "shown": "96 Cm 1944",
+    "value": 1944,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1944; PubChem 1944",
+    "year": "1944"
+   },
+   {
+    "shown": "97 Bk 1949",
+    "value": 1949,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1949; PubChem 1949",
+    "year": "1949"
+   },
+   {
+    "shown": "98 Cf 1950",
+    "value": 1950,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1950; PubChem 1950",
+    "year": "1950"
+   },
+   {
+    "shown": "99 Es 1952",
+    "value": 1952,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1952; PubChem 1952",
+    "year": "1952"
+   },
+   {
+    "shown": "100 Fm 1953",
+    "value": 1953,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1953; PubChem 1952",
+    "year": "1953"
+   },
+   {
+    "shown": "101 Md 1955",
+    "value": 1955,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1955; PubChem 1955",
+    "year": "1955"
+   },
+   {
+    "shown": "102 No 1957",
+    "value": 1957,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1957; PubChem 1957",
+    "year": "1957"
+   },
+   {
+    "shown": "103 Lr 1961",
+    "value": 1961,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1961; PubChem 1961",
+    "year": "1961"
+   },
+   {
+    "shown": "104 Rf 1969",
+    "value": 1969,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1969; PubChem 1964",
+    "year": "1969"
+   },
+   {
+    "shown": "105 Db 1970",
+    "value": 1970,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1970; PubChem 1967",
+    "year": "1970"
+   },
+   {
+    "shown": "106 Sg 1974",
+    "value": 1974,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1974; PubChem 1974",
+    "year": "1974"
+   },
+   {
+    "shown": "107 Bh 1976",
+    "value": 1976,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1976; PubChem 1976",
+    "year": "1976"
+   },
+   {
+    "shown": "108 Hs 1984",
+    "value": 1984,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1984; PubChem 1984",
+    "year": "1984"
+   },
+   {
+    "shown": "109 Mt 1982",
+    "value": 1982,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1982; PubChem 1982",
+    "year": "1982"
+   },
+   {
+    "shown": "110 Ds 1994",
+    "value": 1994,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1994; PubChem 1994",
+    "year": "1994"
+   },
+   {
+    "shown": "111 Rg 1994",
+    "value": 1994,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1994; PubChem 1994",
+    "year": "1994"
+   },
+   {
+    "shown": "112 Cn 1996",
+    "value": 1996,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1996; PubChem 1996",
+    "year": "1996"
+   },
+   {
+    "shown": "113 Nh 2004",
+    "value": 2004,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "mendeleev 2015; PubChem 2004; Wikipedia 2003 to 2004. The year of the other two is printed",
+    "year": "2004"
+   },
+   {
+    "shown": "114 Fl 1998",
+    "value": 1998,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 1998; PubChem 1998",
+    "year": "1998"
+   },
+   {
+    "shown": "115 Mc 2003",
+    "value": 2003,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 2003; PubChem 2003",
+    "year": "2003"
+   },
+   {
+    "shown": "116 Lv 2000",
+    "value": 2000,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 2000; PubChem 2000",
+    "year": "2000"
+   },
+   {
+    "shown": "117 Ts 2010",
+    "value": 2010,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 2010; PubChem 2010",
+    "year": "2010"
+   },
+   {
+    "shown": "118 Og 2002",
+    "value": 2002,
+    "source_name": "mendeleev 1.4.0, field discovery_year",
+    "url": "https://mendeleev.readthedocs.io/",
+    "quote": "mendeleev 2002; PubChem 2006",
+    "year": "2002"
+   }
+  ],
+  "worked_out": "Years come from the mendeleev package. For eleven elements the PubChem year is printed in place of the mendeleev one. Wikipedia gives the same year for nine of them, 2003 to 2004 for nihonium and 1841 for neodymium, when it was still mixed with praseodymium. Radon is 1898 in mendeleev, 1899 in Wikipedia and 1900 in PubChem. With 1900 the two middle counts would be 24 and 8. Sources disagree by some years for many elements because first seen, first named and first isolated are different events. The two numbers in the title hold in all three sources: 28 since 1940 in each and 13, 13 and 14 for the oldest group.",
+  "second_source": "PubChem periodic table (CSV) and Wikipedia, Discovery of chemical elements"
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "moons-of-planets",
+  "claims": [
+   {
+    "shown": "293 Saturn",
+    "value": 293,
+    "source_name": "NASA JPL Solar System Dynamics, Planetary Satellite Discovery Circumstances",
+    "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+    "quote": "Satellites of Saturn: 293",
+    "year": "2026"
+   },
+   {
+    "shown": "115 Jupiter",
+    "value": 115,
+    "source_name": "NASA JPL Solar System Dynamics, Planetary Satellite Discovery Circumstances",
+    "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+    "quote": "Satellites of Jupiter: 115",
+    "year": "2026"
+   },
+   {
+    "shown": "29 Uranus",
+    "value": 29,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "16 Neptune",
+    "value": 16,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "2 Mars",
+    "value": 2,
+    "source_name": "NASA JPL Solar System Dynamics, Planetary Satellite Discovery Circumstances",
+    "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+    "quote": "Satellites of Mars: 2",
+    "year": "2026"
+   },
+   {
+    "shown": "1 Earth",
+    "value": 1,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "0 Venus",
+    "value": 0,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "0 Mercury",
+    "value": 0,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "456 in all",
+    "value": 456,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "All the other planets together have 163",
+    "value": 163,
+    "source_name": "Wikipedia, List of natural satellites",
+    "url": "https://en.wikipedia.org/wiki/List_of_natural_satellites",
+    "quote": "Number of moons | 0 | 0 | 1 | 2 | 115 | 293 | 29 | 16",
+    "year": "2026"
+   },
+   {
+    "shown": "planets drawn to one scale",
+    "value": "4,879; 12,104; 12,756; 6,792; 142,984; 120,536; 51,118; 49,528 km",
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Diameter (km) 4879, 12,104, 12,756, 6792, 142,984, 120,536, 51,118, 49,528",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "456 = 1 + 2 + 115 + 293 + 29 + 16. 163 = 456 less 293.",
+  "second_source": "JPL gives a total of 460 \"including those of Pluto but not Earth\". 460 less 5 moons of Pluto plus 1 of Earth is 456, which confirms Uranus 29 and Neptune 16. The Planetary Fact Sheet still shows older counts (95, 274 and 28)."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "moon-landers",
+  "claims": [
+   {
+    "shown": "28 soft landings, from 1966 to 2025",
+    "value": 28,
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "28 craft with landing type Soft Landing, Crewed Landing or Lander, without counting rovers",
+    "year": "1966 to 2025"
+   },
+   {
+    "shown": "Five countries, India was the fourth",
+    "value": "USSR 1966, USA 1966, China 2013, India 2023, Japan 2024",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 9 3 February 1966; Surveyor 1 2 June 1966; Chang’e 3 14 December 2013; Chandrayaan 3 23 August 2023; SLIM 19 January 2024",
+    "year": "2024"
+   },
+   {
+    "shown": "8 Soviet Union",
+    "value": 8,
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "count of the rows below",
+    "year": "2025"
+   },
+   {
+    "shown": "14 United States",
+    "value": 14,
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "count of the rows below",
+    "year": "2025"
+   },
+   {
+    "shown": "4 China",
+    "value": 4,
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "count of the rows below",
+    "year": "2025"
+   },
+   {
+    "shown": "1 India",
+    "value": 1,
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "count of the rows below",
+    "year": "2025"
+   },
+   {
+    "shown": "1 Japan",
+    "value": 1,
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "count of the rows below",
+    "year": "2025"
+   },
+   {
+    "shown": "Luna 9 1966",
+    "value": "7.13 N, 64.37 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 9 | 3 February 1966 | 7.13 N, 64.37 W",
+    "year": "1966"
+   },
+   {
+    "shown": "Surveyor 1 1966",
+    "value": "2.4745 S, 43.3398 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Surveyor 1 | 2 June 1966 | 2.4745 S, 43.3398 W",
+    "year": "1966"
+   },
+   {
+    "shown": "Luna 13 1966",
+    "value": "18.87 N, 62.05 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 13 | 24 December 1966 | 18.87 N, 62.05 W",
+    "year": "1966"
+   },
+   {
+    "shown": "Surveyor 3 1967",
+    "value": "3.0162 S, 23.4180 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Surveyor 3 | 20 April 1967 | 3.0162 S, 23.4180 W",
+    "year": "1967"
+   },
+   {
+    "shown": "Surveyor 5 1967",
+    "value": "1.4551 N, 23.1943 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Surveyor 5 | 11 September 1967 | 1.4551 N, 23.1943 E",
+    "year": "1967"
+   },
+   {
+    "shown": "Surveyor 6 1967",
+    "value": "0.4742 N, 1.4275 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Surveyor 6 | 10 November 1967 | 0.4742 N, 1.4275 W",
+    "year": "1967"
+   },
+   {
+    "shown": "Surveyor 7 1968",
+    "value": "40.9812 S, 11.5127 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Surveyor 7 | 10 January 1968 | 40.9812 S, 11.5127 W",
+    "year": "1968"
+   },
+   {
+    "shown": "Apollo 11 1969",
+    "value": "0.67416 N, 23.47314 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Apollo 11 | 20 July 1969 | 0.67416 N, 23.47314 E",
+    "year": "1969"
+   },
+   {
+    "shown": "Apollo 12 1969",
+    "value": "3.0128 S, 23.4219 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Apollo 12 | 19 November 1969 | 3.0128 S, 23.4219 W",
+    "year": "1969"
+   },
+   {
+    "shown": "Luna 16 1970",
+    "value": "0.5137 S, 56.3638 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 16 | 20 September 1970 | 0.5137 S, 56.3638 E",
+    "year": "1970"
+   },
+   {
+    "shown": "Luna 17 1970",
+    "value": "38.23764 N, 35.00163 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 17 | 17 November 1970 | 38.23764 N, 35.00163 W",
+    "year": "1970"
+   },
+   {
+    "shown": "Apollo 14 1971",
+    "value": "3.64589 S, 17.47194 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Apollo 14 | 5 February 1971 | 3.64589 S, 17.47194 W",
+    "year": "1971"
+   },
+   {
+    "shown": "Apollo 15 1971",
+    "value": "26.13239 N, 3.63330 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Apollo 15 | 30 July 1971 | 26.13239 N, 3.63330 E",
+    "year": "1971"
+   },
+   {
+    "shown": "Luna 20 1972",
+    "value": "3.7863 N, 56.6242 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 20 | 21 February 1972 | 3.7863 N, 56.6242 E",
+    "year": "1972"
+   },
+   {
+    "shown": "Apollo 16 1972",
+    "value": "8.9734 S, 15.5011 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Apollo 16 | 21 April 1972 | 8.9734 S, 15.5011 E",
+    "year": "1972"
+   },
+   {
+    "shown": "Apollo 17 1972",
+    "value": "20.1911 N, 30.7723 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Apollo 17 | 11 December 1972 | 20.1911 N, 30.7723 E",
+    "year": "1972"
+   },
+   {
+    "shown": "Luna 21 1973",
+    "value": "25.9994 N, 30.4076 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 21 | 15 January 1973 | 25.9994 N, 30.4076 E",
+    "year": "1973"
+   },
+   {
+    "shown": "Luna 23 1974",
+    "value": "12.6667 N, 62.1511 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 23 | 6 November 1974 | 12.6667 N, 62.1511 E",
+    "year": "1974"
+   },
+   {
+    "shown": "Luna 24 1976",
+    "value": "12.7142 N, 62.2129 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Luna 24 | 18 August 1976 | 12.7142 N, 62.2129 E",
+    "year": "1976"
+   },
+   {
+    "shown": "Chang’e 3 2013",
+    "value": "44.1214 N, 19.5117 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Chang’e 3 | 14 December 2013 | 44.1214 N, 19.5117 W",
+    "year": "2013"
+   },
+   {
+    "shown": "Chang’e 4 2019",
+    "value": "45.4561 S, 177.5885 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Chang’e 4 | 3 January 2019 | 45.4561 S, 177.5885 E",
+    "year": "2019"
+   },
+   {
+    "shown": "Chang’e 5 2020",
+    "value": "43.0576 N, 51.9161 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Chang’e 5 | 1 December 2020 | 43.0576 N, 51.9161 W",
+    "year": "2020"
+   },
+   {
+    "shown": "Chandrayaan-3 2023",
+    "value": "69.3741 S, 32.32 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Chandrayaan-3 | 23 August 2023 | 69.3741 S, 32.32 E",
+    "year": "2023"
+   },
+   {
+    "shown": "SLIM 2024",
+    "value": "13.3160 S, 25.2510 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "SLIM | 19 January 2024 | 13.3160 S, 25.2510 E",
+    "year": "2024"
+   },
+   {
+    "shown": "Odysseus 2024",
+    "value": "80.13 S, 1.44 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Odysseus | 22 February 2024 | 80.13 S, 1.44 E",
+    "year": "2024"
+   },
+   {
+    "shown": "Chang’e 6 2024",
+    "value": "41.6385 S, 153.9852 W",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Chang’e 6 | 1 June 2024 | 41.6385 S, 153.9852 W",
+    "year": "2024"
+   },
+   {
+    "shown": "Blue Ghost 2025",
+    "value": "18.562 N, 61.810 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Blue Ghost | 2 March 2025 | 18.562 N, 61.810 E",
+    "year": "2025"
+   },
+   {
+    "shown": "Athena 2025",
+    "value": "84.7906 S, 29.1957 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Athena | 6 March 2025 | 84.7906 S, 29.1957 E",
+    "year": "2025"
+   },
+   {
+    "shown": "Chandrayaan-3, India, 23 August 2023, 69° south, 32° east",
+    "value": "69.3741 S, 32.32 E",
+    "source_name": "NASA NSSDCA, table of lunar artefacts and landing sites",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html",
+    "quote": "Chandrayaan 3 | Lander | 23 August 2023 | 69.3741 S, 32.32 E",
+    "year": "2023"
+   },
+   {
+    "shown": "No craft landed in 2026",
+    "value": "none",
+    "source_name": "Wikipedia, 2026 in spaceflight",
+    "url": "https://en.wikipedia.org/wiki/2026_in_spaceflight",
+    "quote": "Artemis II \"was the only lunar mission of 2026\"; \"all these missions were eventually delayed into 2027 for various reasons\"",
+    "year": "2026"
+   },
+   {
+    "shown": "Luna 23 was damaged",
+    "value": "failure after landing",
+    "source_name": "Wikipedia, Moon landing",
+    "url": "https://en.wikipedia.org/wiki/Moon_landing",
+    "quote": "Luna 23 listed as landed, with a malfunction, and marked as a failure",
+    "year": "1974"
+   },
+   {
+    "shown": "Athena fell on its side",
+    "value": "tipped over",
+    "source_name": "Wikipedia, Moon landing",
+    "url": "https://en.wikipedia.org/wiki/Moon_landing",
+    "quote": "IM-2 (Athena), 6 Mar 2025, landed but tipped over",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "Points placed with an orthographic view of the near side from the coordinates above. Seas and craters are a drawing by SankhyaIQ from their known latitudes, longitudes and sizes. The far side is a small sketch.",
+  "second_source": "Wikipedia, Moon landing and Commercial Lunar Payload Services (no landing in 2026)"
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "telescope-mirrors",
+  "claims": [
+   {
+    "shown": "39 m, 39 metres wide",
+    "value": 39,
+    "source_name": "European Southern Observatory, ELT M1",
+    "url": "https://elt.eso.org/mirror/M1/",
+    "quote": "The 39-metre-diameter primary mirror",
+    "year": "2026"
+   },
+   {
+    "shown": "798 pieces",
+    "value": 798,
+    "source_name": "European Southern Observatory, ELT M1",
+    "url": "https://elt.eso.org/mirror/M1/",
+    "quote": "will consist of 798 segments",
+    "year": "2026"
+   },
+   {
+    "shown": "each 1.45 m wide",
+    "value": 1.45,
+    "source_name": "European Southern Observatory, ELT M1",
+    "url": "https://elt.eso.org/mirror/M1/",
+    "quote": "1.45 metres across",
+    "year": "2026"
+   },
+   {
+    "shown": "1,000 times as wide as Galileo’s lens",
+    "value": 1026,
+    "source_name": "Museo Galileo, Florence",
+    "url": "https://catalogue.museogalileo.it/object/GalileosObjectiveLens.html",
+    "quote": "Lens diameter 38 mm",
+    "year": "1609 to 1610"
+   },
+   {
+    "shown": "Lens, 3.8 cm",
+    "value": 38,
+    "source_name": "Museo Galileo, Florence",
+    "url": "https://catalogue.museogalileo.it/object/GalileosObjectiveLens.html",
+    "quote": "38 mm",
+    "year": "1609 to 1610"
+   },
+   {
+    "shown": "late 1609 or early 1610",
+    "value": "date",
+    "source_name": "Museo Galileo, Florence",
+    "url": "https://catalogue.museogalileo.it/object/GalileosObjectiveLens.html",
+    "quote": "lens: late 1609 - early 1610",
+    "year": "1609 to 1610"
+   },
+   {
+    "shown": "Keck 10 m, 1993",
+    "value": 10,
+    "source_name": "Wikipedia, List of largest optical reflecting telescopes",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+    "quote": "Keck 1 | 10 m | 36 hexagonal segments | 1993",
+    "year": "1993"
+   },
+   {
+    "shown": "James Webb 6.5 m, 2022",
+    "value": 6.5,
+    "source_name": "Wikipedia, List of largest optical reflecting telescopes",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+    "quote": "James Webb Space Telescope | 6.5 m | 18 hexagonal segments | 2022",
+    "year": "2022"
+   },
+   {
+    "shown": "Vera Rubin 8.4 m, 2025",
+    "value": 8.4,
+    "source_name": "Wikipedia, List of largest optical reflecting telescopes",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+    "quote": "8.4 m total diameter | 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "Hale 5.1 m, 1948",
+    "value": 5.08,
+    "source_name": "Wikipedia, List of largest optical telescopes historically",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_telescopes_historically",
+    "quote": "Hale Telescope | 5.08 m | 200\" | 1948",
+    "year": "1948"
+   },
+   {
+    "shown": "Hubble 2.4 m, 1990",
+    "value": 2.4,
+    "source_name": "Wikipedia, List of largest optical telescopes historically",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_telescopes_historically",
+    "quote": "Hubble (HST) | 2.4 m | 1990",
+    "year": "1990"
+   },
+   {
+    "shown": "Hooker 2.5 m, 1917",
+    "value": 2.54,
+    "source_name": "Wikipedia, List of largest optical telescopes historically",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_telescopes_historically",
+    "quote": "Hooker Telescope | 2.54 m | 100\" | 1917",
+    "year": "1917"
+   },
+   {
+    "shown": "Herschel 1.3 m, 1789",
+    "value": 1.26,
+    "source_name": "Wikipedia, List of largest optical telescopes historically",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_telescopes_historically",
+    "quote": "Herschel’s 40-foot telescope | 1.26 m | 1789 to 1815",
+    "year": "1789"
+   },
+   {
+    "shown": "Leviathan 1.8 m, 1845",
+    "value": 1.83,
+    "source_name": "Wikipedia, List of largest optical telescopes historically",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_telescopes_historically",
+    "quote": "Leviathan of Parsonstown | 1.83 m | 72\" | 1845",
+    "year": "1845"
+   },
+   {
+    "shown": "Devasthal, India 3.6 m, 2016",
+    "value": 3.6,
+    "source_name": "Wikipedia, List of largest optical reflecting telescopes",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+    "quote": "Devasthal Optical Telescope | 3.6 m | Single | India; ARIES Devasthal Observatory, Nainital | 2016",
+    "year": "2016"
+   },
+   {
+    "shown": "Person, 1.7 m",
+    "value": 1.7,
+    "source_name": "Drawn for size",
+    "url": "",
+    "quote": "a person of 1.7 m, chosen for scale",
+    "year": "n/a"
+   },
+   {
+    "shown": "Nearly four Kecks side by side",
+    "value": 3.9,
+    "source_name": "Wikipedia, List of largest optical reflecting telescopes",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+    "quote": "39 m and 10 m",
+    "year": "2026"
+   },
+   {
+    "shown": "now being built in Chile",
+    "value": "under construction",
+    "source_name": "Wikipedia, List of largest optical reflecting telescopes",
+    "url": "https://en.wikipedia.org/wiki/List_of_largest_optical_reflecting_telescopes",
+    "quote": "Chile | Construction began 2018; first light planned 2029",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "39 m divided by 0.038 m is 1,026. 39 divided by 10 is 3.9. The drawing uses 29.7 px for a metre. The golden mirror is built from the 798 hexagons nearest the centre of a honeycomb, leaving out the middle 61, which gives an outer width of 38 to 39 m. The exact edge of the real mirror differs a little.",
+  "second_source": "Wikipedia, Extremely Large Telescope: \"39.3-metre (129 ft) primary mirror will be composed of 798 hexagonal segments\""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "meteor-showers-2027",
+  "claims": [
+   {
+    "shown": "Quadrantids, 80+ an hour, 4 January",
+    "value": "80+",
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Quadrantids (010 QUA): Dec 28–Jan 12; Jan 04; ZHR 80+",
+    "year": "2027"
+   },
+   {
+    "shown": "Lyrids, 18 an hour, 23 April",
+    "value": 18,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "April Lyrids (006 LYR): Apr 23; ZHR 18",
+    "year": "2027"
+   },
+   {
+    "shown": "Eta Aquariids, 50 an hour, 6 May",
+    "value": 50,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "η-Aquariids (031 ETA): May 06; ZHR 50",
+    "year": "2027"
+   },
+   {
+    "shown": "Southern Delta Aquariids, 25 an hour, 31 July",
+    "value": 25,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "S. δ-Aquariids (005 SDA): Jul 31; ZHR 25",
+    "year": "2027"
+   },
+   {
+    "shown": "Perseids, 110+ an hour, 13 August",
+    "value": "110+",
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Perseids (007 PER): Aug 13; ZHR 110+",
+    "year": "2027"
+   },
+   {
+    "shown": "Orionids, 20 an hour, 22 October",
+    "value": 20,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Orionids (008 ORI): Oct 22; ZHR 20",
+    "year": "2027"
+   },
+   {
+    "shown": "Leonids, 15+ an hour, 18 November",
+    "value": "15+",
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Leonids (013 LEO): Nov 18; ZHR 15+",
+    "year": "2027"
+   },
+   {
+    "shown": "Geminids, 150 an hour, 14 December",
+    "value": 150,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Geminids (004 GEM): Dec 14; ZHR 150",
+    "year": "2027"
+   },
+   {
+    "shown": "Ursids, 10 an hour, 23 December",
+    "value": 10,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Ursids (015 URS): Dec 23; ZHR 10",
+    "year": "2027"
+   },
+   {
+    "shown": "Nine richest night showers, 2027",
+    "value": 9,
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "all showers with a ZHR of 10 or more and a fixed peak, less the Daytime Arietids (30)",
+    "year": "2027"
+   },
+   {
+    "shown": "under a nearly full Moon",
+    "value": "98.7% lit on 14 December",
+    "source_name": "PyEphem 4.2.1",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "lit share 0.9866 at 9 pm Indian time",
+    "year": "2027"
+   },
+   {
+    "shown": "6 May falls on a new Moon",
+    "value": "0.2% lit",
+    "source_name": "International Meteor Organization, 2027 Meteor Shower Calendar, Table 5",
+    "url": "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "quote": "Table 4, new Moon: May 6",
+    "year": "2027"
+   }
+  ],
+  "worked_out": "The rate is the ZHR, the number one person could see in an hour with the radiant overhead in a perfect sky. Length is 7 px for each meteor an hour. The Moon by each date is the lit share at 9 pm Indian time. The Puppid-Velids (10) are left out because the calendar gives no fixed peak.",
+  "second_source": "American Meteor Society 2027 calendar was found by search but not read"
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "isro-guests",
+  "claims": [
+   {
+    "shown": "434 satellites",
+    "value": 434,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "last serial number 434, BlueBird Block-2, USA, 24-Dec-25, LVM3",
+    "year": "2025"
+   },
+   {
+    "shown": "34 countries and the European Space Agency",
+    "value": 34,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "35 names in the Country column, one of them ESA",
+    "year": "2025"
+   },
+   {
+    "shown": "233 United States",
+    "value": 233,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 48-51, 61, 63-74, 78, 80-175, 182-191, 219-237, 247-269, 274-310, 314-319, 325-328, 330-342, 382-387, 434",
+    "year": "2025"
+   },
+   {
+    "shown": "84 United Kingdom",
+    "value": 84,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 35, 41-45, 207-209, 218, 238-239, 346-381, 388-423",
+    "year": "2025"
+   },
+   {
+    "shown": "20 Singapore",
+    "value": 20,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 26, 40, 52-57, 343-345, 424-432",
+    "year": "2025"
+   },
+   {
+    "shown": "12 Canada",
+    "value": 12,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 9, 15, 30-31, 38-39, 47, 60, 62, 79, 210, 241",
+    "year": "2025"
+   },
+   {
+    "shown": "11 Germany",
+    "value": 11,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 1, 3, 13, 16-18, 21-22, 37, 59, 200",
+    "year": "2025"
+   },
+   {
+    "shown": "6 South Korea",
+    "value": 6,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 2, 213-217",
+    "year": "2025"
+   },
+   {
+    "shown": "Five each: Italy, Japan, Luxembourg",
+    "value": 5,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "Italy 7, 192-194, 312; Japan 10, 14, 29, 181, 313; Luxembourg 27, 321-324",
+    "year": "2025"
+   },
+   {
+    "shown": "Four each: Algeria, Belgium, Finland, Lithuania, Switzerland",
+    "value": 4,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "Algeria 23, 75-77; Belgium 4, 197-199; Finland 201, 211-212, 243; Lithuania 204, 270-271, 320; Switzerland 20, 25, 177, 273",
+    "year": "2025"
+   },
+   {
+    "shown": "Three each: Austria, France, Indonesia, Israel, Netherlands",
+    "value": 3,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "Austria 32-33, 202; France 28, 36, 205; Indonesia 5, 46, 58; Israel 8, 178, 311; Netherlands 11, 176, 245",
+    "year": "2025"
+   },
+   {
+    "shown": "Two each: Denmark, Spain",
+    "value": 2,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "Denmark 12, 34; Spain 246, 272",
+    "year": "2025"
+   },
+   {
+    "shown": "One each",
+    "value": 1,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "Argentina 6; Turkey 19; Norway 24; Kazakhstan 179; UAE 180; Latvia 195; Chile 196; Slovakia 203; Czech Republic 206; Australia 240; Colombia 242; Malaysia 244; Brazil 329; ESA 433",
+    "year": "2025"
+   },
+   {
+    "shown": "101 rode on one rocket on 15 February 2017",
+    "value": 101,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 80 to 180, launch date 15-Feb-17, PSLV-C37",
+    "year": "2017"
+   },
+   {
+    "shown": "72 went up for OneWeb of the UK in just two launches",
+    "value": 72,
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "serials 346-381, 23-Oct-22, 36 Nos.; serials 388-423, 26-Mar-23, 36 Nos.",
+    "year": "2022 and 2023"
+   },
+   {
+    "shown": "May 1999 to December 2025",
+    "value": "26-May-99 and 24-Dec-25",
+    "source_name": "Indian Space Research Organisation, Foreign satellites launched",
+    "url": "https://www.isro.gov.in/ForeignSatellites.html",
+    "quote": "1 DLR-TUBSAT Germany 26-May-99; 434 BlueBird Block-2 USA 24-Dec-25",
+    "year": "1999 to 2025"
+   }
+  ],
+  "worked_out": "Counted from the serial numbers of the ISRO table. 233 + 84 + 20 + 12 + 11 + 6 + 15 + 20 + 15 + 4 + 14 = 434. The PSLV-C62 flight of January 2026 failed and is not in the list.",
+  "second_source": "Wikipedia, List of foreign satellites launched by India, also gives 434 to 24 December 2025 and the same counts for the USA, Singapore, Canada, South Korea, Italy and Japan. Its country counts add up to 442 because some joint satellites appear under more than one country, so nine other countries differ by one or two."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "five-extinctions",
+  "claims": [
+   {
+    "shown": "76%, Cretaceous, 65 million years ago",
+    "value": 76,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "Cretaceous: ended ~65 Myr ago, ~76% of species lost",
+    "year": "2011"
+   },
+   {
+    "shown": "80%, Triassic, 200 million years ago",
+    "value": 80,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "Triassic: ended ~200 Myr ago, ~80% of species lost",
+    "year": "2011"
+   },
+   {
+    "shown": "96%, Permian, 251 million years ago",
+    "value": 96,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "Permian: ended ~251 Myr ago, ~96% of species lost",
+    "year": "2011"
+   },
+   {
+    "shown": "75%, Devonian, 359 million years ago",
+    "value": 75,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "Devonian: ended ~359 Myr ago, ~75% of species lost",
+    "year": "2011"
+   },
+   {
+    "shown": "86%, Ordovician, 443 million years ago",
+    "value": 86,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "Ordovician: ended ~443 Myr ago, ~86% of species lost",
+    "year": "2011"
+   },
+   {
+    "shown": "five times, the worst wiped out 96% of species",
+    "value": 96,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "Permian ~96% of species",
+    "year": "2011"
+   },
+   {
+    "shown": "Each creature stands for 1% of all species of its age",
+    "value": 1,
+    "source_name": "Barnosky and others, Nature 471, 2011, Table 1",
+    "url": "https://www.biozentrum.uni-wuerzburg.de/fileadmin/07030400/natureMassExtinction.pdf",
+    "quote": "scale of the drawing",
+    "year": "2011"
+   },
+   {
+    "shown": "Lost: tyrannosaurs. Lived on: birds",
+    "value": "",
+    "source_name": "Wikipedia, Cretaceous–Paleogene extinction event",
+    "url": "https://en.wikipedia.org/wiki/Cretaceous–Paleogene_extinction_event",
+    "quote": "Scientists agree that all non-avian dinosaurs became extinct at the K–Pg boundary; The surviving group of dinosaurs were avians",
+    "year": "2026"
+   },
+   {
+    "shown": "Most ammonoids lost, a few lived on",
+    "value": "",
+    "source_name": "Wikipedia, Triassic–Jurassic extinction event",
+    "url": "https://en.wikipedia.org/wiki/Triassic–Jurassic_extinction_event",
+    "quote": "ammonites \"were nearly wiped out\"; Ammonitina, Lytoceratina and Phylloceratina \"diversified from the Early Jurassic onward\"",
+    "year": "2026"
+   },
+   {
+    "shown": "Gone: sea scorpions. Lived on: sea lilies",
+    "value": "",
+    "source_name": "Wikipedia, Eurypterid and Permian–Triassic extinction event",
+    "url": "https://en.wikipedia.org/wiki/Eurypterid",
+    "quote": "no eurypterid fossils appear above the Permian; crinoids \"very nearly became extinct but later became abundant and diverse\"",
+    "year": "2026"
+   },
+   {
+    "shown": "Lost: armoured fish. Lived on: sharks",
+    "value": "",
+    "source_name": "Wikipedia, Late Devonian mass extinction",
+    "url": "https://en.wikipedia.org/wiki/Late_Devonian_mass_extinction",
+    "quote": "placoderms \"completely died out in the Hangenberg event\"; \"most other jawed vertebrates were less strongly impacted\"",
+    "year": "2026"
+   },
+   {
+    "shown": "Many trilobites lost, others lived on",
+    "value": "",
+    "source_name": "Wikipedia, Late Ordovician mass extinction",
+    "url": "https://en.wikipedia.org/wiki/Late_Ordovician_mass_extinction",
+    "quote": "Trilobites were hit hard by both phases of the extinction, with about 70% of genera; Trilobite faunas after the extinction were dominated by families that appeared in the Ordovician and survived LOME",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "100 creatures in each layer, one for each per cent. The last sea scorpions died in the Permian event or shortly before it, so the label says gone.",
+  "second_source": "Our World in Data, mass extinctions: 86%, 75%, 96%, 80% and 76%, dated 444, 360, 250, 200 and 65 million years ago"
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "One day on Mercury lasts 176 Earth days",
+  "claims": [
+   {
+    "shown": "Mercury 176 Earth days",
+    "value": 4222.6,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Mercury 4222.6",
+    "year": "2026"
+   },
+   {
+    "shown": "Venus 117 Earth days",
+    "value": 2802.0,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Venus 2802.0",
+    "year": "2026"
+   },
+   {
+    "shown": "Earth 24.0 hours",
+    "value": 24.0,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Earth 24.0",
+    "year": "2026"
+   },
+   {
+    "shown": "Mars 24.7 hours",
+    "value": 24.7,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Mars 24.7",
+    "year": "2026"
+   },
+   {
+    "shown": "Jupiter 9.9 hours",
+    "value": 9.9,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Jupiter 9.9",
+    "year": "2026"
+   },
+   {
+    "shown": "Saturn 10.7 hours",
+    "value": 10.7,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Saturn 10.7",
+    "year": "2026"
+   },
+   {
+    "shown": "Uranus 17.2 hours",
+    "value": 17.2,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Uranus 17.2",
+    "year": "2026"
+   },
+   {
+    "shown": "Neptune 16.1 hours",
+    "value": 16.1,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Length of Day (hours) Neptune 16.1",
+    "year": "2026"
+   },
+   {
+    "shown": "Time from one noon to the next",
+    "value": "definition",
+    "source_name": "NASA Planetary Fact Sheet Notes",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
+    "quote": "The average time in hours for the Sun to move from the noon position in the sky at a point on the equator back to the same position",
+    "year": "2026"
+   },
+   {
+    "shown": "11 times as wide as Earth",
+    "value": 11.2,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Diameter (km) Jupiter 142,984, Earth 12,756",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "4,222.6 / 24 = 175.9 and 2,802 / 24 = 116.75. 142,984 / 12,756 = 11.2.",
+  "second_source": "NASA Science, Mercury facts: \"One Mercury solar day (one full day-night cycle) equals 176 Earth days\""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Venus is the hottest planet, at 464°C",
+  "claims": [
+   {
+    "shown": "Mercury 167°C",
+    "value": 167,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Mercury 167",
+    "year": "2026"
+   },
+   {
+    "shown": "Venus 464°C",
+    "value": 464,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Venus 464",
+    "year": "2026"
+   },
+   {
+    "shown": "Earth 15°C",
+    "value": 15,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Earth 15",
+    "year": "2026"
+   },
+   {
+    "shown": "Mars -65°C",
+    "value": -65,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Mars -65",
+    "year": "2026"
+   },
+   {
+    "shown": "Jupiter -110°C",
+    "value": -110,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Jupiter -110",
+    "year": "2026"
+   },
+   {
+    "shown": "Saturn -140°C",
+    "value": -140,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Saturn -140",
+    "year": "2026"
+   },
+   {
+    "shown": "Uranus -195°C",
+    "value": -195,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Uranus -195",
+    "year": "2026"
+   },
+   {
+    "shown": "Neptune -200°C",
+    "value": -200,
+    "source_name": "NASA Planetary Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/index.html",
+    "quote": "Mean Temperature (C) Neptune -200",
+    "year": "2026"
+   },
+   {
+    "shown": "430°C by day",
+    "value": 430,
+    "source_name": "NASA Science, Mercury facts",
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "quote": "day temperatures can reach highs of 800°F (430°C)",
+    "year": "2026"
+   },
+   {
+    "shown": "−180°C at night",
+    "value": -180,
+    "source_name": "NASA Science, Mercury facts",
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "quote": "temperatures can dip as low as -290°F (-180°C)",
+    "year": "2026"
+   },
+   {
+    "shown": "no blanket of air to hold the heat",
+    "value": "",
+    "source_name": "NASA Science, Mercury facts",
+    "url": "https://science.nasa.gov/mercury/facts/",
+    "quote": "Without an atmosphere to retain that heat at night",
+    "year": "2026"
+   },
+   {
+    "shown": "the air presses about as hard as at sea level",
+    "value": "1 bar",
+    "source_name": "NASA Planetary Fact Sheet Notes",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html",
+    "quote": "for gas giants, at the one bar level",
+    "year": "2026"
+   },
+   {
+    "shown": "water freezes, 0°C",
+    "value": 0,
+    "source_name": "Definition of the Celsius scale",
+    "url": "",
+    "quote": "mark on the thermometer",
+    "year": "n/a"
+   }
+  ],
+  "worked_out": "",
+  "second_source": "NASA Science says the title of hottest planet belongs to Venus \"thanks to its dense atmosphere\""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Gallium melts in your hand. Tungsten needs 3,422°C",
+  "claims": [
+   {
+    "shown": "Mercury -39°C",
+    "value": -39,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Mercury MeltingPoint 234.32 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Gallium 30°C",
+    "value": 30,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Gallium MeltingPoint 302.91 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Tin 232°C",
+    "value": 232,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Tin MeltingPoint 505.08 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Lead 327°C",
+    "value": 327,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Lead MeltingPoint 600.61 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Aluminium 660°C",
+    "value": 660,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Aluminium MeltingPoint 933.437 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Gold 1064°C",
+    "value": 1064,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Gold MeltingPoint 1337.33 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Copper 1085°C",
+    "value": 1085,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Copper MeltingPoint 1357.77 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Iron 1538°C",
+    "value": 1538,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Iron MeltingPoint 1811 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Platinum 1768°C",
+    "value": 1768,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Platinum MeltingPoint 2041.55 K",
+    "year": "2026"
+   },
+   {
+    "shown": "Tungsten 3422°C",
+    "value": 3422,
+    "source_name": "PubChem periodic table, US National Institutes of Health",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/periodictable/CSV",
+    "quote": "Tungsten MeltingPoint 3695 K",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Kelvin less 273.15, rounded. Gallium melts at 29.8°C, below body heat of about 37°C.",
+  "second_source": "mendeleev package: the same to within 1°C for eight of the ten. It has no single value for tin and gives 3,414°C for tungsten, where PubChem gives 3,422°C."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "A rocket roars at 136 decibels from 1.5 km away",
+  "claims": [
+   {
+    "shown": "Whisper 30",
+    "value": 30,
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "Whisper: 30",
+    "year": "2026"
+   },
+   {
+    "shown": "Normal conversation 60 to 70",
+    "value": "60 to 70",
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "Normal conversation: 60–70",
+    "year": "2026"
+   },
+   {
+    "shown": "Lawnmower 80 to 100",
+    "value": "80 to 100",
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "Lawnmower: 80–100",
+    "year": "2026"
+   },
+   {
+    "shown": "Concert 94 to 110",
+    "value": "94 to 110",
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "Headphones, sporting events and concerts: 94–110",
+    "year": "2026"
+   },
+   {
+    "shown": "Ambulance siren 110 to 129",
+    "value": "110 to 129",
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "Ambulance sirens: 110–129",
+    "year": "2026"
+   },
+   {
+    "shown": "Fireworks 140 to 160",
+    "value": "140 to 160",
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "Fireworks show: 140–160",
+    "year": "2026"
+   },
+   {
+    "shown": "70, generally safe up to here",
+    "value": 70,
+    "source_name": "NIDCD, How Loud Is Too Loud poster",
+    "url": "https://www.nidcd.nih.gov/sites/default/files/Documents/health/hearing/NP-HowLoudIsTooLoud-Poster508.pdf",
+    "quote": "At or below 70 dBA, sounds are generally considered safe.",
+    "year": "2026"
+   },
+   {
+    "shown": "Rocket, 1.5 km away 136",
+    "value": 136,
+    "source_name": "Smithsonian Magazine, 16 February 2023, on a paper by Brigham Young University in JASA Express Letters",
+    "url": "https://www.smithsonianmag.com/smart-news/how-loud-was-nasas-artemis-1-launch-180981647/",
+    "quote": "136 dB at roughly one mile (1.5 km)",
+    "year": "2022 launch, published 2023"
+   },
+   {
+    "shown": "The louder the sound, the less time it takes to harm your hearing",
+    "value": "",
+    "source_name": "US CDC",
+    "url": "https://www.cdc.gov/hearing-loss/causes/index.html",
+    "quote": "The louder the sound, the shorter the amount of time it takes for hearing loss to occur",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "The everyday levels are in dBA and the rocket is in plain dB, so the plate does not say that the rocket is louder than the others. The deck states the difference.",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Sound runs 17 times faster in steel than in air",
+  "claims": [
+   {
+    "shown": "Air 343 m",
+    "value": 343,
+    "source_name": "Wikipedia, Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "At 20 °C (68 °F), the speed of sound in air is about 343 m/s.",
+    "year": "2026"
+   },
+   {
+    "shown": "Water 1,481 m",
+    "value": 1481,
+    "source_name": "Wikipedia, Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "it travels in fresh water at 1481 m/s at a temperature of 20 °C (68 °F).",
+    "year": "2026"
+   },
+   {
+    "shown": "Steel 5,930 m",
+    "value": 5930,
+    "source_name": "Wikipedia, Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "measured experimentally at 5,930 m/s",
+    "year": "2026"
+   },
+   {
+    "shown": "17 times",
+    "value": 17.3,
+    "source_name": "Wikipedia, Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "5,930 and 343",
+    "year": "2026"
+   },
+   {
+    "shown": "2.9, 0.7 and 0.17 seconds for one kilometre",
+    "value": "2.92, 0.68, 0.17",
+    "source_name": "Wikipedia, Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "343, 1481 and 5,930 m/s",
+    "year": "2026"
+   },
+   {
+    "shown": "scale 0 to 5 km",
+    "value": "",
+    "source_name": "Wikipedia, Speed of sound",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "quote": "scale of the drawing",
+    "year": "n/a"
+   }
+  ],
+  "worked_out": "5,930 / 343 = 17.3. 1,000 m divided by each speed gives 2.92, 0.68 and 0.17 seconds.",
+  "second_source": "The same page works out 6,000 m/s for steel from its stiffness. The value changes a little with the kind of steel. In a thin iron rod sound is slower, at 5,120 m/s."
+ }
+]

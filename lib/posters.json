@@ -775,6 +775,66 @@
  ],
  "ai-and-technology": [
   {
+   "slug": "robot-army",
+   "title": "China took 59 of every 100 new robots in 2025. India came sixth with 10,500",
+   "deck": "New industrial robots installed in 2025, 603,000 in all. One small robot stands for 1,000 of them. Figures are rounded.",
+   "source": "International Federation of Robotics, World Robotics 2026, September 2026."
+  },
+  {
+   "slug": "emoji-by-colour",
+   "title": "All 1,923 emoji sorted by colour. Yellow leads with 348",
+   "deck": "Every emoji in Unicode Emoji 18.0, the latest set. Each sits with the colour that covers the largest part of its picture. Skin tone versions are left out.",
+   "source": "Unicode Consortium, Emoji 18.0. Pictures from the Noto Color Emoji font by Google. Colours measured by SankhyaIQ, December 2026."
+  },
+  {
+   "slug": "console-towers",
+   "title": "PlayStation 2 still leads with 160 million consoles sold. Switch is 3.4 million behind",
+   "deck": "The ten best selling video game consoles, in the order they came out. One block is 1 million sold. Game Boy includes Game Boy Color.",
+   "source": "Wikipedia list of best selling game consoles, read on 30 November 2026, from company reports."
+  },
+  {
+   "slug": "chip-wafer",
+   "title": "One Taiwanese company earns 74 of every 100 dollars spent on contract chips",
+   "deck": "Share of revenue among firms that make chips designed by others, July to September 2026. One square on the wafer is 0.1% of the market.",
+   "source": "TrendForce, 10 December 2026, with the full table from Evertiq."
+  },
+  {
+   "slug": "ai-exams",
+   "title": "AI now beats experts on science questions. It still misreads half of all clock faces",
+   "deck": "Best AI score on eight tests, as a share of the human score on the same test. The snow begins at the human score. Results up to March 2026.",
+   "source": "Stanford University, AI Index Report 2026, chapter 2. Tests from left: ClockBench, GAIA, Video-MMMU, OSWorld, WebArena, MMMU, LongBench v2, GPQA."
+  },
+  {
+   "slug": "common-passwords",
+   "title": "13 of India’s 20 most used passwords contain 123",
+   "deck": "The passwords found most often for India in leaked data from September 2025 to September 2026, in order. Red keys mark each 123.",
+   "source": "NordPass Top 200 Most Common Passwords 2026, India list. The study covers 44 countries."
+  },
+  {
+   "slug": "data-per-indian",
+   "title": "The average Indian on mobile data uses 29 GB a month. In 2014 it was 0.27 GB",
+   "deck": "Mobile data used by one data subscriber in a month. The water in the phone rises to scale. Calendar years to 2020, then years from April to March.",
+   "source": "TRAI yearly and quarterly performance indicator reports. Telecom at a Glance, Department of Telecommunications (2021-22 to 2023-24)."
+  },
+  {
+   "slug": "genome-cliff",
+   "title": "A human genome cost $95 million to read in 2001. By 2022 it cost $525",
+   "deck": "Cost to read the DNA of one person, in US dollars of the day. Each line down is ten times cheaper. The official series ends in 2022.",
+   "source": "US National Human Genome Research Institute, via Our World in Data. Not adjusted for inflation."
+  },
+  {
+   "slug": "web-languages",
+   "title": "Half the web is in English. Hindi, spoken by 611 million, has under 0.1%",
+   "deck": "Above the water: share of websites in each language. Below it: share of the world’s people who speak it. In both halves one light stands for 1 in 1,000.",
+   "source": "W3Techs, 30 December 2026 (websites). Ethnologue 2026 via Wikipedia (speakers; Mandarin for Chinese, the standard form for Arabic). World Bank (8.14 billion people, 2024)."
+  },
+  {
+   "slug": "wikipedia-shelves",
+   "title": "Urdu leads India’s languages on Wikipedia with 7.5 lakh articles. Hindi has 1.7 lakh",
+   "deck": "Articles in 20 scheduled languages of India, December 2026. One book stands for 2,000 articles. English, with 72.8 lakh, would fill 37 such shelves.",
+   "source": "Wikipedia, List of Wikipedias, December 2026. Urdu also checked on the page about the Urdu Wikipedia."
+  },
+  {
    "slug": "ai-compute-starfield",
    "title": "The biggest AI training run used 2 billion times the computing of AlexNet (2012)",
    "deck": "Estimated calculations used to train 546 notable AI systems. The largest in this data is GPT-6 Astra.",
@@ -842,6 +902,66 @@
   }
  ],
  "science-and-space": [
+  {
+   "slug": "night-sky-india",
+   "title": "2,575 stars stand over Nagpur at 9 pm on the first night of 2027",
+   "deck": "1 January 2027, 9 pm: every star down to magnitude 6, the faintest a good eye can see in a dark sky. The centre is straight up and the rim is the horizon.",
+   "source": "Calculated by SankhyaIQ with the PyEphem astronomy library from the Hipparcos star catalogue, as packed in d3-celestial."
+  },
+  {
+   "slug": "moon-calendar-2027",
+   "title": "Every Moon of 2027. It will be full on 12 nights",
+   "deck": "The shape of the Moon at 9 pm Indian time on each night of the year. The night closest to each full Moon is in yellow, with the date.",
+   "source": "Calculated by SankhyaIQ with the PyEphem astronomy library. Dates and times are for India."
+  },
+  {
+   "slug": "element-discovery",
+   "title": "Only 13 elements were known before 1600. Scientists have found 28 since 1940",
+   "deck": "All 118 elements in the periodic table, coloured by the age in which they were found. The year of discovery is under each symbol.",
+   "source": "mendeleev data set (Python package), checked against PubChem of the US National Institutes of Health and Wikipedia."
+  },
+  {
+   "slug": "moon-landers",
+   "title": "Five countries have landed softly on the Moon. India was the fourth",
+   "deck": "The 28 craft on NASA’s list of soft landings from 1966 to 2025, at their true places. No craft landed in 2026. Luna 23 was damaged and Athena fell on its side.",
+   "source": "NASA Space Science Data Coordinated Archive: lunar landing sites and coordinates. Moon drawn by SankhyaIQ."
+  },
+  {
+   "slug": "five-extinctions",
+   "title": "Life on Earth has crashed five times. The worst wiped out 96% of species",
+   "deck": "Estimated share of species lost in each mass extinction. Each creature stands for 1% of all species of its age. The faded ones were lost. The oldest layer is at the bottom.",
+   "source": "Barnosky and others, Has the Earth’s sixth mass extinction already arrived, Nature, 2011."
+  },
+  {
+   "slug": "isro-guests",
+   "title": "India has launched 434 satellites for others. The US sent 233 of them",
+   "deck": "Satellites of 34 countries and the European Space Agency carried on Indian rockets, May 1999 to December 2025. One small satellite is drawn for each.",
+   "source": "Indian Space Research Organisation: foreign satellites launched, list of 434, December 2026."
+  },
+  {
+   "slug": "meteor-showers-2027",
+   "title": "The Geminids lead 2027 with 150 meteors an hour, under a nearly full Moon",
+   "deck": "The nine richest night showers of 2027. The length of each streak is the number of meteors an hour under a perfect dark sky. It lands on the date of the peak.",
+   "source": "International Meteor Organization, 2027 Meteor Shower Calendar. Dates in universal time. Moon calculated by SankhyaIQ with PyEphem for 9 pm Indian time."
+  },
+  {
+   "slug": "moons-of-planets",
+   "title": "Saturn has 293 moons. All the other planets together have 163",
+   "deck": "One dot for each known moon, 456 in all, circling its planet. The eight planets are drawn to one scale. Dots and distances are not.",
+   "source": "NASA Jet Propulsion Laboratory, Solar System Dynamics: planetary satellite discovery table, December 2026. Planet sizes: NASA Planetary Fact Sheet."
+  },
+  {
+   "slug": "sunspot-spiral",
+   "title": "In 326 years of counting, the Sun was never spottier than in 1957",
+   "deck": "The sunspot number, averaged over each year from 1700 to 2025. One full turn is 11 years. The thicker and darker the band, the more spots on the Sun.",
+   "source": "WDC-SILSO, Royal Observatory of Belgium, Brussels: yearly mean total sunspot number, version 2.0."
+  },
+  {
+   "slug": "telescope-mirrors",
+   "title": "The new mirror in Chile is 1,000 times as wide as Galileo’s lens",
+   "deck": "Main mirrors of ten telescopes and the lens Galileo used, all at one scale. The large golden disc is the Extremely Large Telescope, 39 metres wide, now being built.",
+   "source": "European Southern Observatory; Museo Galileo, Florence; Wikipedia lists of the largest optical telescopes, December 2026."
+  },
   {
    "slug": "launch-pillars",
    "title": "5,726 rocket launches from Sputnik to 2018, stacked year by year",

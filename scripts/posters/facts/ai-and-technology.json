@@ -1,0 +1,1562 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "emoji-by-colour",
+  "claims": [
+   {
+    "shown": "1,923 emoji, Emoji 18.0",
+    "value": 1923,
+    "source_name": "Unicode 18.0 data (npm @unicode/unicode-18.0.0, RGI_Emoji) and emojibase-data 18.0.0",
+    "url": "https://www.npmjs.com/package/@unicode/unicode-18.0.0",
+    "quote": "RGI_Emoji: 3,972 sequences; 1,927 without a skin tone; 4 of those are loose hair parts",
+    "year": "2026"
+   },
+   {
+    "shown": "Pink 37",
+    "value": 37,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Red 229",
+    "value": 229,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Brown 140",
+    "value": 140,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Orange 117",
+    "value": 117,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Yellow 348",
+    "value": 348,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Green 168",
+    "value": 168,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Blue 244",
+    "value": 244,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Purple 37",
+    "value": 37,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Black 76",
+    "value": 76,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Grey 293",
+    "value": 293,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   },
+   {
+    "shown": "White 234",
+    "value": 234,
+    "source_name": "Measured by SankhyaIQ",
+    "url": "",
+    "quote": "data/ai-and-technology/emoji-colours.json",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "1,927 emoji without skin tones less 4 hair parts that are not used alone = 1,923. Each emoji was drawn with Noto Color Emoji 2.055 (npm @fontsource/noto-color-emoji 6.0.1, September 2026). Every solid pixel was put in one of 11 colour families in the OKLCH colour space and the family with the most pixels wins. The colour counts depend on where the lines between families are drawn (scripts emoji-1-render.js, emoji-2-measure.js, emoji-3-wheel.js). Wedge size = count.",
+  "second_source": "emojibase-data 18.0.0 lists the same 1,923. The same method gives 3,790 for Emoji 16.0 and 3,953 for Emoji 17.0 with skin tones, the published Unicode totals."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "common-passwords",
+  "claims": [
+   {
+    "shown": "1 123456",
+    "value": 1,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "1. 123456",
+    "year": "2026"
+   },
+   {
+    "shown": "2 12345678",
+    "value": 2,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "2. 12345678",
+    "year": "2026"
+   },
+   {
+    "shown": "3 admin",
+    "value": 3,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "3. admin",
+    "year": "2026"
+   },
+   {
+    "shown": "4 1234",
+    "value": 4,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "4. 1234",
+    "year": "2026"
+   },
+   {
+    "shown": "5 12345",
+    "value": 5,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "5. 12345",
+    "year": "2026"
+   },
+   {
+    "shown": "6 123456789",
+    "value": 6,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "6. 123456789",
+    "year": "2026"
+   },
+   {
+    "shown": "7 password",
+    "value": 7,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "7. password",
+    "year": "2026"
+   },
+   {
+    "shown": "8 Admin@123",
+    "value": 8,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "8. Admin@123",
+    "year": "2026"
+   },
+   {
+    "shown": "9 Welcome@123",
+    "value": 9,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "9. Welcome@123",
+    "year": "2026"
+   },
+   {
+    "shown": "10 admin@123",
+    "value": 10,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "10. admin@123",
+    "year": "2026"
+   },
+   {
+    "shown": "11 1234567890",
+    "value": 11,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "11. 1234567890",
+    "year": "2026"
+   },
+   {
+    "shown": "12 India@123",
+    "value": 12,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "12. India@123",
+    "year": "2026"
+   },
+   {
+    "shown": "13 admin123",
+    "value": 13,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "13. admin123",
+    "year": "2026"
+   },
+   {
+    "shown": "14 smartv",
+    "value": 14,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "14. smartv",
+    "year": "2026"
+   },
+   {
+    "shown": "15 1234567",
+    "value": 15,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "15. 1234567",
+    "year": "2026"
+   },
+   {
+    "shown": "16 123123",
+    "value": 16,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "16. 123123",
+    "year": "2026"
+   },
+   {
+    "shown": "17 Password",
+    "value": 17,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "17. Password",
+    "year": "2026"
+   },
+   {
+    "shown": "18 P@ssw0rd",
+    "value": 18,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "18. P@ssw0rd",
+    "year": "2026"
+   },
+   {
+    "shown": "19 112233",
+    "value": 19,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "19. 112233",
+    "year": "2026"
+   },
+   {
+    "shown": "20 654321",
+    "value": 20,
+    "source_name": "NordPass release, printed by Business News Week, 18 November 2026",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "20. 654321",
+    "year": "2026"
+   },
+   {
+    "shown": "September 2025 to September 2026",
+    "value": "",
+    "source_name": "NordPass release, Business News Week",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "exposed from September 2025 to September 2026",
+    "year": "2026"
+   },
+   {
+    "shown": "44 countries",
+    "value": 44,
+    "source_name": "NordPass release, Business News Week",
+    "url": "https://businessnewsweek.in/?p=132494",
+    "quote": "44 countries",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "13 of 20: passwords that contain the three characters 123 in a row, counted by hand and by script = 13.",
+  "second_source": "Business Today, 30 November 2026, prints the same top ten (https://www.businesstoday.in/technology/photo/is-your-password-on-this-list-nordpasss-2026-ranking-of-indias-most-used-passwords-570155-2026-11-30). The NordPass page itself loaded without its table."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "web-languages",
+  "claims": [
+   {
+    "shown": "Russian 3.4% of websites",
+    "value": 3.4,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Russian 3.4%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Russian 2.6% of people",
+    "value": 2.6,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Russian: total 210 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Portuguese 4.2% of websites",
+    "value": 4.2,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Portuguese 4.2%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Portuguese 3.3% of people",
+    "value": 3.3,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Portuguese: total 269 million",
+    "year": "2026"
+   },
+   {
+    "shown": "French 4.6% of websites",
+    "value": 4.6,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "French 4.6%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "French 4.1% of people",
+    "value": 4.1,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "French: total 334 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Japanese 4.8% of websites",
+    "value": 4.8,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Japanese 4.8%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Japanese 1.5% of people",
+    "value": 1.5,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Japanese: total 126 million",
+    "year": "2026"
+   },
+   {
+    "shown": "German 5.9% of websites",
+    "value": 5.9,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "German 5.9%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "German 1.6% of people",
+    "value": 1.6,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "German: total 133 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Spanish 6.1% of websites",
+    "value": 6.1,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Spanish 6.1%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Spanish 6.9% of people",
+    "value": 6.9,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Spanish: total 561 million",
+    "year": "2026"
+   },
+   {
+    "shown": "English 49.4% of websites",
+    "value": 49.4,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "English 49.4%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "English 18.3% of people",
+    "value": 18.3,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "English: total 1493 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Hindi under 0.1% of websites",
+    "value": null,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Hindi is not in the table, which goes down to 0.1%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Hindi 7.5% of people",
+    "value": 7.5,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Hindi: total 611 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Chinese 1.2% of websites",
+    "value": 1.2,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Chinese 1.2%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Chinese 14.5% of people",
+    "value": 14.5,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Chinese: total 1183 million (Mandarin)",
+    "year": "2026"
+   },
+   {
+    "shown": "Arabic 0.7% of websites",
+    "value": 0.7,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Arabic 0.7%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Arabic 4.1% of people",
+    "value": 4.1,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Arabic: total 335 million (Modern Standard Arabic)",
+    "year": "2026"
+   },
+   {
+    "shown": "Bengali 0.1% of websites",
+    "value": 0.1,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Bengali 0.1%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Bengali 3.4% of people",
+    "value": 3.4,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Bengali: total 274 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Indonesian 1.3% of websites",
+    "value": 1.3,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Indonesian 1.3%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Indonesian 3.1% of people",
+    "value": 3.1,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Indonesian: total 255 million",
+    "year": "2026"
+   },
+   {
+    "shown": "Urdu under 0.1% of websites",
+    "value": null,
+    "source_name": "W3Techs",
+    "url": "https://w3techs.com/technologies/history_overview/content_language",
+    "quote": "Urdu is not in the table, which goes down to 0.1%",
+    "year": "30 Dec 2026"
+   },
+   {
+    "shown": "Urdu 3.0% of people",
+    "value": 3.0,
+    "source_name": "Ethnologue 2026, via Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+    "quote": "Urdu: total 246 million",
+    "year": "2026"
+   },
+   {
+    "shown": "8.14 billion people",
+    "value": 8140897523,
+    "source_name": "World Bank",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2024&per_page=300",
+    "quote": "World (WLD), 2024: 8140897523",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "Share of people = speakers / 8,140.9 million. One light = 0.1% in both halves. Under 0.1% for Hindi and Urdu is worked out from their absence in a table whose smallest entries are 0.1%. The W3Techs page that lists the languages under 0.1% could not be opened.",
+  "second_source": "Wikipedia, Languages used on the Internet, prints W3Techs for 3 December 2025: English 49.3%, no Hindi in the table."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "data-per-indian",
+  "claims": [
+   {
+    "shown": "2014: 0.27 GB",
+    "value": 0.27,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column",
+    "year": "2014"
+   },
+   {
+    "shown": "2015: 0.41 GB",
+    "value": 0.41,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column",
+    "year": "2015"
+   },
+   {
+    "shown": "2016: 1.14 GB",
+    "value": 1.14,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column",
+    "year": "2016"
+   },
+   {
+    "shown": "2017: 4.11 GB",
+    "value": 4.11,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column",
+    "year": "2017"
+   },
+   {
+    "shown": "2018: 7.60 GB",
+    "value": 7.6,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column (Chart 3.6 shows 7.69)",
+    "year": "2018"
+   },
+   {
+    "shown": "2019: 9.85 GB",
+    "value": 9.85,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column",
+    "year": "2019"
+   },
+   {
+    "shown": "2020: 11.76 GB",
+    "value": 11.76,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2024-09/YIR_15092021_0.pdf",
+    "quote": "Table 3.3, total column",
+    "year": "2020"
+   },
+   {
+    "shown": "2021-22: 14.89 GB",
+    "value": 14.89,
+    "source_name": "Telecom at a Glance, DoT and MoSPI",
+    "url": "https://www.dot.gov.in/static/uploads/2026/02/78586fc2712d7d231370ddb7d133b3ce.pdf",
+    "quote": "12.11 14.89 17.02 19.30 21.53 25.24",
+    "year": "2021-22"
+   },
+   {
+    "shown": "2022-23: 17.02 GB",
+    "value": 17.02,
+    "source_name": "Telecom at a Glance, DoT and MoSPI",
+    "url": "https://www.dot.gov.in/static/uploads/2026/02/78586fc2712d7d231370ddb7d133b3ce.pdf",
+    "quote": "12.11 14.89 17.02 19.30 21.53 25.24",
+    "year": "2022-23"
+   },
+   {
+    "shown": "2023-24: 19.30 GB",
+    "value": 19.3,
+    "source_name": "Telecom at a Glance, DoT and MoSPI",
+    "url": "https://www.dot.gov.in/static/uploads/2026/02/78586fc2712d7d231370ddb7d133b3ce.pdf",
+    "quote": "12.11 14.89 17.02 19.30 21.53 25.24",
+    "year": "2023-24"
+   },
+   {
+    "shown": "2024-25: 21.53 GB",
+    "value": 21.53,
+    "source_name": "TRAI",
+    "url": "https://trai.gov.in/sites/default/files/2026-10/PR_No127of2026.pdf",
+    "quote": "21.53 GB in 2024-25",
+    "year": "2024-25"
+   },
+   {
+    "shown": "2025-26: 25.51 GB",
+    "value": 25.51,
+    "source_name": "TRAI",
+    "url": "https://trai.gov.in/sites/default/files/2026-10/PR_No127of2026.pdf",
+    "quote": "25.51 GB in 2025-26",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Jul to Sep 2026: 29.38 GB",
+    "value": 29.38,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/PR_No168of2026_Hindi.pdf",
+    "quote": "29.38 GB this quarter, up from 28.39 GB in the June quarter",
+    "year": "Jul to Sep 2026"
+   }
+  ],
+  "worked_out": "Heights are to scale from 0. The DoT row has six values for 2020-21 to 2024-25 and September 2025. TRAI prints 21.53 for 2024-25, which fixes the order of the others.",
+  "second_source": "TRAI press release 135 of 2026 gives 26.70 GB for March and 28.39 GB for June 2026."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "console-towers",
+  "claims": [
+   {
+    "shown": "Game Boy with Color (1989) 118.69 million",
+    "value": 118.69,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "Game Boy with Color | 1989 | 118.69 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "PlayStation (1994) 102.49 million",
+    "value": 102.49,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "PlayStation | 1994 | 102.49 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "PlayStation 2 (2000) 160 million",
+    "value": 160,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "PlayStation 2 | 2000 | 160 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "Nintendo DS (2004) 154.02 million",
+    "value": 154.02,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "Nintendo DS | 2004 | 154.02 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "Xbox 360 (2005) 84 million",
+    "value": 84,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "Xbox 360 | 2005 | 84 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "Wii (2006) 101.63 million",
+    "value": 101.63,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "Wii | 2006 | 101.63 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "PlayStation 3 (2006) 87.4 million",
+    "value": 87.4,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "PlayStation 3 | 2006 | 87.4 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "PlayStation 4 (2013) 117.2 million",
+    "value": 117.2,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "PlayStation 4 | 2013 | 117.2 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "Nintendo Switch (2017) 156.59 million",
+    "value": 156.59,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "Nintendo Switch | 2017 | 156.59 million",
+    "year": "read 30 Nov 2026"
+   },
+   {
+    "shown": "PlayStation 5 (2020) 95.3 million",
+    "value": 95.3,
+    "source_name": "Wikipedia, List of best-selling game consoles",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles",
+    "quote": "PlayStation 5 | 2020 | 95.3 million",
+    "year": "read 30 Nov 2026"
+   }
+  ],
+  "worked_out": "3.4 million behind = 160 - 156.59. Sony 562 = 102.49 + 160 + 87.4 + 117.2 + 95.3. Nintendo 531 = 118.69 + 154.02 + 101.63 + 156.59. Blocks = millions, rounded. Towers of four blocks to a layer.",
+  "second_source": "None. Company reports are cited on the page."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "robot-army",
+  "claims": [
+   {
+    "shown": "603,000 in all",
+    "value": 603307,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+    "quote": "603,307 robots installed in 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "China 354,000, 59%",
+    "value": 354226,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+    "quote": "354,226 units (+20%)",
+    "year": "2025"
+   },
+   {
+    "shown": "United States 38,400",
+    "value": 38428,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf",
+    "quote": "38,428 units (+12%)",
+    "year": "2025"
+   },
+   {
+    "shown": "Japan 36,200",
+    "value": 36219,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+    "quote": "36,219 units installed in 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "South Korea 30,000",
+    "value": 30000,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+    "quote": "installed 30,000 units in 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "Germany under 25,000",
+    "value": 25000,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+    "quote": "fewer than 25,000 units in 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "India 10,500, sixth, up 15%",
+    "value": 10500,
+    "source_name": "International Federation of Robotics",
+    "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally",
+    "quote": "India installed almost 10,500 units in 2025 - up 15%, claiming sixth place worldwide, behind Germany",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "59 of 100 = 354,226 / 603,307 = 58.7%. All other countries 109,000 = 603,307 - 354,226 - 38,428 - 36,219 - 30,000 - 25,000 - 10,500 = 108,934. Robots drawn: 354, 38, 36, 30, 25, 109 and 10.5 for India (eyes and antenna).",
+  "second_source": "eWeek, 25 September 2026, prints the same China share and India figure."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "ai-exams",
+  "claims": [
+   {
+    "shown": "ClockBench, reading a clock face: AI 50.6%, people 90.1%",
+    "value": 50.6,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "GPT-5.4 High reached 50.6% in March 2026; Humans read correctly formatted clocks correctly 90.1% of the time (chart label 90.70%)",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "GAIA, multi-step questions: AI 74.5%, people 92%",
+    "value": 74.5,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "74.5% in September 2025; The human baseline sits at 92%",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "Video-MMMU, learning from video lessons: AI 66%, people 74.4%",
+    "value": 66,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "human baseline of 74.4%; best model scores 66%",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "OSWorld, working on a computer: AI 66.3%, people 72.35%",
+    "value": 66.3,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "66.3%; chart label 72.35%",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "WebArena, tasks on websites: AI 74.3%, people 78.2%",
+    "value": 74.3,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "74.3% in early 2026; human baseline of 78.2%",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "MMMU, college tests with pictures: AI 88.2%, people 88.6%",
+    "value": 88.2,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "scored 88.2%, February 2026; 88.60%, human expert (best)",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "LongBench v2, very long documents: AI 57.7%, people 53.7%",
+    "value": 57.7,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "human experts scored just 53.7%; the best model scored 57.7%",
+    "year": "2025 to March 2026"
+   },
+   {
+    "shown": "GPQA, expert level science: AI 93%, people 81.2%",
+    "value": 93,
+    "source_name": "Stanford AI Index Report 2026, chapter 2",
+    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_2_technical.pdf",
+    "quote": "expert human validator baseline of 81.2%; In 2025, mean accuracy reached 93%",
+    "year": "2025 to March 2026"
+   }
+  ],
+  "worked_out": "Height of each climber = AI score / human score, from 0 at the foot: 56.2, 81.0, 88.7, 91.6, 95.0, 99.5, 107.4, 114.5. 2 of 8 = LongBench v2 and GPQA. Misreads half = 100 - 50.6 = 49.4%.",
+  "second_source": "Same report, second reading. Our World in Data does not allow its version of this data to be reused, so it was not used."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "genome-cliff",
+  "claims": [
+   {
+    "shown": "2001: $95,263,070.00",
+    "value": 95263070,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2001: 95263070",
+    "year": "2001"
+   },
+   {
+    "shown": "2002: $61,448,420.00",
+    "value": 61448420,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2002: 61448420",
+    "year": "2002"
+   },
+   {
+    "shown": "2003: $40,157,556.00",
+    "value": 40157556,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2003: 40157556",
+    "year": "2003"
+   },
+   {
+    "shown": "2004: $18,519,312.00",
+    "value": 18519312,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2004: 18519312",
+    "year": "2004"
+   },
+   {
+    "shown": "2005: $13,801,124.00",
+    "value": 13801124,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2005: 13801124",
+    "year": "2005"
+   },
+   {
+    "shown": "2006: $10,474,556.00",
+    "value": 10474556,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2006: 10474556",
+    "year": "2006"
+   },
+   {
+    "shown": "2007: $7,147,571.50",
+    "value": 7147571.5,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2007: 7147571.5",
+    "year": "2007"
+   },
+   {
+    "shown": "2008: $342,502.06",
+    "value": 342502.06,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2008: 342502.06",
+    "year": "2008"
+   },
+   {
+    "shown": "2009: $70,333.33",
+    "value": 70333.33,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2009: 70333.33",
+    "year": "2009"
+   },
+   {
+    "shown": "2010: $29,091.73",
+    "value": 29091.73,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2010: 29091.73",
+    "year": "2010"
+   },
+   {
+    "shown": "2011: $7,743.44",
+    "value": 7743.44,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2011: 7743.44",
+    "year": "2011"
+   },
+   {
+    "shown": "2012: $5,901.29",
+    "value": 5901.29,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2012: 5901.29",
+    "year": "2012"
+   },
+   {
+    "shown": "2013: $5,096.08",
+    "value": 5096.08,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2013: 5096.08",
+    "year": "2013"
+   },
+   {
+    "shown": "2014: $4,008.11",
+    "value": 4008.11,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2014: 4008.11",
+    "year": "2014"
+   },
+   {
+    "shown": "2015: $1,245.31",
+    "value": 1245.31,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2015: 1245.31",
+    "year": "2015"
+   },
+   {
+    "shown": "2016: $1,175.74",
+    "value": 1175.74,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2016: 1175.74",
+    "year": "2016"
+   },
+   {
+    "shown": "2017: $1,015.38",
+    "value": 1015.38,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2017: 1015.38",
+    "year": "2017"
+   },
+   {
+    "shown": "2018: $1,232.28",
+    "value": 1232.28,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2018: 1232.28",
+    "year": "2018"
+   },
+   {
+    "shown": "2019: $606.32",
+    "value": 606.32,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2019: 606.32",
+    "year": "2019"
+   },
+   {
+    "shown": "2020: $511.97",
+    "value": 511.97,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2020: 511.97",
+    "year": "2020"
+   },
+   {
+    "shown": "2021: $454.05",
+    "value": 454.05,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2021: 454.05",
+    "year": "2021"
+   },
+   {
+    "shown": "2022: $524.62",
+    "value": 524.62,
+    "source_name": "US National Human Genome Research Institute, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "2022: 524.62",
+    "year": "2022"
+   }
+  ],
+  "worked_out": "180,000 times = 95,263,070 / 524.62 = 181,585, rounded down. 95% cheaper = 1 - 342,502 / 7,147,572 = 95.2%. The scale is logarithmic, one line = ten times. Labels are rounded: $343,000, $70,300.",
+  "second_source": "Our World in Data page: series runs 2001 to 2022, not adjusted for inflation."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "wikipedia-shelves",
+  "claims": [
+   {
+    "shown": "Urdu 747,514",
+    "value": 747514,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Urdu: 747,514",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Bengali 196,626",
+    "value": 196626,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Bengali: 196,626",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Tamil 193,284",
+    "value": 193284,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Tamil: 193,284",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Hindi 172,718",
+    "value": 172718,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Hindi: 172,718",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Telugu 132,687",
+    "value": 132687,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Telugu: 132,687",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Marathi 104,931",
+    "value": 104931,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Marathi: 104,931",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Malayalam 89,680",
+    "value": 89680,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Malayalam: 89,680",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Punjabi 59,853",
+    "value": 59853,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Punjabi: 59,853",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Kannada 36,538",
+    "value": 36538,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Kannada: 36,538",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Gujarati 30,987",
+    "value": 30987,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Gujarati: 30,987",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Nepali 30,211",
+    "value": 30211,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Nepali: 30,211",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Assamese 28,148",
+    "value": 28148,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Assamese: 28,148",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Sindhi 24,212",
+    "value": 24212,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Sindhi: 24,212",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Odia 21,446",
+    "value": 21446,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Odia: 21,446",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Santali 16,800",
+    "value": 16800,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Santali: 16,800",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Maithili 14,408",
+    "value": 14408,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Maithili: 14,408",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Sanskrit 12,603",
+    "value": 12603,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Sanskrit: 12,603",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Kashmiri 12,074",
+    "value": 12074,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Kashmiri: 12,074",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Meitei 10,534",
+    "value": 10534,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Meitei: 10,534",
+    "year": "December 2026"
+   },
+   {
+    "shown": "Konkani 3,648",
+    "value": 3648,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "Konkani: 3,648",
+    "year": "December 2026"
+   },
+   {
+    "shown": "English 7,281,289",
+    "value": 7281289,
+    "source_name": "Wikipedia, List of Wikipedias",
+    "url": "https://en.wikipedia.org/wiki/List_of_Wikipedias",
+    "quote": "English: 7,281,289",
+    "year": "December 2026"
+   }
+  ],
+  "worked_out": "Books = articles / 2,000, rounded (967 in all). English 72.8 lakh / 2,000 = 3,641 books, 98 to a shelf = 37 shelves. The 20 are the languages of the Eighth Schedule that are on the list; Bodo and Dogri are not on it.",
+  "second_source": "Wikipedia page on the Urdu Wikipedia: 726,958 articles on 26 November 2026, 500,000 crossed on 12 June 2026."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "chip-wafer",
+  "claims": [
+   {
+    "shown": "TSMC 74.0%",
+    "value": 74.0,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "TSMC 46,704 74.0%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "Samsung 5.4%",
+    "value": 5.4,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "Samsung 3,431 5.4%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "SMIC 5.1%",
+    "value": 5.1,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "SMIC 3,190 5.1%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "UMC 3.7%",
+    "value": 3.7,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "UMC 2,320 3.7%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "GlobalFoundries 3.0%",
+    "value": 3.0,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "GlobalFoundries 1,899 3.0%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "Huahong 2.2%",
+    "value": 2.2,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "Huahong 1,418 2.2%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "Tower 0.8%",
+    "value": 0.8,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "Tower 526 0.8%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "Nexchip 0.8%",
+    "value": 0.8,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "Nexchip 498 0.8%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "VIS 0.8%",
+    "value": 0.8,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "VIS 491 0.8%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "PSMC 0.7%",
+    "value": 0.7,
+    "source_name": "TrendForce, table in Evertiq",
+    "url": "https://evertiq.com/news/2026-12-14-top-ten-foundries-revenue-reaches-record-609-billion",
+    "quote": "PSMC 467 0.7%",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "$60.9 billion earned by the top ten",
+    "value": 60944,
+    "source_name": "TrendForce",
+    "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+    "quote": "US$60.94 billion",
+    "year": "July to September 2026"
+   }
+  ],
+  "worked_out": "All others 3.4% = 100 - 96.6 (top ten share). Squares worked out from revenue and rounded to 1,000 in all: 740, 54, 51, 37, 30, 23, 31 for the four small makers and 34 for the others.",
+  "second_source": "TrendForce press release of 10 December 2026 gives the same shares for the first six."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Each extra letter makes a password 26 times harder to guess",
+  "claims": [
+   {
+    "shown": "1,38,675 guesses a second",
+    "value": 138675,
+    "source_name": "Hive Systems, 2026 Password Table",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "138,675 H/s aggregate; bcrypt set to a work order of 10",
+    "year": "2026"
+   },
+   {
+    "shown": "6 letters: 37 minutes",
+    "value": 2228,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   },
+   {
+    "shown": "7 letters: 16 hours",
+    "value": 57918,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   },
+   {
+    "shown": "8 letters: 17 days",
+    "value": 1505874,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   },
+   {
+    "shown": "9 letters: 1.2 years",
+    "value": 39152722,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   },
+   {
+    "shown": "10 letters: 32 years",
+    "value": 1017970764,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   },
+   {
+    "shown": "11 letters: 840 years",
+    "value": 26467239856,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   },
+   {
+    "shown": "12 letters: 21,800 years",
+    "value": 688148236248,
+    "source_name": "Worked out by SankhyaIQ",
+    "url": "https://www.hivesystems.com/password",
+    "quote": "",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Seconds = 26 to the power of the length / 138,675 (the value given for each row). 11 letters is 839 years, shown as 840. The page says times assume random passwords that were not leaked before.",
+  "second_source": "Check: Hive prints 132 years for 8 characters of its full mix, and 70 to the power 8 / 138,675 = 131.7 years. It prints about two weeks for 8 small letters."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "An hour of 4K film uses as much data as 46 hours of music",
+  "claims": [
+   {
+    "shown": "Music 0.15 GB",
+    "value": 0.15,
+    "source_name": "Telstra support",
+    "url": "https://www.telstra.com.au/support/internet-and-home-phone/content-using-most-data",
+    "quote": "High-quality: 100 to 150MB",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "SD film 0.7 GB",
+    "value": 0.7,
+    "source_name": "Telstra support",
+    "url": "https://www.telstra.com.au/support/internet-and-home-phone/content-using-most-data",
+    "quote": "Standard Definition (SD): 700MB",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "Video call 1.5 GB",
+    "value": 1.5,
+    "source_name": "Telstra support",
+    "url": "https://www.telstra.com.au/support/internet-and-home-phone/content-using-most-data",
+    "quote": "One-on-one calls standard definition: up to 1.5GB",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "HD film 3 GB",
+    "value": 3,
+    "source_name": "Telstra support",
+    "url": "https://www.telstra.com.au/support/internet-and-home-phone/content-using-most-data",
+    "quote": "High Definition (HD): 3GB",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "4K film 7 GB",
+    "value": 7,
+    "source_name": "Telstra support",
+    "url": "https://www.telstra.com.au/support/internet-and-home-phone/content-using-most-data",
+    "quote": "Ultra High Definition (UHD): 7GB",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "29 GB a month",
+    "value": 29.38,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/PR_No168of2026_Hindi.pdf",
+    "quote": "29.38 GB",
+    "year": "July to September 2026"
+   }
+  ],
+  "worked_out": "46 hours = 7,000 / 150 = 46.7, rounded down. Ten hours of HD = 29.38 / 3 = 9.8. Square side = square root of GB.",
+  "second_source": "Not checked against a second page."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "One zettabyte is 34 months of mobile data for all of India",
+  "claims": [
+   {
+    "shown": "88,785 petabytes in July to September 2026",
+    "value": 88785,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/PR_No168of2026_Hindi.pdf",
+    "quote": "88,785 PB this quarter, up from 84,424 PB",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "34 months for one Indian user",
+    "value": 29.38,
+    "source_name": "TRAI",
+    "url": "https://www.trai.gov.in/sites/default/files/2026-12/PR_No168of2026_Hindi.pdf",
+    "quote": "29.38 GB",
+    "year": "July to September 2026"
+   },
+   {
+    "shown": "20 minutes of HD film",
+    "value": 3,
+    "source_name": "Telstra support",
+    "url": "https://www.telstra.com.au/support/internet-and-home-phone/content-using-most-data",
+    "quote": "High Definition (HD): 3GB",
+    "year": "read Dec 2026"
+   }
+  ],
+  "worked_out": "92 days in the quarter: 965 PB a day. 1 PB = 86,400 / 965 = 90 seconds. 1 EB = 1,000 / 965 days = 25 hours. 1 ZB = 1,000,000 / 965 = 1,036 days = 34 months. 1 TB / 29.38 GB = 34 months. 1 GB / 3 GB an hour = 20 minutes. One English letter is one byte (ASCII). A book of 500 pages at 2,000 letters a page = 10 lakh letters (an assumption, stated in the source line). Units step by 1,000 (SI).",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "5G went from launch to 55 crore Indian users in four years",
+  "claims": [
+   {
+    "shown": "25 crore, March 2025",
+    "value": 25,
+    "source_name": "Press Information Bureau, Ministry of Communications",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2113855",
+    "quote": "approximately 25 crore mobile subscribers have started using 5G services",
+    "year": "21 Mar 2025"
+   },
+   {
+    "shown": "40 crore, January 2026",
+    "value": 40,
+    "source_name": "RCR Wireless",
+    "url": "https://www.rcrwireless.com/20260120/5g/india-5g-subscribers",
+    "quote": "India has surpassed 400 million 5G users",
+    "year": "20 Jan 2026"
+   },
+   {
+    "shown": "55 crore, October 2026",
+    "value": 55,
+    "source_name": "YourStory, Communications Minister at India Mobile Congress 2026",
+    "url": "https://yourstory.com/2026/10/india-targets-1-bn-5g-users-2030-550-mn-scindia-imc-2026",
+    "quote": "Today we have 550 million users on 5G",
+    "year": "8 Oct 2026"
+   },
+   {
+    "shown": "Launch on 1 October 2022",
+    "value": 0,
+    "source_name": "Press Information Bureau",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2113855",
+    "quote": "launched in October 2022 (the page gives the month; the day is general knowledge)",
+    "year": "2022"
+   }
+  ],
+  "worked_out": "1 October 2022 to 21 March 2025 = 29.7 months. From there to 8 October 2026 = 18.6 months, shown as about 19. Bars sit at their true dates and heights are to scale.",
+  "second_source": "These are government statements. TRAI reports give no count of 5G users."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Two simple Nokia phones hold the sales record at 250 million each",
+  "claims": [
+   {
+    "shown": "Nokia 1100 (2003) 250 million",
+    "value": 250,
+    "source_name": "Wikipedia, List of best-selling mobile phones",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones",
+    "quote": "Nokia 1100: 2003, 250M",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "Nokia 1110 (2005) 250 million",
+    "value": 250,
+    "source_name": "Wikipedia, List of best-selling mobile phones",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones",
+    "quote": "Nokia 1110: 2005, 250M",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "iPhone 6 and 6 Plus (2014) 222.4 million",
+    "value": 222.4,
+    "source_name": "Wikipedia, List of best-selling mobile phones",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones",
+    "quote": "iPhone 6 and 6 Plus: 2014, 222.4M",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "Nokia 105 series (2013) 200 million",
+    "value": 200,
+    "source_name": "Wikipedia, List of best-selling mobile phones",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones",
+    "quote": "Nokia 105 series: 2013, 200M",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "iPhone 6S and 6S Plus (2015) 173.8 million",
+    "value": 173.8,
+    "source_name": "Wikipedia, List of best-selling mobile phones",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones",
+    "quote": "iPhone 6S and 6S Plus: 2015, 173.8M",
+    "year": "read Dec 2026"
+   },
+   {
+    "shown": "iPhone 5S (2013) 163.7 million",
+    "value": 163.7,
+    "source_name": "Wikipedia, List of best-selling mobile phones",
+    "url": "https://en.wikipedia.org/wiki/List_of_best-selling_mobile_phones",
+    "quote": "iPhone 5S: 2013, 163.7M",
+    "year": "read Dec 2026"
+   }
+  ],
+  "worked_out": "Icons = millions / 10, the last one cut to size.",
+  "second_source": "None. The page marks some lower entries as disputed, none of these six."
+ }
+]
