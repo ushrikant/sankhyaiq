@@ -1,0 +1,2386 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "flag-colours",
+  "claims": [
+   {
+    "shown": "193 members of the United Nations; All 193 in one flag",
+    "value": 193,
+    "source_name": "world-countries package, version 5 (npm), field unMember",
+    "url": "https://github.com/mledoze/countries",
+    "quote": "194 entries have unMember true. One of them is Vatican City, which is an observer and not a member, so it was taken out: 193",
+    "year": "2026"
+   },
+   {
+    "shown": "30% red",
+    "value": 30.36,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 30.36%",
+    "year": "2026"
+   },
+   {
+    "shown": "21% blue",
+    "value": 20.56,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 20.56%",
+    "year": "2026"
+   },
+   {
+    "shown": "18% white",
+    "value": 17.83,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 17.83%",
+    "year": "2026"
+   },
+   {
+    "shown": "15% green",
+    "value": 14.8,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 14.80%",
+    "year": "2026"
+   },
+   {
+    "shown": "10% yellow",
+    "value": 9.69,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 9.69%",
+    "year": "2026"
+   },
+   {
+    "shown": "5% black",
+    "value": 5.4,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 5.40%",
+    "year": "2026"
+   },
+   {
+    "shown": "1% orange",
+    "value": 1.3,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: mean share of area over 193 flags 1.30%",
+    "year": "2026"
+   },
+   {
+    "shown": "151 flags have some red",
+    "value": 151,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: 151 of 193 flags have 1% or more of their area in red",
+    "year": "2026"
+   },
+   {
+    "shown": "140 flags have some white",
+    "value": 140,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: 140 of 193 flags have 1% or more of their area in white",
+    "year": "2026"
+   },
+   {
+    "shown": "97 flags have some blue",
+    "value": 97,
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: 97 of 193 flags have 1% or more of their area in blue",
+    "year": "2026"
+   },
+   {
+    "shown": "Jamaica is the only flag with no red, white or blue",
+    "value": "Jamaica",
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "measured: Jamaica is yellow 37.4%, green 31.3%, black 31.3%. Every other flag has at least 3% in red, white and blue together",
+    "year": "2026"
+   },
+   {
+    "shown": "A flag counts for a colour when it fills 1% of it or more",
+    "value": 1,
+    "source_name": "rule used by SankhyaIQ",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "with a limit of 0.5% red stays 151, white stays 140 and blue becomes 100",
+    "year": "2026"
+   },
+   {
+    "shown": "version 7.10",
+    "value": "7.10.0",
+    "source_name": "flag-icons collection, version 7.10.0 (npm package, 4 by 3 files)",
+    "url": "https://github.com/lipis/flag-icons",
+    "quote": "package.json: \"version\": \"7.10.0\"",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Each flag file was drawn at 640 by 480 pixels and every opaque pixel put in a colour family by hue, saturation and lightness. Light blue counts as blue, maroon as red, gold as yellow, brown as orange. The spokes show those shares and the flag in the centre shows the mean of the 193 shares. Nepal was measured inside its own outline. Scripts: data/world-and-india-flags.js and data/world-and-india-flags2.js. All flags are drawn 4 wide by 3 high, so shares can differ slightly from the official proportions.",
+  "second_source": "None read. This is a direct measurement that can be run again."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "indians-abroad",
+  "claims": [
+   {
+    "shown": "3.73 crore",
+    "value": 37280845,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "TOTAL | 19520317 | 17760528 | 37280845 (PIOs | NRIs | Total Overseas Indians)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "1.78 crore Indian citizens living abroad",
+    "value": 17760528,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "TOTAL, NRIs: 17760528",
+    "year": "January 2026"
+   },
+   {
+    "shown": "1.95 crore people of Indian origin, citizens of other countries",
+    "value": 19520317,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "TOTAL, PIOs: 19520317",
+    "year": "January 2026"
+   },
+   {
+    "shown": "The USA alone has 61 lakh",
+    "value": 6079221,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "USA | 3767737 | 2311484 | 6079221",
+    "year": "January 2026"
+   },
+   {
+    "shown": "USA 60.8",
+    "value": 6079221,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "USA | 3767737 | 2311484 | 6079221 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "UAE 43.4",
+    "value": 4344008,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "UAE | 17760 | 4326248 | 4344008 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Canada 32.5",
+    "value": 3247980,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Canada | 1859680 | 1388300 | 3247980 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Malaysia 29.0",
+    "value": 2902370,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Malaysia | 2750000 | 152370 | 2902370 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Saudi Arabia 27.5",
+    "value": 2750551,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Saudi Arabia | 3000 | 2747551 | 2750551 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Myanmar 20.0",
+    "value": 2000000,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Myanmar | 1997500 | 2500 | 2000000 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "South Africa 18.0",
+    "value": 1800000,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "South Africa | 1722600 | 77400 | 1800000 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Sri Lanka 16.1",
+    "value": 1607500,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Sri Lanka | 1600000 | 7500 | 1607500 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "UK 12.8",
+    "value": 1282836,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "UK | 913836 | 369000 | 1282836 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Kuwait 10.4",
+    "value": 1038745,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Kuwait | 2356 | 1036389 | 1038745 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Mauritius 8.9",
+    "value": 891697,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Mauritius | 864911 | 26786 | 891697 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Australia 8.5",
+    "value": 845800,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Australia | 719897 | 125903 | 845800 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Qatar 8.3",
+    "value": 830491,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Qatar | Data not available | 830491 | 830491 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Trinidad & Tobago 7.0",
+    "value": 701200,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Trinidad & Tobago | 700000 | 1200 | 701200 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Nepal 7.0",
+    "value": 700000,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Nepal | 0 | 700000 | 700000 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Oman 6.8",
+    "value": 678837,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Oman | 2056 | 676781 | 678837 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Singapore 4.8",
+    "value": 483199,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Singapore | 23199 | 450000 | 483199 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Thailand 4.0",
+    "value": 400000,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Thailand | 150000 | 250000 | 400000 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Germany 3.6",
+    "value": 364013,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Germany | 64013 | 300000 | 364013 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Guyana 3.2",
+    "value": 324000,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Guyana | 322000 | 2000 | 324000 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Bahrain 3.2",
+    "value": 320226,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Bahrain | 4799 | 315427 | 320226 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Fiji 3.2",
+    "value": 318364,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Fiji | 316081 | 2283 | 318364 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "Reunion 3.0",
+    "value": 300200,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "Reunion | 300000 | 200 | 300200 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "New Zealand 3.0",
+    "value": 300000,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "New Zealand | 143000 | 157000 | 300000 (PIOs | NRIs | Total)",
+    "year": "January 2026"
+   },
+   {
+    "shown": "181 others 27.7 lakh",
+    "value": 2769607,
+    "source_name": "Ministry of External Affairs, Data on Indian Diaspora Abroad (as of January 2026)",
+    "url": "https://mea.gov.in/population-of-overseas-indians.htm",
+    "quote": "The table lists 205 countries and territories. 24 of them have 3 lakh or more and are drawn by name",
+    "year": "January 2026"
+   }
+  ],
+  "worked_out": "Lakh = number divided by 1,00,000. The kite for the 181 others is the total less the 24 drawn: 2,769,607. The area of a kite is to scale and the orange part of its area is NRIs divided by NRIs plus PIOs. The ministry prints 4,83,199 for Singapore although its two parts (23,199 and 4,50,000) add to 4,73,199. The printed total is used. Reunion is listed as France (Reunion Island).",
+  "second_source": "Rajya Sabha reply 1508 of 12 February 2026 (mea.gov.in/images/CPV/1508-12-02-2026-en.pdf) carries the January 2025 table: USA 56,93,609, UAE 38,97,567, total 3,43,56,193. The two tables differ widely for Myanmar: 377 in January 2025 and 20,00,000 in January 2026, with no reason given on the pages read. The rows were read twice and fit the printed total."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "hundred-babies",
+  "claims": [
+   {
+    "shown": "17 of every 100 babies are born in India",
+    "value": 17.34932677612141,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "India,IND,2026,,22988460. World (same chart, time=2020..2027): World,OWID_WRL,2026,,132503470",
+    "year": "2026"
+   },
+   {
+    "shown": "2.3 crore births in 2026",
+    "value": 22988460,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "India,IND,2026,,22988460",
+    "year": "2026"
+   },
+   {
+    "shown": "China 7",
+    "value": 6.509438583004656,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "China,2026,,8625232",
+    "year": "2026"
+   },
+   {
+    "shown": "Nigeria 6",
+    "value": 5.820037769576903,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Nigeria,2026,,7711752",
+    "year": "2026"
+   },
+   {
+    "shown": "Pakistan 5",
+    "value": 5.234327070830673,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Pakistan,2026,,6935665",
+    "year": "2026"
+   },
+   {
+    "shown": "DR Congo 3",
+    "value": 3.498005750339972,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "DR Congo,2026,,4634979",
+    "year": "2026"
+   },
+   {
+    "shown": "Indonesia 3",
+    "value": 3.3357390564941434,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Indonesia,2026,,4419970",
+    "year": "2026"
+   },
+   {
+    "shown": "Ethiopia 3",
+    "value": 3.1796005040471766,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Ethiopia,2026,,4213081",
+    "year": "2026"
+   },
+   {
+    "shown": "United States 3",
+    "value": 2.772199097880229,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "United States,2026,,3673260",
+    "year": "2026"
+   },
+   {
+    "shown": "Bangladesh 3",
+    "value": 2.5719024565922686,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Bangladesh,2026,,3407860",
+    "year": "2026"
+   },
+   {
+    "shown": "Brazil 2",
+    "value": 1.8813952570449666,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Brazil,2026,,2492914",
+    "year": "2026"
+   },
+   {
+    "shown": "Tanzania 2",
+    "value": 1.8562064827434328,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Tanzania,2026,,2459538",
+    "year": "2026"
+   },
+   {
+    "shown": "Egypt 2",
+    "value": 1.8560396946585627,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Egypt,2026,,2459317",
+    "year": "2026"
+   },
+   {
+    "shown": "Mexico 2",
+    "value": 1.5012565331307928,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Mexico,2026,,1989217",
+    "year": "2026"
+   },
+   {
+    "shown": "Philippines (one footprint)",
+    "value": 1.399053171965987,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Philippines,2026,,1853794",
+    "year": "2026"
+   },
+   {
+    "shown": "Uganda (one footprint)",
+    "value": 1.318440188773924,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Uganda,2026,,1746979",
+    "year": "2026"
+   },
+   {
+    "shown": "Sudan (one footprint)",
+    "value": 1.2784751976684083,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Sudan,2026,,1694024",
+    "year": "2026"
+   },
+   {
+    "shown": "Kenya (one footprint)",
+    "value": 1.176046936733053,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Kenya,2026,,1558303",
+    "year": "2026"
+   },
+   {
+    "shown": "Afghanistan (one footprint)",
+    "value": 1.1477103203410448,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Afghanistan,2026,,1520756",
+    "year": "2026"
+   },
+   {
+    "shown": "Angola (one footprint)",
+    "value": 1.1026692357566183,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Angola,2026,,1461075",
+    "year": "2026"
+   },
+   {
+    "shown": "Yemen (one footprint)",
+    "value": 1.0617050255363125,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Yemen,2026,,1406796",
+    "year": "2026"
+   },
+   {
+    "shown": "Mozambique (one footprint)",
+    "value": 0.9990319498802559,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Mozambique,2026,,1323752",
+    "year": "2026"
+   },
+   {
+    "shown": "Vietnam (one footprint)",
+    "value": 0.986744724496649,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Vietnam,2026,,1307471",
+    "year": "2026"
+   },
+   {
+    "shown": "Russia (one footprint)",
+    "value": 0.9157299805054161,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Russia,2026,,1213374",
+    "year": "2026"
+   },
+   {
+    "shown": "Iraq (one footprint)",
+    "value": 0.9057883540710292,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Iraq,2026,,1200201",
+    "year": "2026"
+   },
+   {
+    "shown": "South Africa (one footprint)",
+    "value": 0.8813376736473392,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "South Africa,2026,,1167803",
+    "year": "2026"
+   },
+   {
+    "shown": "Niger (one footprint)",
+    "value": 0.8732005282578637,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Niger,2026,,1157021",
+    "year": "2026"
+   },
+   {
+    "shown": "Iran (one footprint)",
+    "value": 0.8314884130958985,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Iran,2026,,1101751",
+    "year": "2026"
+   },
+   {
+    "shown": "Turkey (one footprint)",
+    "value": 0.7891725401606464,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Turkey,2026,,1045681",
+    "year": "2026"
+   },
+   {
+    "shown": "Madagascar (one footprint)",
+    "value": 0.780147870844439,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Madagascar,2026,,1033723",
+    "year": "2026"
+   },
+   {
+    "shown": "Ivory Coast (one footprint)",
+    "value": 0.7765479651212154,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Cote d'Ivoire,2026,,1028953",
+    "year": "2026"
+   },
+   {
+    "shown": "Mali (one footprint)",
+    "value": 0.7587778644589459,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Mali,2026,,1005407",
+    "year": "2026"
+   },
+   {
+    "shown": "24 in all other countries",
+    "value": 24,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "world total 132503470 less the 31 countries drawn",
+    "year": "2026"
+   },
+   {
+    "shown": "100 footprints",
+    "value": 100,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "one footprint for each 1% of births",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Births in each country divided by 132,503,470 births in the world, rounded to a whole number. The 31 countries with more than 10 lakh births round to 76. The other 24 are the rest (exact share 24.65%). Mexico is 1.501%, which rounds to 2.",
+  "second_source": "The UN estimate for 2023, the last year before the projection, in the same chart: India 23,219,488 of 132,110,264 births, 17.6%."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "living-languages",
+  "claims": [
+   {
+    "shown": "Papua New Guinea 840",
+    "value": 840,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Papua New Guinea 840",
+    "year": "2024"
+   },
+   {
+    "shown": "Indonesia 710",
+    "value": 710,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Indonesia 710",
+    "year": "2024"
+   },
+   {
+    "shown": "Nigeria 530",
+    "value": 530,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Nigeria 530",
+    "year": "2024"
+   },
+   {
+    "shown": "India 453",
+    "value": 453,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): India 453",
+    "year": "2024"
+   },
+   {
+    "shown": "China 306",
+    "value": 306,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): China 306",
+    "year": "2024"
+   },
+   {
+    "shown": "Mexico 293",
+    "value": 293,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Mexico 293",
+    "year": "2024"
+   },
+   {
+    "shown": "Cameroon 279",
+    "value": 279,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Cameroon 279",
+    "year": "2024"
+   },
+   {
+    "shown": "United States 236",
+    "value": 236,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): United States 236",
+    "year": "2024"
+   },
+   {
+    "shown": "Australia 224",
+    "value": 224,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Australia 224",
+    "year": "2024"
+   },
+   {
+    "shown": "Brazil 222",
+    "value": 222,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Top ten by living languages (2024): Brazil 222",
+    "year": "2024"
+   },
+   {
+    "shown": "India has the fourth most",
+    "value": 4,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "Papua New Guinea 840, Indonesia 710, Nigeria 530, India 453",
+    "year": "2024"
+   },
+   {
+    "shown": "The world has over 7,000 living languages",
+    "value": 7000,
+    "source_name": "Ethnologue (SIL International), 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/data-insights/papua-new-guinea-has-more-living-languages-than-any-other-country",
+    "quote": "over 7,000 living languages worldwide",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "One small speech bubble for each language in ten countries, 4,093 in all, counted in the drawing. A language spoken in two countries is counted in both, so 4,093 is not a count of different languages and is not printed.",
+  "second_source": "Wikipedia, List of countries by number of languages (Ethnologue 2019): Papua New Guinea 841, Indonesia 719, Nigeria 531, India 453. The Ethnologue site itself refused access, so the 2025 and 2026 editions were not read."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "harvest-thali",
+  "claims": [
+   {
+    "shown": "Chickpeas 65%",
+    "value": 65.39443568076052,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Chickpeas&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,11038756 | World,OWID_WRL,2024,16880268 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Mangoes 45%",
+    "value": 44.63179643179153,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Mangoes&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,27766260 | World,OWID_WRL,2024,62211836 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Bananas 27%",
+    "value": 26.980393889609683,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Bananas&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,37614360 | World,OWID_WRL,2024,139413680 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Rice 27%",
+    "value": 26.56201914771258,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Rice&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,217867870 | World,OWID_WRL,2024,820223300 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Sugar cane 23%",
+    "value": 23.361310703986323,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Sugar+cane&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,453158500 | World,OWID_WRL,2024,1939782000 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Onions 22%",
+    "value": 22.415213152114063,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Onions&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,24266712 | World,OWID_WRL,2024,108260010 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Potatoes 15%",
+    "value": 14.612989774119214,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Potatoes&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,57053344 | World,OWID_WRL,2024,390428960 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Wheat 14%",
+    "value": 14.188474200473223,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Wheat&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,113292370 | World,OWID_WRL,2024,798481700 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Maize 3%",
+    "value": 3.302445170174887,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Maize+%28corn%29&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "India,IND,2024,40230572 | World,OWID_WRL,2024,1218205600 (tonnes)",
+    "year": "2024"
+   },
+   {
+    "shown": "Each bowl is the world crop in 100 pieces; nine crops",
+    "value": 100,
+    "source_name": "drawing rule",
+    "url": "",
+    "quote": "100 pieces in each of 9 bowls",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "India's tonnes divided by the world's tonnes, 2024. The bright pieces are India's share rounded to a whole number. FAO item 571 is mangoes, guavas and mangosteens together and item 27 is rice in the husk (paddy).",
+  "second_source": "PIB, India's Resilient Production Systems in Agriculture, 26 March 2026: India is second in rice, wheat and sugarcane and grows nearly 25% of the world's dry onions (FAO 2024: 22%)."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "population-river",
+  "claims": [
+   {
+    "shown": "983 million people in 1800",
+    "value": 983104755,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,1800,81273172; Asia,1800,683181540; Europe,1800,192912782; North America,1800,14838618; South America,1800,9277957; Oceania,1800,1620686",
+    "year": "1800"
+   },
+   {
+    "shown": "1850 1.3 billion",
+    "value": 1275602895,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,1850,112301163; Asia,1850,825539753; Europe,1850,276591094; North America,1850,39876476; South America,1850,19261504; Oceania,1850,2032905",
+    "year": "1850"
+   },
+   {
+    "shown": "1900 1.6 billion",
+    "value": 1627273654,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,1900,138755559; Asia,1900,931021418; Europe,1900,405874841; North America,1900,104337584; South America,1900,41330741; Oceania,1900,5953511",
+    "year": "1900"
+   },
+   {
+    "shown": "1950 2.5 billion",
+    "value": 2493107413,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,1950,227776838; Asia,1950,1367581793; Europe,1950,549374181; North America,1950,222818942; South America,1950,112973206; Oceania,1950,12582453",
+    "year": "1950"
+   },
+   {
+    "shown": "2000 6.2 billion",
+    "value": 6171366053,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,2000,830226481; Asia,2000,3746832777; Europe,2000,729129967; North America,2000,485805117; South America,2000,348018743; Oceania,2000,31352968",
+    "year": "2000"
+   },
+   {
+    "shown": "2026 8.3 billion",
+    "value": 8299546820,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,2026,1583834502; Asia,2026,4861945124; Europe,2026,744883006; North America,2026,621280381; South America,2026,440484481; Oceania,2026,47119326",
+    "year": "2026"
+   },
+   {
+    "shown": "2050 9.7 billion",
+    "value": 9662773002,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,2050,2465023011; Asia,2050,5278869940; Europe,2050,704554531; North America,2050,687962540; South America,2050,468674525; Oceania,2050,57688455",
+    "year": "2050"
+   },
+   {
+    "shown": "2084 peak, 10.3 billion",
+    "value": 10289315239,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "Largest World value: World,2084,10289315239",
+    "year": "2084"
+   },
+   {
+    "shown": "Africa 8% in 1800",
+    "value": 8.266990021831397,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,1800,81273172",
+    "year": "1800"
+   },
+   {
+    "shown": "Africa 37% in 2100",
+    "value": 37.44746572230418,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,2100,3811222961",
+    "year": "2100"
+   },
+   {
+    "shown": "Rest of Asia 49% in 1800",
+    "value": 49.07396730066675,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Asia,1800,683181540 less India,1800,200733034",
+    "year": "1800"
+   },
+   {
+    "shown": "Rest of Asia 31% in 2100",
+    "value": 30.51962321066089,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Asia,2100,4611392218 less India,2100,1505251749",
+    "year": "2100"
+   },
+   {
+    "shown": "India 20% in 1800",
+    "value": 20.418275161328054,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "India,1800,200733034",
+    "year": "1800"
+   },
+   {
+    "shown": "India 15% in 2100",
+    "value": 14.78996738079211,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "India,2100,1505251749",
+    "year": "2100"
+   },
+   {
+    "shown": "Europe 20% in 1800",
+    "value": 19.6228103891126,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Europe,1800,192912782",
+    "year": "1800"
+   },
+   {
+    "shown": "Europe 6% in 2100",
+    "value": 5.831915121545537,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Europe,2100,593544273",
+    "year": "2100"
+   },
+   {
+    "shown": "Americas 2% in 1800",
+    "value": 2.453103280941816,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "North America,1800,14838618; South America,1800,9277957",
+    "year": "1800"
+   },
+   {
+    "shown": "North America 7% in 2100",
+    "value": 6.9694422568803756,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "North America,2100,709316314",
+    "year": "2100"
+   },
+   {
+    "shown": "South America 4% in 2100",
+    "value": 3.7248505141806976,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "South America,2100,379097371",
+    "year": "2100"
+   },
+   {
+    "shown": "India 20 crore in 1800",
+    "value": 200733034,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..1950&country=IND",
+    "quote": "India,1800,200733034",
+    "year": "1800"
+   },
+   {
+    "shown": "India 148 crore in 2026",
+    "value": 1476625571,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "India,2026,1476625571",
+    "year": "2026"
+   },
+   {
+    "shown": "India 170 crore at the peak in 2061",
+    "value": 1701283705,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "Largest India value: India,2061,1701283705",
+    "year": "2061"
+   },
+   {
+    "shown": "India 151 crore in 2100",
+    "value": 1505251749,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "India,2100,1505251749",
+    "year": "2100"
+   },
+   {
+    "shown": "From 2024 the figures are UN projections",
+    "value": 2024,
+    "source_name": "HYDE, Gapminder and UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/number-of-births-per-year",
+    "quote": "estimates run to 2023, the projected column starts in 2024",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "Shares are each continent divided by the sum of the six continents. India is taken out of Asia to make the band called the rest of Asia. The width of the river across its flow is to scale at every year, with a smooth curve between the years read (1800, 1820, 1840, 1850, 1860, 1880, then every ten years). India is measured inside today's borders. Russia is counted in Europe.",
+  "second_source": "World totals in UN World Population Prospects 2024: 1950 2,493,092,852; 2026 8,300,678,396; 2050 9,664,378,585; 2100 10,180,160,744, within 0.03% of the sums used."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "biggest-cities",
+  "claims": [
+   {
+    "shown": "1950, number 1: Tokyo 12.6",
+    "value": 12553153,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Tokyo,1950,12553153",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 2: New York 9.3",
+    "value": 9336881,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "New York City,1950,9336881",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 3: Osaka 8.0",
+    "value": 7952519,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Osaka,1950,7952519",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 4: London 7.9",
+    "value": 7914931.5,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "London,1950,7914931.5",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 5: Kolkata 6.1",
+    "value": 6122203,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Kolkata,1950,6122203",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 6: Moscow 5.5",
+    "value": 5532567.5,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Moscow,1950,5532567.5",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 7: Paris 5.4",
+    "value": 5358916,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Paris,1950,5358916",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 8: Buenos Aires 4.6",
+    "value": 4588828.5,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Buenos Aires,1950,4588828.5",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 9: Los Angeles 4.0",
+    "value": 3970347.5,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Los Angeles,1950,3970347.5",
+    "year": "1950"
+   },
+   {
+    "shown": "1950, number 10: Jakarta 3.9",
+    "value": 3907302.8,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Jakarta,1950,3907302.8",
+    "year": "1950"
+   },
+   {
+    "shown": "2000, number 1: Tokyo 30.3",
+    "value": 30302560,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Tokyo,2000,30302560",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 2: Jakarta 25.6",
+    "value": 25591966,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Jakarta,2000,25591966",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 3: Guangzhou 19.0",
+    "value": 18970258,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Guangzhou,2000,18970258",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 4: Seoul 19.0",
+    "value": 18962544,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Seoul,2000,18962544",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 5: Kolkata 18.4",
+    "value": 18355286,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Kolkata,2000,18355286",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 6: New Delhi 18.0",
+    "value": 17969092,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "New Delhi,2000,17969092",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 7: Manila 17.8",
+    "value": 17799064,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Manila,2000,17799064",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 8: Mexico City 17.6",
+    "value": 17598162,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Mexico City,2000,17598162",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 9: Dhaka 17.4",
+    "value": 17434596,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Dhaka,2000,17434596",
+    "year": "2000"
+   },
+   {
+    "shown": "2000, number 10: Sao Paulo 16.7",
+    "value": 16702008,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Sao Paulo,2000,16702008",
+    "year": "2000"
+   },
+   {
+    "shown": "2025, number 1: Jakarta 41.9",
+    "value": 41913860,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Jakarta,2025,41913860",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 2: Dhaka 36.6",
+    "value": 36585480,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Dhaka,2025,36585480",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 3: Tokyo 33.4",
+    "value": 33412512,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Tokyo,2025,33412512",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 4: New Delhi 30.2",
+    "value": 30222406,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "New Delhi,2025,30222406",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 5: Shanghai 29.6",
+    "value": 29558908,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Shanghai,2025,29558908",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 6: Guangzhou 27.6",
+    "value": 27563372,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Guangzhou,2025,27563372",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 7: Cairo 25.6",
+    "value": 25566102,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Cairo,2025,25566102",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 8: Manila 24.7",
+    "value": 24735304,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Manila,2025,24735304",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 9: Kolkata 22.5",
+    "value": 22549738,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Kolkata,2025,22549738",
+    "year": "2025"
+   },
+   {
+    "shown": "2025, number 10: Seoul 22.5",
+    "value": 22490482,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Seoul,2025,22490482",
+    "year": "2025"
+   },
+   {
+    "shown": "2050, number 1: Dhaka 52.1",
+    "value": 52122844,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Dhaka,2050,52122844",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 2: Jakarta 51.8",
+    "value": 51784216,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Jakarta,2050,51784216",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 3: Shanghai 34.9",
+    "value": 34912188,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Shanghai,2050,34912188",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 4: New Delhi 33.9",
+    "value": 33890684,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "New Delhi,2050,33890684",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 5: Karachi 32.6",
+    "value": 32592966,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Karachi,2050,32592966",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 6: Cairo 32.4",
+    "value": 32365956,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Cairo,2050,32365956",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 7: Tokyo 30.7",
+    "value": 30657618,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Tokyo,2050,30657618",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 8: Guangzhou 29.2",
+    "value": 29243076,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Guangzhou,2050,29243076",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 9: Manila 27.1",
+    "value": 27119826,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Manila,2050,27119826",
+    "year": "2050"
+   },
+   {
+    "shown": "2050, number 10: Kolkata 23.8",
+    "value": 23767882,
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Kolkata,2050,23767882",
+    "year": "2050"
+   },
+   {
+    "shown": "Kolkata fifth in 1950, ninth now; New Delhi fourth now",
+    "value": "5, 9, 4",
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Kolkata,1950,6122203; Kolkata,2025,22549738; New Delhi,2025,30222406",
+    "year": "1950, 2025"
+   },
+   {
+    "shown": "Each light is 5 lakh people",
+    "value": 500000,
+    "source_name": "drawing rule",
+    "url": "",
+    "quote": "number of lights = population divided by 5,00,000, rounded",
+    "year": ""
+   },
+   {
+    "shown": "Outside Asia: six of the ten in 1950, only Cairo now",
+    "value": "6, 1",
+    "source_name": "UN World Urbanization Prospects 2025, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-of-the-worlds-largest-cities.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "1950: New York City, London, Moscow, Paris, Buenos Aires, Los Angeles. 2025: Cairo",
+    "year": "1950, 2025"
+   }
+  ],
+  "worked_out": "Ranked by population in each year. A city is the whole joined up built area under the UN degree of urbanisation, not the municipal limits. 2050 is a projection. The file holds 100 large cities, so in principle a city outside it could be missed in 1950. Visual Capitalist prints the same ten for 1950 from the same data.",
+  "second_source": "Visual Capitalist tables of the same UN data: 2000, 2025 and 2050 (Dhaka 17,434,596; 36,585,479; 52,123,000. New Delhi 17,969,092; 30,222,405; 33,891,000) and its top ten for 1950 (Tokyo 12.6, New York 9.3, Osaka 8.0, London 7.9, Kolkata 6.1, Moscow 5.5, Paris 5.4, Buenos Aires 4.6, Los Angeles 4.0, Jakarta 3.9). The UN site refused access to its own PDF files."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "tourist-stamps",
+  "claims": [
+   {
+    "shown": "France 102 million",
+    "value": 102.0,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "1 | France | 102.0 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Spain 93.8",
+    "value": 93.8,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "2 | Spain | 93.8 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "United States 72.4",
+    "value": 72.4,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "3 | United States | 72.4 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Turkey 60.6",
+    "value": 60.6,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "4 | Turkey | 60.6 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Italy 57.7",
+    "value": 57.7,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "5 | Italy | 57.7 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Mexico 45.0",
+    "value": 45.0,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "6 | Mexico | 45.0 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "United Kingdom 41.8",
+    "value": 41.8,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "7 | United Kingdom | 41.8 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Germany 37.5",
+    "value": 37.5,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "8 | Germany | 37.5 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Japan 36.9",
+    "value": 36.9,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "9 | Japan | 36.9 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "Greece 36.0",
+    "value": 36.0,
+    "source_name": "UN Tourism, International Tourism Highlights, 2025 edition, as printed in the Wikipedia table World Tourism rankings",
+    "url": "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    "quote": "10 | Greece | 36.0 (2024, millions)",
+    "year": "2024"
+   },
+   {
+    "shown": "India 20.6 million",
+    "value": 20.57,
+    "source_name": "Ministry of Tourism, India Tourism Data Compendium 2025",
+    "url": "https://tourism.gov.in/sites/default/files/2025-09/India%20Tourism%20Data%20Compendium%202025_1.pdf",
+    "quote": "International Tourist Arrivals 20.57 Million",
+    "year": "2024"
+   },
+   {
+    "shown": "9.95 million were foreign nationals",
+    "value": 9.95,
+    "source_name": "Ministry of Tourism, India Tourism Data Compendium 2025",
+    "url": "https://tourism.gov.in/sites/default/files/2025-09/India%20Tourism%20Data%20Compendium%202025_1.pdf",
+    "quote": "Foreign Tourist Arrivals 9.95 Million",
+    "year": "2024"
+   },
+   {
+    "shown": "The rest were Indians who live abroad",
+    "value": 10.62,
+    "source_name": "Ministry of Tourism, India Tourism Data Compendium 2025",
+    "url": "https://tourism.gov.in/sites/default/files/2025-09/India%20Tourism%20Data%20Compendium%202025_1.pdf",
+    "quote": "Arrival of Non-Resident Indians 10.62 Million",
+    "year": "2024"
+   },
+   {
+    "shown": "The list has no 2024 figure for China",
+    "value": "",
+    "source_name": "Ministry of Tourism, India Tourism Data Compendium 2025 (table of the top ten countries)",
+    "url": "https://tourism.gov.in/sites/default/files/2025-09/India%20Tourism%20Data%20Compendium%202025_1.pdf",
+    "quote": "China: no value for 2024 (2019: 65.70)",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "Stamp area is to scale. The figure for India is the one that matches the UN list: foreign tourists plus Indians who live abroad.",
+  "second_source": "Lok Sabha reply of 16 March 2026 (tourism.gov.in/sites/default/files/2026-03/International%20Tourist%20Arrivals.pdf): 2,05,68,622 in 2024 and 2,00,85,644 in 2025 (provisional). The compendium of September 2025 prints an earlier UN list with lower first figures for some countries (Spain 89.0, United States 66.5, Turkey 59.9, Italy 57.0, Mexico 44.9, UK 38.0, Germany 36.0, Japan 34.3, France 102.0). The later edition is used."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "passport-doors",
+  "claims": [
+   {
+    "shown": "Singapore 193",
+    "value": 193,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "Singapore: 1st, 193",
+    "year": "October 2026"
+   },
+   {
+    "shown": "Japan, the UAE and South Korea 188",
+    "value": 188,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "Japan, South Korea, UAE: joint 2nd, 188 each",
+    "year": "October 2026"
+   },
+   {
+    "shown": "Sweden 187",
+    "value": 187,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "Sweden: 3rd, 187",
+    "year": "October 2026"
+   },
+   {
+    "shown": "France, Italy, Germany, Spain 186",
+    "value": 186,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "France, Germany, Italy, Spain: joint 4th, 186 each",
+    "year": "October 2026"
+   },
+   {
+    "shown": "UK 184",
+    "value": 184,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "UK: 6th, 184",
+    "year": "October 2026"
+   },
+   {
+    "shown": "USA 180",
+    "value": 180,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "US: 10th, 180",
+    "year": "October 2026"
+   },
+   {
+    "shown": "India 55",
+    "value": 55,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "India: 84th, 55",
+    "year": "October 2026"
+   },
+   {
+    "shown": "227 doors",
+    "value": 227,
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "199 passports ranked; 227 travel destinations",
+    "year": "October 2026"
+   },
+   {
+    "shown": "without getting a visa before the trip; some give a visa on arrival",
+    "value": "",
+    "source_name": "Henley Passport Index, October 2026 edition, as reported by Business Today, 14 October 2026",
+    "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+    "quote": "without securing a visa in advance. Some destinations need a visa on arrival or an electronic travel authorisation",
+    "year": "October 2026"
+   }
+  ],
+  "worked_out": "One door for each of the 227 destinations, counted in the drawing: 55, then 138 more to reach 193, then 34. Doors stand for numbers, not for named places. Other countries also hold 186, the four named are examples.",
+  "second_source": "News24, 15 October 2026: Singapore 193; Japan, South Korea and the UAE 188 each; India 84th with 55. Business Today, 15 October 2026: Sweden 187; France and Germany 186. The Henley site shows its table only after a form is filled, so it was not read."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "tea-glasses",
+  "claims": [
+   {
+    "shown": "Turkey 2.87 kg",
+    "value": 2.871874532964737,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Turkey: 250021 tonnes (domestic utilisation, 2022 actual). Population 2022: 87058469",
+    "year": "2022"
+   },
+   {
+    "shown": "Ireland 1.63 kg",
+    "value": 1.6252398476325411,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Ireland: 8305 tonnes (domestic utilisation, 2022 actual). Population 2022: 5110015",
+    "year": "2022"
+   },
+   {
+    "shown": "Libya 1.54 kg",
+    "value": 1.5418469271868396,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Libya: 11138 tonnes (domestic utilisation, 2022 actual). Population 2022: 7223804",
+    "year": "2022"
+   },
+   {
+    "shown": "UK 1.42 kg",
+    "value": 1.4246403032943349,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "United Kingdom: 97131 tonnes (domestic utilisation, 2022 actual). Population 2022: 68179315",
+    "year": "2022"
+   },
+   {
+    "shown": "Iraq 1.07 kg",
+    "value": 1.0664716823631633,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Iraq: 47000 tonnes (domestic utilisation, 2022 actual). Population 2022: 44070556",
+    "year": "2022"
+   },
+   {
+    "shown": "Saudi Arabia 1.04 kg",
+    "value": 1.0447438475496351,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Saudi Arabia: 33615 tonnes (domestic utilisation, 2022 actual). Population 2022: 32175351",
+    "year": "2022"
+   },
+   {
+    "shown": "Pakistan 1.01 kg",
+    "value": 1.0079127112114141,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Pakistan: 245629 tonnes (domestic utilisation, 2022 actual). Population 2022: 243700667",
+    "year": "2022"
+   },
+   {
+    "shown": "Iran 0.95 kg",
+    "value": 0.9494634453613444,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Iran: 85000 tonnes (domestic utilisation, 2022 actual). Population 2022: 89524247",
+    "year": "2022"
+   },
+   {
+    "shown": "Malaysia 0.94 kg",
+    "value": 0.944099542148038,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Malaysia: 32756 tonnes (domestic utilisation, 2022 actual). Population 2022: 34695494",
+    "year": "2022"
+   },
+   {
+    "shown": "Russia 0.82 kg",
+    "value": 0.817420598527864,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Russia: 119000 tonnes (domestic utilisation, 2022 actual). Population 2022: 145579889",
+    "year": "2022"
+   },
+   {
+    "shown": "India 0.80 kg",
+    "value": 0.7995555234431433,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "India: 1139705 tonnes (domestic utilisation, 2022 actual). Population 2022: 1425423209",
+    "year": "2022"
+   },
+   {
+    "shown": "Egypt 0.76 kg",
+    "value": 0.7645652322857932,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Egypt: 86104 tonnes (domestic utilisation, 2022 actual). Population 2022: 112618252",
+    "year": "2022"
+   },
+   {
+    "shown": "Kenya 0.74 kg",
+    "value": 0.7425470012805687,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Kenya: 40285 tonnes (domestic utilisation, 2022 actual). Population 2022: 54252458",
+    "year": "2022"
+   },
+   {
+    "shown": "Bangladesh 0.59 kg",
+    "value": 0.5888836921115945,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Bangladesh: 99748 tonnes (domestic utilisation, 2022 actual). Population 2022: 169384891",
+    "year": "2022"
+   },
+   {
+    "shown": "Sri Lanka 0.46 kg",
+    "value": 0.4637624800388352,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Sri Lanka: 10590 tonnes (domestic utilisation, 2022 actual). Population 2022: 22834965",
+    "year": "2022"
+   },
+   {
+    "shown": "Poland 0.44 kg",
+    "value": 0.43826177714877096,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Poland: 16823 tonnes (domestic utilisation, 2022 actual). Population 2022: 38385734",
+    "year": "2022"
+   },
+   {
+    "shown": "USA 0.30 kg",
+    "value": 0.29826602262466717,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "United States: 101868 tonnes (domestic utilisation, 2022 actual). Population 2022: 341534041",
+    "year": "2022"
+   },
+   {
+    "shown": "Germany 0.26 kg",
+    "value": 0.2608037104578375,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Germany: 21930 tonnes (domestic utilisation, 2022 actual). Population 2022: 84086227",
+    "year": "2022"
+   },
+   {
+    "shown": "2.9 kg; 800 grams",
+    "value": "2.87; 0.80",
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "the same two figures, rounded",
+    "year": "2022"
+   },
+   {
+    "shown": "32% of the world's black tea is used in India",
+    "value": 32.38251834702985,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "India: 1139705; WORLD: 3519507",
+    "year": "2022"
+   },
+   {
+    "shown": "7% of the world's black tea is used in Turkey",
+    "value": 7.103864262807262,
+    "source_name": "FAO Intergovernmental Group on Tea, Current Global Market Situation and Medium-Term Outlook (CCP:TE 24/2, January 2024), Annex Table 3; people: UN World Population Prospects 2024 via Our World in Data",
+    "url": "https://www.fao.org/3/cc9417en/cc9417en.pdf",
+    "quote": "Türkiye: 250021; WORLD: 3519507",
+    "year": "2022"
+   },
+   {
+    "shown": "1 kg and 2 kg lines",
+    "value": 1,
+    "source_name": "scale of the drawing",
+    "url": "",
+    "quote": "",
+    "year": ""
+   }
+  ],
+  "worked_out": "Black tea used in the country in 2022 (tonnes) divided by its people on 1 July 2022. The FAO table covers black tea only, so countries that mostly drink green tea are left out. The United Arab Emirates (40,000 tonnes) works out at 3.9 kg a person, above Turkey. It is left out because such a figure for a trading hub probably includes tea that is sold on. That reason is our judgement and not a statement in the FAO paper, so the title does not say that Turkey is first.",
+  "second_source": "Tea Board of India paper on world tea (ITC figures) was read but gives no figures per person. A Wikipedia table shows 3.16 kg for Turkey and 0.33 kg for India without a source or year. It was not used because it does not fit the 11.4 lakh tonnes that FAO records for India."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "If the world were 100 people, 18 would live in India",
+  "claims": [
+   {
+    "shown": "18 live in India",
+    "value": 17.78921553823322,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "India,2026,1476625571; World,2026,8300678396",
+    "year": "2026"
+   },
+   {
+    "shown": "17 China",
+    "value": 17.021670068326785,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "China,CHN,2026,,1412914090",
+    "year": "2026"
+   },
+   {
+    "shown": "24 Rest of Asia",
+    "value": 23.761979068487694,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Asia,2026,4861945124 less India and China",
+    "year": "2026"
+   },
+   {
+    "shown": "Asia has 59 of the 100",
+    "value": 58.5728646750477,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Asia,2026,4861945124",
+    "year": "2026"
+   },
+   {
+    "shown": "19 Africa",
+    "value": 19.080783840068197,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Africa,2026,1583834502",
+    "year": "2026"
+   },
+   {
+    "shown": "9 Europe",
+    "value": 8.973760582736832,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Europe,2026,744883006",
+    "year": "2026"
+   },
+   {
+    "shown": "7 North America",
+    "value": 7.484694037771512,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "North America,2026,621280381",
+    "year": "2026"
+   },
+   {
+    "shown": "5 South America",
+    "value": 5.306608207014313,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "South America,2026,440484481",
+    "year": "2026"
+   },
+   {
+    "shown": "1 Oceania",
+    "value": 0.5676563258095417,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "Oceania,2026,47119326",
+    "year": "2026"
+   },
+   {
+    "shown": "8.3 billion people alive in 2026",
+    "value": 8300678396,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "World,2026,8300678396",
+    "year": "2026"
+   },
+   {
+    "shown": "148 crore in India, 158 crore in Africa",
+    "value": "147.7; 158.4",
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/historical-and-projected-population-by-region.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1800..2100",
+    "quote": "India,2026,1476625571; Africa,2026,1583834502",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Each region divided by the world total and rounded so that the parts add to 100. The place of each figure on the globe is a drawing, not a map.",
+  "second_source": "Our World in Data regions add to 8,299,546,820, within 0.02% of the UN world total."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Six countries have their own rupee",
+  "claims": [
+   {
+    "shown": "Seychelles rupee Rs 5.92",
+    "value": 5.918896281001436,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Seychelles | 2025 | 14.7254562696937; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Maldives rufiyaa Rs 5.65",
+    "value": 5.6538837221364036,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Maldives | 2025 | 15.415677547363; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Mauritius rupee Rs 1.89",
+    "value": 1.8948738290149443,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Mauritius | 2025 | 45.9969666666666; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Indian rupee Rs 1",
+    "value": 1.0,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "India | 2025 | 87.1584483507393; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Nepal rupee 63 paise",
+    "value": 0.6265188814337311,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Nepal | 2025 | 139.115437592695; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Pakistan rupee 31 paise",
+    "value": 0.31001464730414596,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Pakistan | 2025 | 281.143001173202; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Sri Lanka rupee 29 paise",
+    "value": 0.2897054379621851,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Sri Lanka | 2025 | 300.851958333333; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Indonesia rupiah 0.5 paise",
+    "value": 0.005289425990550826,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "Indonesia | 2025 | 16477.8651797835; India | 2025 | 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "One Indian rupee buys about 189 rupiah",
+    "value": 189.0564310355088,
+    "source_name": "World Bank, official exchange rate (LCU per US$, period average), PA.NUS.FCRF, updated 11 November 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.FCRF?format=json&date=2025&per_page=300",
+    "quote": "16477.8651797835 divided by 87.1584483507393",
+    "year": "2025"
+   },
+   {
+    "shown": "Six countries have their own rupee",
+    "value": 6,
+    "source_name": "world-countries package (npm), currency names",
+    "url": "https://github.com/mledoze/countries",
+    "quote": "INR Indian rupee, PKR Pakistani rupee, LKR Sri Lankan rupee, NPR Nepalese rupee, MUR Mauritian rupee, SCR Seychellois rupee. Also IDR Indonesian rupiah and MVR Maldivian rufiyaa",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Indian rupees per dollar divided by the other currency per dollar. The area of a coin is to scale.",
+  "second_source": "ExchangeRate-API, 31 December 2026: Seychelles 6.60, Maldives 6.05, Mauritius 1.98, Nepal 0.625, Pakistan 0.34, Sri Lanka 0.28, Indonesia 0.0051. The yearly average is printed because it is official and does not go out of date in a day."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "India fits into Russia five and a half times",
+  "claims": [
+   {
+    "shown": "5.5 in Russia",
+    "value": 5.508181448208826,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "Russia | 2023 | 16376870; India | 2023 | 2973190",
+    "year": "2023"
+   },
+   {
+    "shown": "3.2 in China",
+    "value": 3.15762194814324,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "China | 2023 | 9388210; India | 2023 | 2973190",
+    "year": "2023"
+   },
+   {
+    "shown": "3.1 in the USA",
+    "value": 3.07663486020066,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "United States | 2023 | 9147420; India | 2023 | 2973190",
+    "year": "2023"
+   },
+   {
+    "shown": "3.0 in Canada",
+    "value": 2.95598330412789,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "Canada | 2023 | 8788700; India | 2023 | 2973190",
+    "year": "2023"
+   },
+   {
+    "shown": "2.8 in Brazil",
+    "value": 2.8111691482885384,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "Brazil | 2023 | 8358140; India | 2023 | 2973190",
+    "year": "2023"
+   },
+   {
+    "shown": "2.6 in Australia",
+    "value": 2.5871269579138905,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "Australia | 2023 | 7692020; India | 2023 | 2973190",
+    "year": "2023"
+   },
+   {
+    "shown": "India is the seventh largest country by land",
+    "value": 7,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "India 2973190; next are Argentina 2736690 and Kazakhstan 2699700",
+    "year": "2023"
+   },
+   {
+    "shown": "2% of the world's land",
+    "value": 2.2912342443097327,
+    "source_name": "World Bank (from FAO), land area, sq km, AG.LND.TOTL.K2",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?format=json&date=2023&per_page=300",
+    "quote": "World | 2023 | 129763685.55",
+    "year": "2023"
+   },
+   {
+    "shown": "18% of its people",
+    "value": 17.78921553823322,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "India,2026,1476625571; World,2026,8300678396",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Land without inland water. The outlines are drawn on one equal area scale (40 km to a unit). India is the official outline and China is cut back to it. Small islands, Hawaii and the far Aleutians are not drawn. Script: data/world-and-india-shapes.py.",
+  "second_source": "The outlines themselves measure 32.7 lakh sq km for India, 1.68 crore for Russia and 85 lakh for Brazil, close to the official total areas."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "First by people, fifth by income, sixth by length of life",
+  "claims": [
+   {
+    "shown": "India 147.7 crore",
+    "value": 1476625571,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "India,2026,,1476625571",
+    "year": "2026"
+   },
+   {
+    "shown": "China 141.3 crore",
+    "value": 1412914090,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "China,2026,,1412914090",
+    "year": "2026"
+   },
+   {
+    "shown": "Pakistan 25.9 crore",
+    "value": 259299792,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Pakistan,2026,,259299792",
+    "year": "2026"
+   },
+   {
+    "shown": "Bangladesh 17.8 crore",
+    "value": 177818039,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Bangladesh,2026,,177818039",
+    "year": "2026"
+   },
+   {
+    "shown": "Myanmar 5.5 crore",
+    "value": 55184826,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Myanmar,2026,,55184826",
+    "year": "2026"
+   },
+   {
+    "shown": "Nepal 3.0 crore",
+    "value": 29629406,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Nepal,2026,,29629406",
+    "year": "2026"
+   },
+   {
+    "shown": "Sri Lanka 2.3 crore",
+    "value": 23348314,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Sri Lanka,2026,,23348314",
+    "year": "2026"
+   },
+   {
+    "shown": "Bhutan 8 lakh",
+    "value": 802219,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Bhutan,2026,,802219",
+    "year": "2026"
+   },
+   {
+    "shown": "Maldives 5.3 lakh",
+    "value": 531516,
+    "source_name": "UN World Population Prospects 2024, medium projection, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&tab=map&time=2026",
+    "quote": "Maldives,2026,,531516",
+    "year": "2026"
+   },
+   {
+    "shown": "India $2,670",
+    "value": 2670.30209540351,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "India | 2025 | 2670.30209540351",
+    "year": "2025"
+   },
+   {
+    "shown": "China $13,862",
+    "value": 13861.970224368,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "China | 2025 | 13861.970224368",
+    "year": "2025"
+   },
+   {
+    "shown": "Pakistan $1,601",
+    "value": 1601.08832989048,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Pakistan | 2025 | 1601.08832989048",
+    "year": "2025"
+   },
+   {
+    "shown": "Bangladesh $2,597",
+    "value": 2597.34352335275,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Bangladesh | 2025 | 2597.34352335275",
+    "year": "2025"
+   },
+   {
+    "shown": "Myanmar $1,541",
+    "value": 1540.58113536651,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Myanmar | 2025 | 1540.58113536651",
+    "year": "2025"
+   },
+   {
+    "shown": "Nepal $1,536",
+    "value": 1535.87781246307,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Nepal | 2025 | 1535.87781246307",
+    "year": "2025"
+   },
+   {
+    "shown": "Sri Lanka $5,002",
+    "value": 5002.07905132456,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Sri Lanka | 2025 | 5002.07905132456",
+    "year": "2025"
+   },
+   {
+    "shown": "Bhutan $4,587",
+    "value": 4586.59102378549,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Bhutan | 2025 | 4586.59102378549",
+    "year": "2025"
+   },
+   {
+    "shown": "Maldives $14,617",
+    "value": 14617.002062653,
+    "source_name": "World Bank, GDP per person, current US$, NY.GDP.PCAP.CD, updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Maldives | 2025 | 14617.002062653",
+    "year": "2025"
+   },
+   {
+    "shown": "India 72.2 years",
+    "value": 72.235,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "India | 2024 | 72.235",
+    "year": "2024"
+   },
+   {
+    "shown": "China 78.0 years",
+    "value": 78.017,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "China | 2024 | 78.017",
+    "year": "2024"
+   },
+   {
+    "shown": "Pakistan 67.8 years",
+    "value": 67.799,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Pakistan | 2024 | 67.799",
+    "year": "2024"
+   },
+   {
+    "shown": "Bangladesh 74.9 years",
+    "value": 74.93,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Bangladesh | 2024 | 74.93",
+    "year": "2024"
+   },
+   {
+    "shown": "Myanmar 67.1 years",
+    "value": 67.095,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Myanmar | 2024 | 67.095",
+    "year": "2024"
+   },
+   {
+    "shown": "Nepal 70.6 years",
+    "value": 70.636,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Nepal | 2024 | 70.636",
+    "year": "2024"
+   },
+   {
+    "shown": "Sri Lanka 77.7 years",
+    "value": 77.672,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Sri Lanka | 2024 | 77.672",
+    "year": "2024"
+   },
+   {
+    "shown": "Bhutan 73.3 years",
+    "value": 73.262,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Bhutan | 2024 | 73.262",
+    "year": "2024"
+   },
+   {
+    "shown": "Maldives 81.3 years",
+    "value": 81.285,
+    "source_name": "World Bank, life expectancy at birth, SP.DYN.LE00.IN",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "Maldives | 2024 | 81.285",
+    "year": "2024"
+   },
+   {
+    "shown": "Bangladesh is within 3% of India on income per person",
+    "value": 2.7322216529862553,
+    "source_name": "World Bank",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "2597.34 against 2670.30",
+    "year": "2025"
+   },
+   {
+    "shown": "Its people live 2.7 years longer on average",
+    "value": 2.6950000000000074,
+    "source_name": "World Bank",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&date=2024&per_page=300",
+    "quote": "74.93 against 72.235",
+    "year": "2024"
+   },
+   {
+    "shown": "Afghanistan has no income figure for 2025",
+    "value": "null",
+    "source_name": "World Bank",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&date=2025&per_page=300",
+    "quote": "Afghanistan | 2025 | null",
+    "year": "2025"
+   },
+   {
+    "shown": "first, fifth, sixth",
+    "value": "1, 5, 6",
+    "source_name": "ranked from the figures above",
+    "url": "",
+    "quote": "",
+    "year": ""
+   }
+  ],
+  "worked_out": "Ranks are among India and the eight neighbours shown. The thin bar in each box is the value against the largest in its column.",
+  "second_source": "Life expectancy: the site already prints India 72, Bangladesh 75, Pakistan 68, Sri Lanka 78 and China 78 for 2024 from the same series."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "The world grows 100 kg of rice for every person",
+  "claims": [
+   {
+    "shown": "Sugar cane 238 kg",
+    "value": 237.66093091015574,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Sugar+cane&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,1939782000 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Maize 149 kg",
+    "value": 149.25382178820342,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Maize+%28corn%29&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,1218205600 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Rice 100 kg",
+    "value": 100.49326833231773,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Rice&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,820223300 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Wheat 98 kg",
+    "value": 97.82950049888271,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Wheat&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,798481700 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Potatoes 48 kg",
+    "value": 47.835122754971415,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Potatoes&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,390428960 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Bananas 17 kg",
+    "value": 17.0808807228908,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Bananas&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,139413680 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Onions 13 kg",
+    "value": 13.2639517002131,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Onions&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,108260010 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Mangoes 8 kg",
+    "value": 7.622156952373999,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Mangoes&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,62211836 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Chickpeas 2 kg",
+    "value": 2.068160343220482,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Chickpeas&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "World,OWID_WRL,2024,16880268 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "Maize, rice and wheat come to 348 kg a person in a year, close to a kilo a day",
+    "value": 347.5765906194039,
+    "source_name": "FAO, Production: crops and livestock products, via Our World in Data",
+    "url": "https://ourworldindata.org/explorers/global-food.csv?v=1&csvType=filtered&useColumnShortNames=true&Food=Rice&Metric=Production&Per+capita=false&tab=chart&time=2024&country=IND~OWID_WRL",
+    "quote": "1,218,205,600 + 820,223,300 + 798,481,700 tonnes",
+    "year": "2024"
+   },
+   {
+    "shown": "number of people in 2024",
+    "value": 8161972574,
+    "source_name": "UN World Population Prospects 2024, via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population-with-un-projections.csv?v=1&csvType=filtered&useColumnShortNames=true&time=1950..2100&country=IND~OWID_WRL",
+    "quote": "World,2024,8161972574",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "World tonnes in 2024 times 1,000, divided by 8,161,972,574 people. 347.6 kg over 366 days is 0.95 kg a day. This is the whole harvest, whatever it is used for. Mangoes include guavas and mangosteens. The area of a sack is to scale.",
+  "second_source": "None read beyond FAO."
+ }
+]

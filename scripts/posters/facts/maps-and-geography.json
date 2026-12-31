@@ -1,0 +1,1702 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "world-from-new-delhi",
+  "claims": [
+   {
+    "shown": "Six in ten people on Earth live within 5,000 km of New Delhi",
+    "value": 60.7,
+    "source_name": "Natural Earth country populations (POP_EST) and GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "POP_EST adds up to 7,677,059,722 over 240 countries and territories, POP_YEAR 2019 for 232 of them",
+    "year": "2019"
+   },
+   {
+    "shown": "5,000 km and 10,000 km rings, map stops at 13,000 km",
+    "value": [
+     5000,
+     10000,
+     13000
+    ],
+    "source_name": "Drawn by SankhyaIQ, azimuthal equidistant projection centred on 28.6139 N, 77.2090 E",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "true distance and direction from the centre",
+    "year": "2026"
+   },
+   {
+    "shown": "2.3 lakh towns",
+    "value": 234908,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "234,908 places in cities500",
+    "year": "2026"
+   },
+   {
+    "shown": "Dubai 2,205 km",
+    "value": 2205,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Dubai coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Singapore 4,142 km",
+    "value": 4142,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Singapore coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Tokyo 5,834 km",
+    "value": 5834,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Tokyo coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "London 6,711 km",
+    "value": 6711,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "London coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Moscow 4,343 km",
+    "value": 4343,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Moscow coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Cairo 4,429 km",
+    "value": 4429,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Cairo coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Nairobi 5,435 km",
+    "value": 5435,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Nairobi coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Sydney 10,428 km",
+    "value": 10428,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Sydney coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "New York 11,755 km",
+    "value": 11755,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "New York coordinates in data/delhi.json",
+    "year": "2026"
+   },
+   {
+    "shown": "Cape Town 9,304 km",
+    "value": 9304,
+    "source_name": "Great circle distance worked out by SankhyaIQ",
+    "url": "https://www.geonames.org/",
+    "quote": "Cape Town coordinates in data/delhi.json",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "60.7% of 7.677 billion people. Each country total from Natural Earth was spread over its GeoNames towns in step with town size. 4,663.5 million of 7,677.1 million fall within 5,000 km of 28.6139 N, 77.2090 E (great circle, radius 6,371.0088 km). Run twice by two people with the same answer.",
+  "second_source": "Worked out again on 31 December 2026 from the same two files: 60.7%. Distances checked with the haversine formula."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "world-by-airports",
+  "claims": [
+   {
+    "shown": "28,423 airports are enough to draw the whole world",
+    "value": 28423,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "Extensive database of location and timezone data for nearly every operational airport, landing strip, and some seaplane bases in the world (no heliports unless IATA coded), with 28,423 entries",
+    "year": "2026"
+   },
+   {
+    "shown": "9,037 airports on India’s half of the Earth",
+    "value": 9037,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "counted from lat and lon",
+    "year": "2026"
+   },
+   {
+    "shown": "19,386 airports on the opposite half",
+    "value": 19386,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "counted from lat and lon",
+    "year": "2026"
+   },
+   {
+    "shown": "India 254",
+    "value": 254,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "country = IN: 254 rows",
+    "year": "2026"
+   },
+   {
+    "shown": "United States 12,588",
+    "value": 12588,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "country = US: 12588 rows",
+    "year": "2026"
+   },
+   {
+    "shown": "Brazil 2,823",
+    "value": 2823,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "country = BR: 2823 rows",
+    "year": "2026"
+   },
+   {
+    "shown": "Australia 1,615",
+    "value": 1615,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "country = AU: 1615 rows",
+    "year": "2026"
+   },
+   {
+    "shown": "The open list takes in every size of airfield and is fullest for the United States",
+    "value": null,
+    "source_name": "airportsdata 20261229 (Python package on PyPI)",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "nearly every operational airport, landing strip; 12,623 entries carry a US FAA identifier",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Half of the Earth means every point within 90 degrees of 0 N, 79 E. The other half is centred on 0 N, 101 W. 9,037 + 19,386 = 28,423. Both circles use the Lambert equal area projection.",
+  "second_source": "The README of the package states 28,423 entries. A test of every point against Natural Earth land found 13 more than 0.35 degrees from any mapped coast, all real small islands.",
+  "note": "Coverage is fuller for the United States and Brazil than for most countries, so the counts are for this list and are not official national totals."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "india-over-europe",
+  "claims": [
+   {
+    "shown": "3,214 km, from Norway to Malta",
+    "value": 3214,
+    "source_name": "Survey of India figure for the north to south extent, as already used on the site",
+    "url": "https://github.com/datameet/maps",
+    "quote": "3,214 km from north to south; measured on the outline used here: 3,214.7 km",
+    "year": "2026"
+   },
+   {
+    "shown": "New Delhi sits on Copenhagen",
+    "value": null,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "New Delhi 28.61 N, 77.21 E; Copenhagen 55.68 N, 12.57 E",
+    "year": "2026"
+   },
+   {
+    "shown": "New Delhi to Mumbai 1,146 km",
+    "value": 1146,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "geodesic on WGS84 between the two GeoNames points",
+    "year": "2026"
+   },
+   {
+    "shown": "New Delhi to Kolkata 1,305 km",
+    "value": 1305,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "geodesic on WGS84",
+    "year": "2026"
+   },
+   {
+    "shown": "New Delhi to Chennai 1,749 km",
+    "value": 1749,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "geodesic on WGS84",
+    "year": "2026"
+   },
+   {
+    "shown": "New Delhi to Srinagar 648 km",
+    "value": 648,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "geodesic on WGS84",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "India is drawn in a Lambert equal area projection centred on 80 E, 22.6 N. Europe is drawn in the same projection centred on 16.90 E, 49.73 N, which puts New Delhi exactly on Copenhagen. Both use 2.86 km to a pixel and north is up at each centre. Kanyakumari then falls at 35.25 N, 13.92 E, 91 km from Valletta in Malta. The northern tip falls beside the coast of Norway near 64 N.",
+  "second_source": "New Delhi to Mumbai (1,146 km) equals Copenhagen to Geneva (1,145 km) on the same formula. On the map Mumbai falls 88 km from Geneva."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "rivers-only",
+  "claims": [
+   {
+    "shown": "Two great rivers rise within 140 km of each other; both rise here, 136 km apart",
+    "value": 136,
+    "source_name": "Natural Earth 1:10 million, version 5, rivers and lake centre lines",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "Shiquan (Indus) starts at 81.6397 E, 31.4496 N; Maquan (Brahmaputra) starts at 82.4005 E, 30.4114 N",
+    "year": "2026"
+   },
+   {
+    "shown": "and end 2,300 km apart; 2,292 km from mouth to mouth",
+    "value": 2292,
+    "source_name": "Natural Earth 1:10 million, version 5, rivers and lake centre lines",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "Indus ends at 67.6509 E, 23.9312 N; the main arm of the Ganges and Brahmaputra delta ends at 90.0102 E, 22.4903 N",
+    "year": "2026"
+   },
+   {
+    "shown": "Names of 26 rivers and two seas",
+    "value": null,
+    "source_name": "Natural Earth 1:10 million, version 5, rivers and lake centre lines",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "name and name_en fields: Indus, Sutlej, Jhelum, Yamuna, Ganges, Chambal, Betwa, Son, Ghaghara, Gandak, Sapt (Kosi), Tista, Brahmaputra, Narmada, Tapi, Mahi, Mahanadi, Brahmani, Godavari, Krishna, Tungabhadra, Penner, Palar, Cauvery, Irrawaddy, Salween, Yangtze, Helmand",
+    "year": "2026"
+   },
+   {
+    "shown": "Natural Earth rivers at 1:10 million",
+    "value": null,
+    "source_name": "Natural Earth 1:10 million, version 5",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "ne_10m_rivers_lake_centerlines",
+    "year": "2026"
+   },
+   {
+    "shown": "A line grows thicker as more river joins it",
+    "value": null,
+    "source_name": "Drawn by SankhyaIQ",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "width follows the square root of the length of mapped river upstream",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Straight line distances over the Earth (WGS84) between the end points of the mapped rivers: 136.1 km and 2,292 km. The title rounds 2,292 to 2,300 and says within 140 km. The lines were joined into one network with a script and the length of river above each point was added up.",
+  "second_source": "The Chinese Academy of Sciences survey of 2011 puts the two sources a little closer together (about 95 km), which also fits within 140 km. This was recalled and was not opened again for this poster.",
+  "note": "Where a river starts is a matter of definition, so 136 km is the distance on this map. The title uses the safer wording."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "town-name-endings",
+  "claims": [
+   {
+    "shown": "One Indian town in every 13 has a name that ends in pur; 537 places; 7.6% of all",
+    "value": 537,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "537 of 7,094 places in India have a name ending in pur (Jaipur, Kanpur, Nagpur, Jamshedpur, Gorakhpur are the largest)",
+    "year": "2026"
+   },
+   {
+    "shown": "out of 7,094 listed; places with 500 people or more",
+    "value": 7094,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "countrycode = IN: 7,094 places in cities500, the file of places with 500 people or more",
+    "year": "2026"
+   },
+   {
+    "shown": "Pur means a city",
+    "value": null,
+    "source_name": "Wikipedia, Place names in India",
+    "url": "https://en.wikipedia.org/wiki/Place_names_in_India",
+    "quote": "-pur, -pura, -puram, -puri: city (Sanskrit)",
+    "year": "2026"
+   },
+   {
+    "shown": "nagar a town",
+    "value": null,
+    "source_name": "Wikipedia, Place names in India",
+    "url": "https://en.wikipedia.org/wiki/Place_names_in_India",
+    "quote": "-nagar, -nagara, -nagaram: town (Sanskrit)",
+    "year": "2026"
+   },
+   {
+    "shown": "garh a fort",
+    "value": null,
+    "source_name": "Wikipedia, Place names in India",
+    "url": "https://en.wikipedia.org/wiki/Place_names_in_India",
+    "quote": "-garh: fort, castle (Hindi)",
+    "year": "2026"
+   },
+   {
+    "shown": "gaon a village",
+    "value": null,
+    "source_name": "Wikipedia, Place names in India",
+    "url": "https://en.wikipedia.org/wiki/Place_names_in_India",
+    "quote": "-gaon: village (Marathi list)",
+    "year": "2026"
+   },
+   {
+    "shown": "nagar 124; 14 in Uttar Pradesh",
+    "value": [
+     124,
+     14
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "124 names with this ending, 14 of them with the admin1 code of Uttar Pradesh",
+    "year": "2026"
+   },
+   {
+    "shown": "garh 120; 29 in Rajasthan",
+    "value": [
+     120,
+     29
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "120 names with this ending, 29 of them with the admin1 code of Rajasthan",
+    "year": "2026"
+   },
+   {
+    "shown": "gaon 103; 45 in Maharashtra",
+    "value": [
+     103,
+     45
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "103 names with this ending, 45 of them with the admin1 code of Maharashtra",
+    "year": "2026"
+   },
+   {
+    "shown": "puram 102; 63 in Tamil Nadu",
+    "value": [
+     102,
+     63
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "102 names with this ending, 63 of them with the admin1 code of Tamil Nadu",
+    "year": "2026"
+   },
+   {
+    "shown": "patti 84; 83 in Tamil Nadu",
+    "value": [
+     84,
+     83
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "84 names with this ending, 83 of them with the admin1 code of Tamil Nadu",
+    "year": "2026"
+   },
+   {
+    "shown": "abad 72; 29 in Uttar Pradesh",
+    "value": [
+     72,
+     29
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "72 names with this ending, 29 of them with the admin1 code of Uttar Pradesh",
+    "year": "2026"
+   },
+   {
+    "shown": "pet 71; 22 in Tamil Nadu",
+    "value": [
+     71,
+     22
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "71 names with this ending, 22 of them with the admin1 code of Tamil Nadu",
+    "year": "2026"
+   },
+   {
+    "shown": "ganj 69; 31 in Uttar Pradesh",
+    "value": [
+     69,
+     31
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "69 names with this ending, 31 of them with the admin1 code of Uttar Pradesh",
+    "year": "2026"
+   },
+   {
+    "shown": "palli 68; 25 in Telangana",
+    "value": [
+     68,
+     25
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "68 names with this ending, 25 of them with the admin1 code of Telangana",
+    "year": "2026"
+   },
+   {
+    "shown": "palayam 56; 55 in Tamil Nadu",
+    "value": [
+     56,
+     55
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "56 names with this ending, 55 of them with the admin1 code of Tamil Nadu",
+    "year": "2026"
+   },
+   {
+    "shown": "wadi 27; 15 in Maharashtra",
+    "value": [
+     27,
+     15
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "27 names with this ending, 15 of them with the admin1 code of Maharashtra",
+    "year": "2026"
+   },
+   {
+    "shown": "halli 18; 15 in Karnataka",
+    "value": [
+     18,
+     15
+    ],
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "18 names with this ending, 15 of them with the admin1 code of Karnataka",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "7,094 / 537 = 13.2 and 537 / 7,094 = 7.57%. Names were stripped of accents and set in small letters, then sorted by their last letters. pet also counts peta, pettai and pete. palli also counts pally and palle. palayam also counts palaiyam. patti also counts patty (1). wadi also counts vadi.",
+  "second_source": "Each count was run twice, once ending by ending and once with the spellings split out (pur 537; pet 38, peta 17, pettai 15, pete 1; palli 32, palle 25, pally 11).",
+  "note": "GeoNames is a volunteer list and is fuller for some states (Tamil Nadu has 1,065 places on it, Uttar Pradesh 517), so the state counts follow the list. A few names that end in vadi in Tamil Nadu come from another word."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "daylight-rings",
+  "claims": [
+   {
+    "shown": "Twice a year all of India gets the same 12 hours 6 minutes of daylight; 12 h 6 min in all five cities on 20 March and again on 24 September",
+    "value": 12.1,
+    "source_name": "PyEphem 4.2.1 astronomy library, run by SankhyaIQ for 2027",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "20 March 2027: 12 h 6.3 min to 12 h 6.7 min in the five cities. 24 September 2027: 12 h 5.6 min to 12 h 6.1 min",
+    "year": "2027"
+   },
+   {
+    "shown": "Srinagar: 21 June 14 h 26 min, 22 December 9 h 53 min",
+    "value": [
+     14.4287,
+     9.882
+    ],
+    "source_name": "PyEphem 4.2.1 astronomy library, run by SankhyaIQ for 2027",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Srinagar longest day 14.4287 hours, shortest day 9.8820 hours",
+    "year": "2027"
+   },
+   {
+    "shown": "New Delhi: 21 June 13 h 58 min, 22 December 10 h 19 min",
+    "value": [
+     13.9672,
+     10.3217
+    ],
+    "source_name": "PyEphem 4.2.1 astronomy library, run by SankhyaIQ for 2027",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "New Delhi longest day 13.9672 hours, shortest day 10.3217 hours",
+    "year": "2027"
+   },
+   {
+    "shown": "Mumbai: 21 June 13 h 17 min, 22 December 10 h 59 min",
+    "value": [
+     13.2803,
+     10.984
+    ],
+    "source_name": "PyEphem 4.2.1 astronomy library, run by SankhyaIQ for 2027",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Mumbai longest day 13.2803 hours, shortest day 10.9840 hours",
+    "year": "2027"
+   },
+   {
+    "shown": "Chennai: 21 June 12 h 54 min, 22 December 11 h 21 min",
+    "value": [
+     12.8968,
+     11.3582
+    ],
+    "source_name": "PyEphem 4.2.1 astronomy library, run by SankhyaIQ for 2027",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Chennai longest day 12.8968 hours, shortest day 11.3582 hours",
+    "year": "2027"
+   },
+   {
+    "shown": "Kanyakumari: 21 June 12 h 36 min, 22 December 11 h 39 min",
+    "value": [
+     12.5943,
+     11.6558
+    ],
+    "source_name": "PyEphem 4.2.1 astronomy library, run by SankhyaIQ for 2027",
+    "url": "https://rhodesmill.org/pyephem/",
+    "quote": "Kanyakumari longest day 12.5943 hours, shortest day 11.6558 hours",
+    "year": "2027"
+   }
+  ],
+  "worked_out": "Hours from sunrise to sunset for every day of 2027 at Srinagar 34.08 N 74.80 E, New Delhi 28.61 N 77.21 E, Mumbai 19.08 N 72.88 E, Chennai 13.08 N 80.27 E and Kanyakumari 8.09 N 77.54 E. Sunrise and sunset are the moments when the top edge of the Sun touches a sea level horizon, with 34 minutes of arc for the bending of light. Rays are drawn at 80 pixels for one hour above or below 12 hours. The two days are the ones on which the five values lie closest together.",
+  "second_source": "A second method (declination of the Sun and the sunrise equation) gives the same minute for all ten values. Sunrise and sunset worked out for New Delhi on 21 June: 5:23 and 19:21.",
+  "note": "Hills around a city (Srinagar) hide the Sun for part of the time, which almanac figures leave out."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "lakes-one-scale",
+  "claims": [
+   {
+    "shown": "The largest lake on Earth is more than 100 times the size of Goa",
+    "value": 107,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "Caspian Sea 397,054 square km on this map; Goa 3,702 square km (Census of India area)",
+    "year": "2026"
+   },
+   {
+    "shown": "The 15 largest lakes",
+    "value": 15,
+    "source_name": "Wikipedia, List of lakes by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_lakes_by_area",
+    "quote": "ranks 1 to 15: Caspian Sea, Superior, Victoria, Huron, Michigan, Tanganyika, Baikal, Great Bear Lake, Malawi, Great Slave Lake, Erie, Winnipeg, Ontario, Ladoga, Balkhash",
+    "year": "2026"
+   },
+   {
+    "shown": "Goa 3,700",
+    "value": 3674,
+    "source_name": "DataMeet, official outline of India (site file data/india-states.json)",
+    "url": "https://github.com/datameet/maps",
+    "quote": "area of the Goa outline 3,674 square km; official area 3,702",
+    "year": "2026"
+   },
+   {
+    "shown": "Delhi 1,500",
+    "value": 1507,
+    "source_name": "DataMeet, official outline of India (site file data/india-states.json)",
+    "url": "https://github.com/datameet/maps",
+    "quote": "area of the Delhi outline 1,507 square km; official area 1,484",
+    "year": "2026"
+   },
+   {
+    "shown": "Caspian Sea 397,100",
+    "value": 397054,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 397,054 square km on the shape drawn; Wikipedia list gives 389,000",
+    "year": "2026"
+   },
+   {
+    "shown": "Superior 82,300",
+    "value": 82311,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 82,311 square km on the shape drawn; Wikipedia list gives 82,100",
+    "year": "2026"
+   },
+   {
+    "shown": "Victoria 67,000",
+    "value": 67032,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 67,032 square km on the shape drawn; Wikipedia list gives 59,940",
+    "year": "2026"
+   },
+   {
+    "shown": "Huron 59,900",
+    "value": 59937,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 59,937 square km on the shape drawn; Wikipedia list gives 59,570",
+    "year": "2026"
+   },
+   {
+    "shown": "Michigan 57,500",
+    "value": 57541,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 57,541 square km on the shape drawn; Wikipedia list gives 57,800",
+    "year": "2026"
+   },
+   {
+    "shown": "Tanganyika 32,800",
+    "value": 32755,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 32,755 square km on the shape drawn; Wikipedia list gives 32,900",
+    "year": "2026"
+   },
+   {
+    "shown": "Baikal 31,600",
+    "value": 31550,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 31,550 square km on the shape drawn; Wikipedia list gives 31,722",
+    "year": "2026"
+   },
+   {
+    "shown": "Great Bear 30,900",
+    "value": 30862,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 30,862 square km on the shape drawn; Wikipedia list gives 31,153",
+    "year": "2026"
+   },
+   {
+    "shown": "Malawi 28,800",
+    "value": 28839,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 28,839 square km on the shape drawn; Wikipedia list gives 29,600",
+    "year": "2026"
+   },
+   {
+    "shown": "Great Slave 26,100",
+    "value": 26095,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 26,095 square km on the shape drawn; Wikipedia list gives 27,200",
+    "year": "2026"
+   },
+   {
+    "shown": "Erie 25,700",
+    "value": 25736,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 25,736 square km on the shape drawn; Wikipedia list gives 25,667",
+    "year": "2026"
+   },
+   {
+    "shown": "Winnipeg 24,800",
+    "value": 24792,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 24,792 square km on the shape drawn; Wikipedia list gives 24,514",
+    "year": "2026"
+   },
+   {
+    "shown": "Ontario 19,500",
+    "value": 19464,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 19,464 square km on the shape drawn; Wikipedia list gives 19,011",
+    "year": "2026"
+   },
+   {
+    "shown": "Ladoga 17,700",
+    "value": 17666,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 17,666 square km on the shape drawn; Wikipedia list gives 17,700",
+    "year": "2026"
+   },
+   {
+    "shown": "Balkhash 17,600",
+    "value": 17595,
+    "source_name": "Natural Earth 1:10 million, version 5, land and lakes",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "measured 17,595 square km on the shape drawn; Wikipedia list gives 16,400",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Each outline was measured on the globe (WGS84) and rounded to the nearest 100. Each lake is drawn in its own equal area projection at 0.8 pixels to 1 km, north up. The Caspian outline is the hole in the Natural Earth land layer and takes in the lagoon of Kara Bogaz Gol. The lines inside the lakes follow the shore as on old atlas plates and do not show depth.",
+  "second_source": "The Wikipedia list gives the same 15 lakes in the same order. With the lowest figure in use for the Caspian (371,000 square km without the lagoon) it is still 100.2 times Goa.",
+  "note": "Victoria: the shape measures 67,000 square km, the Wikipedia list says 59,940 and older reference books say about 68,800. The Caspian has been shrinking, so its present area is below the mapped one."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "eight-thousanders",
+  "claims": [
+   {
+    "shown": "All 14 peaks above 8,000 metres were first climbed between 1950 and 1964",
+    "value": [
+     14,
+     1950,
+     1964
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "14 rows; first of them Annapurna I, first ascent 3 Jun 1950; last of them Shishapangma, first ascent 2 May 1964",
+    "year": "1950 to 1964"
+   },
+   {
+    "shown": "822 m from the lowest of the 14 to the top of Everest",
+    "value": 822,
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Everest 8,849 m; Shishapangma 8,027 m",
+    "year": "2026"
+   },
+   {
+    "shown": "Kangchenjunga: India’s highest",
+    "value": 8586,
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Kangchenjunga 8,586 m, Nepal/India",
+    "year": "2026"
+   },
+   {
+    "shown": "8,000 m line and 7,000 m at the clouds",
+    "value": [
+     8000,
+     7000
+    ],
+    "source_name": "Drawn by SankhyaIQ",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "0.514 pixels to a metre above 7,000 m",
+    "year": "2026"
+   },
+   {
+    "shown": "Annapurna 8,091 m, 1950",
+    "value": [
+     8091,
+     1950
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Annapurna: 8,091 m; first ascent 3 Jun 1950",
+    "year": "1950"
+   },
+   {
+    "shown": "Everest 8,849 m, 1953",
+    "value": [
+     8849,
+     1953
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Everest: 8,849 m; first ascent 29 May 1953",
+    "year": "1953"
+   },
+   {
+    "shown": "Nanga Parbat 8,125 m, 1953",
+    "value": [
+     8125,
+     1953
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Nanga Parbat: 8,125 m; first ascent 3 Jul 1953",
+    "year": "1953"
+   },
+   {
+    "shown": "K2 8,611 m, 1954",
+    "value": [
+     8611,
+     1954
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "K2: 8,611 m; first ascent 31 Jul 1954",
+    "year": "1954"
+   },
+   {
+    "shown": "Cho Oyu 8,188 m, 1954",
+    "value": [
+     8188,
+     1954
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Cho Oyu: 8,188 m; first ascent 19 Oct 1954",
+    "year": "1954"
+   },
+   {
+    "shown": "Makalu 8,485 m, 1955",
+    "value": [
+     8485,
+     1955
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Makalu: 8,485 m; first ascent 15 May 1955",
+    "year": "1955"
+   },
+   {
+    "shown": "Kangchenjunga 8,586 m, 1955",
+    "value": [
+     8586,
+     1955
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Kangchenjunga: 8,586 m; first ascent 25 May 1955",
+    "year": "1955"
+   },
+   {
+    "shown": "Manaslu 8,163 m, 1956",
+    "value": [
+     8163,
+     1956
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Manaslu: 8,163 m; first ascent 9 May 1956",
+    "year": "1956"
+   },
+   {
+    "shown": "Lhotse 8,516 m, 1956",
+    "value": [
+     8516,
+     1956
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Lhotse: 8,516 m; first ascent 18 May 1956",
+    "year": "1956"
+   },
+   {
+    "shown": "Gasherbrum II 8,034 m, 1956",
+    "value": [
+     8034,
+     1956
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Gasherbrum II: 8,034 m; first ascent 7 Jul 1956",
+    "year": "1956"
+   },
+   {
+    "shown": "Broad Peak 8,051 m, 1957",
+    "value": [
+     8051,
+     1957
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Broad Peak: 8,051 m; first ascent 9 Jun 1957",
+    "year": "1957"
+   },
+   {
+    "shown": "Gasherbrum I 8,080 m, 1958",
+    "value": [
+     8080,
+     1958
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Gasherbrum I: 8,080 m; first ascent 5 Jul 1958",
+    "year": "1958"
+   },
+   {
+    "shown": "Dhaulagiri 8,167 m, 1960",
+    "value": [
+     8167,
+     1960
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Dhaulagiri: 8,167 m; first ascent 13 May 1960",
+    "year": "1960"
+   },
+   {
+    "shown": "Shishapangma 8,027 m, 1964",
+    "value": [
+     8027,
+     1964
+    ],
+    "source_name": "Wikipedia, Eight-thousander",
+    "url": "https://en.wikipedia.org/wiki/Eight-thousander",
+    "quote": "Shishapangma: 8,027 m; first ascent 2 May 1964",
+    "year": "1964"
+   }
+  ],
+  "worked_out": "8,849 - 8,027 = 822 metres. Peaks stand in the order of the first climb, evenly spaced. Every summit is drawn at its true height above 7,000 m at one scale. The outline of each mountain is an illustration.",
+  "second_source": "Everest 8,849 m and Kangchenjunga 8,586 m are also on the site already, from the Survey Department of Nepal and Encyclopaedia Britannica. Nanga Parbat is given as 8,126 m and Gasherbrum II as 8,035 m in some lists, one metre more than here."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "people-by-latitude",
+  "claims": [
+   {
+    "shown": "Half of all people live north of 25° North; half above this line and half below it",
+    "value": 49.8,
+    "source_name": "Worked out by SankhyaIQ from World Bank 2025 populations and GeoNames towns",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "49.8% live north of 25.0 N; the exact halfway line falls at 24.9 N",
+    "year": "2025"
+   },
+   {
+    "shown": "a line that crosses India",
+    "value": null,
+    "source_name": "DataMeet, official outline of India (site file data/india-states.json)",
+    "url": "https://github.com/datameet/maps",
+    "quote": "India runs from about 8 to 37 N on the mainland",
+    "year": "2026"
+   },
+   {
+    "shown": "each dot is 10 million people",
+    "value": 822,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "WLD 8215424893, drawn as 822 dots",
+    "year": "2025"
+   },
+   {
+    "shown": "the world’s land cut into as many dots",
+    "value": 822,
+    "source_name": "Natural Earth 1:10 million, version 5, countries",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "134.48 million square km of land without Antarctica, so one dot is 163,600 square km",
+    "year": "2026"
+   },
+   {
+    "shown": "24% of the land north of 50° North",
+    "value": 23.6,
+    "source_name": "Natural Earth 1:10 million, version 5, countries",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "23.6% of land without Antarctica lies north of 50 N",
+    "year": "2026"
+   },
+   {
+    "shown": "5% of the people north of 50° North",
+    "value": 4.87,
+    "source_name": "Worked out by SankhyaIQ from World Bank 2025 populations and GeoNames towns",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "4.87% live north of 50 N",
+    "year": "2025"
+   },
+   {
+    "shown": "Six in ten people live level with India, 8° to 37° North",
+    "value": 60.0,
+    "source_name": "Worked out by SankhyaIQ from World Bank 2025 populations and GeoNames towns",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "60.0% live between 8.08 N and 37.1 N",
+    "year": "2025"
+   },
+   {
+    "shown": "60° N, 40° N, Equator, 20° S and 40° S on the scale at the side",
+    "value": [
+     60,
+     40,
+     0,
+     -20,
+     -40
+    ],
+    "source_name": "Lines of latitude drawn by SankhyaIQ",
+    "url": "https://www.naturalearthdata.com/",
+    "quote": "rows are two degrees deep",
+    "year": "2026"
+   },
+   {
+    "shown": "London and Berlin, New York and Beijing, Chennai, Lagos, Jakarta, São Paulo, Sydney and Cape Town",
+    "value": null,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "latitudes 51.5, 52.5, 40.7, 39.9, 13.1, 6.5, -6.2, -23.5, -33.9, -33.9: each name stands at the end of its two degree row",
+    "year": "2026"
+   },
+   {
+    "shown": "India 1.46 billion",
+    "value": 1463865525,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "IND 1463865525",
+    "year": "2025"
+   },
+   {
+    "shown": "Rest of Asia 3.36 billion",
+    "value": 3359600000,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "all economies of Asia in the GeoNames grouping, without India",
+    "year": "2025"
+   },
+   {
+    "shown": "Africa 1.55 billion",
+    "value": 1546900000,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "all economies of Africa",
+    "year": "2025"
+   },
+   {
+    "shown": "Europe 0.75 billion",
+    "value": 746100000,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "all economies of Europe, with the whole of Russia",
+    "year": "2025"
+   },
+   {
+    "shown": "North America 0.61 billion",
+    "value": 612400000,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "all economies of North and Central America and the Caribbean",
+    "year": "2025"
+   },
+   {
+    "shown": "South America 0.44 billion",
+    "value": 437800000,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "all economies of South America",
+    "year": "2025"
+   },
+   {
+    "shown": "Oceania 0.05 billion",
+    "value": 48700000,
+    "source_name": "World Bank API, SP.POP.TOTL, all countries, 2025 (last updated 2026-11-11)",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "all economies of Oceania",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "The 217 economies of the World Bank add up to 8,192,078,152. The World row is 8,215,424,893. The difference of 23,346,741 is Taiwan, which the World row includes and the list does not, and it was given to the towns of Taiwan. Each total was spread over the GeoNames towns of that country in step with town size. India was first shared among states with the official projected populations for 2026 (Technical Group on Population Projections, as used on the site), because GeoNames holds fewer towns for the northern states. Rows are two degrees deep. Dots are carried down the page so that every region keeps its right total.",
+  "second_source": "Rough check by hand with approximate figures for the countries, states and provinces that lie north of 25 N: about 4.13 billion of 8.22 billion, 50.3%. A trial with approximate census totals for the provinces of China moved the halfway line only from 24.9 to 25.1 N. The approximate figures were recalled and were used for these checks only.",
+  "note": "The spread within a country is an estimate, so the line is right to about half a degree. That is why the poster says 25° and gives no decimals."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "rain-tubes",
+  "claims": [
+   {
+    "shown": "A year’s rain at Mawsynram would stand 11.9 metres deep; 11,872",
+    "value": 11872,
+    "source_name": "WMO, Records of Weather and Climate Extremes Table, 25 July 2025",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "Asia (WMO Region II), highest average annual precipitation: 11.872 m (467.4 in.), 38 years, Mawsynram, India",
+    "year": "38 year average"
+   },
+   {
+    "shown": "table of weather extremes, July 2025",
+    "value": 2025,
+    "source_name": "WMO, Records of Weather and Climate Extremes Table, 25 July 2025",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "dated 25 July 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "In New Delhi, 76 cm; 759",
+    "value": 758.9,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "New Delhi Safdarjung | 28.583 | 77.200 | 758.9",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "15.6 times as much rain falls on Mawsynram as on New Delhi in a year",
+    "value": 15.6,
+    "source_name": "WMO, Records of Weather and Climate Extremes Table, 25 July 2025",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "11,872 divided by 758.9",
+    "year": "38 year average and 1991 to 2020"
+   },
+   {
+    "shown": "One drop is 10 mm; a house 12 m high; a person of 1.65 m",
+    "value": null,
+    "source_name": "Drawn by SankhyaIQ",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "0.0857 pixels to a millimetre for tubes, house and person",
+    "year": "2026"
+   },
+   {
+    "shown": "Cherrapunji 11,176",
+    "value": 11175.8,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Cherrapunjee | annual_mm 11175.8",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Quibdó 8,157",
+    "value": 8156.9,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Aeropuerto El Carano, Colombia | annual_mm 8156.9",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Mahabaleshwar 5,883",
+    "value": 5882.6,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Mahabaleshwar | annual_mm 5882.6",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Pasighat 4,165",
+    "value": 4165.1,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Passighat | annual_mm 4165.1",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Mangaluru 3,748",
+    "value": 3747.6,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Mangalore Bajpe Airport | annual_mm 3747.6",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Panaji 2,984",
+    "value": 2984.1,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Panjim | annual_mm 2984.1",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Mumbai 2,502",
+    "value": 2502.3,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Mumbai Santacruz | annual_mm 2502.3",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Kolkata 1,813",
+    "value": 1813.3,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Kolkata Alipore | annual_mm 1813.3",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Chennai 1,377",
+    "value": 1376.8,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Chennai Nungambakkam | annual_mm 1376.8",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Bengaluru 1,078",
+    "value": 1077.6,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Bengaluru | annual_mm 1077.6",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Jaipur 600",
+    "value": 600.3,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Jaipur | annual_mm 600.3",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Bikaner 286",
+    "value": 285.9,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "Bikaner | annual_mm 285.9",
+    "year": "1991 to 2020"
+   },
+   {
+    "shown": "Abu Simbel 0.3",
+    "value": 0.3,
+    "source_name": "WMO Climatological Standard Normals 1991 to 2020, NOAA NCEI accession 0253808, tidy copy by DataHub",
+    "url": "https://datahub.io/core/world-precipitation-normals",
+    "quote": "AbuSimbel, Egypt | annual_mm 0.3",
+    "year": "1991 to 2020"
+   }
+  ],
+  "worked_out": "11,872 / 758.9 = 15.64. Each tube is eight drops wide and one row is 80 mm, so height follows the rain. The last drop is cut down by area. The house, the person and the tubes are at one scale. The figures of the stations were supplied to the WMO by the India Meteorological Department and other national services.",
+  "second_source": "Mumbai Santacruz 2,502.3 mm and Colaba 2,213.4 mm also stand on the Wikipedia climate tables for 1991 to 2020, which cite the India Meteorological Department. New Delhi 758.9 and Kolkata 1,813.3 also stand on the Wikipedia list of cities by average precipitation. Mawsynram 11,872 mm is also on its Wikipedia page.",
+  "note": "Mawsynram has no figure in the 1991 to 2020 set, so its long average is used and the source line says so. Jaisalmer was left out because it is not in the WMO set and two other pages disagree (237 and 257 mm)."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "India's hottest day came within 6 degrees of the world record",
+  "claims": [
+   {
+    "shown": "56.7 °C, Death Valley, USA, 10 July 1913",
+    "value": 56.7,
+    "source_name": "WMO, Records of Weather and Climate Extremes Table, 25 July 2025",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "56.7 °C (134 °F) 10/July/1913, Furnace Creek (Greenland Ranch), CA, USA",
+    "year": "1913"
+   },
+   {
+    "shown": "−89.2 °C, Vostok, Antarctica, 21 July 1983",
+    "value": -89.2,
+    "source_name": "WMO, Records of Weather and Climate Extremes Table, 25 July 2025",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "-89.2 °C (-128.6 °F) 21/July/1983, Vostok, Antarctica",
+    "year": "1983"
+   },
+   {
+    "shown": "51.0 °C, Phalodi, Rajasthan, 19 May 2016",
+    "value": 51.0,
+    "source_name": "Japan Meteorological Agency, extra report of 24 May 2016, quoting the India Meteorological Department",
+    "url": "https://www.data.jma.go.jp/cpd/monitor/extra/20160524/extra20160524.pdf",
+    "quote": "インド気象局によると、ファローディでは5月19日に日最高気温51.0℃を記録し (daily maximum of 51.0 °C at Phalodi on 19 May, a new record for all of India)",
+    "year": "2016"
+   },
+   {
+    "shown": "−45.0 °C, Dras, Ladakh",
+    "value": -45.0,
+    "source_name": "Wikipedia, Climate of India",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_India",
+    "quote": "India’s lowest recorded temperature was −45.0 °C (−49 °F) in Dras, Ladakh.",
+    "year": "no date given"
+   },
+   {
+    "shown": "within 6 degrees of the world record",
+    "value": 5.7,
+    "source_name": "WMO, Records of Weather and Climate Extremes Table, 25 July 2025",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "56.7 - 51.0",
+    "year": "2016"
+   },
+   {
+    "shown": "0 °C, water freezes",
+    "value": 0,
+    "source_name": "Physical constant",
+    "url": "https://wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "quote": "freezing point of water",
+    "year": "2026"
+   },
+   {
+    "shown": "about 870 km apart",
+    "value": 871.5,
+    "source_name": "GeoNames places of 500 people or more, via the Python package geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "Phalodi 27.131 N, 72.368 E; Dras 34.428 N, 75.762 E",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "56.7 - 51.0 = 5.7 degrees. The distance is the geodesic on WGS84: 871.5 km. The column is drawn at 2.7 units to a degree.",
+  "second_source": "Phalodi: also on Wikipedia, Climate of India (51.0 °C). Dras: the Wikipedia page on Dras has −45 °C in its climate table, with no source given.",
+  "note": "Dras is the weakest figure of the fifteen pieces. No official page with it could be opened, and some websites give −60 °C for January 1995. It is not in the title and the plate names Wikipedia as its source."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "The Indian Ocean is one fifth of all the sea",
+  "claims": [
+   {
+    "shown": "Pacific 46.6%",
+    "value": 46.6,
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "Pacific Ocean: 168,723,000 (46.6%)",
+    "year": "2026"
+   },
+   {
+    "shown": "Atlantic 23.5%",
+    "value": 23.5,
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "Atlantic Ocean: 85,133,000 (23.5%)",
+    "year": "2026"
+   },
+   {
+    "shown": "Indian 19.5%; one fifth; 70.6 million sq km",
+    "value": [
+     19.5,
+     70560000
+    ],
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "Indian Ocean: 70,560,000 (19.5%)",
+    "year": "2026"
+   },
+   {
+    "shown": "Southern 6.1%",
+    "value": 6.1,
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "Antarctic/Southern Ocean: 21,960,000 (6.1%)",
+    "year": "2026"
+   },
+   {
+    "shown": "Arctic 4.3%",
+    "value": 4.3,
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "Arctic Ocean: 15,558,000 (4.3%)",
+    "year": "2026"
+   },
+   {
+    "shown": "about 21 times the area of India",
+    "value": 21.5,
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "70,560,000 / 3,287,263",
+    "year": "2026"
+   },
+   {
+    "shown": "The Pacific is larger than the next two oceans put together",
+    "value": null,
+    "source_name": "Wikipedia, Ocean, table of the oceans",
+    "url": "https://en.wikipedia.org/wiki/Ocean",
+    "quote": "168,723,000 against 85,133,000 + 70,560,000 = 155,693,000",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "The five areas add up to the total row, 361,900,000 sq km within rounding. The cells of the drop were computed so that every area is right to within 0.24%.",
+  "second_source": "The figures are the ones usually credited to NOAA (ETOPO1 ocean volumes). Both NOAA addresses for that table failed to open, so the plate names the page that was read."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Uttar Pradesh is as large as the United Kingdom",
+  "claims": [
+   {
+    "shown": "Uttar Pradesh 2.41 lakh sq km",
+    "value": 240928,
+    "source_name": "Wikipedia, States and union territories of India (Census of India figures)",
+    "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "quote": "Uttar Pradesh: 240,928",
+    "year": "2011"
+   },
+   {
+    "shown": "Rajasthan 3.42 lakh sq km",
+    "value": 342239,
+    "source_name": "Wikipedia, States and union territories of India (Census of India figures)",
+    "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "quote": "Rajasthan: 342,239",
+    "year": "2011"
+   },
+   {
+    "shown": "Maharashtra 3.08 lakh sq km",
+    "value": 307713,
+    "source_name": "Wikipedia, States and union territories of India (Census of India figures)",
+    "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "quote": "Maharashtra: 307,713",
+    "year": "2011"
+   },
+   {
+    "shown": "Tamil Nadu 1.30 lakh sq km",
+    "value": 130058,
+    "source_name": "Wikipedia, States and union territories of India (Census of India figures)",
+    "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "quote": "Tamil Nadu: 130,058",
+    "year": "2011"
+   },
+   {
+    "shown": "Bihar 0.94 lakh sq km",
+    "value": 94163,
+    "source_name": "Wikipedia, States and union territories of India (Census of India figures)",
+    "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "quote": "Bihar: 94,163",
+    "year": "2011"
+   },
+   {
+    "shown": "Assam 0.78 lakh sq km",
+    "value": 78438,
+    "source_name": "Wikipedia, States and union territories of India (Census of India figures)",
+    "url": "https://en.wikipedia.org/wiki/States_and_union_territories_of_India",
+    "quote": "Assam: 78,438",
+    "year": "2011"
+   },
+   {
+    "shown": "United Kingdom 2.45 lakh sq km",
+    "value": 244820,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "United Kingdom: areakm2 244820",
+    "year": "2026"
+   },
+   {
+    "shown": "Rep. of the Congo 3.42 lakh sq km",
+    "value": 342000,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "Rep. of the Congo: areakm2 342000",
+    "year": "2026"
+   },
+   {
+    "shown": "Italy 3.01 lakh sq km",
+    "value": 301230,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "Italy: areakm2 301230",
+    "year": "2026"
+   },
+   {
+    "shown": "Greece 1.32 lakh sq km",
+    "value": 131940,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "Greece: areakm2 131940",
+    "year": "2026"
+   },
+   {
+    "shown": "Hungary 0.93 lakh sq km",
+    "value": 93030,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "Hungary: areakm2 93030",
+    "year": "2026"
+   },
+   {
+    "shown": "Czechia 0.79 lakh sq km",
+    "value": 78866,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "Czechia: areakm2 78866",
+    "year": "2026"
+   },
+   {
+    "shown": "Every pair here is within 2.5% of each other",
+    "value": 2.1,
+    "source_name": "GeoNames country table, via geonamescache 3.0.2",
+    "url": "https://www.geonames.org/",
+    "quote": "differences: UP 1.6%, Rajasthan 0.1%, Maharashtra 2.1%, Tamil Nadu 1.4%, Bihar 1.2%, Assam 0.5%",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "State areas are the Census figures already used on the site (data/states.json). Outlines are drawn in equal area projections at one unit to 10 km. The areas of the drawn shapes differ from the printed figures by less than 1%.",
+  "second_source": "The npm package world-countries gives the same six country areas to within 1% (United Kingdom 242,900, Congo 342,000, Italy 301,336, Greece 131,990, Hungary 93,028, Czechia 78,865)."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "The two largest deserts on Earth are frozen",
+  "claims": [
+   {
+    "shown": "The two largest deserts on Earth are frozen",
+    "value": null,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "ranks 1 and 2: Antarctic Desert and Arctic Desert, type: Polar ice and tundra",
+    "year": "2026"
+   },
+   {
+    "shown": "Antarctic 14.2 million sq km",
+    "value": 14200000,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Antarctic: 14,200,000 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "Arctic 13.9 million sq km",
+    "value": 13900000,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Arctic: 13,900,000 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "Sahara 9.2 million sq km",
+    "value": 9200000,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Sahara: 9,200,000 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "Arabian 2.3 million sq km",
+    "value": 2330000,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Arabian: 2,330,000 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "Australian 1.4 million sq km",
+    "value": 1371000,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Australian: 1,371,000 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "Gobi 1.3 million sq km",
+    "value": 1295000,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Gobi: 1,295,000 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "Thar 0.26 million sq km",
+    "value": 264091,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "Thar: 264,091 km²",
+    "year": "2026"
+   },
+   {
+    "shown": "The Sahara is the largest hot desert",
+    "value": null,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "rank 3, type: Subtropical",
+    "year": "2026"
+   },
+   {
+    "shown": "about 35 times the size of the Thar",
+    "value": 34.8,
+    "source_name": "Wikipedia, List of deserts by area",
+    "url": "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+    "quote": "9,200,000 / 264,091",
+    "year": "2026"
+   },
+   {
+    "shown": "the Thar lies across India and Pakistan",
+    "value": null,
+    "source_name": "Wikipedia, Thar Desert",
+    "url": "https://en.wikipedia.org/wiki/Thar_Desert",
+    "quote": "about two-thirds of the desert lies in India, with the rest in Pakistan",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "9,200,000 / 264,091 = 34.8. All dunes have one shape, so their areas follow the square of their width: 340 units for 14.2 million sq km. The six largest on the list are shown and then the Thar, which is 17th.",
+  "second_source": "The page on the Thar Desert also gives 264,091 sq km (from the Encyclopedia of Deserts, 1999). Many books still say about 200,000, with which the Sahara would be 46 times the Thar."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "The Andaman and Nicobar Islands have 28% of India's coast",
+  "claims": [
+   {
+    "shown": "28% of India's coast",
+    "value": 27.8,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "3,083.50 of 11,098.81 km",
+    "year": "2025"
+   },
+   {
+    "shown": "The whole coast is now put at 11,099 km, up from 7,517 km",
+    "value": [
+     11098.81,
+     7516.6
+    ],
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "The length of India’s coastline of 7516.6 km has been re-assessed to 11098.81 km by National Hydrographic Office (NHO)",
+    "year": "2025"
+   },
+   {
+    "shown": "Daman and Diu with 54 km",
+    "value": 54.38,
+    "source_name": "Survey of India, Length of Coastline of India (site story and data)",
+    "url": "https://www.surveyofindia.gov.in/webroot/UserFiles/files/Length%20of%20Coastline%20of%20India.pdf",
+    "quote": "54.38; the same value closes the sum of the thirteen entries to 11,098.81",
+    "year": "2025"
+   },
+   {
+    "shown": "Each bead is 50 km of coast",
+    "value": 50,
+    "source_name": "Drawn by SankhyaIQ",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "220 beads: 62, 47, 21, 21, 18, 14, 12, 11, 7, 4 and 3",
+    "year": "2026"
+   },
+   {
+    "shown": "adopted in 2025",
+    "value": 2025,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "promulgated in a circular of the Ministry of Ports, Shipping and Waterways dated 29 April 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "Andaman and Nicobar 3,084 km",
+    "value": 3083.5,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Andaman and Nicobar: 1,962.00 to 3,083.50",
+    "year": "2025"
+   },
+   {
+    "shown": "Gujarat 2,341 km",
+    "value": 2340.62,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Gujarat: 1,214.70 to 2,340.62",
+    "year": "2025"
+   },
+   {
+    "shown": "Tamil Nadu 1,069 km",
+    "value": 1068.69,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Tamil Nadu: 906.9 to 1,068.69",
+    "year": "2025"
+   },
+   {
+    "shown": "Andhra Pradesh 1,053 km",
+    "value": 1053.07,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Andhra Pradesh: 973.7 to 1,053.07",
+    "year": "2025"
+   },
+   {
+    "shown": "Maharashtra 878 km",
+    "value": 877.97,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Maharashtra: 652.6 to 877.97",
+    "year": "2025"
+   },
+   {
+    "shown": "West Bengal 721 km",
+    "value": 721.02,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "West Bengal: 157.5 to 721.02",
+    "year": "2025"
+   },
+   {
+    "shown": "Kerala 600 km",
+    "value": 600.15,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Kerala: 569.7 to 600.15",
+    "year": "2025"
+   },
+   {
+    "shown": "Odisha 575 km",
+    "value": 574.71,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Odisha: 476.4 to 574.71",
+    "year": "2025"
+   },
+   {
+    "shown": "Karnataka 343 km",
+    "value": 343.3,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Karnataka: 280 to 343.30",
+    "year": "2025"
+   },
+   {
+    "shown": "Goa 194 km",
+    "value": 193.95,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Goa: 160.50 to 193.95",
+    "year": "2025"
+   },
+   {
+    "shown": "Lakshadweep 145 km",
+    "value": 144.8,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Lakshadweep: 132 to 144.80",
+    "year": "2025"
+   },
+   {
+    "shown": "Puducherry 43 km",
+    "value": 42.65,
+    "source_name": "PIB release of the Ministry of Earth Sciences, 4 December 2025",
+    "url": "https://www.moes.gov.in/sites/default/files/PIB2198800.pdf",
+    "quote": "Puducherry: 30.60 to 42.65",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "3,083.50 / 11,098.81 = 27.8%. The thirteen lengths add up to 11,098.81 exactly. Beads for a state are its length divided by 50 and rounded. The map is the official outline.",
+  "second_source": "The story on the coastline already on the site has the same thirteen lengths, taken from the Survey of India paper."
+ }
+]

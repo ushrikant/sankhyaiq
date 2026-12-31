@@ -1,0 +1,1465 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "lion-mane",
+  "claims": [
+   {
+    "shown": "177, 1968",
+    "value": 177,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "...177 lions were recorded (visual count; the pugmark method gave 166)",
+    "year": "1968"
+   },
+   {
+    "shown": "180, 1974",
+    "value": 180,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "The second Asiatic Lion population estimation was carried out in 1974 and counted 180 lions",
+    "year": "1974"
+   },
+   {
+    "shown": "205, 1979",
+    "value": 205,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "Lion population estimation was carried out in 1979 and recorded 205 lions",
+    "year": "1979"
+   },
+   {
+    "shown": "239, 1985",
+    "value": 239,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "Lion population estimation was carried out in 1985 and recorded 239 lions",
+    "year": "1985"
+   },
+   {
+    "shown": "284, 1990",
+    "value": 284,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "Lion population estimation was carried out in 1990 and recorded 284 lions",
+    "year": "1990"
+   },
+   {
+    "shown": "304, 1995",
+    "value": 304,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "The Lion population was estimated in 1995 by bait count method and recorded 304 lions",
+    "year": "1995"
+   },
+   {
+    "shown": "327, 2001",
+    "value": 327,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "...with an estimate of 327 individuals",
+    "year": "2001"
+   },
+   {
+    "shown": "359, 2005",
+    "value": 359,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "Asiatic lion population estimation was conducted in 2005 and recorded 359 lions",
+    "year": "2005"
+   },
+   {
+    "shown": "411, 2010",
+    "value": 411,
+    "source_name": "Indian Forester, history of Asiatic lion population estimation",
+    "url": "https://indianforester.co.in/index.php/indianforester/article/download/119351/82123/281354",
+    "quote": "The Lion population estimation in 2010 recorded 411 lions",
+    "year": "2010"
+   },
+   {
+    "shown": "523, 2015",
+    "value": 523,
+    "source_name": "Gujarat Forest Department, lion population report 2020 (Poonam Avlokan), Table 1 and Figure 3",
+    "url": "https://fed.gujarat.gov.in/writereaddata/Portal/News/292_1_0000.pdf",
+    "quote": "pegged the lion numbers at 523",
+    "year": "2015"
+   },
+   {
+    "shown": "674, 2020",
+    "value": 674,
+    "source_name": "Gujarat Forest Department, lion population report 2020 (Poonam Avlokan), Table 1 and Figure 3",
+    "url": "https://fed.gujarat.gov.in/writereaddata/Portal/News/292_1_0000.pdf",
+    "quote": "a population of 674 individuals",
+    "year": "2020"
+   },
+   {
+    "shown": "891, 2025",
+    "value": 891,
+    "source_name": "16th Asiatic Lion Population Estimation 2025, Global Ecology and Conservation",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351989425006109",
+    "quote": "increased from 674 individuals in 2020 to 891 in 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "lions in May 2025",
+    "value": 891,
+    "source_name": "16th Asiatic Lion Population Estimation 2025, Global Ecology and Conservation",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351989425006109",
+    "quote": "16th estimation, conducted in May 2025",
+    "year": "2025",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "up 32% in five years",
+    "value": 32.2,
+    "source_name": "16th Asiatic Lion Population Estimation 2025, Global Ecology and Conservation",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2351989425006109",
+    "quote": "The population increased by 32.20 % then 2020 (n = 674)",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "Length of the middle strand of each lock = lions x 0.532 px, measured outwards from the circle round the face. The dotted rings stand at 200, 400, 600 and 800 lions on the same scale. 891/674 = 1.322.",
+  "second_source": "The Gujarat Forest Department chart gives 284, 304, 327, 359, 411, 523 and 674 for 1990 to 2020. Gujarat Samachar (World Lion Day table) prints 177, 180, 205, 239, 284, 304, 327, 411, 523, 674 and 891. The site already prints 891 for 2025 (data/wildlife-counts.json). Caution: the table on the Wikipedia page for Gir National Park prints other totals for 1979 to 1995 (261, 252, 249, 265). The official series is used here."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "tiger-stripes",
+  "claims": [
+   {
+    "shown": "India's 3,682 tigers",
+    "value": 3682,
+    "source_name": "Status of Tigers 2022, NTCA and Wildlife Institute of India",
+    "url": "https://conservewildcats.org/wp-content/uploads/sites/5/2023/08/India-IndiaStatusofTigers2022.pdf",
+    "quote": "Total (all India): 3682 (range 3167 to 3925)",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Madhya Pradesh 785",
+    "value": 785,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Madhya Pradesh: 785 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Karnataka 563",
+    "value": 563,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Karnataka: 563 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Uttarakhand 560",
+    "value": 560,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Uttarakhand: 560 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Maharashtra 444",
+    "value": 444,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Maharashtra: 444 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Tamil Nadu 306",
+    "value": 306,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Tamil Nadu: 306 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Assam 227",
+    "value": 227,
+    "source_name": "Status of Tigers 2022, NTCA and Wildlife Institute of India",
+    "url": "https://conservewildcats.org/wp-content/uploads/sites/5/2023/08/India-IndiaStatusofTigers2022.pdf",
+    "quote": "Assam: 227. Subtotal, North East Hills and Brahmaputra Plains: 236",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Kerala 213",
+    "value": 213,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Kerala: 213 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Uttar Pradesh 205",
+    "value": 205,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Uttar Pradesh: 205 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "West Bengal 101",
+    "value": 101,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Sunderbans: 101 / 88 / 76 for 2022, 2018 and 2014",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Rajasthan 88",
+    "value": 88,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Rajasthan: 88 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Andhra Pradesh 63",
+    "value": 63,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Andhra Pradesh: 63 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Bihar 54",
+    "value": 54,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Bihar: 54 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Telangana 21",
+    "value": 21,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Telangana: 21 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Odisha 20",
+    "value": 20,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Odisha: 20 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Chhattisgarh 17",
+    "value": 17,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Chhattisgarh: 17 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Arunachal Pradesh 9",
+    "value": 9,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Arunachal Pradesh: 9 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Goa 5",
+    "value": 5,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Goa: 5 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Jharkhand 1",
+    "value": 1,
+    "source_name": "PIB release 2076921, Annexure I, tigers by state",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2076921",
+    "quote": "Jharkhand: 1 is the first figure of the row, for 2022",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   }
+  ],
+  "worked_out": "One in five: 785/3,682 = 21.3%. The 18 figures add up to 3,682. Stripe length = tigers x 1.1 px from the left edge of the page.",
+  "second_source": "PIB release 1943922: Madhya Pradesh 785, Karnataka 563, Uttarakhand 560, Maharashtra 444, average 3682. The site prints Assam 227. PIB Annexure I prints 229 for Assam. Only 227 makes the North East subtotal (227 + 9 = 236) and the national total (3,682) add up, so 227 is used. The report also lists 2 tigers in northern West Bengal outside these totals. They are left off and the deck says West Bengal is the Sundarbans only."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "animal-race",
+  "claims": [
+   {
+    "shown": "Peregrine falcon, in a dive, 389 km/h, 1,081 m",
+    "value": 389,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "389 km/h. Set in a hunting dive, not level flight",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Racing pigeon 148.9 km/h, 414 m",
+    "value": 148.9,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "148.9 km/h. Average speed over a 400-mile (640 km) race",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Grey-headed albatross 127 km/h, 353 m. It had a storm wind behind it",
+    "value": 127,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "127 km/h. Sustained ground speed for about nine hours with no rest, riding high tailwinds in an Antarctic storm",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Cheetah 104 km/h, 289 m",
+    "value": 104,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "a reliably recorded top speed of 104 km/h; claims above 114 km/h are discredited",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Pronghorn 88.5 km/h, 246 m",
+    "value": 88.5,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "88.5 km/h. Estimated from a vehicle odometer",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Blackbuck 80 km/h, 222 m, India",
+    "value": 80,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "80 km/h. Can sustain that speed for over 1.5 km",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Thoroughbred horse 71 km/h, 197 m",
+    "value": 70.76,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "Domestic horse 70.76 to 88.5 km/h, with the top speed set by a Thoroughbred. Quarter Horse 88.5 km/h in sprints",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Ostrich 61 km/h, 169 m",
+    "value": 61,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "Only 61 km/h is reliably measured, from the speedometer of a car. Higher figures are unconfirmed",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Fastest human 44 km/h, 123 m",
+    "value": 44.35,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "44.35 km/h instantaneous, during Usain Bolt's 100 m record",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Asian elephant 25 km/h, 69 m",
+    "value": 25,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "Asian: 25 km/h, no method given",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Killer whale 56 km/h, 156 m",
+    "value": 56,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "56 km/h. Cited to a US Fish & Wildlife Service page",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Mako shark 50 km/h, 139 m",
+    "value": 50,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "Reliably clocked at 50 km/h unimpeded. The 72 figure is flagged dubious",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Common dolphin 37 km/h, 103 m",
+    "value": 37,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "Common: recorded top speed of 9.3 to 10.3 m/s, 33 to 37 km/h",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Sailfish 30 km/h, 83 m",
+    "value": 29.88,
+    "source_name": "Svendsen and others (2016), Biology Open",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087677",
+    "quote": "Sailfish: 8.3 +/- 1.4 m/s",
+    "year": "2016"
+   },
+   {
+    "shown": "Sailfish used to be credited with 109 km/h",
+    "value": 109.19,
+    "source_name": "Wikipedia, Fastest animals",
+    "url": "https://en.wikipedia.org/wiki/Fastest_animals",
+    "quote": "109.19 km/h. Tested in a fishing camp at Long Key, Florida. Marked as dubious",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "A 2016 study of their muscles put their top speed near 30 km/h",
+    "value": 8.3,
+    "source_name": "Svendsen and others (2016), Biology Open",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5087677",
+    "quote": "(approximately 35 m/s) are based on fishermen's records of hooked specimens and are most likely overestimations",
+    "year": "2016"
+   }
+  ],
+  "worked_out": "Metres in ten seconds = km/h / 3.6 x 10: 1,080.6, 413.6, 352.8, 288.9, 245.8, 222.2, 196.6, 169.4, 123.2, 69.4, 155.6, 138.9, 102.8. Sailfish 8.3 m/s x 10 = 83. This assumes the top speed is held for ten seconds, as the deck says. 1 metre = 1.199 px from the start line to the nose of each animal. Distance marks at 200, 400, 600, 800 and 1,000 m. The dots 1, 2, 3, 4, 5, 6 and 7 on the falcon line are seconds. Page read as it stood on 28 December 2026.",
+  "second_source": "The site already prints 389 km/h for the falcon and 104 km/h for the cheetah (components/AnimalComparisons.tsx). Entries the page marks as dubious (marlin 129, swordfish 97, sailfish 109) are not used as speeds."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "oldest-living",
+  "claims": [
+   {
+    "shown": "Mayfly, under 5 minutes. Some adult mayflies live five minutes",
+    "value": 5,
+    "source_name": "Wikipedia, Mayfly",
+    "url": "https://en.wikipedia.org/wiki/Mayfly",
+    "quote": "the adult females of the species live for less than five minutes (Dolania americana)",
+    "year": ""
+   },
+   {
+    "shown": "Mouse 9 years",
+    "value": 9.6,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "aged 9 years 210 days as of 9 February 2023",
+    "year": "2023"
+   },
+   {
+    "shown": "Dog 29 years",
+    "value": 29,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "reached 29 years and died in 1939",
+    "year": "1939"
+   },
+   {
+    "shown": "Cat 38 years",
+    "value": 38,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "was born on August 3, 1967, and died three days after her 38th birthday on August 6, 2005",
+    "year": "2005"
+   },
+   {
+    "shown": "Horse 62 years",
+    "value": 62,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "Bill died in 1822 at the age of 62",
+    "year": "1822"
+   },
+   {
+    "shown": "Human 122 years",
+    "value": 122,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "lived to the age of 122 years and 164 days",
+    "year": ""
+   },
+   {
+    "shown": "Giant tortoise 193 years",
+    "value": 193,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "is reported to be at least 193 years old, hence the oldest currently living terrestrial animal",
+    "year": ""
+   },
+   {
+    "shown": "Bowhead whale 211 years",
+    "value": 211,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "estimate bowhead whales to have lived at least 211 years of age",
+    "year": ""
+   },
+   {
+    "shown": "Greenland shark 272+ years",
+    "value": 272,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "a study published in 2016 found that a 5.02 m (16.5 ft) specimen was between 272 and 512 years old",
+    "year": "2016"
+   },
+   {
+    "shown": "Quahog clam 507 years",
+    "value": 507,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "was found to have lived 507 years",
+    "year": ""
+   },
+   {
+    "shown": "Black coral 4,265 years",
+    "value": 4265,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "are among the oldest continuously living organisms on the planet: around 4,265 years old",
+    "year": ""
+   },
+   {
+    "shown": "Bristlecone pine 4,858 years",
+    "value": 4858,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "has been measured by ring count to be 4,858 years old",
+    "year": ""
+   },
+   {
+    "shown": "Glass sponge 10,000+ years. Some sponges pass 10,000 years",
+    "value": 10000,
+    "source_name": "Wikipedia, List of longest-living organisms",
+    "url": "https://en.wikipedia.org/wiki/List_of_longest-living_organisms",
+    "quote": "Glass sponges found in the East China Sea and Southern Ocean have been estimated to be more than 10,000 years old",
+    "year": ""
+   }
+  ],
+  "worked_out": "Distance of a ring from the centre = 150 px + 68 px x log10(years). The dark rings stand at 1, 10, 100, 1,000 and 10,000 years, so each is ten times the one inside it. The mayfly sits inside the 1 year ring. The shark is placed at 272, the low end of its range. Pages read as they stood in December 2026.",
+  "second_source": "Several of the oldest ages are estimates, which the source line says."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "heartbeats",
+  "claims": [
+   {
+    "shown": "Etruscan shrew 835 a minute, 139 beats",
+    "value": 835,
+    "source_name": "Journal of Experimental Biology 199, 2579 (1996), heart rate of the Etruscan shrew",
+    "url": "https://cob.silverchair.com/jeb/article-pdf/199/12/2579/3392400/jexbio_199_12_2579.pdf",
+    "quote": "The mean +/- S.D. heart rate of resting animals (ambient temperature 22 C) was 835+/-107 per minute",
+    "year": "1996"
+   },
+   {
+    "shown": "Mouse 450 to 750 a minute, 100 beats",
+    "value": 600.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Mouse: 450 to 750 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Hamster 300 to 600 a minute, 75 beats",
+    "value": 450.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Hamster: 300 to 600 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Rat 250 to 400 a minute, 54 beats",
+    "value": 325.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Rat: 250 to 400 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Hen 250 to 300 a minute, 46 beats",
+    "value": 275.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Adult chickens: 250 to 300 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Rabbit 180 to 350 a minute, 44 beats",
+    "value": 265.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Rabbit: 180 to 350 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Cat 120 to 140 a minute, 22 beats",
+    "value": 130.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Cat: 120 to 140 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Dog 70 to 120 a minute, 16 beats",
+    "value": 95.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Dog: 70 to 120 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Dairy cow 48 to 84 a minute, 11 beats",
+    "value": 66.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Dairy cow: 48 to 84 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Horse 28 to 40 a minute, 6 beats",
+    "value": 34.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Horse: 28 to 40 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Elephant 25 to 35 a minute, 5 beats",
+    "value": 30.0,
+    "source_name": "Merck Veterinary Manual, Resting heart rates",
+    "url": "https://www.merckvetmanual.com/reference-values-and-conversion-tables/reference-guides/resting-heart-rates",
+    "quote": "Elephant: 25 to 35 beats per minute",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Human 60 to 100 a minute, 13 beats",
+    "value": 80,
+    "source_name": "Wikipedia, Heart rate, quoting the American Heart Association",
+    "url": "https://en.wikipedia.org/wiki/Heart_rate",
+    "quote": "The American Heart Association states the normal resting adult human heart rate is 60-100 bpm.",
+    "year": ""
+   },
+   {
+    "shown": "Blue whale, diving, 4 to 8 a minute, 1 beat",
+    "value": 6,
+    "source_name": "Stanford University news on the first recording of a blue whale heart rate",
+    "url": "https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate",
+    "quote": "reaching an average minimum of about four to eight beats per minute",
+    "year": "2019"
+   },
+   {
+    "shown": "At the surface 25 to 37 beats a minute",
+    "value": "25 to 37",
+    "source_name": "Stanford University news on the first recording of a blue whale heart rate",
+    "url": "https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate",
+    "quote": "The highest heart rate ... 25 to 37 beats per minutes ... occurred at the surface",
+    "year": "2019"
+   }
+  ],
+  "worked_out": "Beats in ten seconds = middle of the published range / 6, to the nearest beat: 835/6 = 139.2; mouse 600/6 = 100; hamster 450/6 = 75; rat 325/6 = 54.2; hen 275/6 = 45.8; rabbit 265/6 = 44.2; cat 130/6 = 21.7; dog 95/6 = 15.8; human 80/6 = 13.3; cow 66/6 = 11; horse 34/6 = 5.7; elephant 30/6 = 5; whale 6/6 = 1. The spikes stand at the true spacing for each rate. Axis marks 0, 2, 4, 6, 8 and 10 seconds.",
+  "second_source": "The site prints typical values of 800 for the shrew, 550 mouse, 150 cat, 70 human, 28 Asian elephant and 8 blue whale (components/AnimalComparisons.tsx). They fall in or near the ranges used here."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "pregnancy-arcs",
+  "claims": [
+   {
+    "shown": "Opossum 12 days",
+    "value": 12,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Virginia opossum: 12 days; range 12-13",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Rabbit 31 days",
+    "value": 31,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Rabbit: 31 days; range 28-35",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Dog 61 days",
+    "value": 61,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Dog: 61 days; range 58-65",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Tiger 109 days",
+    "value": 109,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Tiger: 109 days; range 105-113",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Goat 150 days",
+    "value": 150,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Goat: 150 days; range 145-155",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Hippo 237 days",
+    "value": 237,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Hippopotamus: 237 days; range 225-250",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Human 270 days",
+    "value": 270,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Human: 270 days; range 259-275",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Cow 283 days",
+    "value": 283,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Cow: 283 days; range 279-287",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Horse 336 days",
+    "value": 336,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Horse: 336 days; range 330-342",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Camel 390 days",
+    "value": 390,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Bactrian camel: 390 days; range 360-420",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Giraffe 430 days",
+    "value": 430,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Giraffe: 430 days; range 420-450",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Indian rhino 478 days",
+    "value": 478,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Indian rhinoceros: 478 days",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Sperm whale 535 days",
+    "value": 535,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Sperm whale: 535 days; range 480-590",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Asian elephant 609 days",
+    "value": 609,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "Asian elephant: 609 days; range 548-670",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "African elephant 670 days",
+    "value": 670,
+    "source_name": "Wikipedia, List of mammalian gestation durations",
+    "url": "https://en.wikipedia.org/wiki/List_of_mammalian_gestation_durations",
+    "quote": "African bush elephant: 670 days",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   }
+  ],
+  "worked_out": "Position = days measured along the centre line of the trunk from its tip (day 0). A wrinkle every 10 days from day 10 to day 660. The pink mark, 1 year, stands at day 365.25. 670 days / 30.44 = 22 months. Page read as it stood on 4 September 2026.",
+  "second_source": "The site prints 660 days for the African elephant and 13 for the opossum as typical values (components/AnimalComparisons.tsx). Wikipedia, Cattle: about nine months. Published figures differ by days or weeks between sources, as the deck says."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "red-list",
+  "claims": [
+   {
+    "shown": "Cycads 71%",
+    "value": 71,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Cycads: 71%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Reef corals 44%",
+    "value": 44,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Reef Corals: 44%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Amphibians 41%",
+    "value": 41,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Amphibians: 41%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Sharks and rays 38%",
+    "value": 38,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Sharks & Rays: 38%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Conifers 30%",
+    "value": 30,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Conifers: 30%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Crustaceans 28%",
+    "value": 28,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Selected Crustaceans: 28%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Mammals 26%",
+    "value": 26,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Mammals: 26%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Reptiles 21%",
+    "value": 21,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Reptiles: 21%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Birds 11%",
+    "value": 11,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "Birds: 11%",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "28% of all species checked",
+    "value": 28,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "More than 50,630 species are threatened with extinction. 28% of all assessed species.",
+    "year": "2026"
+   },
+   {
+    "shown": "180,090 species checked",
+    "value": 180090,
+    "source_name": "IUCN Red List, home page, version 2026-2",
+    "url": "https://www.iucnredlist.org/",
+    "quote": "180,090 (under Goal statistics)",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Each petal is cut into 100 pieces of equal area (Voronoi treemap with equal weights). The number of loose gold pieces is the percentage.",
+  "second_source": "Our World in Data, share-threatened-species, IUCN 2025: amphibians 41, mammals 26, reptiles 21, birds 11."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "trees-per-person",
+  "claims": [
+   {
+    "shown": "India 28",
+    "value": 28,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "had a tree population of only 35 billion ... leading to just 28 trees per person",
+    "year": "2015"
+   },
+   {
+    "shown": "China 102",
+    "value": 102,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "China 139 billion (102 trees per person)",
+    "year": "2015"
+   },
+   {
+    "shown": "World average 422",
+    "value": 422,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "there are 422 trees for every person on Earth",
+    "year": "2015"
+   },
+   {
+    "shown": "United States 716",
+    "value": 716,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "That's 716 trees per person",
+    "year": "2015"
+   },
+   {
+    "shown": "Brazil 1,494",
+    "value": 1494,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "Brazil had 301 billion trees (1,494 per person)",
+    "year": "2015"
+   },
+   {
+    "shown": "Russia 4,461",
+    "value": 4461,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "Russia, with 641 billion, and 4,461 trees per person",
+    "year": "2015"
+   },
+   {
+    "shown": "Canada 8,953",
+    "value": 8953,
+    "source_name": "The Philadelphia Inquirer, 3 September 2015, on Crowther and others, Nature (2015)",
+    "url": "https://www.inquirer.com/philly/news/nation_world/20150903_More_trees_than_thought_-_but_fewer_than_ever.html",
+    "quote": "Canada 318 billion (8,953 per person)",
+    "year": "2015"
+   }
+  ],
+  "worked_out": "The poster draws exactly as many trees as each figure, 16,176 in all. Every tree has the same area. The clearings add nothing to the count.",
+  "second_source": "Gabriel Hemery (gabrielhemery.com, quoting the same paper): Canada 8,953, Russia 4,461, Brazil 1,494, United States 716. Check for India: 35 billion trees / about 1.27 billion people = 28."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "penguin-parade",
+  "claims": [
+   {
+    "shown": "342 adult penguins",
+    "value": 342,
+    "source_name": "palmerpenguins, Python package 0.1.6 (Horst, Hill and Gorman). Data: Dr Kristen Gorman and Palmer Station LTER",
+    "url": "https://allisonhorst.github.io/palmerpenguins/",
+    "quote": "Size measurements, clutch observations, and blood isotope ratios for 344 adult foraging penguins. 2 rows have no measurements",
+    "year": "2007 to 2009"
+   },
+   {
+    "shown": "Adélie 190 mm, 3.7 kg, 151 birds",
+    "value": 189.95,
+    "source_name": "palmerpenguins, Python package 0.1.6 (Horst, Hill and Gorman). Data: Dr Kristen Gorman and Palmer Station LTER",
+    "url": "https://allisonhorst.github.io/palmerpenguins/",
+    "quote": "computed from the package: mean flipper 189.95 mm, mean mass 3,700.7 g, 151 rows",
+    "year": "2007 to 2009"
+   },
+   {
+    "shown": "Chinstrap 196 mm, 3.7 kg, 68 birds",
+    "value": 195.82,
+    "source_name": "palmerpenguins, Python package 0.1.6 (Horst, Hill and Gorman). Data: Dr Kristen Gorman and Palmer Station LTER",
+    "url": "https://allisonhorst.github.io/palmerpenguins/",
+    "quote": "computed from the package: 195.82 mm, 3,733.1 g, 68 rows",
+    "year": "2007 to 2009"
+   },
+   {
+    "shown": "Gentoo 217 mm, 5.1 kg, 123 birds",
+    "value": 217.19,
+    "source_name": "palmerpenguins, Python package 0.1.6 (Horst, Hill and Gorman). Data: Dr Kristen Gorman and Palmer Station LTER",
+    "url": "https://allisonhorst.github.io/palmerpenguins/",
+    "quote": "computed from the package: 217.19 mm, 5,076.0 g, 123 rows",
+    "year": "2007 to 2009"
+   }
+  ],
+  "worked_out": "5,076.0/3,700.7 = 1.372, so 37% heavier. 217.19/189.95 = 1.143, so 14% longer. Each bird stands at its own flipper length (across) and weight (up). Birds that share both numbers are set side by side, 14 px apart. Axis marks 180, 190, 200, 210, 220 and 230 mm and 3, 4, 5 and 6 kg.",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "great-journeys",
+  "claims": [
+   {
+    "shown": "One Arctic tern flew 96,000 km in ten months",
+    "value": 96000,
+    "source_name": "Wikipedia, Bird migration",
+    "url": "https://en.wikipedia.org/wiki/Bird_migration",
+    "quote": "covered a staggering 96,000 km (52,000 nmi) in just 10 months",
+    "year": ""
+   },
+   {
+    "shown": "From England to the Antarctic and back",
+    "value": "route",
+    "source_name": "Wikipedia, Bird migration",
+    "url": "https://en.wikipedia.org/wiki/Bird_migration",
+    "quote": "from the Farne Islands, the length of the Atlantic Ocean and the width of the Indian Ocean, then half way across the South Pacific to the boundary between the Ross and Amundsen Seas, back west along the Antarctic coast and up the Atlantic",
+    "year": "",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Grey whale 22,000 km, the most in a year, from the Arctic to Mexico and back",
+    "value": 22000,
+    "source_name": "Wikipedia, Gray whale",
+    "url": "https://en.wikipedia.org/wiki/Gray_whale",
+    "quote": "This round trip of 16,000-22,000 km (9,900-13,700 mi) is believed to be the longest annual migration of any mammal",
+    "year": ""
+   },
+   {
+    "shown": "Globe skimmer dragonfly 18,000 km a year, India to Africa and back, over several generations",
+    "value": 18000,
+    "source_name": "Wikipedia, Pantala flavescens (globe skimmer)",
+    "url": "https://en.wikipedia.org/wiki/Pantala_flavescens",
+    "quote": "Globe skimmers make an annual multigenerational journey of some 18,000 km (about 11,200 miles); migrate from India or beyond to Africa across the Arabian Sea",
+    "year": ""
+   },
+   {
+    "shown": "Sooty shearwater 14,000 km one way, from the Falkland Islands to Norway",
+    "value": 14000,
+    "source_name": "Wikipedia, Bird migration",
+    "url": "https://en.wikipedia.org/wiki/Bird_migration",
+    "quote": "migrate 14,000 km (7,600 nmi) between the breeding colony and the North Atlantic Ocean [off Norway]",
+    "year": ""
+   },
+   {
+    "shown": "Bar-tailed godwit 11,000 km without a stop, from Alaska to New Zealand",
+    "value": 11000,
+    "source_name": "Wikipedia, Bird migration",
+    "url": "https://en.wikipedia.org/wiki/Bird_migration",
+    "quote": "flying 11,000 km from Alaska to their New Zealand non-breeding areas",
+    "year": ""
+   },
+   {
+    "shown": "Amur falcon nearly 6,000 km in six days without a stop, from Manipur to Somalia",
+    "value": 6000,
+    "source_name": "All India Radio News, 23 October 2026",
+    "url": "https://newsonair.gov.in/satellite-tagged-amur-falcons-return-to-manipur-after-migrating-across-23-countries/",
+    "quote": "six-day non-stop flight of nearly six thousand kilometres; three thousand kilometre crossing of the Arabian Sea",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "96,000 / 40,075 km (length of the Equator) = 2.4 times round the Earth. The marks Once round the Earth and Twice stand at 40,075 and 80,150 km. Ribbon length = km x 0.0135 px. The routes on the map join the places named in the sources by smooth lines and are called simplified in the deck.",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "T. rex lived closer to our time than to Stegosaurus",
+  "claims": [
+   {
+    "shown": "Stegosaurus lived 152 to 145 million years ago",
+    "value": 145,
+    "source_name": "Natural History Museum, London, Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+    "quote": "Late Jurassic, 152-145 million years ago.",
+    "year": ""
+   },
+   {
+    "shown": "T. rex lived 68 to 66 million years ago",
+    "value": 68,
+    "source_name": "Natural History Museum, London, Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+    "quote": "Late Cretaceous, 68-66 million years ago.",
+    "year": ""
+   },
+   {
+    "shown": "Stegosaurus was 9 m long",
+    "value": 9,
+    "source_name": "Natural History Museum, London, Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html",
+    "quote": "9.0m",
+    "year": ""
+   },
+   {
+    "shown": "T. rex 12 m",
+    "value": 12,
+    "source_name": "Natural History Museum, London, Dino Directory",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+    "quote": "12.0m",
+    "year": ""
+   }
+  ],
+  "worked_out": "Last Stegosaurus to first T. rex: 145 - 68 = 77 million years, drawn as 77 footprints. Last T. rex to today: 66 million years, drawn as 66. The two dinosaurs are drawn at 15.5 units to the metre.",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "India has listed 77 of its 103 Ramsar wetlands since 2019",
+  "claims": [
+   {
+    "shown": "103 sites, 13,880 sq km",
+    "value": 103,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "There are 103 Ramsar sites covering 1,387,981 hectares (13,879.81 km2) in India, as of 16 October 2026.",
+    "year": "2026"
+   },
+   {
+    "shown": "Chilika Lake and Keoladeo were the first two, in 1981",
+    "value": 2,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "Keoladeo National Park: 1981. Chilika Lake: 1981",
+    "year": "1981",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "1981: 2 lily pads",
+    "value": 2,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "2 rows have 1981 in the Designated column",
+    "year": "1981",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "1990: 4 lily pads",
+    "value": 4,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "4 rows have 1990 in the Designated column",
+    "year": "1990",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2002: 13 lily pads",
+    "value": 13,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "13 rows have 2002 in the Designated column",
+    "year": "2002",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2005: 6 lily pads",
+    "value": 6,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "6 rows have 2005 in the Designated column",
+    "year": "2005",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2012: 1 lily pads",
+    "value": 1,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "1 rows have 2012 in the Designated column",
+    "year": "2012",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2019: 11 lily pads",
+    "value": 11,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "11 rows have 2019 in the Designated column",
+    "year": "2019",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2020: 5 lily pads",
+    "value": 5,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "5 rows have 2020 in the Designated column",
+    "year": "2020",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2021: 14 lily pads",
+    "value": 14,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "14 rows have 2021 in the Designated column",
+    "year": "2021",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2022: 19 lily pads",
+    "value": 19,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "19 rows have 2022 in the Designated column",
+    "year": "2022",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2023: 7 lily pads",
+    "value": 7,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "7 rows have 2023 in the Designated column",
+    "year": "2023",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2024: 3 lily pads",
+    "value": 3,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "3 rows have 2024 in the Designated column",
+    "year": "2024",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2025: 11 lily pads",
+    "value": 11,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "11 rows have 2025 in the Designated column",
+    "year": "2025",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "2026: 7 lily pads",
+    "value": 7,
+    "source_name": "Wikipedia, List of Ramsar sites in India, as of 16 October 2026",
+    "url": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+    "quote": "7 rows have 2026 in the Designated column",
+    "year": "2026",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   }
+  ],
+  "worked_out": "Counted again from the 103 years read in the Designated column. 11 + 5 + 14 + 19 + 7 + 3 + 11 + 7 = 77 since 2019. 2 + 4 + 13 + 6 + 1 = 26 before 2019. The year is the year of designation, which can be a few months before the public announcement.",
+  "second_source": "All India Radio (newsonair.gov.in) and DD News, October 2026, headline: India's Ramsar tally reaches 103 with Sukhna Wetland and Sauj Jheel."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Snow leopards can leap 15 metres. The human record is 8.95 metres",
+  "claims": [
+   {
+    "shown": "Snow leopard 15 m",
+    "value": 15.24,
+    "source_name": "National Geographic, Snow leopard",
+    "url": "https://www.nationalgeographic.com/animals/mammals/facts/snow-leopard",
+    "quote": "Snow leopards have powerful legs and are tremendous jumpers, able to leap as far as 50 feet.",
+    "year": ""
+   },
+   {
+    "shown": "Red kangaroo 9 m",
+    "value": 9,
+    "source_name": "Wikipedia, Red kangaroo",
+    "url": "https://en.wikipedia.org/wiki/Red_kangaroo",
+    "quote": "The males can cover 8-9 m (26-30 ft) in one leap while reaching heights of 1.8-3 m",
+    "year": ""
+   },
+   {
+    "shown": "Men's world record 8.95 m",
+    "value": 8.95,
+    "source_name": "Wikipedia, Long jump",
+    "url": "https://en.wikipedia.org/wiki/Long_jump",
+    "quote": "8.95 m (29 ft 4 1/4 in), set by Mike Powell (USA) on 30 August 1991 in Tokyo",
+    "year": "1991",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Flea 33 cm",
+    "value": 0.33,
+    "source_name": "Wikipedia, Flea",
+    "url": "https://en.wikipedia.org/wiki/Flea",
+    "quote": "a flea can jump vertically up to 18 centimetres (7 inches) and horizontally up to 33 cm (13 in)",
+    "year": ""
+   },
+   {
+    "shown": "110 times its own length",
+    "value": 110,
+    "source_name": "Wikipedia, Flea",
+    "url": "https://en.wikipedia.org/wiki/Flea",
+    "quote": "A flea can jump 60 times its length in height and 110 times its length in distance",
+    "year": ""
+   },
+   {
+    "shown": "A person 1.8 m tall would have to jump 200 m",
+    "value": 200,
+    "source_name": "Wikipedia, Flea",
+    "url": "https://en.wikipedia.org/wiki/Flea",
+    "quote": "equivalent to a 1.8 m (6 ft) adult human jumping 110 m (361 ft) vertically and 200 m (656 ft) horizontally",
+    "year": ""
+   }
+  ],
+  "worked_out": "50 feet x 0.3048 = 15.24 m, printed as 15 m and drawn at 15.24. All four leaps are drawn at 24.2 units to the metre, with marks at 5, 10 and 15 m. Pages read as they stood in December 2026.",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Forest covers 22% of India, but very dense forest only 3%",
+  "claims": [
+   {
+    "shown": "Forest covers 22%",
+    "value": 21.76,
+    "source_name": "Forest Survey of India, India State of Forest Report 2023, volume 1, tables 2.3 and 2.4",
+    "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+    "quote": "Forest Cover 7,15,342.61, 21.76%. Geographical Area 32,87,468.88",
+    "year": "2023"
+   },
+   {
+    "shown": "Very dense 3.1%",
+    "value": 3.12,
+    "source_name": "Forest Survey of India, India State of Forest Report 2023, volume 1, tables 2.3 and 2.4",
+    "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+    "quote": "VDF inside RFA/GW 91,024.93, outside 11,477.27",
+    "year": "2023",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Moderately dense 9.4%",
+    "value": 9.36,
+    "source_name": "Forest Survey of India, India State of Forest Report 2023, volume 1, tables 2.3 and 2.4",
+    "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+    "quote": "MDF inside 2,43,543.85, outside 64,129.43",
+    "year": "2023",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "Open 9.3%",
+    "value": 9.28,
+    "source_name": "Forest Survey of India, India State of Forest Report 2023, volume 1, tables 2.3 and 2.4",
+    "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+    "quote": "OF inside 1,85,796.54, outside 1,19,370.59",
+    "year": "2023",
+    "quote_note": "figure read from the page, wording is the page reader's"
+   },
+   {
+    "shown": "70% or more, 40 to 70%, 10 to 40%",
+    "value": "canopy",
+    "source_name": "Forest Survey of India, India State of Forest Report 2023, volume 1, tables 2.3 and 2.4",
+    "url": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-1_2023.pdf",
+    "quote": "equal to or more than 70%; equal to or more than 40% but less than 70%; equal to or more than 10% but less than 40%",
+    "year": "2023"
+   },
+   {
+    "shown": "Trees outside forests cover another 3.4%",
+    "value": 3.41,
+    "source_name": "PIB release 2086742",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2086742",
+    "quote": "1,12,014 sq km (3.41%)",
+    "year": "2023"
+   }
+  ],
+  "worked_out": "Very dense 91,024.93 + 11,477.27 = 1,02,502.20 sq km = 3.12%. Moderately dense 3,07,673.28 = 9.36%. Open 3,05,167.13 = 9.28%. The three add up to the printed total of 7,15,342.61. All other land 100 - 21.76 = 78.2%. The patches are true to area. Tree crowns cover 85%, 55% and 25% of them, the middle of each class.",
+  "second_source": "PIB release 2086742: forest cover 7,15,343 sq km (21.76%)."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "An octopus has 3 hearts. One millipede has 1,306 legs",
+  "claims": [
+   {
+    "shown": "Octopus 3 hearts",
+    "value": 3,
+    "source_name": "Wikipedia, Octopus",
+    "url": "https://en.wikipedia.org/wiki/Octopus",
+    "quote": "They have three hearts; a systemic or main heart that circulates blood around the body [and two branchial hearts that pump it through the gills]",
+    "year": ""
+   },
+   {
+    "shown": "Cow, 4 chambers in its stomach",
+    "value": 4,
+    "source_name": "Wikipedia, Cattle",
+    "url": "https://en.wikipedia.org/wiki/Cattle",
+    "quote": "Cattle have one large stomach with four compartments; the rumen, reticulum, omasum, and abomasum.",
+    "year": ""
+   },
+   {
+    "shown": "Giraffe, 7 bones in its neck, the same as you",
+    "value": 7,
+    "source_name": "Wikipedia, Cervical vertebrae",
+    "url": "https://en.wikipedia.org/wiki/Cervical_vertebrae",
+    "quote": "Most mammals have seven cervical vertebrae, with the only three known exceptions being the manatee with six [and the two kinds of sloth]",
+    "year": ""
+   },
+   {
+    "shown": "Millipede 1,306 legs",
+    "value": 1306,
+    "source_name": "Wikipedia, Eumillipes",
+    "url": "https://en.wikipedia.org/wiki/Eumillipes",
+    "quote": "This millipede can have as many as 1,306 legs [the most of any animal on Earth]",
+    "year": ""
+   },
+   {
+    "shown": "As deep as 60 metres under Western Australia",
+    "value": 60,
+    "source_name": "Wikipedia, Eumillipes",
+    "url": "https://en.wikipedia.org/wiki/Eumillipes",
+    "quote": "Five specimens were collected from 60 meters underground; known from the Eastern Goldfields of Western Australia",
+    "year": ""
+   },
+   {
+    "shown": "Under 10 cm long and about 1 mm wide",
+    "value": 95.7,
+    "source_name": "Wikipedia, Eumillipes",
+    "url": "https://en.wikipedia.org/wiki/Eumillipes",
+    "quote": "only about 1 mm (0.039 in) in diameter, but reaching up to 95.7 mm (3.8 in) in length",
+    "year": ""
+   }
+  ],
+  "worked_out": "The frame has a dash pattern that repeats 653 times along the body. Each dash is one pair of legs: 653 x 2 = 1,306. Pages read as they stood in November and December 2026.",
+  "second_source": ""
+ }
+]

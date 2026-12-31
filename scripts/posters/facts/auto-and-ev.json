@@ -1,0 +1,1474 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "car-colours",
+  "claims": [
+   {
+    "shown": "29 white",
+    "value": 29,
+    "source_name": "Axalta 2025 Global Automotive Color Popularity Report, press release of 16 December 2025",
+    "url": "https://www.financialcontent.com/article/gnwcq-2025-12-16-axalta-releases-2025-global-automotive-color-popularity-report",
+    "quote": "White remains the leading color at 29 percent",
+    "year": "2025"
+   },
+   {
+    "shown": "23 black",
+    "value": 23,
+    "source_name": "Axalta 2025 Global Automotive Color Popularity Report, press release of 16 December 2025",
+    "url": "https://www.ipcm.it/de/post/axalta-2025-global-automotive-color-popularity-report.aspx",
+    "quote": "Black at 23%",
+    "year": "2025"
+   },
+   {
+    "shown": "22 grey",
+    "value": 22,
+    "source_name": "Axalta 2025 Global Automotive Color Popularity Report, press release of 16 December 2025",
+    "url": "https://www.ipcm.it/de/post/axalta-2025-global-automotive-color-popularity-report.aspx",
+    "quote": "Grey at 22%",
+    "year": "2025"
+   },
+   {
+    "shown": "7 silver",
+    "value": 7,
+    "source_name": "Axalta 2025 Global Automotive Color Popularity Report, press release of 16 December 2025",
+    "url": "https://www.financialcontent.com/article/gnwcq-2025-12-16-axalta-releases-2025-global-automotive-color-popularity-report",
+    "quote": "Silver lost momentum at 7 percent",
+    "year": "2025"
+   },
+   {
+    "shown": "6 blue",
+    "value": 6,
+    "source_name": "Axalta 2025 Global Automotive Color Popularity Report, press release of 16 December 2025",
+    "url": "https://www.financialcontent.com/article/gnwcq-2025-12-16-axalta-releases-2025-global-automotive-color-popularity-report",
+    "quote": "blue maintained 6 percent",
+    "year": "2025"
+   },
+   {
+    "shown": "13 all other colours",
+    "value": 13,
+    "source_name": "Worked out from the five shares above",
+    "url": "https://www.financialcontent.com/article/gnwcq-2025-12-16-axalta-releases-2025-global-automotive-color-popularity-report",
+    "quote": "Red, brown/beige, green and yellow/gold are named as \"smaller but steady contributors\". No share is given for them.",
+    "year": "2025"
+   },
+   {
+    "shown": "74 of every 100 new cars are white, black or grey",
+    "value": 74,
+    "source_name": "European Coatings on the Axalta report",
+    "url": "https://www.european-coatings.com/news/axaltas-global-automotive-colour-report-white-remains-top-choice/",
+    "quote": "accounting for 74 % of all vehicles",
+    "year": "2025"
+   },
+   {
+    "shown": "built in the main car making regions of the world",
+    "value": "text",
+    "source_name": "Axalta 2025 Global Automotive Color Popularity Report, press release of 16 December 2025",
+    "url": "https://www.financialcontent.com/article/gnwcq-2025-12-16-axalta-releases-2025-global-automotive-color-popularity-report",
+    "quote": "analyzes automotive build data from leading vehicle production regions",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "29 + 23 + 22 = 74. 100 - (29 + 23 + 22 + 7 + 6) = 13 for all other colours. The 13 striped cars are painted alike because the split between red, brown, green and gold was not in the text read.",
+  "second_source": "European Coatings (white 29 %, black 23 %, grey 22 %, silver 7 %, 74 % together) and ipcm give the same shares. BASF Color Report 2025, a separate count, has white 33 %, black 23 % and grey 19 %, together 75 %."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "keep-left",
+  "claims": [
+   {
+    "shown": "36 in 100 people live where traffic keeps left",
+    "value": 36.05,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026; Wikipedia, Left- and right-hand traffic",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "WLD, World, 2025, 8216360214. The populations of the 63 places are in data/auto-and-ev-left.json",
+    "year": "2025"
+   },
+   {
+    "shown": "2.96 billion people keep left",
+    "value": 2962337764,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "sum of 63 rows, listed in data/auto-and-ev-left.json",
+    "year": "2025"
+   },
+   {
+    "shown": "India 1.46 billion people. Nearly half of them live in India",
+    "value": 1463865525,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "IND, India, 2025, 1463865525",
+    "year": "2025"
+   },
+   {
+    "shown": "Indonesia 286 million",
+    "value": 285721236,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "IDN, Indonesia, 2025, 285721236",
+    "year": "2025"
+   },
+   {
+    "shown": "Pakistan 255 million",
+    "value": 255219554,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "PAK, Pakistan, 2025, 255219554",
+    "year": "2025"
+   },
+   {
+    "shown": "Bangladesh 176 million",
+    "value": 175686899,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "BGD, Bangladesh, 2025, 175686899",
+    "year": "2025"
+   },
+   {
+    "shown": "Japan 123 million",
+    "value": 123366734,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "JPN, Japan, 2025, 123366734",
+    "year": "2025"
+   },
+   {
+    "shown": "58 other places 658 million",
+    "value": 658477816,
+    "source_name": "World Bank, Population, total (SP.POP.TOTL), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&date=2025&per_page=300",
+    "quote": "the other 58 rows of data/auto-and-ev-left.json",
+    "year": "2025"
+   },
+   {
+    "shown": "Places in lime green and orange on the map",
+    "value": "list",
+    "source_name": "Wikipedia, Left- and right-hand traffic",
+    "url": "https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic",
+    "quote": "Antigua and Barbuda; Australia; Bahamas; Bangladesh; Barbados; Bhutan; Botswana; Brunei; China (Hong Kong); China (Macau); Cyprus; Dominica; Eswatini; Fiji; Grenada; Guyana; India; Indonesia; Ireland; Jamaica; Japan; Kenya; Kiribati; Lesotho; Malawi; Malaysia; Maldives; Malta; Mauritius; Mozambique; Namibia; Nauru; Nepal; New Zealand; Pakistan; Papua New Guinea; Saint Kitts and Nevis; Saint Lucia; Saint Vincent and the Grenadines; Samoa; Seychelles; Singapore; Solomon Islands; South Africa; Sri Lanka; Suriname; Tanzania; Thailand; Timor-Leste; Tonga; Trinidad and Tobago; Tuvalu; Uganda; United Kingdom and overseas territories; United States (U.S. Virgin Islands); Zambia; Zimbabwe",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "63 places on the Wikipedia list have a World Bank population for 2025. Their sum is 2,962,337,764, which is 36.05% of the world (8,216,360,214). India is 49.4% of that sum. Falkland Islands, Pitcairn, Cook Islands, Niue and other tiny places with no World Bank row are coloured on the map and left out of the sum. Vehicle lengths: 0.417 pixels for every million people.",
+  "second_source": "The same Wikipedia page says that left hand traffic covers \"about a third of its population\" (the world)."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "best-selling-cars",
+  "claims": [
+   {
+    "shown": "1 Dzire Maruti Suzuki 2,14,488",
+    "value": 214488,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Maruti Dzire | 2,14,488 | 1,67,988 | 27.68",
+    "year": "2025"
+   },
+   {
+    "shown": "2 Creta Hyundai 2,01,122",
+    "value": 201122,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Hyundai Creta | 2,01,122 | 1,86,919 | 7.60",
+    "year": "2025"
+   },
+   {
+    "shown": "3 Nexon Tata 2,00,561",
+    "value": 200561,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Tata Nexon: 2,00,561",
+    "year": "2025"
+   },
+   {
+    "shown": "4 Wagon R Maruti Suzuki 1,94,238",
+    "value": 194238,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Maruti Wagon R: 1,94,238",
+    "year": "2025"
+   },
+   {
+    "shown": "5 Ertiga Maruti Suzuki 1,92,025",
+    "value": 192025,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Maruti Ertiga: 1,92,025",
+    "year": "2025"
+   },
+   {
+    "shown": "6 Swift Maruti Suzuki 1,89,261",
+    "value": 189261,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Maruti Swift: 1,89,261",
+    "year": "2025"
+   },
+   {
+    "shown": "7 Fronx Maruti Suzuki 1,79,894",
+    "value": 179894,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Maruti Fronx: 1,79,894",
+    "year": "2025"
+   },
+   {
+    "shown": "8 Scorpio Mahindra 1,76,988",
+    "value": 176988,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Mahindra Scorpio: 1,76,988",
+    "year": "2025"
+   },
+   {
+    "shown": "9 Brezza Maruti Suzuki 1,75,310",
+    "value": 175310,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Maruti Brezza: 1,75,310",
+    "year": "2025"
+   },
+   {
+    "shown": "10 Punch Tata 1,73,502",
+    "value": 173502,
+    "source_name": "Park+ car news, India's 10 best selling automobiles for 2025",
+    "url": "https://parkplus.io/car-news/india-s-10-best-selling-automobiles-for-2025-creta-leads-su-vs-and-dzire-ranks-first?amp=1",
+    "quote": "Tata Punch | 1,73,502 | 2,02,030 | -14.12",
+    "year": "2025"
+   },
+   {
+    "shown": "Six of the ten came from Maruti Suzuki",
+    "value": 6,
+    "source_name": "Autocar India, Maruti Dzire is the best selling car in India in 2025",
+    "url": "https://www.autocarindia.com/car-news/maruti-dzire-is-the-best-selling-car-in-india-in-438714",
+    "quote": "Maruti Dzire, Maruti Wagon R, Maruti Ertiga, Maruti Swift, Maruti Fronx, Maruti Brezza",
+    "year": "2025"
+   },
+   {
+    "shown": "Cars sent to dealers",
+    "value": "text",
+    "source_name": "Autocar India, Maruti Dzire is the best selling car in India in 2025",
+    "url": "https://www.autocarindia.com/car-news/maruti-dzire-is-the-best-selling-car-in-india-in-438714",
+    "quote": "Wholesales (in lakh units); 2.14 lakh units dispatched",
+    "year": "2025"
+   },
+   {
+    "shown": "Scorpio N and Classic together",
+    "value": "text",
+    "source_name": "Autocar India, Maruti Dzire is the best selling car in India in 2025",
+    "url": "https://www.autocarindia.com/car-news/maruti-dzire-is-the-best-selling-car-in-india-in-438714",
+    "quote": "Includes Mahindra Scorpio N and Scorpio Classic",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "Car lengths: 1,296 pixels for 2,14,488 cars, the same scale for all ten, bumper to bumper.",
+  "second_source": "Autocar India, 2 January 2026, wholesales in lakh: Dzire 2.14, Creta 2.01, Nexon 2.01, Wagon R 1.94, Ertiga 1.92, Swift 1.89, Fronx 1.80, Scorpio 1.77, Brezza 1.75, Punch 1.73. ACKO Drive gives the same figures for ranks 1 to 5 and 10. Exact units come from Park+ alone and round to the Autocar figures in all ten cases."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "danger-hours",
+  "claims": [
+   {
+    "shown": "25,001 12 am to 3 am",
+    "value": 25001,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "00:00 to 03:00 hrs (Night) ... 25,001 5.1",
+    "year": "2024"
+   },
+   {
+    "shown": "23,398 3 am to 6 am",
+    "value": 23398,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "03:00 to 06:00 hrs (Night) ... 23,398 4.8",
+    "year": "2024"
+   },
+   {
+    "shown": "49,395 6 am to 9 am",
+    "value": 49395,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "06:.00 to 9:00 hrs (Day) ... 49,395 10.1",
+    "year": "2024"
+   },
+   {
+    "shown": "68,287 9 am to 12 noon",
+    "value": 68287,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "09:00 to 12:00 hrs (Day) ... 68,287 14.0",
+    "year": "2024"
+   },
+   {
+    "shown": "71,386 12 noon to 3 pm",
+    "value": 71386,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "12:00 to 15:00 hrs (Day) ... 71,386 14.6",
+    "year": "2024"
+   },
+   {
+    "shown": "85,010 3 pm to 6 pm",
+    "value": 85010,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "15:00 to 18:00 hrs (Day) ... 85,010 17.4",
+    "year": "2024"
+   },
+   {
+    "shown": "1,02,897 6 pm to 9 pm. 21% of all crashes. One in five",
+    "value": 102897,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "18:00 to 21:00 hrs (Night) ... 1,02,897 21.1",
+    "year": "2024"
+   },
+   {
+    "shown": "56,215 9 pm to 12 am",
+    "value": 56215,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "21:00 to 24:00 hrs (Night) ... 56,215 11.5",
+    "year": "2024"
+   },
+   {
+    "shown": "6,118 crashes with no time on record",
+    "value": 6118,
+    "source_name": "Ministry of Road Transport and Highways, Road Accidents in India 2024, Table 7.3 (copy at OpenCity)",
+    "url": "https://data.opencity.in/dataset/33d29ab0-f9e8-4fc7-b404-c93c1ed8e1b8/resource/30af828c-3513-4c74-a919-8daa708f077d/download/road-accidents-in-india-2024.pdf",
+    "quote": "Unknown Time ... 6,118 1.3",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "The nine rows add up to 4,87,707, the total of the table. One dot is 100 crashes, rounded to the nearest dot in each block. The area of each block follows its crashes. 1,02,897 / 4,87,707 = 21.1%.",
+  "second_source": "Earlier editions of the report give the same block as the worst: 20.8% in 2023, 20.4% in 2022, 20.7% in 2021 and 19.9% in 2020 (same table)."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "energy-layers",
+  "claims": [
+   {
+    "shown": "31 times the energy it used in 1800",
+    "value": 31.46,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "2025 row in TWh: other renewables 2906.7, biofuels 1414.5, solar 2811.1, wind 2714.1, hydro 4479.2, nuclear 8622.4, gas 41860.3, oil 55825.8, coal 46119.5, traditional biomass 11111.0. 1800 row in TWh: coal 97, traditional biomass 5556, all others 0",
+    "year": "2025"
+   },
+   {
+    "shown": "81% is coal, oil and gas",
+    "value": 80.85,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "2025 row in TWh: other renewables 2906.7, biofuels 1414.5, solar 2811.1, wind 2714.1, hydro 4479.2, nuclear 8622.4, gas 41860.3, oil 55825.8, coal 46119.5, traditional biomass 11111.0",
+    "year": "2025"
+   },
+   {
+    "shown": "Coal 26%",
+    "value": 25.93,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "coal 46119.5",
+    "year": "2025"
+   },
+   {
+    "shown": "Oil 31%",
+    "value": 31.39,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "oil 55825.8",
+    "year": "2025"
+   },
+   {
+    "shown": "Gas 24%",
+    "value": 23.53,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "gas 41860.3",
+    "year": "2025"
+   },
+   {
+    "shown": "Nuclear 5%",
+    "value": 4.85,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "nuclear 8622.4",
+    "year": "2025"
+   },
+   {
+    "shown": "6% wood, dung and crop waste",
+    "value": 6.25,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "traditional biomass 11111.0",
+    "year": "2025"
+   },
+   {
+    "shown": "8% hydro, wind, solar and other renewables",
+    "value": 8.05,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "hydro 4479.2, wind 2714.1, solar 2811.1, biofuels 1414.5, other renewables 2906.7",
+    "year": "2025"
+   },
+   {
+    "shown": "98% of the energy of 1800 came from wood, dung and crop waste",
+    "value": 98.28,
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "1800 row in TWh: coal 97, traditional biomass 5556, all others 0",
+    "year": "1800"
+   },
+   {
+    "shown": "Coal passed wood between 1900 and 1910",
+    "value": "text",
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "1900: coal 5728, traditional biomass 6111. 1910: coal 8656, traditional biomass 6389",
+    "year": "1910"
+   },
+   {
+    "shown": "Oil passed coal between 1960 and 1965",
+    "value": "text",
+    "source_name": "Our World in Data, Global primary energy use by source (Energy Institute, Statistical Review of World Energy 2026; Smil 2017)",
+    "url": "https://ourworldindata.org/grapher/global-energy-substitution.csv?v=1&csvType=filtered&useColumnShortNames=true&country=~OWID_WRL&time=1800..latest",
+    "quote": "1960: oil 11097, coal 15442. 1965: oil 18007.9, coal 16177.7",
+    "year": "1965"
+   }
+  ],
+  "worked_out": "Totals: 1800 5,653 TWh, 2025 177,864.6 TWh, ratio 31.46. Shares are each source divided by 177,864.6. Years on record: every ten years from 1800 to 1960, then every year from 1965. All rows are in data/auto-and-ev-energy.json. Trees, factory, rigs, mills, panels and fossils are decoration. Everything else is drawn at 0.0061 pixels for each TWh.",
+  "second_source": "The chart note says that traditional biomass is assumed constant after 2015. It is measured as total energy supply, so shares differ from the older substitution method."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "battery-metals",
+  "claims": [
+   {
+    "shown": "Cobalt: DR Congo 73%",
+    "value": 73.11,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Cobalt, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+    "quote": "Congo (Kinshasa) 230,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Cobalt: Indonesia 14%",
+    "value": 13.99,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Cobalt, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+    "quote": "Indonesia 44,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Cobalt: others 13%",
+    "value": 12.91,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Cobalt, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf",
+    "quote": "2025e: Congo (Kinshasa) 230,000, Indonesia 44,000, Russia 7,700, Madagascar 3,900, Australia 3,700, Philippines 3,700, Canada 3,500, Papua New Guinea 2,800, China 2,000, Cuba 2,000, Turkey 1,900, United States 300, Other countries 9,100",
+    "year": "2025"
+   },
+   {
+    "shown": "Nickel: Indonesia 67%",
+    "value": 66.92,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Nickel, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+    "quote": "Indonesia 2,600,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Nickel: Philippines 7%",
+    "value": 6.95,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Nickel, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+    "quote": "Philippines 270,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Nickel: Russia 5%",
+    "value": 5.15,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Nickel, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+    "quote": "Russia 200,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Nickel: others 21%",
+    "value": 20.98,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Nickel, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-nickel.pdf",
+    "quote": "2025e: Indonesia 2,600,000, Philippines 270,000, Russia 200,000, Canada 140,000, New Caledonia 140,000, China 120,000, Brazil 70,000, Australia 45,000, United States 10,000, Other countries 290,000",
+    "year": "2025"
+   },
+   {
+    "shown": "Lithium: Australia 32%",
+    "value": 31.9,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Lithium, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "quote": "Australia 92,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Lithium: China 21%",
+    "value": 21.5,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Lithium, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "quote": "China 62,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Lithium: Chile 19%",
+    "value": 19.42,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Lithium, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "quote": "Chile 56,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Lithium: Zimbabwe 10%",
+    "value": 9.71,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Lithium, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "quote": "Zimbabwe 28,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Lithium: Argentina 8%",
+    "value": 7.98,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Lithium, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "quote": "Argentina 23,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Lithium: others 9%",
+    "value": 9.49,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Lithium, World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-lithium.pdf",
+    "quote": "2025e: Australia 92,000, China 62,000, Chile 56,000, Zimbabwe 28,000, Argentina 23,000, Brazil 12,000, Mali 9,400, Canada 5,600, Portugal 380",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: China 80%",
+    "value": 79.87,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "China 1,400,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: Madagascar 5%",
+    "value": 4.56,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "Madagascar 80,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: Tanzania 4%",
+    "value": 4.28,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "Tanzania 75,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: Brazil 4%",
+    "value": 3.71,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "Brazil 65,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: Mozambique 3%",
+    "value": 3.42,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "Mozambique 60,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: India 1%",
+    "value": 0.97,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "India 17,000 (2025e)",
+    "year": "2025"
+   },
+   {
+    "shown": "Graphite: others 3%",
+    "value": 3.19,
+    "source_name": "US Geological Survey, Mineral Commodity Summaries 2026, Graphite (Natural), World Mine Production and Reserves",
+    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf",
+    "quote": "2025e: China 1,400,000, Madagascar 80,000, Tanzania 75,000, Brazil 65,000, Mozambique 60,000, Russia 25,000, India 17,000, Canada 8,000, North Korea 8,000, Norway 6,600, Sri Lanka 3,200, Turkey 2,200, Ukraine 800, Mexico 740, South Korea 500, Vietnam 500, Austria 200, Germany 140",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "Each share is the country divided by the sum of all rows of the USGS table for 2025: lithium 288,380 t (US output is marked W, withheld, and is not in the table), cobalt 314,600 t, nickel 3,885,000 t, graphite 1,752,880 t. In the lithium table small footnote digits were stuck to some numbers of 2024 and to the reserves, none to the 2025 column used here. Bands start at the outer end of the roll and are cut by length along the spiral.",
+  "second_source": "USGS text: Congo (Kinshasa) \"accounted for an estimated 73% of world total\" of mined cobalt. USGS text puts China at \"an estimated 82%\" of natural graphite, a little more than the 80% that its own rounded table gives. The rounded world totals of USGS (290,000, 310,000, 3,900,000 and 1,800,000 t) agree with the sums."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "rail-lengths",
+  "claims": [
+   {
+    "shown": "United States 220,044 km in 2019, 5.49 times round",
+    "value": 220044,
+    "source_name": "Wikipedia, List of countries by rail transport network size",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+    "quote": "1 | United States | 220,044 | 2,150 | 2019",
+    "year": "2019"
+   },
+   {
+    "shown": "China 165,000 km in 2025, 4.12 times round",
+    "value": 165000,
+    "source_name": "Wikipedia, List of countries by rail transport network size",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+    "quote": "2 | China | 165,000 | 122,000 | 2025",
+    "year": "2025"
+   },
+   {
+    "shown": "Russia 85,544 km in 2021, 2.13 times round",
+    "value": 85544,
+    "source_name": "World Bank, Rail lines, total route-km (IS.RRS.TOTL.KM), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/USA;CHN;RUS;IND;CAN/indicator/IS.RRS.TOTL.KM?format=json&mrnev=1&per_page=50",
+    "quote": "Russian Federation | 2021 | 85544",
+    "year": "2021"
+   },
+   {
+    "shown": "India 70,591 km in 2026, 1.76 times round",
+    "value": 70591,
+    "source_name": "Wikipedia, List of countries by rail transport network size",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+    "quote": "4 | India | 70,591 | 70,459 | 2026",
+    "year": "2026"
+   },
+   {
+    "shown": "Canada 48,150 km in 2021, 1.20 times round",
+    "value": 48149.9,
+    "source_name": "World Bank, Rail lines, total route-km (IS.RRS.TOTL.KM), updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/USA;CHN;RUS;IND;CAN/indicator/IS.RRS.TOTL.KM?format=json&mrnev=1&per_page=50",
+    "quote": "Canada | 2021 | 48149.90622",
+    "year": "2021"
+   },
+   {
+    "shown": "Only three countries have more",
+    "value": 4,
+    "source_name": "Wikipedia, List of countries by rail transport network size",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_rail_transport_network_size",
+    "quote": "4 | India | 70,591",
+    "year": "2026"
+   },
+   {
+    "shown": "One trip round the Earth is 40,075 km",
+    "value": 40075,
+    "source_name": "Standard constant: equatorial radius 6,378.137 km (WGS 84). Worked out, no page was read for it",
+    "url": "",
+    "quote": "2 x pi x 6,378.137 km = 40,075.02 km",
+    "year": "constant"
+   }
+  ],
+  "worked_out": "Times round the Earth: length divided by 40,075 km. 220,044 / 40,075 = 5.49, 165,000 / 40,075 = 4.12, 85,544 / 40,075 = 2.13, 70,591 / 40,075 = 1.76, 48,150 / 40,075 = 1.20. The drawn track is one path of 14.71 trips and every row with its bend is one trip, so length is to scale round the bends too.",
+  "second_source": "World Bank ranks India fourth too: 68,103 km in 2021, after the USA, China and Russia. Its figures for the USA (148,553 km) and China (109,767 km) are lower and seem to cover only part of each network. For Russia the Wikipedia page shows two different figures (92,000 and 105,000 km), so the World Bank figure is used. For India, Wikipedia, Rail transport in India, has 68,584 km in March 2023 and 69,987 km in 2025."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "airport-runways",
+  "claims": [
+   {
+    "shown": "Delhi 7.87 crore",
+    "value": 78701971,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "1 | Indira Gandhi International Airport | Delhi | 78,701,971",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Mumbai 5.53 crore",
+    "value": 55290095,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "2 | Chhatrapati Shivaji Maharaj International Airport | Mumbai | 55,290,095",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Bengaluru 4.45 crore",
+    "value": 44470035,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "3 | Kempegowda International Airport | Bengaluru | 44,470,035",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Hyderabad 3.05 crore",
+    "value": 30483885,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "4 | Rajiv Gandhi International Airport | Hyderabad | 30,483,885",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Chennai 2.30 crore",
+    "value": 23017324,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "5 | Chennai International Airport | Chennai | 23,017,324",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Kolkata 2.11 crore",
+    "value": 21102741,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "6 | Netaji Subhas Chandra Bose International Airport | Kolkata | 21,102,741",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Ahmedabad 1.38 crore",
+    "value": 13822287,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "7 | Sardar Vallabhbhai Patel International Airport | Ahmedabad | 13,822,287",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Kochi 1.13 crore",
+    "value": 11302552,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "8 | Cochin International Airport | Kochi | 11,302,552",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Pune 1.10 crore",
+    "value": 11005988,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "9 | Pune Airport | Pune | 11,005,988",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Guwahati 0.66 crore",
+    "value": 6622784,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "10 | Lokpriya Gopinath Bordoloi International Airport | Guwahati | 6,622,784",
+    "year": "2025-26"
+   },
+   {
+    "shown": "2.16 lakh passengers use Delhi airport every day, the most in India",
+    "value": 215622,
+    "source_name": "Wikipedia, List of busiest airports in India (Airports Authority of India, 2025-26)",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "1 | Indira Gandhi International Airport | Delhi | 78,701,971",
+    "year": "2025-26"
+   },
+   {
+    "shown": "One day at Delhi airport fills 1,198 jets of 180 seats",
+    "value": 1198,
+    "source_name": "Worked out",
+    "url": "https://en.wikipedia.org/wiki/List_of_busiest_airports_in_India",
+    "quote": "78,701,971 / 365 / 180 = 1,197.9",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Codes on the runways: DEL, BOM, BLR, HYD, MAA, CCU, AMD, COK, PNQ, GAU",
+    "value": "text",
+    "source_name": "airportsdata package (PyPI), IATA list",
+    "url": "https://pypi.org/project/airportsdata/",
+    "quote": "DEL New Delhi, BOM Mumbai, BLR Bangalore, HYD Hyderabad, MAA Chennai, CCU Kolkata, AMD Ahmedabad, COK Cochin, PNQ Pune, GAU Guwahati",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "April 2025 to March 2026 is 365 days, so Delhi has 78,701,971 / 365 = 2,15,622 passengers a day. 180 seats is an assumption for one single aisle jet, stated on the poster. 1,198 small jets are drawn. Runways: 12.45 pixels for every 10 lakh passengers, one pair of side lights for each full 10 lakh and a larger pair for each crore. The jets on the runways and the taxiway are decoration.",
+  "second_source": "GMR Airports results reported by Trade Brains: \"For the full year FY2026, Delhi handled 78.7 million passengers\" and Hyderabad \"30.5 million passengers in FY26\", made of domestic \"25 mn\" and international \"5.5 mn\", which shows that the figures count both."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "metro-lines",
+  "claims": [
+   {
+    "shown": "Delhi 374 km",
+    "value": 374.47,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Delhi | 374.47 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Bengaluru 104 km",
+    "value": 103.6,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Bengaluru | 103.60 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Mumbai 91 km",
+    "value": 91.48,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Mumbai | 91.48 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Kolkata 73 km",
+    "value": 73.42,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Kolkata | 73.42 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Hyderabad 69 km",
+    "value": 69.2,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Hyderabad | 69.20 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Chennai 69 km",
+    "value": 68.74,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Chennai | 68.74 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Ahmedabad 68 km",
+    "value": 68.23,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Ahmedabad | 68.23 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Pune 56 km",
+    "value": 56.3,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Pune | 56.30 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Nagpur 38 km",
+    "value": 38.22,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Nagpur | 38.22 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Noida 30 km",
+    "value": 29.7,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Noida | 29.70 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Kochi 28 km",
+    "value": 28.12,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Kochi | 28.12 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Meerut 24 km",
+    "value": 23.6,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Meerut | 23.60 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Lucknow 23 km",
+    "value": 22.9,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Lucknow | 22.90 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Indore 17 km",
+    "value": 17.05,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Indore | 17.05 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Kanpur 16 km",
+    "value": 16.0,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Kanpur | 16.00 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Gurugram 12 km",
+    "value": 12.1,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Gurugram | 12.10 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Jaipur 12 km",
+    "value": 11.98,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Jaipur | 11.98 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Navi Mumbai 11 km",
+    "value": 11.1,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Navi Mumbai | 11.10 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Bhopal 6 km",
+    "value": 6.22,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Bhopal | 6.22 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Patna 6 km",
+    "value": 6.1,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Patna | 6.10 km",
+    "year": "2026"
+   },
+   {
+    "shown": "Agra 5 km",
+    "value": 5.2,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Agra | 5.20 km",
+    "year": "2026"
+   },
+   {
+    "shown": "1,134 km in all in 21 Indian cities on 28 November 2026",
+    "value": 1133.73,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "As of November 2026, India has 1,133.73 kilometres (704.47 miles) of operational metro lines in 21 cities. Table dated \"As of 28 November 2026\"",
+    "year": "2026"
+   },
+   {
+    "shown": "Delhi has a third of all the metro in India",
+    "value": 33.03,
+    "source_name": "Wikipedia, Urban rail transit in India, metro table as of 28 November 2026",
+    "url": "https://en.wikipedia.org/wiki/Urban_rail_transit_in_India",
+    "quote": "Delhi Metro | 374.47 km; 1133.73 km",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "The 21 rows add up to 1,133.73 km, the total of the table. 374.47 / 1,133.73 = 33.0%. Every line is drawn at 9.49 pixels for each km, measured along the bends, with a white dot at every full 20 km. Noida, Gurugram and Navi Mumbai have metros of their own in the table and are shown apart from Delhi and Mumbai. The shape of the lines is not a map.",
+  "second_source": "The Metro Rail Guy, page of 2 February 2026, before several openings of 2026: Delhi 353.31 of 1,010.5 km, which is 35%. PIB, March 2026: \"About 1,095 km of metro rail lines\" with 55 km of regional rail inside it \"are now functional across 26 cities\", a count for 2025 that lists cities differently."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "electricity-fans",
+  "claims": [
+   {
+    "shown": "Iceland 74 fans, 48,424 units",
+    "value": 48423.5,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "Iceland | 2025 | 48423.5",
+    "year": "2025"
+   },
+   {
+    "shown": "Norway 44 fans, 28,598 units",
+    "value": 28598.236,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "Norway | 2025 | 28598.236",
+    "year": "2025"
+   },
+   {
+    "shown": "Canada 25 fans, 16,259 units",
+    "value": 16259.486,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "Canada | 2025 | 16259.486",
+    "year": "2025"
+   },
+   {
+    "shown": "USA 20 fans, 13,015 units",
+    "value": 13014.986,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "United States | 2025 | 13014.986",
+    "year": "2025"
+   },
+   {
+    "shown": "South Korea 18 fans, 12,090 units",
+    "value": 12090.106,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "South Korea | 2025 | 12090.106",
+    "year": "2025"
+   },
+   {
+    "shown": "Japan 13 fans, 8,366 units",
+    "value": 8365.808,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "Japan | 2025 | 8365.808",
+    "year": "2025"
+   },
+   {
+    "shown": "China 11 fans, 7,474 units",
+    "value": 7473.617,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "China | 2025 | 7473.617",
+    "year": "2025"
+   },
+   {
+    "shown": "Germany 9 fans, 5,953 units",
+    "value": 5952.6562,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "Germany | 2025 | 5952.6562",
+    "year": "2025"
+   },
+   {
+    "shown": "UK 6 fans, 4,203 units",
+    "value": 4202.795,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "United Kingdom | 2025 | 4202.795",
+    "year": "2025"
+   },
+   {
+    "shown": "Brazil 5 fans, 3,527 units",
+    "value": 3526.7214,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "Brazil | 2025 | 3526.7214",
+    "year": "2025"
+   },
+   {
+    "shown": "India 2 fans, 1,422 units",
+    "value": 1421.9886,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "India | 2025 | 1421.9886",
+    "year": "2025"
+   },
+   {
+    "shown": "One American's runs 20",
+    "value": 19.81,
+    "source_name": "Our World in Data, Electricity generation per person (Ember; Energy Institute)",
+    "url": "https://ourworldindata.org/grapher/per-capita-electricity-generation.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest&country=OWID_WRL~IND~CHN~USA~ISL~NOR~CAN~ARE~KOR~JPN~DEU~GBR~BRA~ZAF~BGD~PAK~NGA~ETH",
+    "quote": "United States | 2025 | 13014.986",
+    "year": "2025"
+   },
+   {
+    "shown": "75 watt ceiling fans that run all year without a stop",
+    "value": 657,
+    "source_name": "Worked out, stated as the measure on the poster",
+    "url": "",
+    "quote": "0.075 kW x 24 hours x 365 days = 657 kWh a year",
+    "year": "measure"
+   }
+  ],
+  "worked_out": "Fans = units per person / 657: Iceland 73.70, Norway 43.53, Canada 24.75, United States 19.81, South Korea 18.40, Japan 12.73, China 11.38, Germany 9.06, United Kingdom 6.40, Brazil 5.37, India 2.16. Rounded to whole fans in the labels. The last fan in a room is cut to its true part of the width. Room area is to scale: every fan has the same space in every room. Electricity made in a country includes what factories and shops use.",
+  "second_source": "India: 1,421.99 units x 146.39 crore people (World Bank 2025) = 2,082 TWh, the same total for 2025 as on the poster india-power-cells already on the site. This poster takes the place of cars for every 1,000 people: the only full country table found (Wikipedia) counts all motor vehicles and mixes definitions, so the first reserve subject was used."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Of 100 Indians who travelled to work, 33 walked and 4 went by car",
+  "claims": [
+   {
+    "shown": "33 walked",
+    "value": 33.1,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "Walk 23,745,884 | 14,297,484 | 7,223,200",
+    "year": "2011"
+   },
+   {
+    "shown": "19 cycled",
+    "value": 19.21,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "Bicycle 3,707,522 | 13,030,315 | 5,324,105 | 1,944,975 | 2,265,692",
+    "year": "2011"
+   },
+   {
+    "shown": "18 two wheeler",
+    "value": 17.72,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "2W 3,181,808 | 9,692,650 | 5,695,234 | 3,443,182 | 1,115,748 | 765,674 | 332,926",
+    "year": "2011"
+   },
+   {
+    "shown": "16 bus",
+    "value": 16.15,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "Bus 735,997 | 4,303,131 | 5,399,703 | 4,745,456 | 2,381,647 | 2,193,470 | 2,327,868",
+    "year": "2011"
+   },
+   {
+    "shown": "5 train",
+    "value": 4.69,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "Train 242,561 | 490,647 | 692,189 | 1,059,169 | 857,873 | 1,147,380 | 1,929,085",
+    "year": "2011"
+   },
+   {
+    "shown": "4 auto or taxi",
+    "value": 4.16,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "IPT 443,486 | 2,106,958 | 1,536,981 | 892,688 | 308,772 | 243,986 | 155,089",
+    "year": "2011"
+   },
+   {
+    "shown": "4 car",
+    "value": 3.8,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "Car 451,265 | 1,416,759 | 11,73,018 | 1,015,482 | 472,356 | 391,698 | 274,099 (the third is printed that way and read as 1,173,018)",
+    "year": "2011"
+   },
+   {
+    "shown": "1 other",
+    "value": 1.17,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "All Modes 32,699,104 | 45,752,670 | 27,365,589 | 13,323,946 | 7,510,524 | 4,864,535 | 5,237,375",
+    "year": "2011"
+   },
+   {
+    "shown": "For 57 of every 100, work was 5 km away or closer",
+    "value": 57.37,
+    "source_name": "Goel, Distance-decay functions of travel to work trips in India, Data in Brief 2018, Table 1 (from Census 2011 table B-28)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6187020/",
+    "quote": "All Modes, 0-1 km 32,699,104 and 2-5 km 45,752,670",
+    "year": "2011"
+   },
+   {
+    "shown": "Leaves out farm work, household industry and workers with no travel",
+    "value": "text",
+    "source_name": "Goel and others, travel to work in 72 Indian cities (same census table)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7197754",
+    "quote": "the workers other than those involved in cultivation, agriculture labour, or a household-based industry",
+    "year": "2011"
+   }
+  ],
+  "worked_out": "Each row is added up over the distance bands and divided by the All Modes total, 13,67,53,743. \"Other\" is that total less the seven rows, 15,98,531 or 1.17%, which agrees with the 1.2% that the article gives for water transport and any other. The rounded shares add up to 100. 57: (32,699,104 + 45,752,670) / 136,753,743. In the drawing the seats and figures in each lane add up to these numbers.",
+  "second_source": "Down To Earth on the same census: \"one-third commute on foot\", \"16 per cent travel by bus\", \"18 per cent use scooters or motorcycles\", \"Among 140 million workers who do commute for work\"."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "A slow charger takes 7 hours. A fast one takes 29 minutes.",
+  "claims": [
+   {
+    "shown": "3.3 kW, slow AC: 7 h 16 min",
+    "value": 7.273,
+    "source_name": "Government of Tamil Nadu, TNEV, Type of charger",
+    "url": "https://tnev.tn.gov.in/ev-chargers/type-of-charger",
+    "quote": "Bharath AC-001: AC, 3.3 kW, 230 V",
+    "year": "2026"
+   },
+   {
+    "shown": "7 kW, AC: 3 h 26 min",
+    "value": 3.429,
+    "source_name": "Government of Tamil Nadu, TNEV, Type of charger",
+    "url": "https://tnev.tn.gov.in/ev-chargers/type-of-charger",
+    "quote": "Type-2 AC: AC, 3, 7, 11, or 22 kW",
+    "year": "2026"
+   },
+   {
+    "shown": "22 kW, AC: 1 h 5 min",
+    "value": 1.091,
+    "source_name": "Government of Tamil Nadu, TNEV, Type of charger",
+    "url": "https://tnev.tn.gov.in/ev-chargers/type-of-charger",
+    "quote": "Type-2 AC: AC, 3, 7, 11, or 22 kW",
+    "year": "2026"
+   },
+   {
+    "shown": "50 kW, DC: 29 min",
+    "value": 28.8,
+    "source_name": "Government of Tamil Nadu, TNEV, Type of charger",
+    "url": "https://tnev.tn.gov.in/ev-chargers/type-of-charger",
+    "quote": "CCS-II: DC, 25, 50, 100, 250, or 500 kW",
+    "year": "2026"
+   },
+   {
+    "shown": "100 kW, DC: 14 min",
+    "value": 14.4,
+    "source_name": "Government of Tamil Nadu, TNEV, Type of charger",
+    "url": "https://tnev.tn.gov.in/ev-chargers/type-of-charger",
+    "quote": "CCS-II: DC, 25, 50, 100, 250, or 500 kW",
+    "year": "2026"
+   },
+   {
+    "shown": "40 kWh battery from 20% to 80%, 24 units",
+    "value": 24,
+    "source_name": "Worked out, stated as the measure",
+    "url": "",
+    "quote": "40 kWh x (80% - 20%) = 24 kWh",
+    "year": "measure"
+   },
+   {
+    "shown": "Charging also slows down after 80%",
+    "value": "text",
+    "source_name": "Government of Tamil Nadu, TNEV, Type of charger",
+    "url": "https://tnev.tn.gov.in/ev-chargers/type-of-charger",
+    "quote": "Charging slows down after your battery reaches 80%",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Time in hours = 24 / power in kW: 24/3.3 = 7.27, 24/7 = 3.43, 24/22 = 1.09, 24/50 = 0.48, 24/100 = 0.24. Assumes steady full power, no losses and a car that accepts the full power of the charger, which the plate says. Slices are hours / 12 of a full turn.",
+  "second_source": "Arithmetic. e-AMRIT of NITI Aayog lists the same classes: Level 1 AC up to 3.5 kW, Level 2 AC up to 22 kW, Level 3 DC up to 400 kW."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "One kilometre by plane makes 7 times the carbon of a train",
+  "claims": [
+   {
+    "shown": "Train 31 g",
+    "value": 30.92,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "National rail | 2026 | 30.92",
+    "year": "2026"
+   },
+   {
+    "shown": "Bus 102 g",
+    "value": 101.51,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Bus (average) | 2026 | 101.51",
+    "year": "2026"
+   },
+   {
+    "shown": "Motorbike 114 g",
+    "value": 113.67,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Motorbike | 2026 | 113.67",
+    "year": "2026"
+   },
+   {
+    "shown": "Petrol car 162 g",
+    "value": 161.52,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Petrol car | 2026 | 161.52",
+    "year": "2026"
+   },
+   {
+    "shown": "Flight 229 g",
+    "value": 229.28,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Domestic flight | 2026 | 229.28",
+    "year": "2026"
+   },
+   {
+    "shown": "7 times",
+    "value": 7.42,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.csv?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Domestic flight 229.28; National rail 30.92",
+    "year": "2026"
+   },
+   {
+    "shown": "With four people in the car, each share falls to 40 grams",
+    "value": 40.38,
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.metadata.json?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "That is the footprint of one person traveling alone; when people share the vehicle, each person's share is smaller.",
+    "year": "2026"
+   },
+   {
+    "shown": "Grams of carbon dioxide equivalent for one passenger. Cars and motorbikes carry one person",
+    "value": "text",
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.metadata.json?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "The carbon footprint of travel is measured in grams of carbon dioxide-equivalents per passenger kilometer. Figures for cars and motorbikes assume one person per vehicle.",
+    "year": "2026"
+   },
+   {
+    "shown": "These are British figures and Indian ones will differ",
+    "value": "text",
+    "source_name": "Our World in Data, Carbon footprint of travel per kilometer (UK Government, Department for Energy Security and Net Zero 2025, 2026)",
+    "url": "https://ourworldindata.org/grapher/carbon-footprint-travel-mode.metadata.json?v=1&csvType=full&useColumnShortNames=true",
+    "quote": "Official conversion factors used in UK reporting. These factors will vary across countries depending on energy mix, transport technologies",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "229.28 / 30.92 = 7.42. 161.52 / 4 = 40.4. The same outline is scaled by the square root of the grams, so the area is to scale. The flight is a domestic flight in economy class and counts the extra warming at height.",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "56% of India's power capacity burns no fossil fuel",
+  "claims": [
+   {
+    "shown": "56% no fossil fuel",
+    "value": 55.94,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Sub-Total (Non-Fossil Fuel) (b+c) | 318.48 GW | (55.94%)",
+    "year": "2026"
+   },
+   {
+    "shown": "569 GW in all on 30 November 2026",
+    "value": 569.35,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Total (a+b+c) | 569.35 GW | (100%)",
+    "year": "2026"
+   },
+   {
+    "shown": "Solar 180.5 GW, 32%",
+    "value": 180.54,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Solar Power (a) | 180.54",
+    "year": "2026"
+   },
+   {
+    "shown": "Wind 59.8 GW, 10%",
+    "value": 59.77,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Wind Power (c) | 59.77",
+    "year": "2026"
+   },
+   {
+    "shown": "Hydro, large and small 57.5 GW, 10%",
+    "value": 57.5,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Large Hydro (h) | 52.31; Small Hydro (f) | 5.19",
+    "year": "2026"
+   },
+   {
+    "shown": "Bio energy 11.9 GW",
+    "value": 11.89,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Bio Energy (e) | 11.89",
+    "year": "2026"
+   },
+   {
+    "shown": "Nuclear 8.8 GW",
+    "value": 8.78,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Nuclear (b) | 8.78 GW | (1.54%)",
+    "year": "2026"
+   },
+   {
+    "shown": "Coal, gas and diesel 250.9 GW, 44%",
+    "value": 250.87,
+    "source_name": "PIB, Year-End Review 2026, Ministry of New and Renewable Energy, installed capacity as of 30.11.2026",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2",
+    "quote": "Thermal (a) | 250.87 GW | (44.06%)",
+    "year": "2026"
+   },
+   {
+    "shown": "coal still makes most of the electricity",
+    "value": 70.8,
+    "source_name": "Poster india-power-cells already on the site (Ember and Energy Institute, via Our World in Data)",
+    "url": "https://www.sankhyaiq.in",
+    "quote": "71 of every 100 units of India's electricity still come from coal",
+    "year": "2025"
+   }
+  ],
+  "worked_out": "The seven sources add up to 569.35 GW. Hydro is 52.31 + 5.19 = 57.50. Shares: solar 31.7%, wind 10.5%, hydro 10.1%, bio 2.1%, nuclear 1.5%, thermal 44.1%. Wind is 10.498%, so it rounds to 10. Angles follow the gigawatts.",
+  "second_source": "Central Electricity Authority, installed capacity as on 31.08.2026: total 5,54,544.23 MW, solar 1,68,040.05, wind 58,520.32, thermal 2,50,209.86 (coal, lignite, gas and diesel), nuclear 8,780, hydro 52,064.66. The November figures are a little higher for solar and wind, as expected."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Of every 100 km of road in India, 71 km are village roads",
+  "claims": [
+   {
+    "shown": "Village roads 70.7 km, 71 km",
+    "value": 70.69,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "Rural Roads* | 44,95,948 | 70.7%",
+    "year": "2020"
+   },
+   {
+    "shown": "District roads 9.7 km",
+    "value": 9.7,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "District Road | 6,16,964 | 9.7%",
+    "year": "2020"
+   },
+   {
+    "shown": "City and town roads 8.6 km",
+    "value": 8.62,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "Urban Roads | 5,48,394 | 8.6%",
+    "year": "2020"
+   },
+   {
+    "shown": "Project roads 6.1 km",
+    "value": 6.08,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "Project Roads | 3,86,954 | 6.1%",
+    "year": "2020"
+   },
+   {
+    "shown": "State highways 2.8 km",
+    "value": 2.81,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "State Highway | 1,78,749 | 2.8%",
+    "year": "2020"
+   },
+   {
+    "shown": "National highways 2.1 km, 2 km of the 100",
+    "value": 2.09,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "National Highway | 1,32,995 | 2.1%",
+    "year": "2020"
+   },
+   {
+    "shown": "63.6 lakh km on 31 March 2020",
+    "value": 6360004,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "Total | 63,60,004 | 100% (data as of March 31, 2020)",
+    "year": "2020"
+   },
+   {
+    "shown": "National highways carry 40% of the traffic",
+    "value": 40,
+    "source_name": "PRS Legislative Research, Demand for Grants 2026-27, Road Transport and Highways, Table 2 (Annual Report 2024-25 of the ministry)",
+    "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-road-transport-and-highways",
+    "quote": "2% of the road network but cater to 40% of traffic",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "The six rows add up to 63,60,004 km. The road in the picture is one path cut at these shares, measured along the bends. PRS notes that rural roads include 9 lakh km built under Jawahar Rozgar Yojana. The national highways have since grown to about 1.46 lakh km (same page), but no newer split of all roads was found.",
+  "second_source": ""
+ }
+]

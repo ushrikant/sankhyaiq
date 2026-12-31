@@ -1,0 +1,2849 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "babies-saved",
+  "claims": [
+   {
+    "shown": "127 more Indian babies in every 1,000 (title)",
+    "value": 127,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "1960: 150.4; 2024: 23.3",
+    "year": "1960 and 2024"
+   },
+   {
+    "shown": "150 of every 1,000 babies died before the age of one in 1960; each band holds 150 lamps",
+    "value": 150,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "1960: 150.4",
+    "year": "1960"
+   },
+   {
+    "shown": "Died, of every 1,000 born (column heading)",
+    "value": null,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "Mortality rate, infant (per 1,000 live births)",
+    "year": "1960 to 2024"
+   },
+   {
+    "shown": "1960: 150 died",
+    "value": 150.4,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "1960: 150.4",
+    "year": "1960"
+   },
+   {
+    "shown": "1970: 135 died, 15 lit",
+    "value": 134.8,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "1970: 134.8",
+    "year": "1970"
+   },
+   {
+    "shown": "1980: 108 died, 42 lit",
+    "value": 108.2,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "1980: 108.2",
+    "year": "1980"
+   },
+   {
+    "shown": "1990: 84 died, 66 lit",
+    "value": 84.4,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "1990: 84.4",
+    "year": "1990"
+   },
+   {
+    "shown": "2000: 66 died, 84 lit",
+    "value": 66.3,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "2000: 66.3",
+    "year": "2000"
+   },
+   {
+    "shown": "2010: 46 died, 104 lit",
+    "value": 46.3,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "2010: 46.3",
+    "year": "2010"
+   },
+   {
+    "shown": "2020: 28 died, 122 lit",
+    "value": 28.3,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "2020: 28.3",
+    "year": "2020"
+   },
+   {
+    "shown": "2024: 23 died, 127 lit",
+    "value": 23.3,
+    "source_name": "World Bank API, indicator SP.DYN.IMRT.IN, India (last updated 2026-10-08)",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.DYN.IMRT.IN?format=json&per_page=100",
+    "quote": "2024: 23.3",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "Each rate is rounded to a whole lamp: 150, 135, 108, 84, 66, 46, 28, 23. Lit lamps = 150 minus that number: 15, 42, 66, 84, 104, 122, 127. Without rounding, 150.4 minus 23.3 = 127.1.",
+  "second_source": "India's own Sample Registration System, as reported in September 2025 (headlines in Millennium Post, The Hitavada and dtnext): 'Infant mortality rate touches low of 25, down from 40 in 2013'. The World Bank series gives 40.1 for 2013, 24.5 for 2023 and 23.3 for 2024."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "life-expectancy-states",
+  "claims": [
+   {
+    "shown": "People in Kerala live almost 11 years longer than people in Chhattisgarh (title)",
+    "value": 10.9,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Kerala | 72.5 | 78.7 | 75.6 and Chhattisgarh | 62.5 | 67.1 | 64.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "22 large states and territories",
+    "value": 22,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "22 state rows have a value in the 2020-24 columns, plus ALL INDIA",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "averaged over 2020 to 2024",
+    "value": null,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Latest period header: 2020-24",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "70.6 India",
+    "value": 70.6,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "ALL INDIA | 68.7 | 72.8 | 70.6 (male, female, total)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "65 years, 70 years, 75 years (scale marks)",
+    "value": null,
+    "source_name": "Scale of the drawing",
+    "url": "",
+    "quote": "No data. The centre of each kite sits at its value",
+    "year": ""
+   },
+   {
+    "shown": "71.1 Andhra Pradesh",
+    "value": 71.1,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Andhra Pradesh | 68.8 | 73.8 | 71.1 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "69.0 Assam",
+    "value": 69.0,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Assam | 67.1 | 71.4 | 69.0 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "69.5 Bihar",
+    "value": 69.5,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Bihar | 69.1 | 70.0 | 69.5 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "64.7 Chhattisgarh",
+    "value": 64.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Chhattisgarh | 62.5 | 67.1 | 64.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "73.9 Delhi",
+    "value": 73.9,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Delhi | 72.1 | 76.1 | 73.9 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "70.7 Gujarat",
+    "value": 70.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Gujarat | 67.8 | 74.1 | 70.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "68.9 Haryana",
+    "value": 68.9,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Haryana | 66.1 | 72.3 | 68.9 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "74.7 Himachal Pradesh",
+    "value": 74.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Himachal Pradesh | 71.3 | 78.4 | 74.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "74.6 Jammu and Kashmir",
+    "value": 74.6,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Jammu & Kashmir | 73.8 | 75.4 | 74.6 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "69.5 Jharkhand",
+    "value": 69.5,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Jharkhand | 68.4 | 70.7 | 69.5 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "70.2 Karnataka",
+    "value": 70.2,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Karnataka | 68.0 | 72.6 | 70.2 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "75.6 Kerala",
+    "value": 75.6,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Kerala | 72.5 | 78.7 | 75.6 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "68.0 Madhya Pradesh",
+    "value": 68.0,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Madhya Pradesh | 65.7 | 70.8 | 68.0 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "73.1 Maharashtra",
+    "value": 73.1,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Maharashtra | 70.9 | 75.6 | 73.1 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "70.4 Odisha",
+    "value": 70.4,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Odisha | 69.2 | 71.8 | 70.4 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "71.0 Punjab",
+    "value": 71.0,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Punjab | 68.9 | 73.4 | 71.0 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "70.9 Rajasthan",
+    "value": 70.9,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Rajasthan | 68.3 | 73.8 | 70.9 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "73.6 Tamil Nadu",
+    "value": 73.6,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Tamil Nadu | 71.7 | 75.8 | 73.6 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "71.0 Telangana",
+    "value": 71.0,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Telangana | 68.6 | 73.7 | 71.0 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "68.7 Uttar Pradesh",
+    "value": 68.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Uttar Pradesh | 67.0 | 70.7 | 68.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "71.7 Uttarakhand",
+    "value": 71.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Uttarakhand | 68.6 | 75.3 | 71.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "72.7 West Bengal",
+    "value": 72.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "West Bengal | 71.5 | 74.1 | 72.7 (male, female, total, 2020-24)",
+    "year": "2020 to 2024"
+   }
+  ],
+  "worked_out": "75.6 minus 64.7 = 10.9 years.",
+  "second_source": "The table was read twice with two different requests and gave the same 22 rows both times. Every total lies between its male and female values. The 2019-23 columns of the same table are within 0.7 of a year of these."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "fastest-olympics",
+  "claims": [
+   {
+    "shown": "Usain Bolt in 2012 would beat the first Olympic champion by almost 20 metres (title)",
+    "value": 19.75,
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "1896 | Tom Burke | USA | 12 and 2012 | Usain Bolt | JAM | 9.63",
+    "year": "1896 and 2012"
+   },
+   {
+    "shown": "All 30 men's Olympic 100 m champions",
+    "value": 30,
+    "source_name": "Wikipedia, List of Olympic medalists in athletics (men), 100 metres",
+    "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)",
+    "quote": "30 rows, 1896 to 2024, one gold medallist for each Games. The 1906 Intercalated Games are not in this list and are left out",
+    "year": "1896 to 2024"
+   },
+   {
+    "shown": "Bolt finishes in 9.63 seconds",
+    "value": 9.63,
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "\"Usain Bolt\", \"JAM\", \"GOLD\", 9.63, 2012",
+    "year": "2012"
+   },
+   {
+    "shown": "Official times up to 1964 are in tenths of a second",
+    "value": null,
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "sprint.csv: 10.00 for 1964, 10.20 for 1960, 10.50 for 1956 and so on. From 1968 the times have two decimals: 9.95",
+    "year": "1896 to 1964"
+   },
+   {
+    "shown": "5 m, 10 m, 15 m, 20 m behind, Finish, Gap (scale marks)",
+    "value": null,
+    "source_name": "Scale of the drawing",
+    "url": "",
+    "quote": "No data",
+    "year": ""
+   },
+   {
+    "shown": "1896 Thomas Burke 12.0 s, gap 19.8 m",
+    "value": {
+     "time": 12.0,
+     "gap": 19.75
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Thomas Burke\", \"USA\", \"GOLD\", 12.00, 1896. Topend Sports: 1896 | Tom Burke | USA | 12",
+    "year": "1896"
+   },
+   {
+    "shown": "1900 Frank Jarvis 11.0 s, gap 12.5 m",
+    "value": {
+     "time": 11.0,
+     "gap": 12.455
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Frank Jarvis\", \"USA\", \"GOLD\", 11.00, 1900. Topend Sports: 1900 | Frank Jarvis | USA | 11",
+    "year": "1900"
+   },
+   {
+    "shown": "1904 Archie Hahn 11.0 s, gap 12.5 m",
+    "value": {
+     "time": 11.0,
+     "gap": 12.455
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Charles \\\"Archie\\\" Hahn\", \"USA\", \"GOLD\", 11.00, 1904. Topend Sports: 1904 | Archie Hahn | USA | 11",
+    "year": "1904"
+   },
+   {
+    "shown": "1908 Reggie Walker 10.8 s, gap 10.8 m",
+    "value": {
+     "time": 10.8,
+     "gap": 10.833
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Reginald Walker\", \"RSA\", \"GOLD\", 10.80, 1908. Topend Sports: 1908 | Reggie Walker | SAF | 10.8",
+    "year": "1908"
+   },
+   {
+    "shown": "1912 Ralph Craig 10.8 s, gap 10.8 m",
+    "value": {
+     "time": 10.8,
+     "gap": 10.833
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Ralph Craig\", \"USA\", \"GOLD\", 10.80, 1912. Topend Sports: 1912 | Ralph Craig | USA | 10.8",
+    "year": "1912"
+   },
+   {
+    "shown": "1920 Charley Paddock 10.8 s, gap 10.8 m",
+    "value": {
+     "time": 10.8,
+     "gap": 10.833
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Charles Paddock\", \"USA\", \"GOLD\", 10.80, 1920. Topend Sports: 1920 | Charles Paddock | USA | 10.8",
+    "year": "1920"
+   },
+   {
+    "shown": "1924 Harold Abrahams 10.6 s, gap 9.2 m",
+    "value": {
+     "time": 10.6,
+     "gap": 9.151
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Harold Abrahams\", \"GBR\", \"GOLD\", 10.60, 1924. Topend Sports: 1924 | Harold Abrahams | GBR | 10.6",
+    "year": "1924"
+   },
+   {
+    "shown": "1928 Percy Williams 10.8 s, gap 10.8 m",
+    "value": {
+     "time": 10.8,
+     "gap": 10.833
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Percy Williams\", \"CAN\", \"GOLD\", 10.80, 1928. Topend Sports: 1928 | Percy Williams | CAN | 10.8",
+    "year": "1928"
+   },
+   {
+    "shown": "1932 Eddie Tolan 10.3 s, gap 6.5 m",
+    "value": {
+     "time": 10.3,
+     "gap": 6.505
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"T. \\\"Eddie\\\" Tolan\", \"USA\", \"GOLD\", 10.30, 1932. Topend Sports: 1932 | Eddie Tolan | USA | 10.38",
+    "year": "1932"
+   },
+   {
+    "shown": "1936 Jesse Owens 10.3 s, gap 6.5 m",
+    "value": {
+     "time": 10.3,
+     "gap": 6.505
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Jesse Owens\", \"USA\", \"GOLD\", 10.30, 1936. Topend Sports: 1936 | Jesse Owens | USA | 10.3",
+    "year": "1936"
+   },
+   {
+    "shown": "1948 Harrison Dillard 10.3 s, gap 6.5 m",
+    "value": {
+     "time": 10.3,
+     "gap": 6.505
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"W. Harrison Dillard\", \"USA\", \"GOLD\", 10.30, 1948. Topend Sports: 1948 | Harrison Dillard | USA | 10.3",
+    "year": "1948"
+   },
+   {
+    "shown": "1952 Lindy Remigino 10.4 s, gap 7.4 m",
+    "value": {
+     "time": 10.4,
+     "gap": 7.404
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Lindy Remigino\", \"USA\", \"GOLD\", 10.40, 1952. Topend Sports: 1952 | Lindy Remigino | USA | 10.4",
+    "year": "1952"
+   },
+   {
+    "shown": "1956 Bobby Morrow 10.5 s, gap 8.3 m",
+    "value": {
+     "time": 10.5,
+     "gap": 8.286
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Bobby Joe Morrow\", \"USA\", \"GOLD\", 10.50, 1956. Topend Sports: 1956 | Bobby Morrow | USA | 10.5",
+    "year": "1956"
+   },
+   {
+    "shown": "1960 Armin Hary 10.2 s, gap 5.6 m",
+    "value": {
+     "time": 10.2,
+     "gap": 5.588
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Armin Hary\", \"EUA\", \"GOLD\", 10.20, 1960. Topend Sports: 1960 | Armin Hary | GER | 10.2",
+    "year": "1960"
+   },
+   {
+    "shown": "1964 Bob Hayes 10.0 s, gap 3.7 m",
+    "value": {
+     "time": 10.0,
+     "gap": 3.7
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Bob Hayes\", \"USA\", \"GOLD\", 10.00, 1964. Topend Sports: 1964 | Bob Hayes | USA | 10",
+    "year": "1964"
+   },
+   {
+    "shown": "1968 Jim Hines 9.95 s, gap 3.2 m",
+    "value": {
+     "time": 9.95,
+     "gap": 3.216
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Jim Hines\", \"USA\", \"GOLD\", 9.95, 1968. Topend Sports: 1968 | Jim Hines | USA | 9.95",
+    "year": "1968"
+   },
+   {
+    "shown": "1972 Valeriy Borzov 10.14 s, gap 5.0 m",
+    "value": {
+     "time": 10.14,
+     "gap": 5.03
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Valery Borzov\", \"URS\", \"GOLD\", 10.14, 1972. Topend Sports: 1972 | Valeriy Borzov | URS | 10.14",
+    "year": "1972"
+   },
+   {
+    "shown": "1976 Hasely Crawford 10.06 s, gap 4.3 m",
+    "value": {
+     "time": 10.06,
+     "gap": 4.274
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Hasely Crawford\", \"TRI\", \"GOLD\", 10.06, 1976. Topend Sports: 1976 | Hasely Crawford | TRI | 10.06",
+    "year": "1976"
+   },
+   {
+    "shown": "1980 Allan Wells 10.25 s, gap 6.0 m",
+    "value": {
+     "time": 10.25,
+     "gap": 6.049
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Allan Wells\", \"GBR\", \"GOLD\", 10.25, 1980. Topend Sports: 1980 | Allan Wells | GBR | 10.25",
+    "year": "1980"
+   },
+   {
+    "shown": "1984 Carl Lewis 9.99 s, gap 3.6 m",
+    "value": {
+     "time": 9.99,
+     "gap": 3.604
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Carl Lewis\", \"USA\", \"GOLD\", 9.99, 1984. Topend Sports: 1984 | Carl Lewis | USA | 9.99",
+    "year": "1984"
+   },
+   {
+    "shown": "1988 Carl Lewis 9.92 s, gap 2.9 m",
+    "value": {
+     "time": 9.92,
+     "gap": 2.923
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Carl Lewis\", \"USA\", \"GOLD\", 9.92, 1988. Topend Sports: 1988 | Carl Lewis | USA | 9.92",
+    "year": "1988"
+   },
+   {
+    "shown": "1992 Linford Christie 9.96 s, gap 3.3 m",
+    "value": {
+     "time": 9.96,
+     "gap": 3.313
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Linford Christie\", \"GBR\", \"GOLD\", 9.96, 1992. Topend Sports: 1992 | Linford Christie | GBR | 9.96",
+    "year": "1992"
+   },
+   {
+    "shown": "1996 Donovan Bailey 9.84 s, gap 2.1 m",
+    "value": {
+     "time": 9.84,
+     "gap": 2.134
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Donovan Bailey\", \"CAN\", \"GOLD\", 9.84, 1996. Topend Sports: 1996 | Donovan Bailey | CAN | 9.84",
+    "year": "1996"
+   },
+   {
+    "shown": "2000 Maurice Greene 9.87 s, gap 2.4 m",
+    "value": {
+     "time": 9.87,
+     "gap": 2.432
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Maurice Greene\", \"USA\", \"GOLD\", 9.87, 2000. Topend Sports: 2000 | Maurice Greene | USA | 9.87",
+    "year": "2000"
+   },
+   {
+    "shown": "2004 Justin Gatlin 9.85 s, gap 2.2 m",
+    "value": {
+     "time": 9.85,
+     "gap": 2.234
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Justin Gatlin\", \"USA\", \"GOLD\", 9.85, 2004. Topend Sports: 2004 | Justin Gatlin | USA | 9.85",
+    "year": "2004"
+   },
+   {
+    "shown": "2008 Usain Bolt 9.69 s, gap 0.6 m",
+    "value": {
+     "time": 9.69,
+     "gap": 0.619
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Usain Bolt\", \"JAM\", \"GOLD\", 9.69, 2008. Topend Sports: 2008 | Usain Bolt | JAM | 9.69",
+    "year": "2008"
+   },
+   {
+    "shown": "2012 Usain Bolt 9.63 s, gap 0 m",
+    "value": {
+     "time": 9.63,
+     "gap": 0.0
+    },
+    "source_name": "Bokeh sample data, sprint.csv (package bokeh_sampledata 2026.3), 1896 to 2012; Topend Sports, Men's 100m at the Olympics, 1896 to 2024",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Bokeh: \"Usain Bolt\", \"JAM\", \"GOLD\", 9.63, 2012. Topend Sports: 2012 | Usain Bolt | JAM | 9.63",
+    "year": "2012"
+   },
+   {
+    "shown": "2016 Usain Bolt 9.81 s, gap 1.8 m",
+    "value": {
+     "time": 9.81,
+     "gap": 1.835
+    },
+    "source_name": "Topend Sports, Men's 100m at the Olympics",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Topend Sports: 2016 | Usain Bolt | JAM | 9.81",
+    "year": "2016"
+   },
+   {
+    "shown": "2020 Marcell Jacobs 9.80 s, gap 1.7 m",
+    "value": {
+     "time": 9.8,
+     "gap": 1.735
+    },
+    "source_name": "Topend Sports, Men's 100m at the Olympics",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Topend Sports: 2021 | Lamont Marcell Jacobs | Italy | 9.80",
+    "year": "2020"
+   },
+   {
+    "shown": "2024 Noah Lyles 9.79 s, gap 1.6 m",
+    "value": {
+     "time": 9.79,
+     "gap": 1.634
+    },
+    "source_name": "Topend Sports, Men's 100m at the Olympics",
+    "url": "https://www.topendsports.com/events/summer/sports/aths-100m.htm",
+    "quote": "Topend Sports: 2024 | Noah Lyles | USA | 9.79",
+    "year": "2024"
+   },
+   {
+    "shown": "United States 17",
+    "value": 17,
+    "source_name": "Counted from the Wikipedia list of medallists",
+    "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)",
+    "quote": "USA in 1896, 1900, 1904, 1912, 1920, 1932, 1936, 1948, 1952, 1956, 1964, 1968, 1984, 1988, 2000, 2004, 2024",
+    "year": "1896 to 2024"
+   },
+   {
+    "shown": "Great Britain 3",
+    "value": 3,
+    "source_name": "Counted from the Wikipedia list of medallists",
+    "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)",
+    "quote": "GBR in 1924, 1980, 1992",
+    "year": "1896 to 2024"
+   },
+   {
+    "shown": "Jamaica 3",
+    "value": 3,
+    "source_name": "Counted from the Wikipedia list of medallists",
+    "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)",
+    "quote": "JAM in 2008, 2012, 2016",
+    "year": "1896 to 2024"
+   },
+   {
+    "shown": "Canada 2",
+    "value": 2,
+    "source_name": "Counted from the Wikipedia list of medallists",
+    "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)",
+    "quote": "CAN in 1928, 1996",
+    "year": "1896 to 2024"
+   },
+   {
+    "shown": "Five other countries, one win each",
+    "value": 5,
+    "source_name": "Counted from the Wikipedia list of medallists",
+    "url": "https://en.wikipedia.org/wiki/List_of_Olympic_medalists_in_athletics_(men)",
+    "quote": "South Africa 1908, United Team of Germany 1960, Soviet Union 1972, Trinidad and Tobago 1976, Italy 2020",
+    "year": "1896 to 2024"
+   }
+  ],
+  "worked_out": "Gap in metres = 100 times (1 minus 9.63 divided by the winning time). Example: 100 x (1 - 9.63 / 12.0) = 19.75, printed 19.8. It treats each champion as running at his average speed. Runners are drawn with the chest at this distance.",
+  "second_source": "The two lists of times agree for every Games from 1896 to 2012 with one difference: 1932 is 10.3 in the Bokeh file and 10.38 (electronic) in Topend Sports. The official 10.3 is used. Wikipedia (100 metres at the Olympics) also prints 10.3 for 1932, 9.63 for 2012 and 9.69 for 2008. Olympics.com: Lyles won the Paris 2024 title in 9.79 seconds."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "blood-groups",
+  "claims": [
+   {
+    "shown": "65 of every 100 Indians are O positive or B positive (title)",
+    "value": 64.63,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "6 in 100 have a negative group",
+    "value": 5.87,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "a 2021 review of studies across the country",
+    "value": 2021,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "Patidar, Gopal K.; Dhiman, Yashaswi (2021). Distribution of ABO and Rh (D) Blood groups in India: A systematic review. ISBT Science Series, 16: 37-48",
+    "year": "2021"
+   },
+   {
+    "shown": "O+ 32.5%",
+    "value": 32.53,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "O− 2.0%",
+    "value": 2.03,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "B+ 32.1%",
+    "value": 32.1,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "B− 2.0%",
+    "value": 2.0,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "A+ 21.8%",
+    "value": 21.8,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "A− 1.4%",
+    "value": 1.36,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "AB+ 7.7%",
+    "value": 7.7,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   },
+   {
+    "shown": "AB− 0.5%",
+    "value": 0.48,
+    "source_name": "Wikipedia, Blood type distribution by country, India row. Its reference list names Patidar and Dhiman (2021), ISBT Science Series 16: 37-48",
+    "url": "https://en.wikipedia.org/wiki/Blood_type_distribution_by_country",
+    "quote": "India | 1,409,128,296 | 32.53% | 21.80% | 32.10% | 7.70% | 2.03% | 1.36% | 2.00% | 0.48% (O+, A+, B+, AB+, O-, A-, B-, AB-)",
+    "year": "2021"
+   }
+  ],
+  "worked_out": "O+ 32.53 plus B+ 32.10 = 64.63, printed 65. Negative groups: 2.03 + 2.00 + 1.36 + 0.48 = 5.87, printed 6 in 100. The eight shares add up to 100.00. Area of each patch checked against its share: all within 1%.",
+  "second_source": "The review itself could not be opened. It was read through the Wikipedia table that cites it. Check: Agrawal and others, ABO and Rh (D) group distribution, the first multicentric study in India (9,686 donors, PMC4140055): O 37.12%, B 32.26%, A 22.88%, AB 7.74%, Rh negative 5.39%. The review gives O 34.56, B 34.10, A 23.16, AB 8.18, Rh negative 5.87 when its rows are added."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "heights-of-nations",
+  "claims": [
+   {
+    "shown": "Indian men average 165 cm (title); 164.9 Indian men",
+    "value": 164.94589,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "India, 1996, 164.94589",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Indian women 153 cm (title); 152.6 Indian women",
+    "value": 152.58963,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "India, 1996, 152.58963",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "born in 1996, the newest group in the study",
+    "value": 1996,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Year: 1996 (all rows), asked with time=latest",
+    "year": "1996"
+   },
+   {
+    "shown": "Dutch women stand taller than Indian men",
+    "value": null,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Netherlands (women), 1996, 168.71858; India (men), 1996, 164.94589",
+    "year": "1996"
+   },
+   {
+    "shown": "12.4 cm between the average Indian man and woman",
+    "value": 12.356,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "164.94589 and 152.58963",
+    "year": "1996"
+   },
+   {
+    "shown": "17.6 cm between the average Dutch and Indian man",
+    "value": 17.59,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Netherlands, 1996, 182.53539; India, 1996, 164.94589",
+    "year": "1996"
+   },
+   {
+    "shown": "150, 155, 160, 165, 170, 175, 180 cm (tape)",
+    "value": null,
+    "source_name": "Scale of the drawing",
+    "url": "",
+    "quote": "No data",
+    "year": ""
+   },
+   {
+    "shown": "Women: 169.8 Latvia",
+    "value": 169.79793,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Latvia, 1996, 169.79793",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 168.7 Netherlands",
+    "value": 168.71858,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Netherlands, 1996, 168.71858",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 182.5 Netherlands",
+    "value": 182.53539,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Netherlands, 1996, 182.53539",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 165.9 Germany",
+    "value": 165.8636,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Germany, 1996, 165.8636",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 179.9 Germany",
+    "value": 179.88118,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Germany, 1996, 179.88118",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 163.5 United States",
+    "value": 163.53813,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "United States, 1996, 163.53813",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 177.1 United States",
+    "value": 177.1304,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "United States, 1996, 177.1304",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 162.3 South Korea",
+    "value": 162.33528,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "South Korea, 1996, 162.33528",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 174.9 South Korea",
+    "value": 174.91963,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "South Korea, 1996, 174.91963",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 160.9 Brazil",
+    "value": 160.86354,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Brazil, 1996, 160.86354",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 173.6 Brazil",
+    "value": 173.55121,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Brazil, 1996, 173.55121",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 159.7 China",
+    "value": 159.7089,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "China, 1996, 159.7089",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 171.8 China",
+    "value": 171.82768,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "China, 1996, 171.82768",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 158.3 Japan",
+    "value": 158.3148,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Japan, 1996, 158.3148",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 170.8 Japan",
+    "value": 170.81764,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Japan, 1996, 170.81764",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 158.2 Kenya",
+    "value": 158.16405,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Kenya, 1996, 158.16405",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 169.6 Kenya",
+    "value": 169.64009,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Kenya, 1996, 169.64009",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 153.8 Pakistan",
+    "value": 153.84444,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Pakistan, 1996, 153.84444",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 166.9 Pakistan",
+    "value": 166.94818,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Pakistan, 1996, 166.94818",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 154.6 Sri Lanka",
+    "value": 154.56491,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Sri Lanka, 1996, 154.56491",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 165.7 Sri Lanka",
+    "value": 165.68947,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Sri Lanka, 1996, 165.68947",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 152.6 India",
+    "value": 152.58963,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "India, 1996, 152.58963",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 164.9 India",
+    "value": 164.94589,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "India, 1996, 164.94589",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 150.8 Bangladesh",
+    "value": 150.78885,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Bangladesh, 1996, 150.78885",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 163.8 Bangladesh",
+    "value": 163.80823,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Bangladesh, 1996, 163.80823",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 150.9 Nepal",
+    "value": 150.861,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Nepal, 1996, 150.861",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 162.3 Nepal",
+    "value": 162.31833,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Nepal, 1996, 162.31833",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 151.2 East Timor",
+    "value": 151.15083,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "East Timor, 1996, 151.15083",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 159.8 East Timor",
+    "value": 159.79056,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "East Timor, 1996, 159.79056",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Women: 149.4 Guatemala",
+    "value": 149.38867,
+    "source_name": "Our World in Data, average height of women (NCD-RisC), column mean_female_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-women.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Guatemala, 1996, 149.38867",
+    "year": "born in 1996"
+   },
+   {
+    "shown": "Men: 163.4 Guatemala",
+    "value": 163.40839,
+    "source_name": "Our World in Data, average height of men (NCD-RisC), column mean_male_height__cm",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men.csv?v=1&csvType=filtered&useColumnShortNames=true&time=latest",
+    "quote": "Guatemala, 1996, 163.40839",
+    "year": "born in 1996"
+   }
+  ],
+  "worked_out": "164.94589 minus 152.58963 = 12.356. 182.53539 minus 164.94589 = 17.589. Close names are moved apart on the post. The mark itself stays at the true height.",
+  "second_source": "No second source was opened. Men and women come from two files of the same study, so the two sets are comparable."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "village-taps",
+  "claims": [
+   {
+    "shown": "83 of every 100 village homes (title); 82.8% December 2026",
+    "value": 82.76,
+    "source_name": "PTI report of 28 December 2026 in The Week, quoting the Centre",
+    "url": "https://www.theweek.in/wire-updates/national/2026/12/28/over-16-crore-rural-households-have-tap-water-connections-under-jal-jeevan-mission-centre.amp.html",
+    "quote": "Around 16.01 crore, or 82.76 per cent, of the 19.36 crore rural households",
+    "year": "December 2026"
+   },
+   {
+    "shown": "In 2019 it was 17 (title); August 2019 16.7%",
+    "value": 16.73,
+    "source_name": "Lok Sabha Unstarred Question 606, answered 28 November 2024, Ministry of Jal Shakti (data as on 25.11.2024)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2983403/1/AU606_B2jzZW.pdf",
+    "quote": "323.63 lakh of 19,34.47 lakh, 16.73",
+    "year": "15 August 2019"
+   },
+   {
+    "shown": "Over 16 crore of 19.36 crore rural homes have a tap",
+    "value": 16.01,
+    "source_name": "PTI report of 28 December 2026 in The Week, quoting the Centre",
+    "url": "https://www.theweek.in/wire-updates/national/2026/12/28/over-16-crore-rural-households-have-tap-water-connections-under-jal-jeevan-mission-centre.amp.html",
+    "quote": "Headline: Over 16 crore rural households have tap water connections under Jal Jeevan Mission: Centre. Text: Around 16.01 crore, or 82.76 per cent, of the 19.36 crore rural households",
+    "year": "December 2026"
+   },
+   {
+    "shown": "In August 2019 it was 3.23 crore",
+    "value": 3.23,
+    "source_name": "PIB release 2246883, 30 March 2026",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2246883",
+    "quote": "At the start the Mission, only 3.23 Crore (16.7%) rural households were reported to have tap water connections.",
+    "year": "2019"
+   },
+   {
+    "shown": "March 2020 21.0%",
+    "value": 21.0,
+    "source_name": "Lok Sabha Unstarred Question 606, answered 28 November 2024, Ministry of Jal Shakti (data as on 25.11.2024)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2983403/1/AU606_B2jzZW.pdf",
+    "quote": "Total 19,34.47 323.63 16.73 82.62 3,22.62 2,01.34 2,32.75 2,99.26 68.04 12,06.63 62.38 15,30.26 79.11 (lakh homes: all rural homes; with tap on 15.8.2019; %; given in 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25 so far; total given; %; with tap on date; %)",
+    "year": "31 March 2020"
+   },
+   {
+    "shown": "March 2021 37.7%",
+    "value": 37.68,
+    "source_name": "Lok Sabha Unstarred Question 606, answered 28 November 2024, Ministry of Jal Shakti (data as on 25.11.2024)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2983403/1/AU606_B2jzZW.pdf",
+    "quote": "Total 19,34.47 323.63 16.73 82.62 3,22.62 2,01.34 2,32.75 2,99.26 68.04 12,06.63 62.38 15,30.26 79.11 (lakh homes: all rural homes; with tap on 15.8.2019; %; given in 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25 so far; total given; %; with tap on date; %)",
+    "year": "31 March 2021"
+   },
+   {
+    "shown": "March 2022 48.1%",
+    "value": 48.09,
+    "source_name": "Lok Sabha Unstarred Question 606, answered 28 November 2024, Ministry of Jal Shakti (data as on 25.11.2024)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2983403/1/AU606_B2jzZW.pdf",
+    "quote": "Total 19,34.47 323.63 16.73 82.62 3,22.62 2,01.34 2,32.75 2,99.26 68.04 12,06.63 62.38 15,30.26 79.11 (lakh homes: all rural homes; with tap on 15.8.2019; %; given in 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25 so far; total given; %; with tap on date; %)",
+    "year": "31 March 2022"
+   },
+   {
+    "shown": "March 2023 60.1%",
+    "value": 60.12,
+    "source_name": "Lok Sabha Unstarred Question 606, answered 28 November 2024, Ministry of Jal Shakti (data as on 25.11.2024)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2983403/1/AU606_B2jzZW.pdf",
+    "quote": "Total 19,34.47 323.63 16.73 82.62 3,22.62 2,01.34 2,32.75 2,99.26 68.04 12,06.63 62.38 15,30.26 79.11 (lakh homes: all rural homes; with tap on 15.8.2019; %; given in 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25 so far; total given; %; with tap on date; %)",
+    "year": "31 March 2023"
+   },
+   {
+    "shown": "March 2024 75.6%",
+    "value": 75.59,
+    "source_name": "Lok Sabha Unstarred Question 606, answered 28 November 2024, Ministry of Jal Shakti (data as on 25.11.2024)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2983403/1/AU606_B2jzZW.pdf",
+    "quote": "Total 19,34.47 323.63 16.73 82.62 3,22.62 2,01.34 2,32.75 2,99.26 68.04 12,06.63 62.38 15,30.26 79.11 (lakh homes: all rural homes; with tap on 15.8.2019; %; given in 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25 so far; total given; %; with tap on date; %)",
+    "year": "31 March 2024"
+   },
+   {
+    "shown": "February 2025 79.8%",
+    "value": 79.79,
+    "source_name": "Lok Sabha Starred Question 130, answered 13 February 2025, annex (data as on 10.02.2025)",
+    "url": "https://eparlib.sansad.in/bitstream/123456789/2988636/1/AS130_qqAqA3.pdf",
+    "quote": "Total 19,36.88 3,23.63 16.71 12,21.82 63.08 15,45.45 15,45.45 79.79",
+    "year": "10 February 2025"
+   }
+  ],
+  "worked_out": "March figures: homes with a tap on 15 August 2019 plus the homes connected in each financial year since, divided by 1,934.47 lakh rural homes. 323.63 + 82.62 = 406.25 (21.00%); + 322.62 = 728.87 (37.68%); + 201.34 = 930.21 (48.09%); + 232.75 = 1,162.96 (60.12%); + 299.26 = 1,462.22 (75.59%). The water levels are set by area: the pot below each line holds that share of the inside of the pot. ON 82.8%: the source prints 82.76 per cent next to 'around 16.01 crore' of 19.36 crore. Those two rounded figures give 82.70, because the crore figures are cut to two decimals and the ministry works out its share from the full counts. The poster therefore prints the ministry's own share (82.76, shown as 82.8%) and the ministry's own words 'over 16 crore', which agree.",
+  "second_source": "DD News, December 2026: 'Jal Jeevan Mission provides tap water connections to 82.76% of rural households'. Wikipedia's table of August counts (5.32, 8.05, 10.04, 12.96, 15.11 crore for 2020 to 2024) lies just above each March figure used here (4.06, 7.29, 9.30, 11.63, 14.62 crore), as it should."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "films-by-language",
+  "claims": [
+   {
+    "shown": "40 languages (title)",
+    "value": 40,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "41 rows in the digital table. One of them is Silent, which leaves 40 languages",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "Telugu leads with 299 films (title)",
+    "value": 299,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Telugu | 299",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "2,163 Indian feature films certified in digital format from April 2024 to January 2025",
+    "value": 2163,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "April 1, 2024 to January 31, 2025. Digital 2,163",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "Video format adds 823 more",
+    "value": 823,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Video 823, combined 2,986",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "299 Telugu",
+    "value": 299,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Telugu | 299",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "295 Hindi",
+    "value": 295,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Hindi | 295",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "283 Kannada",
+    "value": 283,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Kannada | 283",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "273 Tamil",
+    "value": 273,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Tamil | 273",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "224 Malayalam",
+    "value": 224,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Malayalam | 224",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "180 Bhojpuri",
+    "value": 180,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Bhojpuri | 180",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "116 Gujarati",
+    "value": 116,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Gujarati | 116",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "109 Marathi",
+    "value": 109,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Marathi | 109",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "105 Bengali",
+    "value": 105,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Bengali | 105",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "52 Punjabi",
+    "value": 52,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Punjabi | 52",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "48 Odia",
+    "value": 48,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Odia | 48",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "31 Assamese",
+    "value": 31,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Assamese | 31",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "26 Chhattisgarhi",
+    "value": 26,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Chhattisgarhi | 26",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "22 Manipuri",
+    "value": 22,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Manipuri | 22",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "17 English",
+    "value": 17,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "English | 17",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "12 Rajasthani",
+    "value": 12,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Rajasthani | 12",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "11 Garhwali",
+    "value": 11,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Garhwali | 11",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "8 Tulu",
+    "value": 8,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Tulu | 8",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "8 Konkani",
+    "value": 8,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Konkani | 8",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "7 Khasi",
+    "value": 7,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Khasi | 7",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "5 Bodo",
+    "value": 5,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Bodo | 5",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "4 Nagpuri",
+    "value": 4,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Nagpuri | 4",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "4 Sindhi",
+    "value": 4,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Sindhi | 4",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "3 Sadri",
+    "value": 3,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Sadri | 3",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "2 Silent",
+    "value": 2,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Silent | 2",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "2 Mising",
+    "value": 2,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Mising | 2",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "2 Awadhi",
+    "value": 2,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Awadhi | 2",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "2 Banjara",
+    "value": 2,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Banjara | 2",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Bagheli",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Bhageli | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Galo",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Galo | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Haryanvi",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Haryanvi | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Jaunsari",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Jaunsari | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Kodava",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Kodava | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Kashmiri",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Kashmiri | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Magahi",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Magahi | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Maithili",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Maithili | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Rongmei",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Rongmei | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Sanskrit",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Sanskrit | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Santhali",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Santhali | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Nepali",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Nepali | 1",
+    "year": "April 2024 to January 2025"
+   },
+   {
+    "shown": "One film each: Uttarakhandi",
+    "value": 1,
+    "source_name": "Ministry of Information and Broadcasting, Annual Report 2024-25, section on the Central Board of Film Certification: Indian long (feature-length) films, digital",
+    "url": "https://mib.gov.in/sites/default/files/2026-01/annual-report-2024-25.pdf",
+    "quote": "Uttarakhandi | 1",
+    "year": "April 2024 to January 2025"
+   }
+  ],
+  "worked_out": "The 41 rows add up to 2,163, the total printed in the report. The video rows add up to 823. Reel area follows the count, one scale for all reels, small ones included. The report spells Bagheli as 'Bhageli'.",
+  "second_source": "None found for the same period. The totals in the report agree with the sum of the rows. An older list on Wikipedia (Cinema of India, April 2021 to February 2022) has the same five languages on top: Hindi, Telugu, Kannada, Tamil, Malayalam."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "world-cup-goals",
+  "claims": [
+   {
+    "shown": "308 goals, more than any before it (title); 308",
+    "value": 308,
+    "source_name": "Wikipedia, 2026 FIFA World Cup, infobox",
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "quote": "Goals scored: 308 (2.96 per match)",
+    "year": "2026"
+   },
+   {
+    "shown": "104 matches",
+    "value": 104,
+    "source_name": "Wikipedia, 2026 FIFA World Cup, infobox",
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "quote": "Matches played: 104",
+    "year": "2026"
+   },
+   {
+    "shown": "against 64 in 2022",
+    "value": 64,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2022 | 172 | 64 | 2.69",
+    "year": "2022"
+   },
+   {
+    "shown": "The 2026 event was the largest yet",
+    "value": 48,
+    "source_name": "Wikipedia, FIFA World Cup, table of editions",
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+    "quote": "2022 | Qatar | 32; 2026 | Canada Mexico United States | 48 (teams). No earlier edition had more than 32",
+    "year": "1930 to 2026"
+   },
+   {
+    "shown": "3,028 goals at 23 World Cups",
+    "value": 3028,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "Sum of the 23 totals below",
+    "year": "1930 to 2026"
+   },
+   {
+    "shown": "1954 had 5.4 goals a match",
+    "value": 5.38,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1954 | 140 | 26 | more than 5",
+    "year": "1954"
+   },
+   {
+    "shown": "2026 had 3.0",
+    "value": 2.96,
+    "source_name": "Wikipedia, 2026 FIFA World Cup, infobox",
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+    "quote": "308 (2.96 per match)",
+    "year": "2026"
+   },
+   {
+    "shown": "1930: 70",
+    "value": 70,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1930 | 70",
+    "year": "1930"
+   },
+   {
+    "shown": "1934: 70",
+    "value": 70,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1934 | 70",
+    "year": "1934"
+   },
+   {
+    "shown": "1938: 84",
+    "value": 84,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1938 | 84",
+    "year": "1938"
+   },
+   {
+    "shown": "1950: 88",
+    "value": 88,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1950 | 88",
+    "year": "1950"
+   },
+   {
+    "shown": "1954: 140",
+    "value": 140,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1954 | 140",
+    "year": "1954"
+   },
+   {
+    "shown": "1958: 126",
+    "value": 126,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1958 | 126",
+    "year": "1958"
+   },
+   {
+    "shown": "1962: 89",
+    "value": 89,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1962 | 89",
+    "year": "1962"
+   },
+   {
+    "shown": "1966: 89",
+    "value": 89,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1966 | 89",
+    "year": "1966"
+   },
+   {
+    "shown": "1970: 95",
+    "value": 95,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1970 | 95",
+    "year": "1970"
+   },
+   {
+    "shown": "1974: 97",
+    "value": 97,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1974 | 97",
+    "year": "1974"
+   },
+   {
+    "shown": "1978: 102",
+    "value": 102,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1978 | 102",
+    "year": "1978"
+   },
+   {
+    "shown": "1982: 146",
+    "value": 146,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1982 | 146",
+    "year": "1982"
+   },
+   {
+    "shown": "1986: 132",
+    "value": 132,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1986 | 132",
+    "year": "1986"
+   },
+   {
+    "shown": "1990: 115",
+    "value": 115,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1990 | 115",
+    "year": "1990"
+   },
+   {
+    "shown": "1994: 141",
+    "value": 141,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1994 | 141",
+    "year": "1994"
+   },
+   {
+    "shown": "1998: 171",
+    "value": 171,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "1998 | 171",
+    "year": "1998"
+   },
+   {
+    "shown": "2002: 161",
+    "value": 161,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2002 | 161",
+    "year": "2002"
+   },
+   {
+    "shown": "2006: 147",
+    "value": 147,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2006 | 147",
+    "year": "2006"
+   },
+   {
+    "shown": "2010: 145",
+    "value": 145,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2010 | 145",
+    "year": "2010"
+   },
+   {
+    "shown": "2014: 171",
+    "value": 171,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2014 | 171",
+    "year": "2014"
+   },
+   {
+    "shown": "2018: 169",
+    "value": 169,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2018 | 169",
+    "year": "2018"
+   },
+   {
+    "shown": "2022: 172",
+    "value": 172,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2022 | 172",
+    "year": "2022"
+   },
+   {
+    "shown": "2026: 308",
+    "value": 308,
+    "source_name": "World Soccer Talk, 2026 World Cup breaks all time goals record: how it compares to previous editions",
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-kylian-mbappe-help-2026-world-cup-break-all-time-goals-record-how-it-compares-to-previous-editions/",
+    "quote": "2026 | 308",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Sum of the 23 totals: 2,720 up to 2022 plus 308 = 3,028. 140 goals in 26 matches = 5.38 a match. 308 in 104 = 2.96. One ball is drawn for each goal, four to a row. On the poster 1934 to 2022 are written with two figures ('34).",
+  "second_source": "The 2026 total is the same in World Soccer Talk and Wikipedia."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "hundred-grandmasters",
+  "claims": [
+   {
+    "shown": "India now has 100 chess grandmasters (title)",
+    "value": 100,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "data/chess.txt holds 100 years, one for each grandmaster in order",
+    "year": "2026"
+   },
+   {
+    "shown": "In 1988 it had one (title)",
+    "value": 1,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "First entry 1988, second entry 1991",
+    "year": "1988"
+   },
+   {
+    "shown": "Number 100 came in November 2026",
+    "value": 2026,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Last entry 2026. The month is not in the data file",
+    "year": "2026"
+   },
+   {
+    "shown": "Before 2000: 3",
+    "value": 3,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "1988, 1991, 1997",
+    "year": "1988 to 1999"
+   },
+   {
+    "shown": "2000s: 17",
+    "value": 17,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "17 entries from 2000 to 2009",
+    "year": "2000 to 2009"
+   },
+   {
+    "shown": "2010s: 45",
+    "value": 45,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "45 entries from 2010 to 2019",
+    "year": "2010 to 2019"
+   },
+   {
+    "shown": "2020s: 35",
+    "value": 35,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "35 entries from 2020 to 2026",
+    "year": "2020 to 2026"
+   },
+   {
+    "shown": "Year on each of the other 94 squares",
+    "value": [
+     1988,
+     1991,
+     1997,
+     2000,
+     2000,
+     2001,
+     2002,
+     2003,
+     2003,
+     2003,
+     2004,
+     2006,
+     2006,
+     2006,
+     2006,
+     2007,
+     2008,
+     2008,
+     2009,
+     2009,
+     2010,
+     2010,
+     2010,
+     2011,
+     2011,
+     2012,
+     2012,
+     2012,
+     2012,
+     2013,
+     2013,
+     2013,
+     2013,
+     2013,
+     2013,
+     2014,
+     2015,
+     2015,
+     2015,
+     2016,
+     2016,
+     2016,
+     2016,
+     2016,
+     2017,
+     2017,
+     2017,
+     2017,
+     2017,
+     2017,
+     2018,
+     2018,
+     2018,
+     2018,
+     2018,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2019,
+     2020,
+     2020,
+     2021,
+     2021,
+     2021,
+     2021,
+     2021,
+     2022,
+     2022,
+     2022,
+     2022,
+     2022,
+     2023,
+     2023,
+     2023,
+     2023,
+     2023,
+     2023,
+     2023,
+     2024,
+     2025,
+     2025,
+     2025,
+     2025,
+     2025,
+     2025,
+     2026,
+     2026,
+     2026,
+     2026,
+     2026,
+     2026,
+     2026,
+     2026,
+     2026
+    ],
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "1988,1991,1997,2000,2000,2001,2002,2003,2003,2003,2004,2006,2006,2006,2006,2007,2008,2008,2009,2009,2010,2010,2010,2011,2011,2012,2012,2012,2012,2013,2013,2013,2013,2013,2013,2014,2015,2015,2015,2016,2016,2016,2016,2016,2017,2017,2017,2017,2017,2017,2018,2018,2018,2018,2018,2019,2019,2019,2019,2019,2019,2019,2019,2019,2019,2020,2020,2021,2021,2021,2021,2021,2022,2022,2022,2022,2022,2023,2023,2023,2023,2023,2023,2023,2024,2025,2025,2025,2025,2025,2025,2026,2026,2026,2026,2026,2026,2026,2026,2026",
+    "year": "1988 to 2026"
+   },
+   {
+    "shown": "Anand (crown on square 1)",
+    "value": 1988,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Entry 1 of data/chess.txt: 1988. The name comes from posters/samples.js",
+    "year": "1988"
+   },
+   {
+    "shown": "Humpy (crown on square 7)",
+    "value": 2002,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Entry 7 of data/chess.txt: 2002. The name comes from posters/samples.js",
+    "year": "2002"
+   },
+   {
+    "shown": "Pragg (crown on square 52)",
+    "value": 2018,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Entry 52 of data/chess.txt: 2018. The name comes from posters/samples.js",
+    "year": "2018"
+   },
+   {
+    "shown": "Gukesh (crown on square 60)",
+    "value": 2019,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Entry 60 of data/chess.txt: 2019. The name comes from posters/samples.js",
+    "year": "2019"
+   },
+   {
+    "shown": "Divya (crown on square 88)",
+    "value": 2025,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Entry 88 of data/chess.txt: 2025. The name comes from posters/samples.js",
+    "year": "2025"
+   },
+   {
+    "shown": "Anuj (crown on square 100)",
+    "value": 2026,
+    "source_name": "Wikipedia, List of Indian chess players, as saved in data/chess.txt",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_chess_players",
+    "quote": "Entry 100 of data/chess.txt: 2026. The name comes from posters/samples.js",
+    "year": "2026"
+   }
+  ],
+  "worked_out": "Counts by decade are taken from data/chess.txt: 3 + 17 + 45 + 35 = 100.",
+  "second_source": "TO CHECK: this poster and its data file were made before this work began. The Wikipedia page was not opened again for this file, so the six names with crowns, their places in the list (1, 7, 52, 60, 88, 100) and the month of November 2026 still need one look at the page."
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "hindi-words",
+  "claims": [
+   {
+    "shown": "Just ten small words make up 22% of written Hindi (title)",
+    "value": 22.32,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "Frequencies of the first ten: 0.038, 0.0347, 0.0302, 0.0245, 0.0191, 0.0186, 0.0186, 0.0178, 0.0117, 0.01",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "The 42 commonest words in order of use",
+    "value": 42,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "The first 42 entries of top_n_list('hi', 42), none skipped",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "A word used four times as often has letters twice as tall",
+    "value": null,
+    "source_name": "Rule of the drawing",
+    "url": "",
+    "quote": "Letter size = 1,372 pixels times the square root of the frequency, for every word",
+    "year": ""
+   },
+   {
+    "shown": "Bharat, the word for India, is number 42",
+    "value": 42,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "Entry 42 is भारत, frequency 0.0024. तक (40) and थी (41) have the same printed frequency, so the package decides the order of these three",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "Wikipedia, web pages, Twitter and Reddit (source line)",
+    "value": null,
+    "source_name": "wordfreq 3.1.1 README, table of sources",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "Hindi hi 4 Yes | Yes - - - Yes Yes Yes - (columns: WP, Subs, News, Books, Web, Twit., Redd., Misc.)",
+    "year": ""
+   },
+   {
+    "shown": "के = of, 3.8%",
+    "value": 0.038,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "1. के 0.038",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "है = is, 3.5%",
+    "value": 0.0347,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "2. है 0.0347",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "में = in, 3.0%",
+    "value": 0.0302,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "3. में 0.0302",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "की = of, 2.5%",
+    "value": 0.0245,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "4. की 0.0245",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "से = from, 1.9%",
+    "value": 0.0191,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "5. से 0.0191",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "और = and, 1.9%",
+    "value": 0.0186,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "6. और 0.0186",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "को = to, 1.9%",
+    "value": 0.0186,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "7. को 0.0186",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "का = of, 1.8%",
+    "value": 0.0178,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "8. का 0.0178",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "हैं = are, 1.2%",
+    "value": 0.0117,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "9. हैं 0.0117",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "पर = on, 1.0%",
+    "value": 0.01,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "10. पर 0.01",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "भी = also",
+    "value": 0.00955,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "11. भी 0.00955",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "एक = one",
+    "value": 0.00871,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "12. एक 0.00871",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "तो = then",
+    "value": 0.00794,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "13. तो 0.00794",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "नहीं = not",
+    "value": 0.00776,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "14. नहीं 0.00776",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "ने = by",
+    "value": 0.00708,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "15. ने 0.00708",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "कर = do",
+    "value": 0.00661,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "16. कर 0.00661",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "ही = only",
+    "value": 0.00661,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "17. ही 0.00661",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "हो = be",
+    "value": 0.00661,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "18. हो 0.00661",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "लिए = for",
+    "value": 0.00631,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "19. लिए 0.00631",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "कि = that",
+    "value": 0.00562,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "20. कि 0.00562",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "इस = this",
+    "value": 0.00525,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "21. इस 0.00525",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "था = was",
+    "value": 0.00525,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "22. था 0.00525",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "यह = this",
+    "value": 0.00479,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "23. यह 0.00479",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "गया = went",
+    "value": 0.00417,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "24. गया 0.00417",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "किया = did",
+    "value": 0.00398,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "25. किया 0.00398",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "जो = who",
+    "value": 0.00398,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "26. जो 0.00398",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "ये = these",
+    "value": 0.00331,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "27. ये 0.00331",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "आप = you",
+    "value": 0.00316,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "28. आप 0.00316",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "करने = to do",
+    "value": 0.00316,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "29. करने 0.00316",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "रहे = stay",
+    "value": 0.00309,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "30. रहे 0.00309",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "साथ = with",
+    "value": 0.00309,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "31. साथ 0.00309",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "अपने = own",
+    "value": 0.00302,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "32. अपने 0.00302",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "रहा = stayed",
+    "value": 0.00275,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "33. रहा 0.00275",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "क्या = what",
+    "value": 0.00263,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "34. क्या 0.00263",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "अब = now",
+    "value": 0.00257,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "35. अब 0.00257",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "कुछ = some",
+    "value": 0.00257,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "36. कुछ 0.00257",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "कोई = anyone",
+    "value": 0.00257,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "37. कोई 0.00257",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "थे = were",
+    "value": 0.00257,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "38. थे 0.00257",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "दिया = gave",
+    "value": 0.00245,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "39. दिया 0.00245",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "तक = until",
+    "value": 0.0024,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "40. तक 0.0024",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "थी = was",
+    "value": 0.0024,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "41. थी 0.0024",
+    "year": "package data, Hindi list"
+   },
+   {
+    "shown": "भारत = India",
+    "value": 0.0024,
+    "source_name": "wordfreq 3.1.1 (Python package), top_n_list('hi') and word_frequency(word, 'hi')",
+    "url": "https://pypi.org/project/wordfreq/",
+    "quote": "42. भारत 0.0024",
+    "year": "package data, Hindi list"
+   }
+  ],
+  "worked_out": "Sum of the first ten frequencies = 0.2232, printed 22%. The per cent under each of the first ten words is its frequency times 100, to one decimal. English meanings were written by SankhyaIQ: के, की and का are three forms of one word (of), यह and इस both mean this, ने marks the doer of an action (by), रहे and रहा are forms of the verb to stay that Hindi also uses for an action in progress.",
+  "second_source": "No second source was opened. The package rounds each frequency to three figures. Its notes do not print a date for the Hindi data."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "59% of village homes now own a motor vehicle. In 2012 it was 19%.",
+  "claims": [
+   {
+    "shown": "59% of village homes now own a motor vehicle. In 2012 it was 19% (title); room: Motor vehicle 59%, 2012: 19%",
+    "value": 59,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "Section 3.1, motor vehicle: Rural 19% to 59%. Urban 40.1% to 68.2%",
+    "year": "2011-12 and 2023-24"
+   },
+   {
+    "shown": "Mobile phone 96.5%, 2012: 77.6%",
+    "value": 96.5,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "Section 3.4, mobile handset: Rural 77.6% (2011-12) to 96.5% (2023-24)",
+    "year": "2011-12 and 2023-24"
+   },
+   {
+    "shown": "Television 61.1%, 2012: 49.6%",
+    "value": 61.1,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "Section 3.3, television: Rural 49.6% to 61.1%",
+    "year": "2011-12 and 2023-24"
+   },
+   {
+    "shown": "Fridge 33.2%, 2012: 9.4%",
+    "value": 33.2,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "Section 3.2, refrigerator: Rural 9.4% to 33.2%. Urban 43.8% to 68.1%",
+    "year": "2011-12 and 2023-24"
+   },
+   {
+    "shown": "In towns 68.2% of homes own a motor vehicle and 68.1% a fridge",
+    "value": 68.2,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "Section 3.1 Urban 40.1% to 68.2%; Section 3.2 Urban 43.8% to 68.1%",
+    "year": "2023-24"
+   },
+   {
+    "shown": "Motor vehicles here are scooters, motorcycles and cars",
+    "value": null,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "Motor vehicle (two- or four-wheeler)",
+    "year": "2023-24"
+   },
+   {
+    "shown": "survey of 2011 to 2012; added by 2023 to 2024",
+    "value": null,
+    "source_name": "EAC-PM working paper, Changes in Durable Goods Ownership in India (November 2025), from the Household Consumption Expenditure Surveys 2011-12 and 2023-24",
+    "url": "https://eacpm.gov.in/wp-content/uploads/2025/11/Final_Durables-Consumption-Paper.pdf",
+    "quote": "HCES 2011-12 and HCES 2023-24",
+    "year": "2011-12 and 2023-24"
+   }
+  ],
+  "worked_out": "No calculation. Each room is filled from the floor to the share, height for height.",
+  "second_source": "Data For India, Household assets (same survey, all India, 2024): two-thirds of households owned a television and nearly half had a refrigerator. Those lie between the rural and urban figures of the paper (television 61.1 and 78.5, refrigerator 33.2 and 68.1)."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Of 100 children who start Class 1, 52 stay to Class 12",
+  "claims": [
+   {
+    "shown": "Of 100 children who start Class 1, 52 stay to Class 12 (title); 51.9 Class 12",
+    "value": 51.9,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "98.5 Class 2",
+    "value": 98.5,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "91.1 Class 5",
+    "value": 91.1,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "83.7 Class 8",
+    "value": 83.7,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "100 Class 1",
+    "value": 100,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Starting point of a retention rate",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Left: 1.5",
+    "value": 1.5,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Left: 7.4 (between Class 2 and Class 5)",
+    "value": 7.4,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Left: 7.4 (between Class 5 and Class 8)",
+    "value": 7.4,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Left: 31.8",
+    "value": 31.8,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   },
+   {
+    "shown": "Stages end at Class 2, 5, 8 and 12",
+    "value": null,
+    "source_name": "Business Standard, 7 July 2026",
+    "url": "https://www.business-standard.com/education/news/dropout-rate-dips-but-just-half-of-class-i-kids-make-it-to-xii-126070701351_1.html",
+    "quote": "Foundational stage (5 years), Preparatory (3 years), Middle (3 years), Secondary (4 years). Headline: Dropout rate dips, but just half of Class I kids make it to XII",
+    "year": "2025-26"
+   },
+   {
+    "shown": "More children leave between Classes 9 and 12 than in all the years before",
+    "value": 31.8,
+    "source_name": "PIB note on UDISE+ 2025-26, 17 August 2026",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026817960201.pdf",
+    "quote": "Retention rates (2025-26): Foundational 98.5%, Preparatory 91.1%, Middle 83.7%, Secondary 51.9%",
+    "year": "2025-26"
+   }
+  ],
+  "worked_out": "Children who leave in each stage: 100 - 98.5 = 1.5; 98.5 - 91.1 = 7.4; 91.1 - 83.7 = 7.4; 83.7 - 51.9 = 31.8. The first three add up to 16.3, less than 31.8. Last class of each stage: five foundational years are three before school plus Classes 1 and 2, then three, three and four classes.",
+  "second_source": "Business Standard, 7 July 2026, gives the same four retention rates."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "The reading gap between men and women was 27 points in 1981. It is 13 now.",
+  "claims": [
+   {
+    "shown": "27 points in 1981 (title); 27",
+    "value": 26.62,
+    "source_name": "Wikipedia, Literacy in India, table Literacy rates by decade (Census of India)",
+    "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "quote": "1981 | 43.57 | 56.38 | 29.76 (total, male, female)",
+    "year": "1981"
+   },
+   {
+    "shown": "It is 13 now (title); 13 points",
+    "value": 12.6,
+    "source_name": "Wikipedia, List of Indian states and union territories by literacy rate, table PLFS report (2024), India row (Periodic Labour Force Survey, July 2023 to June 2024)",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_states_and_union_territories_by_literacy_rate",
+    "quote": "India: total 80.9, male 87.2, female 74.6",
+    "year": "2023 to 2024"
+   },
+   {
+    "shown": "18 (the gap in 1951)",
+    "value": 18.3,
+    "source_name": "Wikipedia, Literacy in India, table Literacy rates by decade (Census of India)",
+    "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "quote": "1951 | 18.33 | 27.16 | 8.86",
+    "year": "1951"
+   },
+   {
+    "shown": "27% men in 1951",
+    "value": 27.16,
+    "source_name": "Wikipedia, Literacy in India, table Literacy rates by decade (Census of India)",
+    "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "quote": "1951 | 18.33 | 27.16 | 8.86",
+    "year": "1951"
+   },
+   {
+    "shown": "9% women in 1951; In 1951 only 9% of women could read and write",
+    "value": 8.86,
+    "source_name": "Wikipedia, Literacy in India, table Literacy rates by decade (Census of India)",
+    "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "quote": "1951 | 18.33 | 27.16 | 8.86",
+    "year": "1951"
+   },
+   {
+    "shown": "87% men, 75% women in 2024",
+    "value": 87.2,
+    "source_name": "Wikipedia, List of Indian states and union territories by literacy rate, table PLFS report (2024), India row (Periodic Labour Force Survey, July 2023 to June 2024)",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_states_and_union_territories_by_literacy_rate",
+    "quote": "India: total 80.9, male 87.2, female 74.6",
+    "year": "2023 to 2024"
+   },
+   {
+    "shown": "Other points on the two edges of the zip (not printed): 1961, 1971, 1991, 2001",
+    "value": null,
+    "source_name": "Wikipedia, Literacy in India, table Literacy rates by decade (Census of India)",
+    "url": "https://en.wikipedia.org/wiki/Literacy_in_India",
+    "quote": "1961 | 40.4 | 15.35; 1971 | 45.96 | 21.97; 1991 | 64.13 | 39.29; 2001 | 75.26 | 53.67 (male, female)",
+    "year": "1961 to 2001"
+   },
+   {
+    "shown": "Point for 2011 (not printed, only in the text for screen readers: 81 and 65)",
+    "value": 80.9,
+    "source_name": "Census of India 2011, final figures, as already printed on plate 2 of this page",
+    "url": "components/infographics/people-and-society.tsx",
+    "quote": "In 2011, 80.9% of men and 64.6% of women were literate.",
+    "year": "2011"
+   },
+   {
+    "shown": "Ages seven and above from 1981, five and above before that",
+    "value": null,
+    "source_name": "Plate 2 of this page",
+    "url": "components/infographics/people-and-society.tsx",
+    "quote": "Share of people aged seven and above who can read and write. Before 1981 the rate was for ages five and above.",
+    "year": "1951 to 2011"
+   }
+  ],
+  "worked_out": "Gap = men minus women: 27.16 - 8.86 = 18.30; 56.38 - 29.76 = 26.62; 87.2 - 74.6 = 12.6. The last point is placed at 2024, when the survey year ended. The Census counts everyone and the PLFS is a sample survey, so the last step also crosses from one source to the other.",
+  "second_source": "PIB backgrounder 2316357 (September 2026): 27.15% of men and 8.86% of women in 1951; for 2025 it gives 84.8% and 70.3% in rural areas and 93.1% and 84.8% in urban areas, with 81.1% for everyone. It has no all-India figures by sex for 2025, so the 2023 to 2024 figures are used. For 2011 Wikipedia and PIB still show the provisional 82.14 and 65.46. The final 80.9 and 64.6 are used here to agree with plate 2."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "20% of young women were married before 18. In 2006 it was 47%.",
+  "claims": [
+   {
+    "shown": "20% of young women were married before 18 (title); 2024 20%; 20% in 2024",
+    "value": 20.1,
+    "source_name": "National Family Health Survey (NFHS-6), 2023-24, India fact sheet",
+    "url": "https://telugu.oneindia.com/downloads/2026/5/nationalfamilyhealthsurveynfhs-62023-2024factsheets.pdf",
+    "quote": "Women age 20-24 married before age 18 (%) | 11.4 | 23.3 | 20.1 | 23.3 (Urban, Rural, Total, NFHS-5 total)",
+    "year": "2023-24"
+   },
+   {
+    "shown": "In 2006 it was 47% (title); 2006 47%",
+    "value": 47.4,
+    "source_name": "Patterns in age at first marriage and its determinants in India: a historical perspective of last 30 years (1992 to 2021), 2023, Table 2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9958403",
+    "quote": "NFHS-III (2005-06): 47.4%",
+    "year": "2005-06"
+   },
+   {
+    "shown": "2016 27%",
+    "value": 26.6,
+    "source_name": "Patterns in age at first marriage and its determinants in India: a historical perspective of last 30 years (1992 to 2021), 2023, Table 2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9958403",
+    "quote": "NFHS-IV (2015-16): 26.6%",
+    "year": "2015-16"
+   },
+   {
+    "shown": "2021 23%",
+    "value": 23.3,
+    "source_name": "National Family Health Survey (NFHS-6), 2023-24, India fact sheet",
+    "url": "https://telugu.oneindia.com/downloads/2026/5/nationalfamilyhealthsurveynfhs-62023-2024factsheets.pdf",
+    "quote": "Women age 20-24 married before age 18 (%) | 11.4 | 23.3 | 20.1 | 23.3 (Urban, Rural, Total, NFHS-5 total)",
+    "year": "2019-21"
+   },
+   {
+    "shown": "The rate is 23.3% in villages and 11.4% in towns",
+    "value": 23.3,
+    "source_name": "National Family Health Survey (NFHS-6), 2023-24, India fact sheet",
+    "url": "https://telugu.oneindia.com/downloads/2026/5/nationalfamilyhealthsurveynfhs-62023-2024factsheets.pdf",
+    "quote": "Women age 20-24 married before age 18 (%) | 11.4 | 23.3 | 20.1 | 23.3 (Urban, Rural, Total, NFHS-5 total)",
+    "year": "2023-24"
+   },
+   {
+    "shown": "Among men aged 25 to 29, 15.9% were married before 21",
+    "value": 15.9,
+    "source_name": "National Family Health Survey (NFHS-6), 2023-24, India fact sheet",
+    "url": "https://telugu.oneindia.com/downloads/2026/5/nationalfamilyhealthsurveynfhs-62023-2024factsheets.pdf",
+    "quote": "Men age 25-29 married before age 21 (%) | 9.7 | 19.0 | 15.9 | 17.7 (Urban, Rural, Total, NFHS-5 total)",
+    "year": "2023-24"
+   },
+   {
+    "shown": "Each bangle has 100 beads, one for every woman in a hundred",
+    "value": 100,
+    "source_name": "Rule of the drawing",
+    "url": "",
+    "quote": "No data. Beads in colour = the share rounded to a whole number",
+    "year": ""
+   },
+   {
+    "shown": "Women aged 20 to 24 who were married before they turned 18; rounds 3 to 6",
+    "value": null,
+    "source_name": "National Family Health Survey (NFHS-6), 2023-24, India fact sheet",
+    "url": "https://telugu.oneindia.com/downloads/2026/5/nationalfamilyhealthsurveynfhs-62023-2024factsheets.pdf",
+    "quote": "Women age 20-24 married before age 18 (%) | 11.4 | 23.3 | 20.1 | 23.3 (Urban, Rural, Total, NFHS-5 total)",
+    "year": "2005-06 to 2023-24"
+   }
+  ],
+  "worked_out": "Each share is rounded to a whole bead: 47.4 to 47, 26.6 to 27, 23.3 to 23, 20.1 to 20. Rounds 1 and 2 (1993 and 1999) are left out because sources disagree on them: they interviewed only women who had married.",
+  "second_source": "The journal paper gives 23.2% for 2019-21, against 23.3% in the official fact sheet. Both round to 23."
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Indian women see four more birthdays than men",
+  "claims": [
+   {
+    "shown": "Indian women see four more birthdays than men (title); India 4.1",
+    "value": 4.1,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "ALL INDIA | 68.7 | 72.8 | 70.6 (male, female, total)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Life expectancy is 72.8 years for women and 68.7 for men",
+    "value": 72.8,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "ALL INDIA | 68.7 | 72.8 | 70.6 (male, female, total)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Women outlive men in all 22 states and territories in the life tables",
+    "value": 22,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Female is higher than male in all 22 rows. Smallest gap: Bihar | 69.1 | 70.0",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Himachal Pradesh 7.1",
+    "value": 7.1,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Himachal Pradesh | 71.3 | 78.4 (male, female)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Uttarakhand 6.7",
+    "value": 6.7,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Uttarakhand | 68.6 | 75.3 (male, female)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Gujarat 6.3",
+    "value": 6.3,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Gujarat | 67.8 | 74.1 (male, female)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Jharkhand 2.3",
+    "value": 2.3,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Jharkhand | 68.4 | 70.7 (male, female)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Jammu and Kashmir 1.6",
+    "value": 1.6,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Jammu and Kashmir | 73.8 | 75.4 (male, female)",
+    "year": "2020 to 2024"
+   },
+   {
+    "shown": "Bihar 0.9",
+    "value": 0.9,
+    "source_name": "Reserve Bank of India, Handbook of Statistics on Indian States, Table 7: State-wise Life Expectancy (from the SRS Abridged Life Tables)",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/7T_HSI3011202667FF2AA86D8645D5BAD19C83BF7ED659.PDF",
+    "quote": "Bihar | 69.1 | 70.0 (male, female)",
+    "year": "2020 to 2024"
+   }
+  ],
+  "worked_out": "Extra years = female life expectancy minus male life expectancy, for all 22 states: Himachal Pradesh 7.1, Uttarakhand 6.7, Gujarat 6.3, Kerala 6.2, Haryana 6.2, Rajasthan 5.5, Telangana 5.1, Madhya Pradesh 5.1, Andhra Pradesh 5.0, Maharashtra 4.7, Karnataka 4.6, Chhattisgarh 4.6, Punjab 4.5, Assam 4.3, Tamil Nadu 4.1, Delhi 4.0, Uttar Pradesh 3.7, West Bengal 2.6, Odisha 2.6, Jharkhand 2.3, Jammu and Kashmir 1.6, Bihar 0.9. The three widest and three narrowest are drawn.",
+  "second_source": "The table was read twice with two different requests and gave the same figures."
+ }
+]
