@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import Logo from "@/components/Logo";
 
 // One frame and one set of drawing parts for every infographic plate on the site.
 // Colour rule: a plate is blue or green. Orange marks the single thing to look at.
@@ -62,7 +63,10 @@ export function Plate({
   const foot = (
     <footer>
       <p className="font-plex text-sm text-navy/90 leading-relaxed border-l-[3px] border-[var(--hl)] pl-3">{takeaway}</p>
-      {source && <p className="font-plex text-[11.5px] text-muted leading-relaxed mt-3">Source: {source}</p>}
+      <div className="flex items-end justify-between gap-5 mt-3">
+        <p className="font-plex text-[11.5px] text-muted leading-relaxed">{source && <>Source: {source}</>}</p>
+        <Logo height={28} />
+      </div>
     </footer>
   );
   const panel = (
