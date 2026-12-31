@@ -1,7 +1,7 @@
 import { Bars, Columns, Facts, Legend, Timeline, Waffle, type PlateSpec } from "./kit";
 
 export const meta = {
-  title: "Where the money goes, in ten charts",
+  title: "Where the money goes, in fifteen charts",
   intro: "The Union Budget, the stock market, the rupee and the arithmetic of saving, each on one plate.",
 };
 
@@ -19,6 +19,183 @@ const UNITS = [
   { indian: "100 crore", figure: "1,00,00,00,000", world: "1 billion" },
   { indian: "1 lakh crore", figure: "10,00,00,00,00,000", world: "1 trillion" },
 ];
+
+// ─── Drawings used by numbers 11 to 15 ──────────────────────────────────────
+
+const ink = "var(--ink)";
+const muted = "var(--muted)";
+
+// Rs 50 lakh for 20 years at 8.5% a year. The equal monthly payment is P r / (1 - (1 + r)^-n) = Rs 43,391
+const LOAN = { principal: 5000000, months: 240, r: 0.085 / 12 };
+const EMI = (LOAN.principal * LOAN.r) / (1 - Math.pow(1 + LOAN.r, -LOAN.months));
+const LOAN_BRICKS = Math.round((LOAN.principal / EMI)); // payments that go to the loan itself: 115 of 240
+
+// A house of 240 bricks: 18 across and 14 down, less a door of 12
+function HouseOfPayments() {
+  const bricks: { c: number; r: number }[] = [];
+  for (let r = 13; r >= 0; r--) for (let c = 0; c < 18; c++) if (!(r >= 8 && (c === 8 || c === 9))) bricks.push({ c, r });
+  return (
+    <svg viewBox="0 0 420 392" className="w-full h-auto" role="img" aria-label="A house of 240 bricks, one for each monthly payment. 125 bricks go to interest and 115 to the loan itself">
+      <rect x={300} y={34} width={30} height={60} fill="var(--mid)" />
+      <polygon points="14,122 210,14 406,122" fill="var(--deep)" />
+      <text x={210} y={82} textAnchor="middle" fontSize={27} fontWeight={600} fill="#fff">Rs 1.04 crore</text>
+      <text x={210} y={105} textAnchor="middle" fontSize={15} fill="#fff">paid in 20 years</text>
+      {bricks.map((b, i) => (
+        <rect key={i} x={39 + b.c * 19 + 0.8} y={126 + b.r * 14 + 0.8} width={17.4} height={12.4} rx={1.6} fill={i < LOAN_BRICKS ? "var(--strong)" : "var(--hl)"} />
+      ))}
+      <rect x={193} y={241} width={34} height={81} rx={2} fill="var(--soft)" />
+      <circle cx={220} cy={283} r={2.6} fill="var(--deep)" />
+      <line x1={8} x2={412} y1={323.5} y2={323.5} stroke="var(--deep)" strokeWidth={3} strokeLinecap="round" />
+      <rect x={39} y={341} width={17} height={13} rx={2} fill="var(--hl)" />
+      <text x={64} y={353} fontSize={16} fill={ink}><tspan fontWeight={600}>125</tspan> bricks of interest, Rs 54.1 lakh</text>
+      <rect x={39} y={367} width={17} height={13} rx={2} fill="var(--strong)" />
+      <text x={64} y={379} fontSize={16} fill={ink}><tspan fontWeight={600}>115</tspan> bricks of loan, Rs 50 lakh</text>
+    </svg>
+  );
+}
+
+// Household Consumption Expenditure Survey 2023-24, share of monthly spending per person in %: village, town
+const SPEND = [
+  { n: "Food", a: 47.04, b: 39.68 },
+  { n: "Travel", a: 7.59, b: 8.46 },
+  { n: "Health", a: 6.83, b: 5.85 },
+  { n: "Clothes, shoes", a: 6.63, b: 5.66 },
+  { n: "Durable goods", a: 6.48, b: 6.87 },
+  { n: "Fuel and light", a: 6.11, b: 5.59 },
+  { n: "Education", a: 3.24, b: 5.97 },
+  { n: "Rent", a: 0.56, b: 6.58, hl: true },
+  { n: "All else", a: 15.52, b: 15.34 },
+];
+
+function HundredRupees() {
+  const k = 4.7, gap = 4;
+  let ya = 44, yb = 44;
+  const rows = SPEND.map((s) => {
+    const o = { ...s, ya, yb, ha: s.a * k, hb: s.b * k };
+    ya += o.ha + gap;
+    yb += o.hb + gap;
+    return o;
+  });
+  const show = (v: number) => (v >= 10 ? Math.round(v) : (Math.round(v * 10 + 1e-6) / 10).toFixed(1));
+  return (
+    <svg viewBox="0 0 360 548" className="w-full h-auto" role="img" aria-label={SPEND.map((s) => `${s.n}: Rs ${s.a} in a village and Rs ${s.b} in a town`).join(", ")}>
+      <text x={36} y={16} textAnchor="middle" fontSize={16} fontWeight={600} fill={ink}>Village</text>
+      <text x={324} y={16} textAnchor="middle" fontSize={16} fontWeight={600} fill={ink}>Town</text>
+      <text x={36} y={34} textAnchor="middle" fontSize={14} fill={muted}>Rs 100</text>
+      <text x={324} y={34} textAnchor="middle" fontSize={14} fill={muted}>Rs 100</text>
+      {rows.map((r) => {
+        const mid = (r.ya + r.ha / 2 + r.yb + r.hb / 2) / 2;
+        const bar = r.hl ? "var(--hl)" : r.n === "Food" ? "var(--deep)" : "var(--strong)";
+        return (
+          <g key={r.n}>
+            <path d={`M72 ${r.ya}C150 ${r.ya} 210 ${r.yb} 288 ${r.yb}V${r.yb + r.hb}C210 ${r.yb + r.hb} 150 ${r.ya + r.ha} 72 ${r.ya + r.ha}Z`} fill={r.hl ? "var(--hl)" : "var(--soft)"} opacity={r.hl ? 0.28 : 0.42} />
+            <rect x={0} y={r.ya} width={72} height={r.ha} rx={2} fill={bar} />
+            <rect x={288} y={r.yb} width={72} height={r.hb} rx={2} fill={bar} />
+            <text x={180} y={mid + 5.5} textAnchor="middle" fontSize={r.n === "Food" ? 24 : 15} fontWeight={600} fill={ink}>{r.n}</text>
+            {r.ha > 12 ? (
+              <text x={36} y={r.ya + r.ha / 2 + (r.a > 40 ? 10 : 5.4)} textAnchor="middle" fontSize={r.a > 40 ? 30 : 15} fontWeight={600} fill="#fff">{show(r.a)}</text>
+            ) : (
+              <text x={78} y={r.ya + r.ha / 2 + 5} fontSize={15} fontWeight={600} fill={ink}>{show(r.a)}</text>
+            )}
+            <text x={324} y={r.yb + r.hb / 2 + (r.b > 30 ? 10 : 5.4)} textAnchor="middle" fontSize={r.b > 30 ? 30 : 15} fontWeight={600} fill="#fff">{show(r.b)}</text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+// Consumer price index of India (World Bank, 2010 = 100) divided by its 1960 value of 2.52749
+const PRICES = [
+  { y: 1960, v: 1 }, { y: 1970, v: 1.82 }, { y: 1980, v: 3.85 }, { y: 1990, v: 9.08 },
+  { y: 2000, v: 21.499 }, { y: 2010, v: 39.57 }, { y: 2020, v: 72.4 }, { y: 2025, v: 92.21, hl: true },
+];
+
+function CoinPiles() {
+  return (
+    <svg viewBox="0 0 440 322" className="w-full h-auto" role="img" aria-label={PRICES.map((p) => `${p.y}: Rs ${Math.floor(p.v + 0.5)}`).join(", ")}>
+      {PRICES.map((p, i) => {
+        const n = Math.floor(p.v + 0.5);
+        const x = 27 + i * 55;
+        const left = Math.ceil(n / 2);
+        const top = 290 - left * 5.2;
+        return (
+          <g key={p.y}>
+            {Array.from({ length: n }, (_, j) => {
+              const side = j < left ? 0 : 1;
+              const h = side ? j - left : j;
+              return <rect key={j} x={n === 1 ? x - 11 : side ? x + 1 : x - 23} y={290 - (h + 1) * 5.2} width={22} height={4.5} rx={2.1} fill={p.hl ? "var(--hl)" : j % 2 ? "var(--mid)" : "var(--strong)"} opacity={p.hl && j % 2 ? 0.78 : 1} />;
+            })}
+            <text x={x} y={top - 9} textAnchor="middle" fontSize={17} fontWeight={600} fill={ink}>{p.hl ? `Rs ${n}` : n}</text>
+            <text x={x} y={314} textAnchor="middle" fontSize={16} fill={p.hl ? ink : muted} fontWeight={p.hl ? 600 : 400}>{p.y}</text>
+          </g>
+        );
+      })}
+      <line x1={0} x2={440} y1={292} y2={292} stroke={ink} strokeWidth={1.6} />
+    </svg>
+  );
+}
+
+// Reserve Bank of India, exports of select commodities to principal countries, 2025-26, share of the total in %
+const BUYERS = [
+  { n: "Iron ore", c: "China", v: 93, hl: true, d: "M3 17l2-8 6-5 7 3 3 8-4 5H6zM5 9l6 4 7-6M11 13l-1 7" },
+  { n: "Carpets", c: "US", v: 56.6, d: "M4 6h16v12H4zM12 8.200l5 3.800-5 3.800-5-3.800zM4 7.500H1.500M4 10.500H1.500M4 13.500H1.500M4 16.500H1.500M20 7.500h2.500M20 10.500h2.500M20 13.500h2.500M20 16.500h2.500" },
+  { n: "Jewellery", c: "UAE", v: 30.7, d: "M6 4h12l4 6-10 11L2 10zM2 10h20M8 10l4 11 4-11-4-6z" },
+  { n: "Clothes", c: "US", v: 30.5, d: "M8 3L2 7l3 5 2-1v10h10V11l2 1 3-5-6-4c-1 3-7 3-8 0z" },
+  { n: "Medicines", c: "US", v: 30.4, d: "M5 12.500l7.500-7.500a4.500 4.500 0 0 1 6.400 6.400l-7.500 7.500a4.500 4.500 0 0 1-6.400-6.400zM8.800 8.800l6.400 6.400" },
+  { n: "Seafood", c: "US", v: 27.2, d: "M2 12c4-7 12-7 16 0-4 7-12 7-16 0zM17 12l5-5v10zM6.500 11h.1M10 8c2 3 2 5 0 8" },
+  { n: "Tea", c: "UAE", v: 19.6, d: "M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h2a2.500 2.500 0 0 1 0 5h-2M8 3v3M13 3v3" },
+  { n: "Coffee", c: "Italy", v: 16.4, d: "M12 3c5 0 8 4 8 9s-3 9-8 9-8-4-8-9 3-9 8-9zM13 3c-4 5 3 8-2 18" },
+];
+
+function BuyerRings() {
+  const R = 40;
+  const L = 2 * Math.PI * R;
+  return (
+    <svg viewBox="0 0 440 342" className="w-full h-auto" role="img" aria-label={BUYERS.map((b) => `${b.n}: ${b.c} ${b.v}%`).join(", ")}>
+      {BUYERS.map((b, i) => {
+        const x = 55 + (i % 4) * 110;
+        const y = 54 + Math.floor(i / 4) * 176;
+        return (
+          <g key={b.n}>
+            <circle cx={x} cy={y} r={R} fill="#fff" stroke="var(--pale)" strokeWidth={13} />
+            <circle cx={x} cy={y} r={R} fill="none" stroke={b.hl ? "var(--hl)" : "var(--strong)"} strokeWidth={13} strokeDasharray={`${(b.v / 100) * L} ${L}`} transform={`rotate(-90 ${x} ${y})`} />
+            <path d={b.d} transform={`translate(${x - 21} ${y - 21}) scale(1.75)`} fill="none" stroke="var(--deep)" strokeWidth={1.25} strokeLinejoin="round" strokeLinecap="round" />
+            <text x={x} y={y + 71} textAnchor="middle" fontSize={16} fill={ink}>{b.n}</text>
+            <text x={x} y={y + 93} textAnchor="middle" fontSize={18} fontWeight={600} fill={ink}>{b.c} {Math.round(b.v)}%</text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+// Demat accounts at the end of March, in crore
+const DEMAT = [{ y: 2022, v: 8.97 }, { y: 2023, v: 11.44 }, { y: 2024, v: 15.13 }, { y: 2025, v: 19.24, hl: true }, { y: 2026, v: 22.5 }];
+
+function DematSteps() {
+  const y = (v: number) => 292 - v * 11.4;
+  return (
+    <svg viewBox="0 0 420 330" className="w-full h-auto" role="img" aria-label={DEMAT.map((d) => `March ${d.y}: ${d.v} crore accounts`).join(", ")}>
+      {DEMAT.map((d, i) => {
+        const x = 8 + i * 84;
+        const prev = i ? DEMAT[i - 1].v : 0;
+        const add = d.v - prev;
+        return (
+          <g key={d.y}>
+            {i > 0 && <rect x={x} y={y(prev)} width={68} height={292 - y(prev)} fill="var(--pale)" />}
+            <rect x={x} y={y(d.v)} width={68} height={y(prev) - y(d.v)} rx={3} fill={d.hl ? "var(--hl)" : i ? "var(--strong)" : "var(--deep)"} />
+            {i > 0 && <text x={x + 34} y={(y(prev) + y(d.v)) / 2 + 6} textAnchor="middle" fontSize={17} fontWeight={600} fill="#fff">+{add.toFixed(1)}</text>}
+            {i < DEMAT.length - 1 && <line x1={x + 68} x2={x + 84} y1={y(d.v)} y2={y(d.v)} stroke={muted} strokeWidth={1.6} strokeDasharray="3 4" />}
+            <text x={x + 34} y={y(d.v) - 9} textAnchor="middle" fontSize={20} fontWeight={600} fill={ink}>{d.v.toFixed(1)}</text>
+            <text x={x + 34} y={316} textAnchor="middle" fontSize={16} fill={muted}>{d.y}</text>
+          </g>
+        );
+      })}
+      <line x1={0} x2={420} y1={293} y2={293} stroke={ink} strokeWidth={1.6} />
+    </svg>
+  );
+}
 
 export const plates: PlateSpec[] = [
   {
@@ -258,5 +435,46 @@ export const plates: PlateSpec[] = [
         </div>
       </div>
     ),
+  },
+  {
+    topic: "Home loan",
+    title: "A Rs 50 lakh home loan costs Rs 1.04 crore to repay",
+    deck: "A loan for 20 years at 8.5% a year. The house has 240 bricks, one for each monthly payment.",
+    takeaway: "The payment is Rs 43,391 a month. In the first month Rs 35,417 of it is interest and Rs 7,974 reduces the loan.",
+    source: "Worked out by SankhyaIQ with the standard formula for equal monthly payments. The rate is an example.",
+    visual: <HouseOfPayments />,
+  },
+  {
+    topic: "Rs 100 of spending",
+    title: "Rent takes 56 paise of Rs 100 in a village and Rs 6.58 in a town",
+    deck: "How an average person’s spending is divided, out of every Rs 100, in 2023-24.",
+    takeaway: "Food takes Rs 47 in a village and Rs 40 in a town. The average is Rs 4,122 a month for each person in villages and Rs 6,996 in towns.",
+    source: "Household Consumption Expenditure Survey 2023-24, fact sheet, without items received free.",
+    visual: <HundredRupees />,
+  },
+  {
+    topic: "Prices since 1960",
+    title: "What cost Rs 1 in 1960 cost Rs 92 in 2025",
+    deck: "Price of the same basket of goods, if it cost Rs 1 in 1960. Each coin is one rupee.",
+    takeaway: "Prices went up about ten times between 1990 and 2025. That is an average of 6.8% a year.",
+    source: "World Bank, consumer price index of India, 1960 to 2025. Rounded to whole rupees.",
+    visual: <CoinPiles />,
+  },
+  {
+    topic: "Demat accounts",
+    title: "Share market accounts grew from 9 crore to 22.5 crore in four years",
+    deck: "Demat accounts at the end of March, in crore. The coloured part is what each year added.",
+    takeaway: "The year to March 2025 added the most, 4.1 crore. One person can hold several accounts, so the number of investors is smaller.",
+    source: "NSDL and CDSL figures in Business Standard and Deccan Chronicle; SEBI Annual Report 2025-26 for 2026.",
+    visual: <DematSteps />,
+  },
+  {
+    topic: "Export buyers",
+    wide: true,
+    title: "China buys 93% of the iron ore India exports",
+    deck: "Eight goods India sold abroad in 2025-26. The coloured part of each ring is the share bought by the country named.",
+    takeaway: "The US took more than half of the carpets and about 30% of the clothes and the medicines. Jewellery includes gems.",
+    source: "Reserve Bank of India, Handbook of Statistics on Indian Economy, exports to principal countries, 2025-26, provisional.",
+    visual: <BuyerRings />,
   },
 ];

@@ -1,0 +1,881 @@
+[
+ {
+  "kind": "poster",
+  "slug_or_title": "sensex-blocks",
+  "title": "The Sensex rose in 28 of 36 years. In its worst, 2008, it lost 52%",
+  "claims": [
+   {
+    "shown": "36 yearly changes",
+    "value": {
+     "1989": 778.64,
+     "1990": 1048.29,
+     "1991": 1908.85,
+     "1992": 2615.37,
+     "1993": 3346.06,
+     "1994": 3926.9,
+     "1995": 3110.49,
+     "1996": 3085.2,
+     "1997": 3658.98,
+     "1998": 3055.41,
+     "1999": 5005.82,
+     "2000": 3972.12,
+     "2001": 3262.33,
+     "2002": 3377.28,
+     "2003": 5838.96,
+     "2004": 6602.69,
+     "2005": 9397.93,
+     "2006": 13786.91,
+     "2007": 20286.99,
+     "2008": 9647.31,
+     "2009": 17464.81,
+     "2010": 20509.09,
+     "2011": 15454.92,
+     "2012": 19426.71,
+     "2013": 21170.68,
+     "2014": 27499.42,
+     "2015": 26117.54,
+     "2016": 26626.46,
+     "2017": 34056.83,
+     "2018": 36068.33,
+     "2019": 41253.74,
+     "2020": 47751.33,
+     "2021": 58253.82,
+     "2022": 60840.74,
+     "2023": 72240.26,
+     "2024": 78139.01,
+     "2025": 85220.6
+    },
+    "year": "1989 to 2025",
+    "source_name": "",
+    "url": ""
+   }
+  ],
+  "worked_out": "Change from one year end close to the next",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "gst-calendar",
+  "title": "April is the big month for GST. In 2026 it brought in Rs 2.43 lakh crore",
+  "claims": [
+   {
+    "shown": "every month in lakh crore",
+    "value": {
+     "2017-18": [
+      null,
+      null,
+      null,
+      21572,
+      95633,
+      94064,
+      93333,
+      83780,
+      84314,
+      89825,
+      85962,
+      92167
+     ],
+     "2018-19": [
+      103459,
+      94016,
+      95610,
+      96483,
+      93960,
+      94442,
+      100710,
+      97637,
+      94726,
+      102503,
+      97247,
+      106577
+     ],
+     "2019-20": [
+      113865,
+      100289,
+      99939,
+      102082,
+      98202,
+      91916,
+      95379,
+      103491,
+      103184,
+      110818,
+      105363,
+      97590
+     ],
+     "2020-21": [
+      32172,
+      62151,
+      90917,
+      87422,
+      86450,
+      95480,
+      105155,
+      104962,
+      115174,
+      119872,
+      113144,
+      123901
+     ],
+     "2021-22": [
+      139708,
+      102709,
+      92849,
+      116392,
+      112020,
+      117010,
+      130127,
+      131526,
+      129780,
+      140986,
+      133025,
+      142095
+     ],
+     "2022-23": [
+      167540,
+      140885,
+      144616,
+      148995,
+      143611,
+      147686,
+      151718,
+      145868,
+      149507,
+      157554,
+      149577,
+      160122
+     ],
+     "2023-24": [
+      187035,
+      157090,
+      161497,
+      165105,
+      159069,
+      162712,
+      172003,
+      167929,
+      164882,
+      174106,
+      168337,
+      178484
+     ],
+     "2024-25": [
+      210267,
+      172739,
+      173812,
+      182075,
+      174962,
+      173240,
+      187346,
+      182269,
+      176857,
+      195506,
+      183646,
+      196141
+     ],
+     "2025-26": [
+      236716,
+      201050,
+      184597,
+      195735,
+      186315,
+      189017,
+      195936,
+      175032,
+      179101,
+      199324,
+      188828,
+      200167
+     ]
+    },
+    "year": "2017 to March 2026",
+    "source_name": "GSTN, 9 Years Report, Payments section, July 2017 to March 2026",
+    "url": "https://tutorial.gst.gov.in/offlineutilities/gst_statistics/9YearsReport.pdf"
+   },
+   {
+    "shown": "April to November 2026",
+    "value": [
+     242703,
+     194184,
+     194813,
+     211205,
+     199852,
+     203521,
+     231289,
+     216548
+    ],
+    "year": "2026",
+    "source_name": "",
+    "url": ""
+   }
+  ],
+  "worked_out": "Crore divided by one lakh",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "notes-in-circulation",
+  "title": "Rs 500 notes are 41% of India’s notes and 86% of the money in them",
+  "claims": [
+   {
+    "shown": "notes and value by denomination",
+    "value": [
+     [
+      "Rs 2 and 5",
+      110220,
+      4232
+     ],
+     [
+      "Rs 10",
+      275652,
+      27565
+     ],
+     [
+      "Rs 20",
+      140527,
+      28105
+     ],
+     [
+      "Rs 50",
+      108240,
+      54120
+     ],
+     [
+      "Rs 100",
+      268574,
+      268573
+     ],
+     [
+      "Rs 200",
+      104245,
+      208491
+     ],
+     [
+      "Rs 500",
+      705482,
+      3527408
+     ],
+     [
+      "Rs 2000",
+      275,
+      5501
+     ]
+    ],
+    "year": "end March 2026",
+    "source_name": "RBI Annual Report 2025-26, Table VIII.1, Banknotes in Circulation (end-March)",
+    "url": "https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1468"
+   }
+  ],
+  "worked_out": "Lakh pieces divided by 100 is crore. Shares are of the total",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "upi-second",
+  "title": "India makes 9,537 UPI payments every second",
+  "claims": [
+   {
+    "shown": "24.72 billion payments and Rs 31.13 lakh crore in November 2026, 20.47 billion in November 2025",
+    "value": [
+     24.72,
+     31.13,
+     20.47
+    ],
+    "source_name": "NPCI monthly figures as reported in the press (data/dpi.json of the site)",
+    "url": "https://www.thehawk.in/news/economy-and-business/festive-cheer-upi-transaction-value-surges-18-pc-to-rs-3113-lakh-crore-in-november",
+    "year": "November 2026"
+   }
+  ],
+  "worked_out": "24.72 billion / (30 x 86,400) = 9,537.04 a second. 31.13 lakh crore / 2,592,000 = Rs 1.20 crore a second. Average Rs 1,259. A year earlier 20.47 billion / 2,592,000 = 7,897. The code is version 30, level H, mask 4 and was read back with jsQR. Dark squares counted in the drawing step: 9,537",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "one-unit-in-rupees",
+  "title": "One Kuwaiti dinar costs Rs 299. That is more than three US dollars",
+  "claims": [
+   {
+    "shown": "22 prices in rupees",
+    "value": {
+     "inr_per_usd": 92.6505,
+     "usd_per_unit": {
+      "Euro": 1.069,
+      "U.K. pound": 1.27925,
+      "Australian dollar": 0.6483,
+      "Botswana pula": 0.071,
+      "New Zealand dollar": 0.53735
+     },
+     "unit_per_usd": {
+      "U.S. dollar": 1,
+      "Chinese yuan": 6.70851,
+      "Japanese yen": 161.61,
+      "Algerian dinar": 139.905,
+      "Brazilian real": 5.6629,
+      "Brunei dollar": 1.3018,
+      "Canadian dollar": 1.4347,
+      "Chilean peso": 1005.62,
+      "Czech koruna": 22.854,
+      "Danish krone": 6.9932,
+      "Israeli new shekel": 3.333,
+      "Korean won": 1337.2,
+      "Kuwaiti dinar": 0.3101,
+      "Malaysian ringgit": 4.1835,
+      "Mauritian rupee": 47.7543,
+      "Mexican peso": 19.964,
+      "Norwegian krone": 9.9242,
+      "Omani rial": 0.3845,
+      "Peruvian sol": 3.47,
+      "Philippine peso": 64.206,
+      "Polish zloty": 4.1351,
+      "Qatari riyal": 3.64,
+      "Saudi riyal": 3.75,
+      "Singapore dollar": 1.3018,
+      "Swedish krona": 10.529,
+      "Swiss franc": 0.86494,
+      "Thai baht": 34.146,
+      "Trinidadian dollar": 6.7624,
+      "U.A.E. dirham": 3.6725,
+      "Uruguayan peso": 41.454
+     }
+    },
+    "year": "22 December 2026",
+    "source_name": "IMF, Representative Exchange Rates for Selected Currencies, 22 December 2026",
+    "url": "https://www.imf.org/external/np/fin/data/rms_mth.aspx?reporttype=rep"
+   }
+  ],
+  "worked_out": "Rupees per dollar times dollars per unit. Kuwaiti dinar 92.6505 / 0.3101 = 298.78",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "states-as-countries",
+  "title": "Maharashtra’s economy is the size of Austria’s. Bihar’s is close to Kenya’s",
+  "claims": [
+   {
+    "shown": "state output in US$ billion",
+    "value": {
+     "Andaman & Nicobar Islands": 1306398,
+     "Andhra Pradesh": 159122618,
+     "Arunachal Pradesh": 4426100,
+     "Assam": 64366669,
+     "Bihar": 99049185,
+     "Chandigarh": 6807260,
+     "Chhattisgarh": 56584541,
+     "Delhi": 121285106,
+     "Goa": 11707900,
+     "Gujarat": 270351819,
+     "Haryana": 121395104,
+     "Himachal Pradesh": 23058682,
+     "Jammu & Kashmir": 26235823,
+     "Jharkhand": 51625536,
+     "Karnataka": 290606252,
+     "Kerala": 124853301,
+     "Madhya Pradesh": 150242761,
+     "Maharashtra": 462213838,
+     "Manipur": 5030947,
+     "Meghalaya": 5962563,
+     "Mizoram": 3834300,
+     "Odisha": 90305659,
+     "Puducherry": 5216267,
+     "Punjab": 82593209,
+     "Rajasthan": 170119020,
+     "Sikkim": 5334020,
+     "Tamil Nadu": 311859030,
+     "Telangana": 160990236,
+     "Tripura": 8716994,
+     "Uttar Pradesh": 302462098,
+     "Uttarakhand": 34798131,
+     "West Bengal": 181237155
+    },
+    "year": "2024-25, Rs lakh",
+    "source_name": "RBI Handbook of Statistics on Indian States 2025-26, Table 21, Gross State Domestic Product (Current Prices), from the National Statistics Office",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/21T_HSI30112026B2176F7EF3CF41DE8C1CE6E29A4D542D.PDF"
+   },
+   {
+    "shown": "names of countries",
+    "value": "GDP 2024 of the matched countries, see data/money-and-economy/gdp2024.json",
+    "year": "2024",
+    "source_name": "World Bank, World Development Indicators, GDP (current US$), 2024, last updated 16 December 2026",
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&date=2024&per_page=300"
+   },
+   {
+    "shown": "Rs 84.58 a dollar",
+    "value": 84.575608,
+    "source_name": "World Bank, DEC alternative conversion factor, India 2024",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/PA.NUS.ATLS?format=json&per_page=30",
+    "year": "2024"
+   }
+  ],
+  "worked_out": "State output in rupees divided by 84.575608. The drawing step stops if a match is off by more than 10%. State figures are on the older 2011-12 base and add up to about 7% more than the new national figure. Pakistan was the closest for Tamil Nadu (+1.1%) and was left out to stay clear of politics; Egypt is +5.5%",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "billionaire-gems",
+  "title": "India has 229 dollar billionaires. Only the US and China have more",
+  "claims": [
+   {
+    "shown": "22 countries with 30 or more",
+    "value": {
+     "United States": 989,
+     "China": 539,
+     "India": 229,
+     "Germany": 212,
+     "Russia": 147,
+     "Italy": 89,
+     "Canada": 82,
+     "Hong Kong": 71,
+     "Brazil": 70,
+     "Taiwan": 66,
+     "United Kingdom": 56,
+     "Singapore": 55,
+     "France": 51,
+     "Sweden": 50,
+     "South Korea": 49,
+     "Australia": 47,
+     "Switzerland": 45,
+     "Israel": 42,
+     "Japan": 41,
+     "Spain": 34,
+     "Indonesia": 33,
+     "Turkey": 32
+    },
+    "year": "March 2026",
+    "source_name": "Forbes World's Billionaires list, March 2026, as listed on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_billionaires"
+   }
+  ],
+  "worked_out": "Area of each gem is the number",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "price-basket",
+  "title": "Food is 37% of India’s new price basket. In the old one it was 43%",
+  "claims": [
+   {
+    "shown": "12 weights now and before, food 41.98 rural and 30.25 urban",
+    "value": [
+     [
+      "Food and beverages",
+      41.983,
+      30.251,
+      36.753,
+      42.617
+     ],
+     [
+      "Paan, tobacco and intoxicants",
+      3.733,
+      2.065,
+      2.989,
+      2.38
+     ],
+     [
+      "Clothing and footwear",
+      7.123,
+      5.464,
+      6.383,
+      6.527
+     ],
+     [
+      "Housing, water, electricity, gas and other fuels",
+      11.764,
+      25.0,
+      17.665,
+      16.888
+     ],
+     [
+      "Furnishings, household equipment and routine household maintenance",
+      4.609,
+      4.296,
+      4.469,
+      3.656
+     ],
+     [
+      "Health",
+      6.764,
+      5.275,
+      6.1,
+      5.9
+     ],
+     [
+      "Transport",
+      8.644,
+      8.985,
+      8.796,
+      6.394
+     ],
+     [
+      "Information and communication",
+      3.647,
+      3.563,
+      3.609,
+      3.323
+     ],
+     [
+      "Recreation, sport and culture",
+      1.359,
+      1.71,
+      1.516,
+      1.547
+     ],
+     [
+      "Education services",
+      2.383,
+      4.515,
+      3.333,
+      3.513
+     ],
+     [
+      "Restaurants and accommodation services",
+      2.841,
+      3.978,
+      3.348,
+      3.246
+     ],
+     [
+      "Personal care, social protection and miscellaneous goods and services",
+      5.15,
+      4.899,
+      5.038,
+      4.006
+     ]
+    ],
+    "year": "2024 base and 2012 base",
+    "source_name": "MoSPI, FAQ on the new CPI series (base 2024=100), 12 February 2026, division-wise weights",
+    "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026212787501.pdf"
+   }
+  ],
+  "worked_out": "Columns: rural, urban, combined 2024, combined 2012",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "export-ship",
+  "title": "Engineering goods are 28% of what India exports. Tea is 0.2%",
+  "claims": [
+   {
+    "shown": "17 groups of goods",
+    "value": [
+     [
+      "Tea",
+      8719
+     ],
+     [
+      "Coffee",
+      18413
+     ],
+     [
+      "Rice",
+      102031
+     ],
+     [
+      "Other cereals",
+      3984
+     ],
+     [
+      "Tobacco",
+      17192
+     ],
+     [
+      "Spices",
+      37644
+     ],
+     [
+      "Cashew",
+      3355
+     ],
+     [
+      "Oil Meals",
+      9175
+     ],
+     [
+      "Oil seeds",
+      10736
+     ],
+     [
+      "Fruits & Vegetables",
+      34801
+     ],
+     [
+      "Cereal preparations & miscellaneous processed items",
+      28347
+     ],
+     [
+      "Marine Products",
+      74521
+     ],
+     [
+      "Meat, dairy & poultry products",
+      55056
+     ],
+     [
+      "Iron Ore",
+      15134
+     ],
+     [
+      "Mica, Coal & Other Ores, Minerals including processed minerals",
+      50745
+     ],
+     [
+      "Leather & leather products",
+      37640
+     ],
+     [
+      "Ceramic products & glassware",
+      35594
+     ],
+     [
+      "Gems & Jewellery",
+      249199
+     ],
+     [
+      "Drugs & Pharmaceuticals",
+      275080
+     ],
+     [
+      "Organic & Inorganic Chemicals",
+      253553
+     ],
+     [
+      "Engineering Goods",
+      1082752
+     ],
+     [
+      "Electronic Goods",
+      424098
+     ],
+     [
+      "Cotton Yarn/Fabs./made-ups, Handloom Products etc.",
+      102400
+     ],
+     [
+      "Man-made Yarn/Fabs./made-ups etc.",
+      42688
+     ],
+     [
+      "RMG of all Textiles",
+      139350
+     ],
+     [
+      "Jute Mfg. including Floor Covering",
+      3155
+     ],
+     [
+      "Carpet",
+      12887
+     ],
+     [
+      "Handicrafts excl. hand made carpet",
+      15855
+     ],
+     [
+      "Petroleum Products",
+      474411
+     ],
+     [
+      "Plastic & Linoleum",
+      73089
+     ],
+     [
+      "Other Commodities",
+      211981
+     ]
+    ],
+    "year": "2025-26 provisional, Rs crore",
+    "source_name": "RBI Handbook of Statistics on Indian Economy, Table 114, Exports of Major Commodities, 2025-26 provisional",
+    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23939"
+   }
+  ],
+  "worked_out": "31 lines of the table added into 17 groups. 390 containers shared out by the largest remainder",
+  "second_source": ""
+ },
+ {
+  "kind": "poster",
+  "slug_or_title": "debt-anchors",
+  "title": "India’s governments owe 83% of a year’s output. Japan’s owe 204%",
+  "claims": [
+   {
+    "shown": "12 countries",
+    "value": {
+     "Japan": [
+      206.5,
+      204.4
+     ],
+     "Italy": [
+      137.1,
+      138.4
+     ],
+     "United States": [
+      123.9,
+      125.8
+     ],
+     "France": [
+      116.0,
+      118.4
+     ],
+     "China": [
+      99.2,
+      106.9
+     ],
+     "Brazil": [
+      93.3,
+      96.5
+     ],
+     "India": [
+      84.1,
+      83.4
+     ],
+     "Germany": [
+      62.9,
+      64.6
+     ],
+     "South Korea": [
+      52.3,
+      54.4
+     ],
+     "Indonesia": [
+      41.0,
+      41.5
+     ],
+     "United Arab Emirates": [
+      34.3,
+      31.4
+     ],
+     "Russia": [
+      17.2,
+      19.1
+     ]
+    },
+    "year": "2025 and 2026",
+    "source_name": "IMF Fiscal Monitor, April 2026, Tables A7, A15 and A21, General Government Gross Debt, per cent of GDP",
+    "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/msa.pdf"
+   }
+  ],
+  "worked_out": "Second value of each pair is 2026. India 2025 is 84.1",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "A Rs 50 lakh home loan costs Rs 1.04 crore to repay",
+  "claims": [
+   {
+    "shown": "Rs 43,391, Rs 1.04 crore, Rs 54.1 lakh, Rs 35,417, Rs 7,974, 125 and 115 bricks",
+    "value": [
+     43391.16,
+     10413878.8,
+     5413878.8,
+     35416.67,
+     7974.5
+    ],
+    "source_name": "Arithmetic by SankhyaIQ",
+    "url": "",
+    "year": ""
+   }
+  ],
+  "worked_out": "Payment = P r / (1 - (1 + r)^-n) with P 50 lakh, r 8.5% / 12, n 240. 240 x 54.14 / 104.14 = 124.8 bricks",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Rent takes 56 paise of Rs 100 in a village and Rs 6.58 in a town",
+  "claims": [
+   {
+    "shown": "shares of spending and Rs 4,122 and Rs 6,996",
+    "value": "Statement 4, page 8",
+    "source_name": "MoSPI, HCES 2023-24 fact sheet",
+    "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES FactSheet 2023-24.pdf",
+    "year": "2023-24"
+   }
+  ],
+  "worked_out": "All else = pan, tobacco and intoxicants + consumer services + miscellaneous goods and entertainment + taxes: 15.52 rural and 15.34 urban",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "What cost Rs 1 in 1960 cost Rs 92 in 2025",
+  "claims": [
+   {
+    "shown": "1, 2, 4, 9, 21, 40, 72, 92",
+    "value": [
+     1,
+     1.819,
+     3.853,
+     9.08,
+     21.499,
+     39.565,
+     72.4,
+     92.211
+    ],
+    "source_name": "World Bank, FP.CPI.TOTL, India",
+    "url": "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL?format=json&per_page=100",
+    "year": "1960 to 2025"
+   }
+  ],
+  "worked_out": "Index of the year divided by 2.52748668877309 (1960). 1990 to 2025: 10.16 times, 6.85% a year",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "Share market accounts grew from 9 crore to 22.5 crore in four years",
+  "claims": [
+   {
+    "shown": "9.0",
+    "value": 8.97,
+    "source_name": "Business Standard, 14 April 2022",
+    "url": "https://www.business-standard.com/amp/article/markets/india-s-demat-account-tally-up-63-to-89-7-million-in-fy22-shows-data-122041401088_1.html",
+    "year": "March 2022"
+   },
+   {
+    "shown": "11.4 and 15.1",
+    "value": [
+     11.44,
+     15.13
+    ],
+    "source_name": "Deccan Chronicle",
+    "url": "https://www.deccanchronicle.com/business/demat-accounts-up-33-in-fy24-889996",
+    "year": "March 2023 and 2024"
+   },
+   {
+    "shown": "19.2",
+    "value": 19.24,
+    "source_name": "Business Standard, 8 April 2025",
+    "url": "https://www.business-standard.com/amp/markets/news/highest-ever-demat-a-cs-opened-in-fy25-brokerages-add-41-1-mn-accounts-125040800340_1.html",
+    "year": "March 2025"
+   },
+   {
+    "shown": "22.5",
+    "value": 22.5,
+    "source_name": "SEBI Annual Report 2025-26, section 1.1",
+    "url": "https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/SEBI%20ANNUAL%20REPORT%202025_26.pdf",
+    "year": "March 2026"
+   }
+  ],
+  "worked_out": "Yearly additions are differences: 2.47, 3.69, 4.11, 3.26",
+  "second_source": ""
+ },
+ {
+  "kind": "infographic",
+  "slug_or_title": "China buys 93% of the iron ore India exports",
+  "claims": [
+   {
+    "shown": "eight shares",
+    "value": {
+     "Iron ore, China": 93.0,
+     "Carpets, US": 56.6,
+     "Jewellery, UAE": 30.7,
+     "Clothes, US": 30.5,
+     "Medicines, US": 30.4,
+     "Seafood, US": 27.2,
+     "Tea, UAE": 19.6,
+     "Coffee, Italy": 16.4
+    },
+    "year": "2025-26 provisional",
+    "source_name": "RBI Handbook of Statistics on Indian Economy, Table 118, Exports of Select Commodities to Principal Countries, 2025-26 provisional",
+    "url": "https://rbi.org.in/scriptS/PublicationsView.aspx?id=23943"
+   }
+  ],
+  "worked_out": "Value sent to the country divided by the total of the row",
+  "second_source": ""
+ }
+]

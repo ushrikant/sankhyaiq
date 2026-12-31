@@ -1,6 +1,66 @@
 {
  "money-and-economy": [
   {
+   "slug": "states-as-countries",
+   "title": "Maharashtra’s economy is the size of Austria’s. Bihar’s is close to Kenya’s",
+   "deck": "Each state carries the name of a country whose economy was about as large, within 10%. Figures are the yearly output of the state in US dollars.",
+   "source": "Reserve Bank of India, Handbook of Statistics on Indian States 2025-26, output in 2024-25 at Rs 84.58 a dollar; World Bank, GDP in 2024."
+  },
+  {
+   "slug": "notes-in-circulation",
+   "title": "Rs 500 notes are 41% of India’s notes and 86% of the money in them",
+   "deck": "Banknotes in circulation at the end of March 2026. Each pile is as tall as the number of notes and as wide as the value of one note, so its area is the money it holds.",
+   "source": "Reserve Bank of India, Annual Report 2025-26, table on banknotes in circulation."
+  },
+  {
+   "slug": "price-basket",
+   "title": "Food is 37% of India’s new price basket. In the old one it was 43%",
+   "deck": "How much each kind of spending counts in the inflation figure since February 2026. The size of each patch is its weight. The old basket is from 2012.",
+   "source": "Ministry of Statistics and Programme Implementation, questions and answers on the new Consumer Price Index with base 2024, February 2026."
+  },
+  {
+   "slug": "billionaire-gems",
+   "title": "India has 229 dollar billionaires. Only the US and China have more",
+   "deck": "Billionaires by country in March 2026. The size of each gem is their number. The 22 countries and territories with 30 or more are shown.",
+   "source": "Forbes World’s Billionaires list, March 2026, as listed by Wikipedia. The list has 3,428 names in all."
+  },
+  {
+   "slug": "debt-anchors",
+   "title": "India’s governments owe 83% of a year’s output. Japan’s owe 204%",
+   "deck": "Debt of all levels of government as a share of yearly output (GDP), IMF forecast for 2026. Each anchor hangs as deep as the debt.",
+   "source": "International Monetary Fund, Fiscal Monitor, April 2026, general government gross debt."
+  },
+  {
+   "slug": "export-ship",
+   "title": "Engineering goods are 28% of what India exports. Tea is 0.2%",
+   "deck": "Goods exported from India in 2025-26, worth Rs 39 lakh crore. Each of the 390 containers stands for Rs 10,000 crore, rounded to whole containers.",
+   "source": "Reserve Bank of India, Handbook of Statistics on Indian Economy, exports of major commodities in 2025-26, provisional. Services are not included."
+  },
+  {
+   "slug": "gst-calendar",
+   "title": "April is the big month for GST. In 2026 it brought in Rs 2.43 lakh crore",
+   "deck": "GST collected in each month, in lakh crore rupees, before refunds. Each patch is as large as its amount. April takes in the tax on sales made in March.",
+   "source": "GST Network nine year report and monthly revenue releases to November 2026. Up to early 2026 the figures include the compensation cess."
+  },
+  {
+   "slug": "one-unit-in-rupees",
+   "title": "One Kuwaiti dinar costs Rs 299. That is more than three US dollars",
+   "deck": "Price in rupees of one unit of 22 currencies on 22 December 2026. The area of each coin is its price. The small orange coin at the left is one rupee.",
+   "source": "International Monetary Fund, representative exchange rates for 22 December 2026, taken through the US dollar at Rs 92.65."
+  },
+  {
+   "slug": "sensex-blocks",
+   "title": "The Sensex rose in 28 of 36 years. In its worst, 2008, it lost 52%",
+   "deck": "Every year from 1990 to 2025, stacked by how much the BSE Sensex gained or lost in it. Measured from one year end close to the next, without dividends.",
+   "source": "BSE year end closing values, 1989 to 2025. Yearly changes worked out by SankhyaIQ."
+  },
+  {
+   "slug": "upi-second",
+   "title": "India makes 9,537 UPI payments every second",
+   "deck": "Each dark square in this code is one payment made in an average second of November 2026. There are exactly 9,537 of them.",
+   "source": "NPCI monthly figures as reported in the press: 24.72 billion payments worth Rs 31.13 lakh crore in November 2026. Worked out by SankhyaIQ."
+  },
+  {
    "slug": "rupee-mountain",
    "title": "One dollar cost Rs 8 in 1973. Now it costs Rs 93",
    "deck": "Rupees needed to buy one US dollar, monthly average, January 1973 to December 2026. Higher ground means a weaker rupee.",
