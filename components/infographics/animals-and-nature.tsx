@@ -1,7 +1,7 @@
 import { Bars, Columns, Facts, Ladder, Shapes, type PlateSpec } from "./kit";
 
 export const meta = {
-  title: "Life on Earth, in ten charts",
+  title: "Life on Earth, in fifteen charts",
   intro: "What living things weigh, how far they dive, how high they fly and how much of it all India holds.",
 };
 

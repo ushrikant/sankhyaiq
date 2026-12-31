@@ -25,7 +25,7 @@ export function hasInfographics(slug: string) {
   return slug in SETS;
 }
 
-// The ten-plate gallery shown at the top of a section page.
+// The gallery of infographics shown at the top of a section page.
 export default function SectionInfographics({ slug }: { slug: string }) {
   const set = SETS[slug];
   if (!set) return null;

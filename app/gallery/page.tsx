@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import PageHead from "@/components/PageHead";
 import type { Poster } from "@/components/PosterGallery";
+import { SETS } from "@/components/infographics";
 import posterData from "@/lib/posters.json";
 import { sections } from "@/lib/sections";
 
@@ -19,7 +20,7 @@ export default function GalleryPage() {
           const posters = (posterData as Record<string, Poster[]>)[s.slug] ?? [];
           return (
             <section key={s.slug} aria-labelledby={`g-${s.slug}`}>
-              <div className="flex items-baseline justify-between gap-6 mb-5"><h2 id={`g-${s.slug}`} className="h-part">{s.label}</h2><Link href={`/gallery/${s.slug}`} prefetch={false} className="t-link shrink-0">See all {posters.length + 10}</Link></div>
+              <div className="flex items-baseline justify-between gap-6 mb-5"><h2 id={`g-${s.slug}`} className="h-part">{s.label}</h2><Link href={`/gallery/${s.slug}`} prefetch={false} className="t-link shrink-0">See all {posters.length + (SETS[s.slug]?.plates.length ?? 0)}</Link></div>
               <ul className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-7">
                 {posters.slice(0, 4).map((p) => (
                   <li key={p.slug}><Link href={`/gallery/${s.slug}#poster-${p.slug}`} prefetch={false} className="block rounded-[4px] overflow-hidden border border-hair hover:border-cobalt">

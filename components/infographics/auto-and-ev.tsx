@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Bars, Columns, Facts, Legend, Timeline, Waffle, type PlateSpec } from "./kit";
 
 export const meta = {
-  title: "India on wheels, in ten charts",
+  title: "India on wheels, in fifteen charts",
   intro: "What India buys, what the world is switching to and the physics that sets the limits.",
 };
 

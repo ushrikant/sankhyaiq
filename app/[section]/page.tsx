@@ -10,6 +10,7 @@ import IndiaREChart from "@/components/IndiaREChart";
 import AnimalComparisons from "@/components/AnimalComparisons";
 import Panel from "@/components/stage/Panel";
 import { T } from "@/components/stage/themes";
+import { SETS } from "@/components/infographics";
 import posterData from "@/lib/posters.json";
 import { getSectionBySlug, sections } from "@/lib/sections";
 import { getStoriesBySection, storyHref } from "@/lib/stories";
@@ -62,7 +63,7 @@ export default function SectionPage({ params }: Props) {
         {stories.length > 0 && <section id="stories" aria-label="Stories"><Cards>{stories.map((s) => <StoryCard key={s.slug} story={s} />)}</Cards></section>}
         {boards.length > 0 && <section id="dashboards" aria-labelledby="dash"><h2 id="dash" className="h-part mb-6">Dashboards</h2><Cards>{boards.map((d) => <DashboardCard key={d.slug} d={d} />)}</Cards></section>}
         {Feature && <Feature />}
-        <p className="border-t border-pill pt-5"><Link href={`/gallery/${section.slug}`} className="t-link">See {posters.length ? `${posters.length} posters and ` : ""}ten infographics on {section.label}</Link></p>
+        <p className="border-t border-pill pt-5"><Link href={`/gallery/${section.slug}`} className="t-link">See {posters.length ? `${posters.length} posters and ` : ""}{SETS[section.slug]?.plates.length ?? 0} infographics on {section.label}</Link></p>
       </main>
       <Footer />
     </>

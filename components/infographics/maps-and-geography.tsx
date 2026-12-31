@@ -1,7 +1,7 @@
 import { Bars, Columns, Facts, Ladder, Stack, Waffle, type PlateSpec } from "./kit";
 
 export const meta = {
-  title: "The shape of the land, in ten charts",
+  title: "The shape of the land, in fifteen charts",
   intro: "Peaks, rivers, borders and oceans measured on one scale so their sizes can be compared.",
 };
 

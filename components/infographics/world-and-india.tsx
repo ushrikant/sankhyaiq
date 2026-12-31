@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Bars, Big, Columns, Facts, Shapes, Stack, Waffle, type PlateSpec } from "./kit";
 
 export const meta = {
-  title: "India in the world, in ten charts",
+  title: "India in the world, in fifteen charts",
   intro: "Where India stands on people, money, land and culture when it is placed next to everyone else.",
 };
 

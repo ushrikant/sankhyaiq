@@ -15,7 +15,7 @@ export const generateStaticParams = () => sections.map((s) => ({ section: s.slug
 
 export function generateMetadata({ params }: Props) {
   const s = getSectionBySlug(params.section);
-  return s ? pageMeta({ title: `${s.label}: posters and infographics | SankhyaIQ`, description: `Free posters and ten infographics on ${s.label}, each with its source.`, path: `/gallery/${s.slug}`, image: `section-${s.slug}` }) : {};
+  return s ? pageMeta({ title: `${s.label}: posters and infographics | SankhyaIQ`, description: `Free posters and infographics on ${s.label}, each with its source.`, path: `/gallery/${s.slug}`, image: `section-${s.slug}` }) : {};
 }
 
 export default function GallerySection({ params }: Props) {

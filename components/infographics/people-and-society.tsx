@@ -1,7 +1,7 @@
 import { Bars, Big, Columns, Dots, Facts, Rings, Trend, type PlateSpec } from "./kit";
 
 export const meta = {
-  title: "How India lives, in ten charts",
+  title: "How India lives, in fifteen charts",
   intro: "Census counts and national surveys on how many we are, how we learn, where we live and what our homes have.",
 };
 

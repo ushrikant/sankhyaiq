@@ -81,6 +81,66 @@
  ],
  "world-and-india": [
   {
+   "slug": "harvest-thali",
+   "title": "India grows 65% of the world’s chickpeas and 45% of its mangoes",
+   "deck": "India’s share of the world harvest of nine crops in 2024, by weight. Mangoes include guavas and mangosteens. Rice is weighed in the husk.",
+   "source": "FAO, crops and livestock products, 2024, via Our World in Data."
+  },
+  {
+   "slug": "indians-abroad",
+   "title": "Overseas Indians number 3.73 crore. The USA alone has 61 lakh",
+   "deck": "Indian citizens abroad and people of Indian origin, January 2026, in lakh. The area of a kite shows how many live in that country. West is on the left.",
+   "source": "Ministry of External Affairs, Data on Indian Diaspora Abroad, January 2026."
+  },
+  {
+   "slug": "passport-doors",
+   "title": "An Indian passport opens 55 of 227 doors. A Singapore passport opens 193 of them",
+   "deck": "Places a passport holder can enter without getting a visa before the trip, out of 227 in the index, October 2026. Some give a visa on arrival.",
+   "source": "Henley Passport Index, October 2026, via Business Today and News24."
+  },
+  {
+   "slug": "flag-colours",
+   "title": "Red covers 30% of the world’s flags, more than any other colour",
+   "deck": "The flags of the 193 members of the United Nations, drawn at one size. Each spoke is one flag, split by the share of its area in each colour.",
+   "source": "Measured by SankhyaIQ from the open flag-icons collection, version 7.10. A flag counts for a colour when it fills 1% of it or more."
+  },
+  {
+   "slug": "biggest-cities",
+   "title": "Kolkata was the fifth largest city in 1950. It is ninth now and New Delhi is fourth",
+   "deck": "The ten largest cities in each year, with millions of people. Each light is 5 lakh people. A city is its whole built up area. 2050 is a projection.",
+   "source": "UN World Urbanization Prospects 2025, via Our World in Data."
+  },
+  {
+   "slug": "hundred-babies",
+   "title": "Of every 100 babies born in the world, 17 are born in India",
+   "deck": "Each footprint is one of every 100 babies born in 2026, by country of birth. Shares are rounded to whole babies. UN projection.",
+   "source": "UN World Population Prospects 2024, medium projection for 2026, via Our World in Data."
+  },
+  {
+   "slug": "living-languages",
+   "title": "Papua New Guinea has 840 living languages. India has 453, the fourth most",
+   "deck": "The ten countries with the most living languages, 2024. Each small bubble is one language. A language spoken in two countries is counted in both.",
+   "source": "Ethnologue (SIL International) 2024, via Our World in Data."
+  },
+  {
+   "slug": "population-river",
+   "title": "Africa had 8% of the world’s people in 1800. By 2100 it is set to have 37%",
+   "deck": "The width of the river is the number of people alive, from 1800 to 2100. India flows inside Asia. From 2024 the figures are UN projections.",
+   "source": "HYDE, Gapminder and UN Population Prospects 2024, via Our World in Data."
+  },
+  {
+   "slug": "tea-glasses",
+   "title": "Turkey uses 2.9 kg of black tea per person a year. India uses 800 grams",
+   "deck": "Dry black tea used in 2022, divided by the number of people. The height of each mark is to scale. Green tea is not counted, so China and Japan are left out.",
+   "source": "FAO Intergovernmental Group on Tea, January 2024. UN population for 2022."
+  },
+  {
+   "slug": "tourist-stamps",
+   "title": "In 2024 France had 102 million visitors from abroad. India had 20.6 million",
+   "deck": "The ten most visited countries in the UN Tourism list for 2024, with India. Stamp area shows the arrivals, in millions. The list has no 2024 figure for China.",
+   "source": "UN Tourism Highlights, 2025 edition. For India, the Ministry of Tourism."
+  },
+  {
    "slug": "world-economy-treemap",
    "title": "The world economy in one rectangle. India is sixth",
    "deck": "Each block is sized by GDP in current US dollars, latest year (2024 or 2025). World total: $117 trillion.",
@@ -160,6 +220,66 @@
   }
  ],
  "people-and-society": [
+  {
+   "slug": "hindi-words",
+   "title": "Just ten small words make up 22% of written Hindi",
+   "deck": "The 42 commonest words in order of use. A word used four times as often has letters twice as tall. Bharat, the word for India, is number 42.",
+   "source": "wordfreq 3.1.1, a count of words in Wikipedia, web pages, Twitter and Reddit. Meanings by SankhyaIQ."
+  },
+  {
+   "slug": "hundred-grandmasters",
+   "title": "India now has 100 chess grandmasters. In 1988 it had one",
+   "deck": "Each pawn is one Indian grandmaster, in the order they earned the title. Number 100 came in November 2026.",
+   "source": "Wikipedia list of Indian chess players, December 2026. FIDE awards the title."
+  },
+  {
+   "slug": "village-taps",
+   "title": "Taps now reach 83 of every 100 village homes. In 2019 it was 17",
+   "deck": "Share of India’s rural homes with a tap water connection. A full pot would be every home. Each band is the share added by that date, to scale by area.",
+   "source": "Ministry of Jal Shakti, Jal Jeevan Mission: replies in the Lok Sabha of November 2024 and February 2025, figures of December 2026 reported by PTI. March 2020 to March 2024 worked out from the yearly counts."
+  },
+  {
+   "slug": "films-by-language",
+   "title": "Indian films speak 40 languages. Telugu leads with 299 films",
+   "deck": "2,163 Indian feature films certified in digital format from April 2024 to January 2025, by language. Reel area is to scale. Video format adds 823 more.",
+   "source": "Central Board of Film Certification, in the Annual Report 2024 to 2025 of the Ministry of Information and Broadcasting."
+  },
+  {
+   "slug": "babies-saved",
+   "title": "127 more Indian babies in every 1,000 now live to see their first birthday",
+   "deck": "In 1960, 150 of every 1,000 babies born in India died before the age of one. Each band shows those 150 as lamps. A lit lamp is a baby who now lives.",
+   "source": "World Bank, World Development Indicators: infant mortality rate per 1,000 live births, India, 1960 to 2024."
+  },
+  {
+   "slug": "blood-groups",
+   "title": "O positive and B positive run in 65 of every 100 Indians",
+   "deck": "Share of Indians with each blood group, from a 2021 review of studies across the country. Every patch of the drop is drawn to scale by area.",
+   "source": "Patidar and Dhiman, Distribution of ABO and Rh (D) Blood Groups in India: A Systematic Review, ISBT Science Series, 2021, as listed by Wikipedia."
+  },
+  {
+   "slug": "fastest-olympics",
+   "title": "Usain Bolt in 2012 would beat the first Olympic champion by almost 20 metres",
+   "deck": "All 30 men’s Olympic 100 m champions in one race, frozen as Bolt finishes in 9.63 seconds. Metres behind = 100 times (1 minus 9.63 divided by the winning time).",
+   "source": "Olympic results in the Bokeh sprint dataset and Topend Sports. Official times up to 1964 are in tenths of a second."
+  },
+  {
+   "slug": "heights-of-nations",
+   "title": "Indian men average 165 cm in height and Indian women 153 cm",
+   "deck": "Average adult height of men and women born in 1996, the newest group in the study. Marks are to scale. Dutch women stand taller than Indian men.",
+   "source": "NCD Risk Factor Collaboration (NCD-RisC), height of adults by year of birth, via Our World in Data."
+  },
+  {
+   "slug": "life-expectancy-states",
+   "title": "People in Kerala live almost 11 years longer than people in Chhattisgarh",
+   "deck": "Each kite flies at the life expectancy at birth of one state, averaged over 2020 to 2024. The life tables cover 22 large states and territories.",
+   "source": "Sample Registration System life tables, 2020 to 2024, from the RBI Handbook of Statistics on Indian States, 2026."
+  },
+  {
+   "slug": "world-cup-goals",
+   "title": "The 2026 football World Cup saw 308 goals, more than any before it",
+   "deck": "One ball for every goal at the men’s World Cup, from 1930 to 2026. The 2026 event was the largest yet, with 104 matches against 64 in 2022.",
+   "source": "World Soccer Talk list of goals at every World Cup, 2026. Wikipedia for the matches and goals of 2026."
+  },
   {
    "slug": "india-age-streams",
    "title": "India’s population peaks around 2062 at 1.70 billion, then greys",
@@ -247,6 +367,66 @@
  ],
  "maps-and-geography": [
   {
+   "slug": "world-from-new-delhi",
+   "title": "Six in ten people on Earth live within 5,000 km of New Delhi",
+   "deck": "A map centred on New Delhi. Every place sits at its true distance and direction from the city. The map stops at 13,000 km.",
+   "source": "Natural Earth for land. Counted by SankhyaIQ from 2019 country populations and 2.3 lakh towns in GeoNames."
+  },
+  {
+   "slug": "india-over-europe",
+   "title": "India laid over Europe runs 3,214 km, from Norway to Malta",
+   "deck": "India’s official outline moved north until New Delhi sits on Copenhagen. Both maps are at one scale and at true area.",
+   "source": "DataMeet for India’s official outline, Natural Earth for Europe and GeoNames for cities. City distances worked out by SankhyaIQ along the Earth’s surface."
+  },
+  {
+   "slug": "rivers-only",
+   "title": "Two great rivers rise within 140 km of each other and end 2,300 km apart",
+   "deck": "India and its neighbourhood drawn only by rivers. A line grows thicker as more river joins it. The Indus is in gold and the Brahmaputra in pink.",
+   "source": "Natural Earth rivers at 1:10 million. Distances measured by SankhyaIQ on the same map, in a straight line over the Earth’s surface."
+  },
+  {
+   "slug": "eight-thousanders",
+   "title": "All 14 peaks above 8,000 metres were first climbed between 1950 and 1964",
+   "deck": "Peaks in the order they were first climbed, with height and year. Heights are to scale from 7,000 m up. Clouds hide the rest.",
+   "source": "Wikipedia, Eight-thousander, December 2026, for heights and dates of the first climbs."
+  },
+  {
+   "slug": "daylight-rings",
+   "title": "Twice a year all of India gets the same 12 hours 6 minutes of daylight",
+   "deck": "Each ray is one day of 2027. It points out when the time from sunrise to sunset is more than 12 hours and in when it is less.",
+   "source": "Calculated by SankhyaIQ with the PyEphem astronomy library, by the almanac rule for sunrise and sunset at sea level."
+  },
+  {
+   "slug": "lakes-one-scale",
+   "title": "The largest lake on Earth is more than 100 times the size of Goa",
+   "deck": "The 15 largest lakes, all drawn at one scale with north at the top. Areas are in square km and were measured on the shapes shown here.",
+   "source": "Natural Earth for lakes and DataMeet for Goa and Delhi. Areas measured by SankhyaIQ. Ranking checked with the Wikipedia list of lakes by area."
+  },
+  {
+   "slug": "people-by-latitude",
+   "title": "Half of all people live north of 25° North, a line that crosses India",
+   "deck": "Right: each dot is 10 million people, placed by latitude. Left: the world’s land cut into as many dots. Antarctica is left out.",
+   "source": "World Bank populations for 2025, each spread by SankhyaIQ over the country’s towns in GeoNames and in India by state first. Natural Earth for land."
+  },
+  {
+   "slug": "rain-tubes",
+   "title": "A year’s rain at Mawsynram would stand 11.9 metres deep. In New Delhi, 76 cm",
+   "deck": "Average rain in a year in millimetres, 1991 to 2020. One drop is 10 mm. India is in blue. Quibdó is in Colombia and Abu Simbel is in Egypt.",
+   "source": "World Meteorological Organization, climate normals for 1991 to 2020. Mawsynram is a 38 year average from its table of weather extremes, July 2025."
+  },
+  {
+   "slug": "town-name-endings",
+   "title": "One Indian town in every 13 has a name that ends in pur",
+   "deck": "Each dot is a town or large village with that ending, out of 7,094 listed. Pur means a city, nagar a town, garh a fort and gaon a village.",
+   "source": "GeoNames, places in India with 500 people or more, December 2026. Spellings such as palle, pettai and vadi are counted with their family. Outline by DataMeet."
+  },
+  {
+   "slug": "world-by-airports",
+   "title": "28,423 airports are enough to draw the whole world",
+   "deck": "Each dot is one airport or airstrip. Nothing else is drawn. The open list takes in every size of airfield and is fullest for the United States.",
+   "source": "airportsdata, open list of airports, December 2026. Each circle is half of the Earth at true area, centred on the Equator at 79° East and 101° West."
+  },
+  {
    "slug": "railway-glow",
    "title": "India drawn only by its trains: 5,208 trains and no borders",
    "deck": "Every line is the path of one train in the dataset. Where lines pile up, the map glows.",
@@ -320,6 +500,66 @@
   }
  ],
  "animals-and-nature": [
+  {
+   "slug": "lion-mane",
+   "title": "Asiatic lions rose from 177 in 1968 to 891 in 2025",
+   "deck": "Each lock of the mane is one official count of wild lions in Gujarat. Longer means more lions. Read it like a clock, from 1968 at one o’clock to 2025 at twelve.",
+   "source": "Gujarat Forest Department lion counts, 1968 to 2025, as published in Indian Forester and Global Ecology and Conservation (2025)."
+  },
+  {
+   "slug": "heartbeats",
+   "title": "A shrew’s heart beats 139 times while a diving blue whale’s beats once",
+   "deck": "Heartbeats in ten seconds at rest, drawn at the middle of the published range. Each spike is one beat. At the surface a blue whale’s heart speeds up to 25 to 37 beats a minute.",
+   "source": "Merck Veterinary Manual. Shrew: Journal of Experimental Biology (1996). Human: American Heart Association. Whale: Stanford University (2019)."
+  },
+  {
+   "slug": "tiger-stripes",
+   "title": "One in five of India’s 3,682 tigers lives in Madhya Pradesh",
+   "deck": "Wild tigers in each state in 2022. Every stripe is measured straight across from the left edge of the page. West Bengal is the Sundarbans only.",
+   "source": "Status of Tigers 2022, National Tiger Conservation Authority and Wildlife Institute of India."
+  },
+  {
+   "slug": "pregnancy-arcs",
+   "title": "An elephant carries her calf for 670 days. An opossum needs 12",
+   "deck": "Average days of pregnancy, measured along the trunk from its tip. Each wrinkle is ten days. Lengths vary by days or weeks within a species.",
+   "source": "Wikipedia list of mammalian gestation durations, September 2026. The 670 days are for the African bush elephant."
+  },
+  {
+   "slug": "animal-race",
+   "title": "In ten seconds a diving falcon covers 1,081 metres and a cheetah 289",
+   "deck": "Distance covered in ten seconds if each animal could hold its top recorded speed. One scale for sky, land and sea. The albatross had a storm wind behind it.",
+   "source": "Wikipedia list of the fastest animals, December 2026. Sailfish from Svendsen and others, Biology Open (2016). Distances worked out by SankhyaIQ."
+  },
+  {
+   "slug": "great-journeys",
+   "title": "One Arctic tern flew 96,000 km in ten months, 2.4 times round the Earth",
+   "deck": "Some of the longest journeys animals make. The map shows simplified routes, since the real paths wander. The ribbons below it show the distances to scale.",
+   "source": "Wikipedia on bird migration, grey whale and globe skimmer, December 2026. Amur falcon: All India Radio, October 2026. Map: Natural Earth."
+  },
+  {
+   "slug": "oldest-living",
+   "title": "Some adult mayflies live five minutes. Some sponges pass 10,000 years",
+   "deck": "The greatest age known for each living thing, laid on the rings of a tree. Every dark ring is ten times the age of the dark ring inside it.",
+   "source": "Wikipedia list of longest-living organisms and its page on mayflies, December 2026. Many of the oldest ages are estimates."
+  },
+  {
+   "slug": "penguin-parade",
+   "title": "Gentoo penguins are 37% heavier than Adélies, with flippers 14% longer",
+   "deck": "342 adult penguins measured on islands off Antarctica from 2007 to 2009. Each small penguin is one bird. Further right means longer flippers, higher up means heavier.",
+   "source": "Dr Kristen Gorman and the Palmer Station Long Term Ecological Research programme, through the palmerpenguins package."
+  },
+  {
+   "slug": "red-list",
+   "title": "71% of cycads and 41% of amphibians are under threat. For birds it is 11%",
+   "deck": "Share of species threatened with extinction, in groups checked by the IUCN. Every petal is cut into 100 equal pieces. The gold ones that have come loose are the share under threat.",
+   "source": "IUCN Red List of Threatened Species, version 2026-2. Crustaceans are a selected set of species."
+  },
+  {
+   "slug": "trees-per-person",
+   "title": "India has 28 trees for each person. Canada has 8,953",
+   "deck": "Every tree drawn here is one tree. Each forest is the share of one person, who stands in the clearing. From the count of the world’s trees published in Nature in 2015.",
+   "source": "Crowther and others, Mapping tree density at a global scale, Nature (2015), as reported by The Philadelphia Inquirer."
+  },
   {
    "slug": "squirrel-census",
    "title": "Volunteers counted 3,023 squirrel sightings in Central Park",
@@ -406,6 +646,66 @@
   }
  ],
  "auto-and-ev": [
+  {
+   "slug": "metro-lines",
+   "title": "Delhi has 374 km of metro, a third of all the metro in India",
+   "deck": "Metro now running in 21 Indian cities, 1,134 km in all on 28 November 2026. Every line is drawn to one scale and each white dot marks 20 km.",
+   "source": "Wikipedia, Urban rail transit in India. Regional rail and monorail are left out."
+  },
+  {
+   "slug": "energy-layers",
+   "title": "The world uses 31 times the energy it used in 1800. 81% is coal, oil and gas",
+   "deck": "Energy supplied to the world each year by source, 1800 to 2025. Fuels dug out of the ground go down from the surface and everything else goes up. Height follows the amount.",
+   "source": "Energy Institute Statistical Review 2026 and Smil 2017, via Our World in Data. Total energy supply."
+  },
+  {
+   "slug": "battery-metals",
+   "title": "Congo mines 73% of the world’s cobalt, Indonesia mines 67% of its nickel",
+   "deck": "Where four battery minerals were mined in 2025. Each roll is a battery cell cut open. The length of each band follows the share of the country.",
+   "source": "US Geological Survey, Mineral Commodity Summaries 2026, estimates for 2025. US output of lithium is not published and is left out."
+  },
+  {
+   "slug": "electricity-fans",
+   "title": "One Indian’s electricity runs 2 ceiling fans. One American’s runs 20",
+   "deck": "Electricity made per person in 2025, in units of 1 kWh, shown as 75 watt ceiling fans that run all year without a stop. Room size follows the number of fans.",
+   "source": "Ember and Energy Institute, via Our World in Data, electricity generation per person, 2025. Fans worked out by SankhyaIQ."
+  },
+  {
+   "slug": "airport-runways",
+   "title": "2.16 lakh passengers use Delhi airport every day, the most in India",
+   "deck": "Passengers in a year at the ten busiest airports of India, April 2025 to March 2026. Runway length follows the number. Each pair of side lights is 10 lakh passengers.",
+   "source": "Airports Authority of India traffic figures for 2025-26, via Wikipedia. Domestic and international passengers together."
+  },
+  {
+   "slug": "best-selling-cars",
+   "title": "Six of India’s ten best selling cars of 2025 came from Maruti Suzuki",
+   "deck": "Cars sent to dealers in calendar year 2025. Each car is stretched to its sales, from bumper to bumper. Colour shows the maker.",
+   "source": "Park+ sales table, January 2026. Ranks checked with Autocar India."
+  },
+  {
+   "slug": "car-colours",
+   "title": "74 of every 100 new cars are white, black or grey",
+   "deck": "Each parked car stands for 1 in 100 cars built in the main car making regions of the world in 2025. The striped cars are red, brown, green, gold and every other colour.",
+   "source": "Axalta Global Automotive Color Popularity Report 2025."
+  },
+  {
+   "slug": "danger-hours",
+   "title": "One in five road crashes in India happens between 6 pm and 9 pm",
+   "deck": "Each dot is 100 road crashes in 2024, placed in the three hour block when they happened. Left out are 6,118 crashes with no time on record.",
+   "source": "Ministry of Road Transport and Highways, Road Accidents in India 2024."
+  },
+  {
+   "slug": "keep-left",
+   "title": "Traffic keeps left for 36 in 100 people. Nearly half of them live in India",
+   "deck": "Countries and territories by the side of the road they drive on, with 2025 populations. On the road below, the length of each vehicle follows the number of people.",
+   "source": "Wikipedia list of left and right hand traffic, December 2026. World Bank population, 2025. Counted by SankhyaIQ."
+  },
+  {
+   "slug": "rail-lengths",
+   "title": "India’s railway lines would circle the Earth 1.76 times. Only three countries have more",
+   "deck": "The five longest railway networks laid end to end as one track. Each row with its bend is one trip round the Earth, 40,075 km. Route length in the year shown on each train.",
+   "source": "Wikipedia list of rail networks for the USA, China and India. World Bank for Russia and Canada."
+  },
   {
    "slug": "ev-highway",
    "title": "In Norway nearly every new car is electric. In India it is 4 in 100",
